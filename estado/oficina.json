@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T15:59",
+ "actualizado": "2026-11-28T18:10",
  "oficinas": [
   {
    "clave": "es",
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-11-28T14:58",
-     "hace": "hace 1 h",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 67 pasos · 109,246 tokens nuevos · 2,733,377 de caché · 21,706 escritos · equivale a US$ 1.29 de API",
       "2026-11-28 14:43 Arranca la producción (20 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -177,13 +177,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): casi todo es de 2025 (el 27/11/2025 fue jueves, no coincide). SIN tema nuevo verificable. Descarta",
-     "cuando": "2026-11-27T19:13",
-     "hace": "hace 20 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/principios de 2026). SIN tema nuevo. Descartados:",
+     "cuando": "2026-11-28T18:10",
+     "hace": "recién",
      "detalle": [
-      "25/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de México o economía sin fecha clara). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor en AMBA (sin fuente argentina fechada de hoy; ya cubiertos 019/048/049/005/024/018); (b) superluna -> ya en cola (068); (c) inflación, dólar, consumo, Torneo Clausura -> economía/deportes, no encajan. Sigue la cola normal.",
       "26/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2024/2025 o de hace una semana). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (notas del 26-nov de 2024 y 2025, sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) suspensión de las PASO en el Senado, INDEC, CEDEAR de Anthropic -> política/economía, no encajan; (c) Mundial Sub 17 -> deportes, sin \"¿por qué?\". Sigue la cola normal.",
-      "27/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): casi todo es de 2025 (el 27/11/2025 fue jueves, no coincide). SIN tema nuevo verificable. Descartados: (a) alertas de tormenta/calor del 27-nov (notas de 2025 o sin año verificable; ya cubiertos 005/024/018/004/019/048/049); (b) Black Friday (viernes 27, solo una fuente no periodística para 2026, es consumo/plata y no hay dato oficial de hoy para chequear; reevaluar con fuente de Defensa del Consumidor si aparece); (c) fin de semana con frío y lluvias (La Nación, es de 2025). Sigue la cola normal."
+      "27/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): casi todo es de 2025 (el 27/11/2025 fue jueves, no coincide). SIN tema nuevo verificable. Descartados: (a) alertas de tormenta/calor del 27-nov (notas de 2025 o sin año verificable; ya cubiertos 005/024/018/004/019/048/049); (b) Black Friday (viernes 27, solo una fuente no periodística para 2026, es consumo/plata y no hay dato oficial de hoy para chequear; reevaluar con fuente de Defensa del Consumidor si aparece); (c) fin de semana con frío y lluvias (La Nación, es de 2025). Sigue la cola normal.",
+      "28/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño intenso nov-dic y posible segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo ni hecho de hoy); (c) fin de semana largo de diciembre -> ya en cola (080). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -198,7 +198,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "300ff26e911f"
+     "firma": "b9f865d846da"
     },
     {
      "id": "chequeo",
@@ -217,7 +217,7 @@
      "estado": "ok",
      "resumen": "Revisado por el técnico: Bea frenó el video de la luz prendida/apagada y está bien que lo haya hecho; no cambié nada.",
      "cuando": "2026-11-28T14:58",
-     "hace": "hace 1 h",
+     "hace": "hace 3 h",
      "detalle": [
       "081-dos-litros-agua: aprobado — Segundo chequeo independiente con fuentes web. Todas las afirmaciones de salud quedan verificadas y el guion y el caption ya incluyen los ma",
       "082-microondas-vitaminas: aprobado — Todas las afirmaciones de salud y nutrición están verificadas contra las dos páginas de Harvard Health (leídas en harvardhealth.org): la not",
@@ -251,7 +251,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-11-28T14:58",
-     "hace": "hace 1 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -275,7 +275,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-11-28 14:58.",
      "cuando": "2026-11-28T14:58",
-     "hace": "hace 1 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -299,7 +299,7 @@
      "estado": "ok",
      "resumen": "21 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-11-28T14:58",
-     "hace": "hace 1 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -323,7 +323,7 @@
      "estado": "ok",
      "resumen": "Último: 066-billetes-animales.",
      "cuando": "2026-11-28T12:34",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "27/11 19:33 065-voseo-vos-o-tu publicado: https://www.instagram.com/reel/DgQwrZUshLw/",
       "27/11 19:33 065-voseo-vos-o-tu publicado en Facebook: https://www.facebook.com/reel/2209994909910711/",
@@ -360,7 +360,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-11-28T12:34",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "27/11 12:34 064-nudillos-artritis https://youtube.com/shorts/fype-4iTuKY | privacidad: public",
       "27/11 12:34 064-nudillos-artritis paquete para TikTok/YouTube enviado",
@@ -392,7 +392,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-11-28T00:54",
-     "hace": "hace 15 h",
+     "hace": "hace 17 h",
      "detalle": [
       "2026-11-26 23:00 apagon-heladera: publicado https://www.instagram.com/p/DgOjqOfDQQ2/",
       "2026-11-27 01:10 una-sola-tabla: listo control OK",
@@ -426,7 +426,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-11-28T05:43",
-     "hace": "hace 10 h",
+     "hace": "hace 12 h",
      "detalle": [
       "27/11 00:00 Respondí 8 · salteé 0 · alerté 1. (059-pibe-chango-guri: mj_celx, juansi.ramos13, antonela._gomez6340, f.m.m_444 (Santa Fe: \"lo anoto\", sumado a ideas.md), guillecnd, gloriabeatriz376; 065-voseo-vos-o-tu: eunice.tonks, gxrmn_2026; alerta: _ingridlopez__ dice que en Corrientes no se usa gurí, contradice el guion, no respondido en público.)",
       "27/11 00:00 Respondí 8, salteé 0, alerté 1.",
@@ -465,7 +465,7 @@
      "estado": "ok",
      "resumen": "28/11: 1209 seguidores",
      "cuando": "2026-11-28T04:37",
-     "hace": "hace 11 h",
+     "hace": "hace 13 h",
      "detalle": [
       "25/11: 1143 seguidores",
       "26/11: 1175 seguidores",
@@ -496,17 +496,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: 083-luz-prendida-apagada — descartada: sin fuente primaria accesible (energy.gov 404), tema de plata",
-     "cuando": "2026-11-28T15:59",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-11-28T18:10",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: 083-luz-prendida-apagada — descartada: sin fuente primaria accesible (energy.gov 404), tema de plata"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "a54807911085"
+     "solo": false,
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -635,7 +633,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-11-28T15:13",
-     "hace": "hace 46 min",
+     "hace": "hace 2 h",
      "detalle": [
       "Uso: 53 pasos · 84,088 tokens nuevos · 2,052,001 de caché · 16,819 escritos · equivale a US$ 0.87 de API",
       "2026-11-28 14:58 Arranca la producción (21 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
@@ -670,13 +668,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descar",
-     "cuando": "2026-11-27T19:13",
-     "hace": "hace 20 h",
+     "resumen": "Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. ",
+     "cuando": "2026-11-28T18:10",
+     "hace": "recién",
      "detalle": [
-      "25/11 00:00 Pasada del radar: la búsqueda (clima de viaje de Thanksgiving) solo devolvió notas de 2024/2025; nada verificable de 2026. Descartados: (1) tormentas/clima de viaje de Thanksgiving (26/11): sin pronóstico oficial 2026 confirmado; (2) Black Friday: ya cubierto (en-050); (3) pavo, relleno, descongelado: ya en cola (en-028, 033, 035). Sin tema nuevo.",
       "26/11 00:00 Pasada del radar (Thanksgiving): la búsqueda solo devolvió notas del Thanksgiving 2025, un artículo de Gizmodo del 18/11 (nieve posible en el interior del Nordeste, tormenta lluviosa en la costa Este) y tendencias del 18–19/11; ningún boletín del NWS de esta semana. Descartados: (1) clima de Thanksgiving/fin de semana en el Nordeste: regional, sin fuente oficial del día confirmada; (2) tendencias (GTA 6, CMA Awards, Hunger Games): GTA ya cubierto (en-030/031/032), el resto es entretenimiento; (3) Almanaque del Granjero / pago SSI de noviembre: no es fuente oficial / es política y plata sin datos verificados. Pavo ya cubierto (en-028, 033, 035). Sin tema nuevo.",
-      "27/11 00:00 Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descartados: (1) clima de Black Friday/fin de semana: sin pronóstico oficial 2026 confirmado (las notas son de 2025); (2) tendencias (CMA Awards, Nvidia/Anthropic, GTA VI): entretenimiento/negocios, GTA ya cubierto; (3) Black Friday: ya cubierto (en-050). Sin tema nuevo."
+      "27/11 00:00 Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descartados: (1) clima de Black Friday/fin de semana: sin pronóstico oficial 2026 confirmado (las notas son de 2025); (2) tendencias (CMA Awards, Nvidia/Anthropic, GTA VI): entretenimiento/negocios, GTA ya cubierto; (3) Black Friday: ya cubierto (en-050). Sin tema nuevo.",
+      "28/11 00:00 Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. 2025 y snapshots de Google Trends sin fecha (elecciones, deportes, Apple). Descartados: (1) tormenta invernal del fin de semana: sin fecha ni boletín oficial confirmado de hoy, y regional; (2) tendencias de Google Trends: política/deportes/chisme; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -685,7 +683,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "a2135c7b3f60"
+     "firma": "ce1f84f0dfd9"
     },
     {
      "id": "chequeo",
@@ -704,7 +702,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-11-28T15:13",
-     "hace": "hace 46 min",
+     "hace": "hace 2 h",
      "detalle": [
       "en-055-salt-ice: aprobado — Todas las cifras clave (15°F practico, temperatura del pavimento y no del aire, -6°F eutectico, uso selectivo y moderado) estan en una fuent",
       "en-056-smoke-alarm: aprobado — 2.a revision con busqueda web. Se corrigieron los dos puntos del rechazo anterior: la frase 7 y el caption ahora incluyen el matiz del chirr",
@@ -737,7 +735,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-11-28T15:13",
-     "hace": "hace 46 min",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -761,7 +759,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-11-28 15:13.",
      "cuando": "2026-11-28T15:13",
-     "hace": "hace 46 min",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -785,7 +783,7 @@
      "estado": "ok",
      "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-11-28T15:13",
-     "hace": "hace 46 min",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -809,7 +807,7 @@
      "estado": "ok",
      "resumen": "Último: en-040-powerball-odds.",
      "cuando": "2026-11-28T12:39",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "27/11 12:36 en-038-lake-effect-snow en la bandeja de TikTok",
       "27/11 12:36 en-038-lake-effect-snow paquete para TikTok/YouTube enviado",
@@ -846,7 +844,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-11-28T12:39",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "26/11 19:36 en-037-swallowed-gum en la bandeja de TikTok",
       "26/11 19:36 en-037-swallowed-gum paquete para TikTok/YouTube enviado",
@@ -881,7 +879,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-11-26T22:09",
-     "hace": "hace 41 h",
+     "hace": "hace 44 h",
      "detalle": [
       "22/11 00:00 Resumen: respondí 0, salteé 1, alerté 0.",
       "22/11 19:43 Termina la respuesta de comentarios (ok).",
@@ -916,7 +914,7 @@
      "estado": "ok",
      "resumen": "28/11: 5 seguidores",
      "cuando": "2026-11-28T04:37",
-     "hace": "hace 11 h",
+     "hace": "hace 13 h",
      "detalle": [
       "25/11: 5 seguidores",
       "26/11: 5 seguidores",
@@ -949,7 +947,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-28T15:59",
+     "cuando": "2026-11-28T18:10",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
