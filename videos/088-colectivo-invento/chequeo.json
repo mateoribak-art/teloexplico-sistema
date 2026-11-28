@@ -1,0 +1,84 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada con busqueda web. Todas las afirmaciones facticas (fecha 24/9/1928, taxistas con poco trabajo, recorrido Primera Junta a Lacarra, varios pasajeros con recorrido fijo, jitneys de Los Angeles 1914 a cinco centavos, Dia del Colectivero 24/9) quedaron verificadas con fuente. Se sacaron 'crisis mundial' y la atribucion a Zunino Singh. No hay falsas, ni probables/dudosas en cifras o plata. Nota menor no bloqueante: el caption cita '(informe SCRTD 1983)' para los jitneys de 1914 a cinco centavos, pero no pude leer ese PDF (escaneado); el dato de 1914 y el nickel esta confirmado por Saturday Evening Post 2022, que ya figura en la linea de Fuentes. Sugerencia opcional: en el parentesis del caption poner 'Saturday Evening Post 2022' en lugar de (o ademas de) SCRTD. Tambien: existe una version que dice que en Lomas de Zamora circulaba algo en 1923; la frase dice 'porteño', asi que el matiz es correcto.",
+  "afirmaciones": [
+    {
+      "texto": "Siempre dijiste que el colectivo es un invento argentino. Es medio verdad. (gancho/juicio sostenido por las afirmaciones siguientes; 'Siempre dijiste' es apelacion, no dato)",
+      "fuente": "Se apoya en La Nacion/Infobae (origen porteno 1928) y Saturday Evening Post 2022 (jitneys 1914); sin fuente primaria para 'medio verdad' como juicio editorial",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El primer colectivo porteño salió el veinticuatro de septiembre de mil novecientos veintiocho.",
+      "fuente": "La Nacion 24/9/2022 https://www.lanacion.com.ar/sociedad/dia-del-colectivero-como-fue-el-primer-viaje-de-la-historia-y-cuanto-costaba-nid24092022/ ; Infobae 24/9/2023 (lunes 24/9/1928) https://www.infobae.com/sociedad/2023/09/24/los-primeros-colectivos-un-grupo-de-taxistas-en-crisis-la-competencia-con-el-tranvia-y-la-idea-para-captar-mujeres/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No lo armó una gran empresa: lo armó un grupo de taxistas con poco trabajo.",
+      "fuente": "Infobae 2023: taxistas que se quejaban por 'el poco trabajo que tenian' y la dificultad de llegar a fin de mes; La Nacion 2022 (grupo de taxistas)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se les ocurrió juntar varios pasajeros en un mismo auto, con recorrido fijo.",
+      "fuente": "La Nacion 2022 (auto compartido por varios desconocidos, hasta 5 pasajeros); Infobae 2023 (cuatro pasajeros y uno junto al conductor; recorrido escrito con tiza)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El recorrido iba de Primera Junta a Lacarra.",
+      "fuente": "La Nacion 2022 (Primera Junta, Plaza Flores, Lacarra y Rivadavia); Infobae 2023 (Primera Junta - Lacarra pasando por Plaza Flores)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Los Ángeles, en mil novecientos catorce, ya había autos que levantaban pasajeros por cinco centavos: los jitneys.",
+      "fuente": "Saturday Evening Post 2022 'Way Before Uber' https://www.saturdayeveningpost.com/2022/01/way-before-uber/ (1/7/1914, un automovilista en Los Angeles cobro un nickel; 'jitney' = jerga por nickel). Informe SCRTD 1983 (libraryarchives.metro.net) trata los jitneys de LA desde 1914 pero no pude leer el PDF escaneado",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No lo inventamos de cero, pero sí lo hicimos nuestro. (cierre, opinion derivada de las afirmaciones verificadas)",
+      "fuente": "Deriva de La Nacion/Infobae 1928 y Saturday Evening Post 2022; sin fuente primaria para el juicio",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El 24 de septiembre es el Día del Colectivero (conmemora el primer viaje).",
+      "fuente": "La Nacion 24/9/2022 y https://lanacion.com.ar/sociedad/por-que-se-celebra-hoy-el-dia-del-colectivero-nid24092024 ; Ley 1475 CABA (2004) fija la fecha (la ley lo nombra Dia del Colectivo; Dia del Colectivero es el nombre popular)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'El primer colectivo porteño salió el 24 de septiembre de 1928 (La Nación). ... taxistas con poco trabajo (Infobae)'",
+      "fuente": "La Nacion 2022; Infobae 2023 (ver arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'En Los Ángeles, en 1914, ... cinco centavos: los jitneys (informe SCRTD 1983)'",
+      "fuente": "Hecho confirmado por Saturday Evening Post 2022; la atribucion puntual al informe SCRTD 1983 no se pudo leer (PDF escaneado)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Guardá la fecha: 24 de septiembre de 1928, Día del Colectivero.'",
+      "fuente": "La Nacion 2022/2024",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Fuentes: La Nación; Infobae; Southern California Rapid Transit District 1983; Saturday Evening Post 2022.'",
+      "fuente": "Las cuatro fuentes existen; La Nacion, Infobae y SEP leidas; SCRTD 1983 existe pero PDF no legible",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Qué línea tomás todos los días? Contestá con el número. / Mandáselo al que se queja del sesenta. (llamados a la accion)",
+      "fuente": "No son afirmaciones facticas",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

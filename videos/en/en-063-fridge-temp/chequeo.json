@@ -1,0 +1,42 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "Todas las afirmaciones son verdaderas y están bien matizadas, pero hay un problema de atribución en las fuentes citadas. La frase 'if you're not sure how long your food sat above 40 F, the FDA says throw it out' NO está en 'Are You Storing Food Safely?' (esa página solo dice 'If you're not sure or if the food looks questionable, throw it out' sobre fechas de vencimiento, y 4 horas en cortes de luz). La cita textual ('If you're unsure how long the temperature has been at or above 40 °F, don't take a chance. Throw the food out.') está en otra página de la FDA: 'Refrigerator Thermometers: Cold Facts About Food Safety' (https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). Esa página no figura en guion.json (fuentes) ni en la línea 'Sources' del caption.txt. Además, la oración 'grow very slowly below 40 / multiply rapidly between 40 and 140' la pude confirmar en la página FSIS 'Appliance Thermometers' (y 'How Temperatures Affect Food'); no pude abrir directo las páginas FSIS (403), la confirmación vino de la búsqueda sobre las páginas oficiales. Corrección para aprobar: agregar 'FDA: Refrigerator Thermometers: Cold Facts About Food Safety' a fuentes del guion y a la línea Sources del caption (y opcionalmente 'FSIS: How Temperatures Affect Food' para la zona de peligro). No hace falta cambiar el texto de las frases.",
+  "afirmaciones": [
+    {
+      "texto": "The USDA says germs grow very slowly below forty degrees, and multiply rapidly between forty and one hundred forty (40°F y 140°F).",
+      "fuente": "USDA FSIS, 'Appliance Thermometers' y 'How Temperatures Affect Food': 'Pathogenic microorganisms grow very slowly at temperatures below 40 °F, multiply rapidly between 40 and 140 °F, and are destroyed at temperatures above 140 °F.' (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/appliance-thermometers)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The fridge should be at forty degrees or below (40°F), and the freezer at zero (0°F).",
+      "fuente": "FDA 'Are You Storing Food Safely?': 'Keep the refrigerator temperature at or below 40° F (4° C). The freezer temperature should be 0° F (-18° C).' Coincide con USDA FSIS 'Keep Food Safe' / 'Refrigeration and Food Safety' (40 °F o menos; 0 °F o menos). (https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The best way to know is an appliance thermometer, and the USDA and FDA say to keep one in each (fridge y freezer).",
+      "fuente": "FDA 'Are You Storing Food Safely?': 'Appliance thermometers are the best way of knowing these temperatures' y 'Place one in your refrigerator and one in your freezer'; FDA 'Refrigerator Thermometers': 'Buy one for the fridge, one for the freezer'. USDA FSIS 'Appliance Thermometers' / emergencias: mantener termómetros en heladera y freezer en todo momento. (verificación USDA por búsqueda sobre páginas oficiales; fetch directo 403)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "If you're not sure how long your food sat above forty degrees (40°F), the FDA says throw it out.",
+      "fuente": "FDA, 'Refrigerator Thermometers: Cold Facts About Food Safety': 'If you're unsure how long the temperature has been at or above 40 °F, don't take a chance. Throw the food out.' (https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). La cita existe en la FDA, pero NO en 'Are You Storing Food Safely?', que es la única página FDA listada como fuente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Your food could be sitting in the danger zone. / You've never checked how cold your fridge really is, have you?",
+      "fuente": "Condicional ('could be') y pregunta retórica; no es afirmación fáctica. Coherente con USDA FSIS (zona de peligro 40-140 °F).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Línea 'Sources' del caption: USDA FSIS 'Refrigeration and Food Safety' and 'Appliance Thermometers'; FDA 'Are You Storing Food Safely?'",
+      "fuente": "Las tres páginas existen, pero la lista omite la página FDA que contiene la frase 'throw it out' sobre no saber cuánto tiempo estuvo sobre 40 °F.",
+      "estado": "dudosa",
+      "matiz_ok": false
+    }
+  ]
+}

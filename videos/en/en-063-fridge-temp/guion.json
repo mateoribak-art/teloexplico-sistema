@@ -1,0 +1,28 @@
+{
+  "titulo": "How cold should your fridge be?",
+  "pilar": "cocina",
+  "receta": "regla para guardar + pregunta de un número",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien a su amigo que nunca revisó con qué temperatura anda su heladera.",
+  "interaccion": {
+    "guardar": "Fridge 40 F or below, freezer 0 F, one appliance thermometer in each (USDA FSIS, FDA).",
+    "comentar": "What temperature is your fridge right now? Give me a number."
+  },
+  "fuentes": [
+    "USDA FSIS: Refrigeration and Food Safety",
+    "USDA FSIS: Appliance Thermometers",
+    "FDA: Are You Storing Food Safely?",
+    "FDA: Refrigerator Thermometers: Cold Facts About Food Safety"
+  ],
+  "frases": [
+    {"texto": "You've never checked how cold your fridge really is, have you?", "estilo": "Casual, a little teasing."},
+    {"texto": "Your food could be sitting in the danger zone.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The USDA says germs grow very slowly below forty degrees, and multiply rapidly between forty and one hundred forty.", "estilo": "Clear, matter of fact."},
+    {"texto": "So the fridge should be at forty degrees or below, and the freezer at zero.", "estilo": "Explaining, steady."},
+    {"texto": "The best way to know is an appliance thermometer, and the USDA and FDA say to keep one in each.", "estilo": "Practical, a little surprise."},
+    {"texto": "Heads up: if you're not sure how long your food sat above forty degrees, the FDA says throw it out.", "estilo": "Warm, honest."},
+    {"texto": "Save this: fridge, forty or below. Freezer, zero. One thermometer in each.", "estilo": "Practical, friendly."},
+    {"texto": "What temperature is your fridge right now? Give me a number.", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who has never owned a fridge thermometer.", "estilo": "Playful, with humor."}
+  ]
+}

@@ -71,6 +71,7 @@ import { DURACION as DUR_085, FPS as FPS_085, FideosPared3D, Portada085 } from "
 import { DURACION as DUR_084, FPS as FPS_084, FloreroDengue3D, Portada084 } from "./videos/084-florero-dengue/Video";
 import { DURACION as DUR_086, FPS as FPS_086, PeritoMoreno3D, Portada086 } from "./videos/086-perito-moreno/Video";
 import { DURACION as DUR_087, FPS as FPS_087, SiestaNasa3D, Portada087 } from "./videos/087-siesta-nasa/Video";
+import { DURACION as DUR_088, FPS as FPS_088, ColectivoInvento3D, Portada088 } from "./videos/088-colectivo-invento/Video";
 import { DURACION as DUR_065,FPS as FPS_065, VoseoVosOTu3D, Portada065 } from "./videos/065-voseo-vos-o-tu/Video";
 import { DURACION as DUR_066, FPS as FPS_066, BilletesAnimales3D, Portada066 } from "./videos/066-billetes-animales/Video";
 import { DURACION as DUR_067, FPS as FPS_067, DulceDeLeche3D, Portada067 } from "./videos/067-dulce-de-leche-origen/Video";
@@ -244,6 +245,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p086-perito-moreno" component={Portada086} width={ANCHO} height={ALTO} />
         <Composition id="h087-siesta-nasa" component={SiestaNasa3D} durationInFrames={DUR_087} fps={FPS_087} width={ANCHO} height={ALTO} />
         <Still id="p087-siesta-nasa" component={Portada087} width={ANCHO} height={ALTO} />
+        <Composition id="h088-colectivo-invento" component={ColectivoInvento3D} durationInFrames={DUR_088} fps={FPS_088} width={ANCHO} height={ALTO} />
+        <Still id="p088-colectivo-invento" component={Portada088} width={ANCHO} height={ALTO} />
         <Composition id="h084-florero-dengue" component={FloreroDengue3D} durationInFrames={DUR_084} fps={FPS_084} width={ANCHO} height={ALTO} />
         <Still id="p084-florero-dengue" component={Portada084} width={ANCHO} height={ALTO} />
         <Composition id="h063-che-origen" component={CheOrigen3D} durationInFrames={DUR_063} fps={FPS_063} width={ANCHO} height={ALTO} />

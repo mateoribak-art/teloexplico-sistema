@@ -40,3 +40,17 @@ Permisos negados (1):
 2026-11-28 14:51 Render de 087-siesta-nasa (sin Claude).
 2026-11-28 14:58 087-siesta-nasa: listo (render sin Claude)
 2026-11-28 14:58 Termina la producción (ok).
+2026-11-28 19:15 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `088-colectivo-invento` («¿El colectivo es un invento argentino?»). El chequeo lo rechazó la primera vez ("crisis mundial" era falso y una cita no respaldada) y lo aprobó la segunda. La voz salió de 43,7 s. El render y el control los hace el proceso nocturno, así que todavía no está en `listo`.
+- **Rescates:** ninguno posible. Los apartados 005, 038, 042, 044, 051 y 083-luz no están así por "chequeo rechazado".
+- **Segundo video:** no lo produje, porque la cola tiene más de 20 listos, contra el umbral de 10. En `videos/produccion.log` anoté la interacción elegida (`comentar` y `guardar`) y el ritmo de seguidores, que es de unos 22 por día contra unos 95 necesarios.
+
+Un detalle: la voz necesitó tres generaciones por alineación rota en las dos primeras frases, y la tercera salió bien. Además, el caption sigue citando el informe SCRTD 1983, que el chequeo no pudo leer. El dato igual queda respaldado por Saturday Evening Post, que también figura en las fuentes.
+Uso: 40 pasos · 38,873 tokens nuevos · 2,018,022 de caché · 16,087 escritos · equivale a US$ 1.44 de API
+Permisos negados (3):
+  Edit: {"file_path": "/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/public/088-colectivo-invento/tiempos.json", "old_string": "    {\n     
+  Edit: {"file_path": "/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/public/088-colectivo-invento/tiempos.json", "old_string": "    {\n     
+  Edit: {"file_path": "/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/public/088-colectivo-invento/tiempos.json", "old_string": "   \"inicio\
+2026-11-28 19:24 Render de 088-colectivo-invento (sin Claude).
+2026-11-28 19:28 088-colectivo-invento: listo (render sin Claude)
+2026-11-28 19:28 Termina la producción (ok).
