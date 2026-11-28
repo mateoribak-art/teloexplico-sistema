@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada con fuentes abiertas. El registro NTRS 19950006379 (Rosekind, Graeber, Dinges y otros, NASA Ames, septiembre de 1994, NASA TM-108839, 'Crew Factors in Flight Operations 9: Effects of planned cockpit rest on crew performance and alertness in long-haul operations') confirma todas las cifras: 40 min de descanso planificado en crucero, grupo con descanso de 12 tripulantes contra 9 sin descanso, 93 % de las oportunidades aprovechadas, 5,6 min de latencia y 25,8 min de sueño, mejor alerta fisiológica y desempeño que el grupo sin descanso, con el beneficio en descenso y aterrizaje. La atribución del caption (NASA Ames, Rosekind y otros, 1994, informe Crew Factors in Flight Operations, NTRS 19950006379) coincide con el registro; el rechazo anterior queda resuelto. La regla de la Sleep Foundation (unos 20 min, no más de 30; pasar de 30 puede llevar al sueño profundo y a la somnolencia al despertar) está textual en su página de siestas. No hay afirmaciones falsas ni dudosas. Salud y seguridad: todo lo de salud está verificado. Observaciones menores que no bloquean: (1) el estudio es chico (12 y 9 personas) y de pilotos; la frase no lo exagera, porque presenta el dato como lo que durmieron, no como receta. (2) 'Más alertas' resume 'mejor alerta fisiológica y desempeño', correcto. (3) El caption cita el estudio como 1994; algunas fuentes secundarias lo fechan en 1995 (ingreso al NTRS), y 1994 es la fecha de publicación del informe.",
+  "afirmaciones": [
+    {
+      "texto": "Tu siesta perfecta de veintiséis minutos, según la NASA, no es lo que te contaron. (guion y caption)",
+      "fuente": "Sleep Foundation (https://www.sleepfoundation.org/sleep-hygiene/nasa-nap) e Inc. difunden los 26 min como la siesta ideal de la NASA; el origen real es NTRS 19950006379 (25,8 min de sueño promedio en un estudio de cabina).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ese número no sale de probar cuánto conviene dormir. / Ese número sale de un estudio con pilotos de vuelos largos",
+      "fuente": "NTRS 19950006379: el diseño comparó un grupo con 40 min de descanso planificado contra un grupo de control en vuelos de larga distancia; no probó distintas duraciones de siesta.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En pleno vuelo, un grupo tuvo cuarenta minutos para descansar. / un grupo tuvo cuarenta minutos de descanso en pleno vuelo",
+      "fuente": "NTRS 19950006379: Rest Group (12 tripulantes) con 40 min planificados durante el crucero de baja carga de trabajo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se durmieron en unos seis minutos y durmieron unos veintiséis.",
+      "fuente": "NTRS 19950006379: latencia de 5,6 min y 25,8 min de sueño; 'unos' redondea correctamente y es promedio del grupo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Al aterrizar estaban más alertas que los pilotos que no durmieron.",
+      "fuente": "NTRS 19950006379: la siesta se asoció con mejor alerta fisiológica y desempeño que el grupo sin descanso, con beneficios en descenso y aterrizaje.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "O sea: veintiséis es lo que durmieron, no una receta. / Veintiséis es lo que durmieron, no una receta.",
+      "fuente": "NTRS 19950006379: 25,8 min es el promedio de sueño observado, no una duración recomendada.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: (NASA Ames, Rosekind y otros, 1994, informe Crew Factors in Flight Operations) y 'Fuentes: NASA Ames, Rosekind et al. 1994 (NTRS 19950006379)'",
+      "fuente": "https://ntrs.nasa.gov/citations/19950006379: autores Rosekind, Graeber, Dinges, Connell, Rountree, Spinweber, Gillen (NASA Ames); publicado el 1 de septiembre de 1994; NASA TM-108839.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La siesta corta sirve igual. La Sleep Foundation de Estados Unidos recomienda unos veinte minutos y no más de treinta",
+      "fuente": "https://www.sleepfoundation.org/sleep-hygiene/napping: 'about 20 minutes and no longer than 30 minutes'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "porque después podés despertar pesado.",
+      "fuente": "Sleep Foundation, napping: pasar de 30 min puede llevar al sueño profundo; 'Waking up from deep sleep can cause grogginess and actually worsen sleepiness'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Poné la alarma a los veinte y listo. / Guardalo: siesta de unos 20 minutos, no más de 30.",
+      "fuente": "Sleep Foundation, napping; consejo coherente con la recomendación citada (el caption dice 'unos 20').",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Mandáselo al que duerme la siesta con alarma de la NASA. / ¿Vos hacés siesta? Contestá sí o no. / Seguí a @teloexplico.ar...",
+      "fuente": "No son afirmaciones fácticas: llamados a la acción y humor.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

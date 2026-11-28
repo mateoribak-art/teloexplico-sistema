@@ -1,0 +1,28 @@
+{
+  "titulo": "Winter storm watch is not a warning.",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + pregunta de dos bandas; pilar clima_accion, invierno",
+  "pilar": "clima_accion",
+  "destinatario": "se lo manda alguien que entiende las alertas a su amigo que maneja igual cuando hay un winter storm warning",
+  "regla_guardable": "Watch = get ready. Warning = take action. Advisory = be aware, drive with caution.",
+  "interaccion": {
+    "guardar": "Watch = be prepared. Warning = take action. Advisory = be aware.",
+    "comentar": "Which one makes you change your plans: watch or warning?"
+  },
+  "fuentes": [
+    "National Weather Service, Winter Weather Safety (weather.gov/safety/winter-ww): Watches: Be Prepared (Winter Storm Watches are issued when conditions are favorable for a significant winter storm event); Warnings: Take Action (severe winter conditions happening or expected; Winter Storm: delay your travel plans until conditions improve); Advisories: Be Aware (be prepared for winter driving conditions and possible travel difficulties; use caution when driving).",
+    "NWS Detroit winter definitions (weather.gov/dtx/winter_defs): snow thresholds are set locally."
+  ],
+  "frases": [
+    {"texto": "Your phone buzzes with a winter storm watch, and you scroll right past it.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "A watch and a warning are not the same thing.", "estilo": "Dry and contundente."},
+    {"texto": "The National Weather Service says a watch means conditions are favorable for a significant winter storm. Be prepared.", "estilo": "Informative, clear."},
+    {"texto": "A warning means severe winter weather is happening or expected. Take action, and delay your travel plans.", "estilo": "Serious, matter of fact."},
+    {"texto": "An advisory is a step below. Be aware, and use caution when driving.", "estilo": "Calm, practical."},
+    {"texto": "Heads up: the snow amounts for each alert are set by your local office, so they vary.", "estilo": "Honest caveat, calm."},
+    {"texto": "Save this: watch, get ready. Warning, act now.", "estilo": "Practical, friendly."},
+    {"texto": "Which one makes you change your plans? Watch or warning?", "estilo": "Curious, playful."},
+    {"texto": "Send this to the friend who drives anyway during a winter storm warning.", "estilo": "Playful and funny."}
+  ]
+}

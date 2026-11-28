@@ -70,7 +70,8 @@ import { DURACION as DUR_083, FPS as FPS_083, BrindisCopas3D, Portada083 } from 
 import { DURACION as DUR_085, FPS as FPS_085, FideosPared3D, Portada085 } from "./videos/085-fideos-pared/Video";
 import { DURACION as DUR_084, FPS as FPS_084, FloreroDengue3D, Portada084 } from "./videos/084-florero-dengue/Video";
 import { DURACION as DUR_086, FPS as FPS_086, PeritoMoreno3D, Portada086 } from "./videos/086-perito-moreno/Video";
-import { DURACION as DUR_065, FPS as FPS_065, VoseoVosOTu3D, Portada065 } from "./videos/065-voseo-vos-o-tu/Video";
+import { DURACION as DUR_087, FPS as FPS_087, SiestaNasa3D, Portada087 } from "./videos/087-siesta-nasa/Video";
+import { DURACION as DUR_065,FPS as FPS_065, VoseoVosOTu3D, Portada065 } from "./videos/065-voseo-vos-o-tu/Video";
 import { DURACION as DUR_066, FPS as FPS_066, BilletesAnimales3D, Portada066 } from "./videos/066-billetes-animales/Video";
 import { DURACION as DUR_067, FPS as FPS_067, DulceDeLeche3D, Portada067 } from "./videos/067-dulce-de-leche-origen/Video";
 import { DURACION as DUR_068, FPS as FPS_068, Superluna3D, Portada068 } from "./videos/068-superluna-no-tan-grande/Video";
@@ -126,6 +127,7 @@ import { DURACION as DUR_EN056, FPS as FPS_EN056, SmokeAlarmEn056, PortadaEn056 
 import { DURACION as DUR_EN057, FPS as FPS_EN057, TipMathEn057, PortadaEn057 } from "./videos/en-057-tip-math/Video";
 import { DURACION as DUR_EN054,FPS as FPS_EN054, TreeLightsEn054, PortadaEn054 } from "./videos/en-054-tree-lights/Video";
 import { DURACION as DUR_EN055, FPS as FPS_EN055, SaltIceEn055, PortadaEn055 } from "./videos/en-055-salt-ice/Video";
+import { DURACION as DUR_EN062, FPS as FPS_EN062, WinterWatchEn062, PortadaEn062 } from "./videos/en-062-winter-watch-warning/Video";
 import { DURACION as DUR_EN041,FPS as FPS_EN041, PastaOilEn041, PortadaEn041 } from "./videos/en-041-pasta-oil/Video";
 import { DURACION as DUR_EN042, FPS as FPS_EN042, FrozenPipesEn042, PortadaEn042 } from "./videos/en-042-frozen-pipes/Video";
 import { DURACION as DUR_EN034, FPS as FPS_EN034, AlcoholEn034, PortadaEn034 } from "./videos/en-034-alcohol-cook-off/Video";
@@ -240,6 +242,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p083-brindis-copas" component={Portada083} width={ANCHO} height={ALTO} />
         <Composition id="h086-perito-moreno" component={PeritoMoreno3D} durationInFrames={DUR_086} fps={FPS_086} width={ANCHO} height={ALTO} />
         <Still id="p086-perito-moreno" component={Portada086} width={ANCHO} height={ALTO} />
+        <Composition id="h087-siesta-nasa" component={SiestaNasa3D} durationInFrames={DUR_087} fps={FPS_087} width={ANCHO} height={ALTO} />
+        <Still id="p087-siesta-nasa" component={Portada087} width={ANCHO} height={ALTO} />
         <Composition id="h084-florero-dengue" component={FloreroDengue3D} durationInFrames={DUR_084} fps={FPS_084} width={ANCHO} height={ALTO} />
         <Still id="p084-florero-dengue" component={Portada084} width={ANCHO} height={ALTO} />
         <Composition id="h063-che-origen" component={CheOrigen3D} durationInFrames={DUR_063} fps={FPS_063} width={ANCHO} height={ALTO} />
@@ -379,6 +383,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-054-tree-lights" component={PortadaEn054} width={ANCHO} height={ALTO} />
         <Composition id="hen-055-salt-ice" component={SaltIceEn055} durationInFrames={DUR_EN055} fps={FPS_EN055} width={ANCHO} height={ALTO} />
         <Still id="pen-055-salt-ice" component={PortadaEn055} width={ANCHO} height={ALTO} />
+        <Composition id="hen-062-winter-watch-warning" component={WinterWatchEn062} durationInFrames={DUR_EN062} fps={FPS_EN062} width={ANCHO} height={ALTO} />
+        <Still id="pen-062-winter-watch-warning" component={PortadaEn062} width={ANCHO} height={ALTO} />
         <Composition id="hen-056-smoke-alarm" component={SmokeAlarmEn056} durationInFrames={DUR_EN056} fps={FPS_EN056} width={ANCHO} height={ALTO} />
         <Still id="pen-056-smoke-alarm" component={PortadaEn056} width={ANCHO} height={ALTO} />
         <Composition id="hen-057-tip-math" component={TipMathEn057} durationInFrames={DUR_EN057} fps={FPS_EN057} width={ANCHO} height={ALTO} />

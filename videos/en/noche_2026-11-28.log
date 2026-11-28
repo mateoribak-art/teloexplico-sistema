@@ -18,3 +18,15 @@ Permisos negados (1):
 2026-11-28 09:40 Render de en-061-cold-phone (sin Claude).
 2026-11-28 09:48 en-061-cold-phone: listo (render sin Claude)
 2026-11-28 09:48 Termina la producción (ok).
+2026-11-28 14:58 Arranca la producción (21 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo:** `en-062-winter-watch-warning` (Weather explained #12, "winter storm watch ≠ warning"). Pasó el chequeo de datos a la primera con fuente del NWS. La voz dura 41,6 s, tsc salió sin errores y los cuadros se revisaron en 2 vueltas. Queda en estado `render`, así que `producir.py` lo renderiza después; todavía no hay render ni control.
+- **Apartados:** no había ninguno por chequeo rechazado para rescatar.
+- **Incompletos:** ninguno.
+
+Escribí un objeto 3D nuevo, `AlertaInvierno.tsx`, y registré el video en `Root.tsx`. Anoté el turno en `videos/en/produccion.log` y marqué la idea en `ideas.md`.
+Uso: 53 pasos · 84,088 tokens nuevos · 2,052,001 de caché · 16,819 escritos · equivale a US$ 0.87 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-062-winter-watch-warning; cat > chequeo.json <<'EOF'\n{\n  \"ve
+2026-11-28 15:04 Render de en-062-winter-watch-warning (sin Claude).
+2026-11-28 15:13 en-062-winter-watch-warning: listo (render sin Claude)
+2026-11-28 15:13 Termina la producción (ok).
