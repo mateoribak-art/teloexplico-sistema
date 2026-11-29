@@ -1,0 +1,28 @@
+{
+  "titulo": "Heating your home with the gas oven?",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de seguridad en invierno",
+  "pilar": "casa",
+  "destinatario": "se lo manda quien vivió un apagón o una calefacción rota a su amigo o familiar que prende el horno a gas abierto para calentar el departamento",
+  "regla_guardable": "Never heat your home with a gas oven. Put a carbon monoxide alarm near every bedroom.",
+  "interaccion": {
+    "guardar": "Never heat your home with a gas oven. Put a carbon monoxide alarm near every bedroom.",
+    "comentar": "How many carbon monoxide alarms are in your home? Give me a number."
+  },
+  "fuentes": [
+    "CDC, Carbon Monoxide Poisoning Basics: never heat your house with a gas oven; battery-operated or battery back-up detectors near every sleeping area; replace per manufacturer or every 5 years",
+    "CDC, Don't heat your home with a gas oven: using a gas oven to heat your home puts you and your family at risk for carbon monoxide poisoning"
+  ],
+  "frases": [
+    {"texto": "It's freezing, so you turn on the gas oven and leave the door open to warm up the kitchen.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "Don't do that.", "estilo": "Punchy."},
+    {"texto": "The CDC says never heat your house with a gas oven.", "estilo": "Informative, clear, serious."},
+    {"texto": "It can put you and your family at risk for carbon monoxide poisoning.", "estilo": "Firm, serious."},
+    {"texto": "The early signs look like the flu: headache, dizziness, an upset stomach.", "estilo": "Brisk, practical."},
+    {"texto": "So the CDC wants a carbon monoxide alarm near every place you sleep, with a battery or a battery backup.", "estilo": "Informative, practical."},
+    {"texto": "Save this for the next cold snap.", "estilo": "Friendly."},
+    {"texto": "How many carbon monoxide alarms are in your home? Give me a number.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who heats the apartment with the oven.", "estilo": "Playful and funny."}
+  ]
+}

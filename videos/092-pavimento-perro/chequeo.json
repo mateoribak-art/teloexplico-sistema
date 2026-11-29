@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud y seguridad estan verificadas contra las dos paginas primarias (leidas el 2026-11-29) y bien atribuidas: 25 C de aire a 52 C de asfalto y dano de piel en un minuto a 52 C son de Vets Now; la prueba de siete segundos con el dorso de la mano esta en ambas fuentes; la equivalencia 'si es muy doloroso para tu mano, lo es para sus patas' es del Kennel Club. No hay afirmaciones probables, dudosas ni falsas, ni cifras sin fuente. Observacion menor, no bloqueante: el gancho 'el asfalto le esta quemando las patas' generaliza el escenario de calor (verano); queda acotado por la cifra condicionada ('puede llegar') y por la aclaracion de prueba casera.",
+  "afirmaciones": [
+    {
+      "texto": "Sacás al perro a la siesta, y el asfalto le está quemando las patas. (caption: Lo sacás a la siesta y el asfalto le quema las patas)",
+      "fuente": "Vets Now (2017): el asfalto caliente puede quemar las patas; ante sospecha de quemadura, contactar al veterinario. https://www.vets-now.com/2017/06/never-walk-dogs-hot-asphalt-tarmac-pavements-artificial-grass/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con veinticinco grados de aire, el asfalto puede llegar a cincuenta y dos, según Vets Now, un servicio veterinario de urgencias. (caption: Con 25 °C de aire, el asfalto puede llegar a 52 °C)",
+      "fuente": "Vets Now: 'On a day with an air temperature of just 25C (77F), asphalt can reach 52C (125F)'. Atribución correcta; 'puede llegar' respeta el condicional. Vets Now se presenta como servicio veterinario de urgencias / fuera de horario.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y a esa temperatura, la piel se puede dañar en un minuto. (caption: A esa temperatura la piel se puede dañar en un minuto)",
+      "fuente": "Vets Now: 'skin destruction can occur in just one minute at 52 °C (125F)'. 'A esa temperatura' ata la frase a los 52 °C y 'se puede' conserva el condicional; en el video y en el caption la atribución a Vets Now viene de la frase inmediatamente anterior.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La prueba es gratis: apoyá el dorso de la mano en el piso, siete segundos.",
+      "fuente": "Vets Now ('Place the back of your hand on the surface and hold it there for seven seconds') y The Kennel Club ('place the back of your hand on the pavement for seven seconds'), https://www.royalkennelclub.com/hotpavements",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si te duele a vos, para sus patas es lo mismo, dice el Kennel Club británico. (caption: Si te duele a vos, es muy caliente para sus patas (The Kennel Club, Reino Unido))",
+      "fuente": "The Kennel Club: 'If it's too painful for your hand, then it's too painful for your dog's paws.' Vets Now dice algo equivalente (demasiado caliente para pasear al perro). Atribución correcta.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Entonces, caminá por el pasto, y sacalo a la mañana temprano o de noche.",
+      "fuente": "The Kennel Club: pasear a la mañana temprano o a la tarde/noche, evitar el sol del mediodía, preferir pasto más fresco. Vets Now: antes de las 8 y después de las 20 h; pasto natural (advierte revisar el pasto artificial, que el video no menciona). No se atribuye a una fuente puntual; es consistente con ambas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: es una prueba casera. Si ves las patas rojas (caption: rojas, hinchadas) o con ampollas, llamá al veterinario.",
+      "fuente": "The Kennel Club: patas rojas, hinchadas o con ampollas, sacar del piso y contactar al veterinario; Vets Now: contactar al veterinario de inmediato ante sospecha de quemadura. 'Prueba casera' es un matiz propio del guion, no una afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: Vets Now (2017), The Kennel Club; Vets Now descripto como servicio veterinario de urgencias del Reino Unido y The Kennel Club como británico.",
+      "fuente": "Ambas páginas existen y respaldan lo atribuido; el artículo de Vets Now es de junio de 2017 (URL /2017/06/).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

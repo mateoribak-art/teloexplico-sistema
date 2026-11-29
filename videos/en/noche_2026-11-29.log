@@ -27,3 +27,12 @@ Uso: 20 pasos · 19,047 tokens nuevos · 931,073 de caché · 5,756 escritos · 
 2026-11-29 15:33 Render de en-065-pizza-size (sin Claude).
 2026-11-29 15:46 en-065-pizza-size: listo (render sin Claude)
 2026-11-29 15:46 Termina la producción (ok).
+2026-11-29 19:30 Arranca la producción (23 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Quedó listo para render un solo video, `en-066-oven-heat`; no hubo ninguno apartado por chequeo para rescatar.
+- **en-066-oven-heat** (casa #15): el chequeo del CDC salió aprobado a la primera. La voz dura 32 s, `tlx tsc` pasó sin errores y revisé los cuadros en 2 vueltas. Todavía no está renderizado: lo renderiza `producir.py` al terminar el turno.
+- **Interacción:** guardar ("nunca calentar con el horno a gas, alarma de CO en cada dormitorio") y comentar ("¿cuántas alarmas de CO tenés en casa?").
+- **Pendiente:** no marqué la idea en `ideas.md` porque era un tema propio, sin entrada ahí, y anoté el turno en `videos/en/produccion.log`. El radar de hoy ya había corrido sin tema nuevo. No medí el ritmo de seguidores contra la meta; el log solo repite la meta de 1.000 al 31/12.
+Uso: 50 pasos · 82,421 tokens nuevos · 2,026,433 de caché · 15,876 escritos · equivale a US$ 0.81 de API
+2026-11-29 19:33 Render de en-066-oven-heat (sin Claude).
+2026-11-29 19:38 en-066-oven-heat: listo (render sin Claude)
+2026-11-29 19:38 Termina la producción (ok).

@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay cifras, anécdotas ni afirmaciones probables/dudosas/falsas.",
+  "afirmaciones": [
+    {
+      "texto": "It's freezing, so you turn on the gas oven and leave the door open to warm up the kitchen.",
+      "fuente": "Escenario narrativo (conducta que el CDC desaconseja), no afirmación fáctica; sin fuente primaria necesaria",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Don't do that. / Heating the house with the gas oven? Don't.",
+      "fuente": "CDC, Carbon Monoxide Poisoning Basics (https://www.cdc.gov/carbon-monoxide/about/index.html): 'Never heat your house with a gas oven.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The CDC says never heat your house with a gas oven.",
+      "fuente": "CDC, Carbon Monoxide Poisoning Basics (https://www.cdc.gov/carbon-monoxide/about/index.html), cita textual",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "It can put you and your family at risk for carbon monoxide poisoning.",
+      "fuente": "CDC, Don't heat your home with a gas oven (https://www.cdc.gov/natural-disasters/psa-toolkit/dont-heat-your-home-with-a-gas-oven.html): 'puts you and your family at risk for carbon monoxide poisoning'. La frase usa 'can', más prudente que la fuente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The early signs look like the flu: headache, dizziness, an upset stomach. / Early signs can feel like the flu",
+      "fuente": "CDC, Carbon Monoxide Poisoning Basics: síntomas 'headache, dizziness, weakness, upset stomach, vomiting, chest pain, confusion', descritos como 'flu-like'. En el caption 'can feel like' es correcto; en el guion 'look like the flu' es una paráfrasis aceptable y la lista es parcial, no contradice la fuente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So the CDC wants a carbon monoxide alarm near every place you sleep, with a battery or a battery backup. / The CDC recommends battery-operated or battery back-up carbon monoxide alarms near every sleeping area.",
+      "fuente": "CDC, Carbon Monoxide Poisoning Basics: 'Install battery-operated or battery back-up CO detectors near every sleeping area in your home.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Never heat your home with a gas oven. Put a carbon monoxide alarm near every bedroom. (regla para guardar, caption)",
+      "fuente": "CDC, mismas dos páginas; 'bedroom' es una simplificación de 'sleeping area', coherente con la fuente",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: CDC, 'Carbon Monoxide Poisoning Basics'; CDC, 'Don't heat your home with a gas oven.' (caption)",
+      "fuente": "Ambas páginas existen en cdc.gov y contienen lo atribuido",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this for the next cold snap. / Send this to the friend... / How many carbon monoxide alarms are in your home? Give me a number.",
+      "fuente": "Llamados a la acción, sin contenido fáctico",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
