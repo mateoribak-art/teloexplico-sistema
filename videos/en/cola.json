@@ -2064,7 +2064,7 @@
  {
   "slug": "en-063-fridge-temp",
   "tema": "What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)",
-  "estado": "produccion",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -2085,6 +2085,16 @@
     "estado": "produccion",
     "cuando": "2026-11-28T20:00",
     "motivo": "rescatado: fuentes corregidas, chequeo aprobado; faltan voz, escenas y render"
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-11-29T00:06",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-11-29T00:21",
+    "motivo": "render sin Claude"
    }
   ]
  }

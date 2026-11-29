@@ -1,0 +1,25 @@
+{
+  "titulo": "Te escribe un número nuevo: «soy yo, cambié de celular» y te pide plata. Es una estafa",
+  "fondo": "oscuro",
+  "receta": "El que lo hace mal / pilar celular_estafas",
+  "pilar": "celular_estafas",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda un hijo o una hija a su mamá o a su abuelo que le contesta a cualquier número, para decirle que antes de transferir llame al número de siempre",
+  "regla_guardable": "Número nuevo + pedido de plata urgente: llamá al número de siempre antes de transferir.",
+  "pregunta": "¿Tienen una palabra clave en tu familia?",
+  "fuentes": [
+    "La Nación, 1 de diciembre de 2023: «Papá, cambié de teléfono», una nueva estafa de WhatsApp"
+  ],
+  "frases": [
+    {"texto": "Te escribe un número que no conocés: «Hola, soy yo, se me rompió el celular, este es mi número nuevo».", "estilo": "Seco, directo, a cámara."},
+    {"texto": "Y enseguida: «¿Me hacés una transferencia? Es urgente».", "estilo": "Contundente."},
+    {"texto": "Es una estafa conocida: mandan el mismo mensaje a mucha gente a la vez, y esperan que alguien conteste.", "estilo": "Informativo, con ritmo."},
+    {"texto": "No hace falta hackear a nadie: la persona transfiere sola, convencida de que habla con su hijo.", "estilo": "Serio, que pesa."},
+    {"texto": "La Nación lo contó en dos mil veintitrés: un mensaje de un número nuevo, un problema urgente y un pedido de transferencia.", "estilo": "Informativo, con autoridad."},
+    {"texto": "La regla: antes de transferir, llamalo al número de siempre.", "estilo": "Práctico, claro."},
+    {"texto": "Ojo: no mandes nada hasta confirmar. Hacele una pregunta que solo esa persona sepa responder.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Para guardar: número nuevo más plata urgente, llamá al de siempre.", "estilo": "Práctico, amable."},
+    {"texto": "¿Tienen una palabra clave en tu familia? Contestame en los comentarios.", "estilo": "Cómplice, con curiosidad."},
+    {"texto": "Mandáselo al que le contesta a cualquier número.", "estilo": "Cómplice, con humor."}
+  ]
+}

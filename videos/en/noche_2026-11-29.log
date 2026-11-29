@@ -1,0 +1,8 @@
+2026-11-29 00:03 Arranca la producción (21 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-063-fridge-temp` (cocina #16) quedó en estado `render`. `producir.py` hace el render y el control. Era un video que había quedado en producción. Tenía el chequeo aprobado, con la fuente FDA "Refrigerator Thermometers" ya agregada al guion y al caption. No lo volví a chequear, porque ya figuraba aprobado.
+- **Hecho esta vez:** generé la voz (44,3 s, 129 de 130 palabras oídas) y armé la escena 3D adaptando la heladera con termómetro del 061 al inglés y en °F. `tlx tsc` salió limpio y revisé los cuadros en una vuelta (acorté un chip que se cortaba). Puse la serie, el caption de serie y la línea del log con la `interaccion`. En la escena el termómetro baja de 48 °F a 38 °F como ejemplo; esas cifras no están en el guion ni en el chequeo.
+- **Apartados e incompletos:** ninguno, y no había videos apartados por chequeo rechazado para rescatar. El render y el control todavía no corrieron.
+Uso: 37 pasos · 68,174 tokens nuevos · 1,118,622 de caché · 9,324 escritos · equivale a US$ 0.48 de API
+2026-11-29 00:06 Render de en-063-fridge-temp (sin Claude).
+2026-11-29 00:21 en-063-fridge-temp: listo (render sin Claude)
+2026-11-29 00:21 Termina la producción (ok).

@@ -455,5 +455,32 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-casa-1",
+  "estado": "listo",
+  "origen": [
+   "035-lavandina-vinagre",
+   "037-perro-en-el-auto",
+   "040-consumo-fantasma",
+   "052-zapatilla-sobrecarga"
+  ],
+  "historial": [
+   {
+    "estado": "apartado",
+    "cuando": "2026-11-29T00:02",
+    "motivo": "etiqueta demasiado largo (36 > 30): \"// mito 4: la zapatilla aguanta todo…\""
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-11-29T00:02",
+    "motivo": "control OK"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-11-29T00:02",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

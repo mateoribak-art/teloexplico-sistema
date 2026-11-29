@@ -54,3 +54,21 @@ Permisos negados (3):
 2026-11-28 19:24 Render de 088-colectivo-invento (sin Claude).
 2026-11-28 19:28 088-colectivo-invento: listo (render sin Claude)
 2026-11-28 19:28 Termina la producción (ok).
+2026-11-28 23:39 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `089-hola-cambie-de-numero`, la estafa del "hola, cambié de número" (pilar celular_estafas). El chequeo lo rechazó la primera vez, por "cientos de teléfonos" (La Nación no da esa cifra) y porque no pude leer la página de INCIBE. Saqué ambas cosas y lo aprobó en el segundo intento, con La Nación 2023 como única fuente. La voz salió de 51,7 s, por encima del tope de 45, y no la regeneré por la cuota de Gemini. Hice una sola vuelta de cuadros, y `tsc` pasó sin errores. El render, la portada y el control corren después, en `producir.py`.
+- **Sin rescates:** ningún apartado tenía motivo "chequeo rechazado" (005, 038, 042, 044, 051 y 083 están por otros motivos).
+- **Segundo video no producido:** la cola ya tiene más de 20 listos.
+Uso: 16 pasos · 14,982 tokens nuevos · 1,172,707 de caché · 6,640 escritos · equivale a US$ 1.20 de API
+2026-11-28 23:50 Render de 089-hola-cambie-de-numero (sin Claude).
+2026-11-29 00:01 089-hola-cambie-de-numero: listo (render sin Claude)
+2026-11-29 00:01 Termina la producción (ok).
+2026-11-29 00:01 Arranca el carrusel (1 listos, meta 2).
+`serie-casa-1` quedó **listo**: 8 placas con el control aprobado, y `hoja.png` revisada una vez.
+
+El carrusel es una recopilación de la serie «Mitos de casa». Junta cuatro reels publicados con chequeo aprobado: `035-lavandina-vinagre`, `037-perro-en-el-auto`, `040-consumo-fantasma` y `052-zapatilla-sobrecarga`. Ninguno de esos reels estaba en otro carrusel.
+
+La primera corrida salió apartada porque una etiqueta era demasiado larga. Después acorté dos datos que se cortaban en `hoja.png` y volvió a quedar listo.
+
+En `videos/produccion.log` anoté la entrada, pero dañé el formato de la primera línea: quedó con un `1` y tabulador sobrante delante de la fecha, y la entrada anterior arrancó con otro `1`. Conviene corregirlo a mano.
+Uso: 21 pasos · 32,983 tokens nuevos · 429,091 de caché · 4,859 escritos · equivale a US$ 0.22 de API
+2026-11-29 00:03 Termina el carrusel (ok; quedan 2 listos).

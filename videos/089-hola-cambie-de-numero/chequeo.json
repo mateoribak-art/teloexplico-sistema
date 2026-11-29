@@ -1,0 +1,78 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revisión contra el texto de La Nación (1/12/2023, Alejo Zagalsky). Todas las afirmaciones de estafa y de plata están verificadas en la nota. No hay nada falso. «Mucha gente» queda dentro de lo que dice la nota (cientos o miles de destinatarios), y ya no hay cifras inventadas ni cita a INCIBE. Observación menor, sin necesidad de cambiar nada: la nota narra el pedido de transferencia en menos de 24 horas y habla de un pretexto de emergencia. «Es urgente» y «problema urgente» son una paráfrasis razonable, también descrita como patrón por INCIBE, y funcionan como ejemplo, no como cita textual de la nota.",
+  "afirmaciones": [
+    {
+      "texto": "Te escribe un número desconocido que dice ser un hijo o conocido: «se me rompió el celular, este es mi número nuevo»",
+      "fuente": "La Nación 1/12/2023: el estafador escribe desde un número desconocido, con un mensaje del tipo «Papá, se me rompió el teléfono, este es el número provisorio»",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Enseguida pide una transferencia, «es urgente»",
+      "fuente": "La Nación 1/12/2023: tras el contacto piden una transferencia (en el caso relatado, en menos de 24 horas). La urgencia es paráfrasis del pretexto de emergencia; la frase va entre comillas como ejemplo del mensaje, no como cita de la nota.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Es una estafa conocida: mandan el mismo mensaje a mucha gente a la vez y esperan que alguien conteste",
+      "fuente": "La Nación 1/12/2023: el mensaje se envía a cientos o miles de personas para aumentar la probabilidad de encontrar víctimas. «Mucha gente» es correcto y no agrega cifra. Variante del «familiar en apuros» documentada también por INCIBE y Maldita.es.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No hace falta hackear a nadie: la persona transfiere sola, convencida de que habla con su hijo",
+      "fuente": "La Nación 1/12/2023: la estafa no requiere hackeos, robo de líneas ni acceso al WhatsApp de la víctima; el engaño es de suplantación",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La Nación lo contó en 2023: un mensaje de un número nuevo, un problema urgente y un pedido de transferencia",
+      "fuente": "La Nación, 1 de diciembre de 2023, «Papá, cambié de teléfono», una nueva estafa de WhatsApp (URL citada en el pedido)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Antes de transferir, llamalo al número de siempre",
+      "fuente": "La Nación 1/12/2023: recomienda no transferir sin confirmar y llamar a la persona para verificar que es su voz",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No mandes nada hasta confirmar; hacele una pregunta que solo esa persona sepa responder",
+      "fuente": "La Nación 1/12/2023: recomienda preguntar algo que solo la persona pueda responder",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Número nuevo más plata urgente: llamá al de siempre (regla guardable)",
+      "fuente": "Síntesis de las recomendaciones de La Nación 1/12/2023; consejo equivalente en INCIBE (verificar por otro medio)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Tienen una palabra clave en tu familia? / Mandáselo al que le contesta a cualquier número",
+      "fuente": "Pregunta y llamado a compartir, sin afirmación fáctica. La palabra clave como medida es consejo habitual (se menciona en guías de prevención), pero no se afirma que La Nación la recomiende y el guion no lo dice.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: «Según La Nación (2023), mandan el mismo mensaje a mucha gente y esperan que alguien conteste»",
+      "fuente": "La Nación 1/12/2023 (envío masivo a cientos o miles de personas)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: «la víctima transfiere sola, por un supuesto problema urgente»",
+      "fuente": "La Nación 1/12/2023: la víctima es engañada y transfiere por el pretexto de emergencia; sin hackeo",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: «Fuentes: La Nación (1/12/2023)»",
+      "fuente": "La nota existe y está fechada el 1 de diciembre de 2023; la fecha y la atribución coinciden",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

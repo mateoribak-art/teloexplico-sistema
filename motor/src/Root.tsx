@@ -47,6 +47,7 @@ import { DURACION as DUR_048, FPS as FPS_048, GolpeDeCalor3D, Portada048 } from 
 import { DURACION as DUR_046, FPS as FPS_046, PerroNoComas3D, Portada046 } from "./videos/046-perro-no-comas/Video";
 import { DURACION as DUR_037,FPS as FPS_037, PerroEnElAuto3D, Portada037 } from "./videos/037-perro-en-el-auto/Video";
 import { DURACION as DUR_047, FPS as FPS_047, PaqueteRetenido3D, Portada047 } from "./videos/047-paquete-retenido/Video";
+import { DURACION as DUR_089, FPS as FPS_089, HolaCambieDeNumero3D, Portada089 } from "./videos/089-hola-cambie-de-numero/Video";
 import { DURACION as DUR_049, FPS as FPS_049, PrimerCalorAclimatacion3D, Portada049 } from "./videos/049-primer-calor-aclimatacion/Video";
 import { DURACION as DUR_050, FPS as FPS_050, Martes13NoViernes3D, Portada050 } from "./videos/050-martes-13-no-viernes/Video";
 import { DURACION as DUR_051, FPS as FPS_051, LeonidasGrano3D, Portada051 } from "./videos/051-leonidas-grano-arena/Video";
@@ -129,6 +130,7 @@ import { DURACION as DUR_EN057, FPS as FPS_EN057, TipMathEn057, PortadaEn057 } f
 import { DURACION as DUR_EN054,FPS as FPS_EN054, TreeLightsEn054, PortadaEn054 } from "./videos/en-054-tree-lights/Video";
 import { DURACION as DUR_EN055, FPS as FPS_EN055, SaltIceEn055, PortadaEn055 } from "./videos/en-055-salt-ice/Video";
 import { DURACION as DUR_EN062, FPS as FPS_EN062, WinterWatchEn062, PortadaEn062 } from "./videos/en-062-winter-watch-warning/Video";
+import { DURACION as DUR_EN063, FPS as FPS_EN063, FridgeTempEn063, PortadaEn063 } from "./videos/en-063-fridge-temp/Video";
 import { DURACION as DUR_EN041,FPS as FPS_EN041, PastaOilEn041, PortadaEn041 } from "./videos/en-041-pasta-oil/Video";
 import { DURACION as DUR_EN042, FPS as FPS_EN042, FrozenPipesEn042, PortadaEn042 } from "./videos/en-042-frozen-pipes/Video";
 import { DURACION as DUR_EN034, FPS as FPS_EN034, AlcoholEn034, PortadaEn034 } from "./videos/en-034-alcohol-cook-off/Video";
@@ -213,6 +215,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p048-golpe-de-calor" component={Portada048} width={ANCHO} height={ALTO} />
         <Composition id="h047-paquete-retenido" component={PaqueteRetenido3D} durationInFrames={DUR_047} fps={FPS_047} width={ANCHO} height={ALTO} />
         <Still id="p047-paquete-retenido" component={Portada047} width={ANCHO} height={ALTO} />
+        <Composition id="h089-hola-cambie-de-numero" component={HolaCambieDeNumero3D} durationInFrames={DUR_089} fps={FPS_089} width={ANCHO} height={ALTO} />
+        <Still id="p089-hola-cambie-de-numero" component={Portada089} width={ANCHO} height={ALTO} />
         <Composition id="h049-primer-calor-aclimatacion" component={PrimerCalorAclimatacion3D} durationInFrames={DUR_049} fps={FPS_049} width={ANCHO} height={ALTO} />
         <Still id="p049-primer-calor-aclimatacion" component={Portada049} width={ANCHO} height={ALTO} />
         <Composition id="h050-martes-13-no-viernes" component={Martes13NoViernes3D} durationInFrames={DUR_050} fps={FPS_050} width={ANCHO} height={ALTO} />
@@ -388,6 +392,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-055-salt-ice" component={PortadaEn055} width={ANCHO} height={ALTO} />
         <Composition id="hen-062-winter-watch-warning" component={WinterWatchEn062} durationInFrames={DUR_EN062} fps={FPS_EN062} width={ANCHO} height={ALTO} />
         <Still id="pen-062-winter-watch-warning" component={PortadaEn062} width={ANCHO} height={ALTO} />
+        <Composition id="hen-063-fridge-temp" component={FridgeTempEn063} durationInFrames={DUR_EN063} fps={FPS_EN063} width={ANCHO} height={ALTO} />
+        <Still id="pen-063-fridge-temp" component={PortadaEn063} width={ANCHO} height={ALTO} />
         <Composition id="hen-056-smoke-alarm" component={SmokeAlarmEn056} durationInFrames={DUR_EN056} fps={FPS_EN056} width={ANCHO} height={ALTO} />
         <Still id="pen-056-smoke-alarm" component={PortadaEn056} width={ANCHO} height={ALTO} />
         <Composition id="hen-057-tip-math" component={TipMathEn057} durationInFrames={DUR_EN057} fps={FPS_EN057} width={ANCHO} height={ALTO} />
