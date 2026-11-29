@@ -1,0 +1,27 @@
+{
+  "titulo": "Pay with a gift card? It's a scam.",
+  "pilar": "celular_estafas",
+  "receta": "regla para guardar + pregunta de sí/no",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien a su mamá o su abuelo que atiende todas las llamadas de números desconocidos.",
+  "interaccion": {
+    "guardar": "Anyone who demands payment in gift cards is a scammer. If you paid: tell the card company right away, then report at ReportFraud.ftc.gov (FTC).",
+    "comentar": "Has anyone ever tried this on you? Yes or no."
+  },
+  "fuentes": [
+    "FTC Consumer Advice: What to Know About Gift Card Scams",
+    "FTC: ReportFraud.ftc.gov"
+  ],
+  "frases": [
+    {"texto": "A stranger says you owe a fine, and you can pay it with a gift card.", "estilo": "Casual, a little teasing."},
+    {"texto": "That's a scam. Every single time.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The FTC says only scammers will tell you to buy a gift card and give them the numbers off the back.", "estilo": "Clear, matter of fact."},
+    {"texto": "No real business or government agency will ever tell you to buy a gift card to pay them.", "estilo": "Explaining, steady."},
+    {"texto": "They pretend to be the IRS, or your utility company, and say you have to act right now.", "estilo": "Practical, a little surprise."},
+    {"texto": "Heads up: if you already paid, tell the gift card company right away. Some companies might give your money back.", "estilo": "Warm, honest."},
+    {"texto": "Then report it at report fraud dot FTC dot gov, no matter how long ago it happened.", "estilo": "Practical, friendly."},
+    {"texto": "Save this: if anyone demands gift cards, it's a scam. Hang up.", "estilo": "Practical, friendly."},
+    {"texto": "Has anyone ever tried this on you? Yes or no.", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the relative who answers every unknown number.", "estilo": "Playful, with humor."}
+  ]
+}

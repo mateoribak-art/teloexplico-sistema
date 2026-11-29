@@ -68,6 +68,7 @@ import { DURACION as DUR_064,FPS as FPS_064, NudillosArtritis3D, Portada064 } fr
 import { DURACION as DUR_062,FPS as FPS_062, PoteMicroondas3D, Portada062 } from "./videos/062-pote-microondas/Video";
 import { DURACION as DUR_082, FPS as FPS_082, MicroondasVitaminas3D, Portada082 } from "./videos/082-microondas-vitaminas/Video";
 import { DURACION as DUR_083, FPS as FPS_083, BrindisCopas3D, Portada083 } from "./videos/083-brindis-copas/Video";
+import { DURACION as DUR_090, FPS as FPS_090, SandiaVino3D, Portada090 } from "./videos/090-sandia-vino/Video";
 import { DURACION as DUR_085, FPS as FPS_085, FideosPared3D, Portada085 } from "./videos/085-fideos-pared/Video";
 import { DURACION as DUR_084, FPS as FPS_084, FloreroDengue3D, Portada084 } from "./videos/084-florero-dengue/Video";
 import { DURACION as DUR_086, FPS as FPS_086, PeritoMoreno3D, Portada086 } from "./videos/086-perito-moreno/Video";
@@ -131,6 +132,7 @@ import { DURACION as DUR_EN054,FPS as FPS_EN054, TreeLightsEn054, PortadaEn054 }
 import { DURACION as DUR_EN055, FPS as FPS_EN055, SaltIceEn055, PortadaEn055 } from "./videos/en-055-salt-ice/Video";
 import { DURACION as DUR_EN062, FPS as FPS_EN062, WinterWatchEn062, PortadaEn062 } from "./videos/en-062-winter-watch-warning/Video";
 import { DURACION as DUR_EN063, FPS as FPS_EN063, FridgeTempEn063, PortadaEn063 } from "./videos/en-063-fridge-temp/Video";
+import { DURACION as DUR_EN064, FPS as FPS_EN064, GiftCardScamEn064, PortadaEn064 } from "./videos/en-064-gift-card-scam/Video";
 import { DURACION as DUR_EN041,FPS as FPS_EN041, PastaOilEn041, PortadaEn041 } from "./videos/en-041-pasta-oil/Video";
 import { DURACION as DUR_EN042, FPS as FPS_EN042, FrozenPipesEn042, PortadaEn042 } from "./videos/en-042-frozen-pipes/Video";
 import { DURACION as DUR_EN034, FPS as FPS_EN034, AlcoholEn034, PortadaEn034 } from "./videos/en-034-alcohol-cook-off/Video";
@@ -245,6 +247,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p082-microondas-vitaminas" component={Portada082} width={ANCHO} height={ALTO} />
         <Composition id="h083-brindis-copas" component={BrindisCopas3D} durationInFrames={DUR_083} fps={FPS_083} width={ANCHO} height={ALTO} />
         <Still id="p083-brindis-copas" component={Portada083} width={ANCHO} height={ALTO} />
+        <Composition id="h090-sandia-vino" component={SandiaVino3D} durationInFrames={DUR_090} fps={FPS_090} width={ANCHO} height={ALTO} />
+        <Still id="p090-sandia-vino" component={Portada090} width={ANCHO} height={ALTO} />
         <Composition id="h086-perito-moreno" component={PeritoMoreno3D} durationInFrames={DUR_086} fps={FPS_086} width={ANCHO} height={ALTO} />
         <Still id="p086-perito-moreno" component={Portada086} width={ANCHO} height={ALTO} />
         <Composition id="h087-siesta-nasa" component={SiestaNasa3D} durationInFrames={DUR_087} fps={FPS_087} width={ANCHO} height={ALTO} />
@@ -394,6 +398,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-062-winter-watch-warning" component={PortadaEn062} width={ANCHO} height={ALTO} />
         <Composition id="hen-063-fridge-temp" component={FridgeTempEn063} durationInFrames={DUR_EN063} fps={FPS_EN063} width={ANCHO} height={ALTO} />
         <Still id="pen-063-fridge-temp" component={PortadaEn063} width={ANCHO} height={ALTO} />
+        <Composition id="hen-064-gift-card-scam" component={GiftCardScamEn064} durationInFrames={DUR_EN064} fps={FPS_EN064} width={ANCHO} height={ALTO} />
+        <Still id="pen-064-gift-card-scam" component={PortadaEn064} width={ANCHO} height={ALTO} />
         <Composition id="hen-056-smoke-alarm" component={SmokeAlarmEn056} durationInFrames={DUR_EN056} fps={FPS_EN056} width={ANCHO} height={ALTO} />
         <Still id="pen-056-smoke-alarm" component={PortadaEn056} width={ANCHO} height={ALTO} />
         <Composition id="hen-057-tip-math" component={TipMathEn057} durationInFrames={DUR_EN057} fps={FPS_EN057} width={ANCHO} height={ALTO} />

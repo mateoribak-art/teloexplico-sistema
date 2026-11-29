@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud (la mezcla no es mortal; el exceso puede caer mal) y las atribuciones estan verificadas en el articulo de Chequeado (Ariel Riera, 2014, republicado el 19/12/2019) y coinciden con una segunda fuente (El Universo, nota con nutricionista: no hay interaccion quimica ni farmacologica peligrosa; tambien reproduce la cita de Cohen). Los origenes (sandia que se endurece, monasterio) estan presentados como versiones y con la aclaracion de que el origen exacto no se sabe, tal como dice Chequeado. Ninguna cifra dudosa; no hay afirmaciones falsas. Nota menor: El Universo describe a Cohen como expresidente de la OMGE; el guion lo atribuye explicitamente 'segun Chequeado', lo que es correcto.",
+  "afirmaciones": [
+    {
+      "texto": "Alguien en la mesa te dijo que no mezcles sandia con vino, que te moris.",
+      "fuente": "Chequeado, ¿Mezclar vino con sandia te mata? (https://chequeado.com/mitos-y-enganos/imezclar-vino-con-sandia-te-mata/): describe la creencia popular de que la mezcla mata.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Te comiste un verso. / la mezcla no es mortal (guion, caption)",
+      "fuente": "Chequeado (veredicto: mito, la mezcla no es letal); segunda fuente: El Universo (https://www.eluniverso.com/larevista/salud/es-malo-comer-sandia-despues-de-beber-alcohol-o-con-chuchaqui-nota/), no hay interaccion quimica ni farmacologica entre ambos.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Chequeado lo reviso y lo clasifico como mito: la mezcla no es mortal.",
+      "fuente": "Chequeado: nota en la seccion 'Mitos y enganos', etiqueta Mitos; publicada 30/01/2014 y republicada 19/12/2019.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Henry Cohen, presidente de la Organizacion Mundial de Gastroenterologia segun Chequeado, explico que el estomago no es un vaso: tiene acido y pepsina para digerir cosas muy variadas.",
+      "fuente": "Chequeado (cita textual de Cohen sobre acido y pepsina; lo presenta como presidente de la OMGE). Segunda fuente: El Universo reproduce 'El estomago es un medio diferente a un vaso' y lo llama expresidente, por eso la atribucion 'segun Chequeado' es la correcta.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Una version cuenta que la sandia se endurece al meterla en el vino, y de ahi se pensó que pasaria lo mismo adentro tuyo.",
+      "fuente": "Chequeado: lo plantea como posible origen (hipotesis); sin fuente primaria que lo pruebe.",
+      "estado": "dudosa",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Otra version habla de un monasterio, pero Chequeado aclara que el origen exacto no se sabe.",
+      "fuente": "Chequeado: menciona la version del monasterio (anecdota, siglo XIX) y aclara que no se conoce el origen ni la epoca real.",
+      "estado": "dudosa",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: esto no es permiso para pasarte. Una sandia entera con dos litros de vino si te puede caer mal.",
+      "fuente": "Chequeado, cita de Cohen: una sandia entera con dos litros de vino puede caer mal, aunque no mata ni revienta nada. Replicada por El Universo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: Chequeado (¿Mezclar vino con sandia te mata?, 2014, republicada en 2019).",
+      "fuente": "Chequeado: fechas confirmadas en la pagina (30/01/2014 original, 19/12/2019 republicacion).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

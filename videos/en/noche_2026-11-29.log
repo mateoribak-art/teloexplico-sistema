@@ -6,3 +6,15 @@ Uso: 37 pasos · 68,174 tokens nuevos · 1,118,622 de caché · 9,324 escritos �
 2026-11-29 00:06 Render de en-063-fridge-temp (sin Claude).
 2026-11-29 00:21 en-063-fridge-temp: listo (render sin Claude)
 2026-11-29 00:21 Termina la producción (ok).
+2026-11-29 09:40 Arranca la producción (22 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Quedó listo para render un video: `en-064-gift-card-scam` (si pagás con tarjeta de regalo, es una estafa; fuente FTC). Falta que `producir.py` lo renderice y corra el control.
+
+- **Listos o en render:** `en-064-gift-card-scam` está en estado `render`. El chequeo aprobó a la primera, con fuentes de la FTC y el IRS. La voz salió de 44,8 s y `tlx tsc` salió limpio. Armé la escena 3D con un objeto nuevo, `TarjetaRegalo`, y revisé los cuadros en dos vueltas (alejé la cámara porque cortaba los objetos).
+- **Apartados:** ninguno. No había videos apartados por chequeo rechazado para rescatar.
+- **Incompletos:** ninguno. Dos salvedades: el radar no lo repetí, porque las pasadas anteriores no encontraron tema del momento. Y el título exacto de la página de la FTC que cité dio 404 al abrirlo. El texto se verificó en otra página de la FTC y cambié la línea de fuentes del caption a una versión genérica.
+Uso: 62 pasos · 91,790 tokens nuevos · 2,717,769 de caché · 20,467 escritos · equivale a US$ 1.02 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-064-gift-card-scam; cat > chequeo.json <<'EOF'\n{\n  \"veredict
+2026-11-29 09:46 Render de en-064-gift-card-scam (sin Claude).
+2026-11-29 09:53 en-064-gift-card-scam: listo (render sin Claude)
+2026-11-29 09:53 Termina la producción (ok).
