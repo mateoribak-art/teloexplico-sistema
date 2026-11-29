@@ -2064,7 +2064,7 @@
  {
   "slug": "en-063-fridge-temp",
   "tema": "What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -2080,6 +2080,11 @@
     "estado": "apartado",
     "cuando": "2026-11-28T19:31",
     "motivo": "chequeo rechazado 2 veces solo por atribución de fuentes (cita FDA 'throw it out' está en Refrigerator Thermometers: Cold Facts); fuentes ya agregadas al guion y caption, re-chequear"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-11-28T20:00",
+    "motivo": "rescatado: fuentes corregidas, chequeo aprobado; faltan voz, escenas y render"
    }
   ]
  }
