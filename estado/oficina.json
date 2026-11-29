@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:30",
+ "actualizado": "2026-11-29T14:31",
  "oficinas": [
   {
    "clave": "es",
@@ -7,9 +7,9 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1209,
-   "listos": 22,
-   "dias": 11.0,
-   "proximo": "068-superluna-no-tan-grande",
+   "listos": 17,
+   "dias": 8.5,
+   "proximo": "073-muralla-desde-espacio",
    "publicados": 66,
    "pausa": false,
    "pendientes": [
@@ -44,32 +44,67 @@
    ],
    "linea": [
     {
+     "slug": "073-muralla-desde-espacio",
+     "tema": "¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)",
+     "estado": "listo",
+     "cuando": "2026-11-24T17:58",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "074-afeitar-pelo-grueso",
+     "tema": "¿Afeitarse hace que el pelo salga más grueso? No (Cleveland Clinic, Trotter 1928)",
+     "estado": "listo",
+     "cuando": "2026-11-25T01:51",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "075-parabrisas-empanado",
+     "tema": "¿Por qué se empaña el parabrisas? Aire acondicionado prendido y recirculación apagada (manuales Mazda y Kia)",
+     "estado": "listo",
+     "cuando": "2026-11-25T10:54",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "076-calentar-el-auto",
+     "tema": "¿Hay que dejar calentar el motor del auto antes de salir? No: unos 30 segundos y a manejar (US DOE)",
+     "estado": "listo",
+     "cuando": "2026-11-25T16:45",
+     "motivo": "render sin Claude"
+    },
+    {
      "slug": "068-superluna-no-tan-grande",
      "tema": "Superluna del 24/11: se ve apenas más grande de lo normal (NASA: hasta 14 % más grande y 30 % más brillante que la luna llena más chica); la ilusión lunar hace el resto --actualidad",
-     "estado": "listo",
-     "cuando": "2026-11-23T10:43",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta 068-superluna-no-tan-grande.mp4"
     },
     {
      "slug": "069-chicle-siete-anios",
      "tema": "¿Tragarte un chicle tarda siete años en salir? No: unas 40 horas (Cleveland Clinic, KidsHealth)",
-     "estado": "listo",
-     "cuando": "2026-11-23T23:41",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta 069-chicle-siete-anios.mp4"
     },
     {
      "slug": "070-rayo-despues-lluvia",
      "tema": "Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)",
-     "estado": "listo",
-     "cuando": "2026-11-24T03:01",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta 070-rayo-despues-lluvia.mp4"
     },
     {
      "slug": "071-peces-memoria",
      "tema": "¿Los peces tienen memoria de tres segundos? No: semanas o meses (Culum Brown, Macquarie)",
-     "estado": "listo",
-     "cuando": "2026-11-24T11:29",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta 071-peces-memoria.mp4"
+    },
+    {
+     "slug": "072-diez-por-ciento-cerebro",
+     "tema": "¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)",
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta 072-diez-por-ciento-cerebro.mp4"
     },
     {
      "slug": "083-luz-prendida-apagada",
@@ -298,15 +333,21 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "estado": "aviso",
+     "resumen": "Apartó 5 video(s) en las últimas 48 h.",
      "cuando": "2026-11-29T00:01",
      "hace": "hace 14 h",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "068-superluna-no-tan-grande: falta 068-superluna-no-tan-grande.mp4",
+      "069-chicle-siete-anios: falta 069-chicle-siete-anios.mp4",
+      "070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4",
+      "071-peces-memoria: falta 071-peces-memoria.mp4",
+      "072-diez-por-ciento-cerebro: falta 072-diez-por-ciento-cerebro.mp4"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "205078009dab"
+     "firma": "25433d374c57"
     },
     {
      "id": "publicador",
@@ -324,22 +365,22 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 12:30 (29/11).",
-     "cuando": "2026-11-28T19:33",
-     "hace": "hace 18 h",
+     "cuando": "2026-11-29T14:31",
+     "hace": "recién",
      "detalle": [
-      "28/11 12:33 066-billetes-animales publicado: https://www.instagram.com/reel/DgSlcfahTZT/",
-      "28/11 12:34 066-billetes-animales publicado en Facebook: https://www.facebook.com/reel/1374860061263514/",
-      "28/11 12:34 066-billetes-animales en la bandeja de TikTok",
-      "28/11 12:34 066-billetes-animales https://youtube.com/shorts/crL7NiuqXVo | privacidad: public",
-      "28/11 12:34 066-billetes-animales paquete para TikTok/YouTube enviado",
       "28/11 19:32 067-dulce-de-leche-origen publicado: https://www.instagram.com/reel/DgTVZgNgtYg/",
       "28/11 19:33 067-dulce-de-leche-origen publicado en Facebook: https://www.facebook.com/reel/1152055634233174/",
       "28/11 19:33 067-dulce-de-leche-origen en la bandeja de TikTok",
       "28/11 19:33 067-dulce-de-leche-origen https://youtube.com/shorts/6SYqCazm9m4 | privacidad: public",
-      "28/11 19:33 067-dulce-de-leche-origen paquete para TikTok/YouTube enviado"
+      "28/11 19:33 067-dulce-de-leche-origen paquete para TikTok/YouTube enviado",
+      "29/11 14:31 068-superluna-no-tan-grande apartado: falta 068-superluna-no-tan-grande.mp4",
+      "29/11 14:31 069-chicle-siete-anios apartado: falta 069-chicle-siete-anios.mp4",
+      "29/11 14:31 070-rayo-despues-lluvia apartado: falta 070-rayo-despues-lluvia.mp4",
+      "29/11 14:31 071-peces-memoria apartado: falta 071-peces-memoria.mp4",
+      "29/11 14:31 072-diez-por-ciento-cerebro apartado: falta 072-diez-por-ciento-cerebro.mp4"
      ],
      "tareas": [
-      "Próximo: 068-superluna-no-tan-grande — Superluna del 24/11: se ve apenas más grande de lo normal (NASA: hasta 14 % más grande y 30 % más brillante que la luna llena más chica); la ilusión lunar hace el resto --actualidad"
+      "Próximo: 073-muralla-desde-espacio — ¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)"
      ],
      "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
@@ -500,10 +541,16 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 12:30 (29/11).",
-     "cuando": "2026-11-29T14:30",
+     "cuando": "2026-11-29T14:31",
      "hace": "recién",
      "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (29/11)."
+      "❗ No salió la publicación del turno de las 12:30 (29/11).",
+      "⚠️ Video apartado: 068-superluna-no-tan-grande — falta 068-superluna-no-tan-grande.mp4",
+      "⚠️ Video apartado: 069-chicle-siete-anios — falta 069-chicle-siete-anios.mp4",
+      "⚠️ Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
+      "⚠️ Video apartado: 071-peces-memoria — falta 071-peces-memoria.mp4",
+      "⚠️ Video apartado: 072-diez-por-ciento-cerebro — falta 072-diez-por-ciento-cerebro.mp4",
+      "⚠️ Hubo avisos que no se pudieron mandar (¿sin internet?)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -542,9 +589,9 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 5,
-   "listos": 22,
-   "dias": 11.0,
-   "proximo": "en-042-frozen-pipes",
+   "listos": 17,
+   "dias": 8.5,
+   "proximo": "en-047-dog-people-food",
    "publicados": 43,
    "pausa": false,
    "pendientes": [],
@@ -577,32 +624,67 @@
    ],
    "linea": [
     {
+     "slug": "en-047-dog-people-food",
+     "tema": "Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)",
+     "estado": "listo",
+     "cuando": "2026-11-24T21:28",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-048-eggs-fridge",
+     "tema": "Should eggs be in the fridge? (USDA ARS, FDA 40 F, 3 weeks; own; kitchen)",
+     "estado": "listo",
+     "cuando": "2026-11-25T02:13",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-049-space-heater",
+     "tema": "Space heater into a power strip? CPSC: wall outlet only (casa; adapted visuals from 052)",
+     "estado": "listo",
+     "cuando": "2026-11-25T11:11",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-050-stacked-discounts",
+     "tema": "Do 20% off + extra 20% off equal 40% off? (Black Friday math; own)",
+     "estado": "listo",
+     "cuando": "2026-11-25T16:59",
+     "motivo": "render sin Claude"
+    },
+    {
      "slug": "en-042-frozen-pipes",
      "tema": "Frozen pipes: drip the faucet, open cabinets (FEMA, NWS; own; home)",
-     "estado": "listo",
-     "cuando": "2026-11-23T18:50",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta en-042-frozen-pipes.mp4"
     },
     {
      "slug": "en-043-coffee-math",
      "tema": "How much does a daily five dollar coffee add up to in a year",
-     "estado": "listo",
-     "cuando": "2026-11-24T00:09",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta en-043-coffee-math.mp4"
     },
     {
      "slug": "en-044-wet-hair",
      "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
-     "estado": "listo",
-     "cuando": "2026-11-24T03:11",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta en-044-wet-hair.mp4"
     },
     {
      "slug": "en-045-car-warmup",
      "tema": "Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)",
-     "estado": "listo",
-     "cuando": "2026-11-24T11:39",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta en-045-car-warmup.mp4"
+    },
+    {
+     "slug": "en-046-wind-chill",
+     "tema": "Is wind chill what your pipes and car feel? (NWS; people and animals only)",
+     "estado": "apartado",
+     "cuando": "2026-11-29T14:31",
+     "motivo": "falta en-046-wind-chill.mp4"
     },
     {
      "slug": "en-040-powerball-odds",
@@ -781,15 +863,21 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "estado": "aviso",
+     "resumen": "Apartó 5 video(s) en las últimas 48 h.",
      "cuando": "2026-11-29T00:21",
      "hace": "hace 14 h",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "en-042-frozen-pipes: falta en-042-frozen-pipes.mp4",
+      "en-043-coffee-math: falta en-043-coffee-math.mp4",
+      "en-044-wet-hair: falta en-044-wet-hair.mp4",
+      "en-045-car-warmup: falta en-045-car-warmup.mp4",
+      "en-046-wind-chill: falta en-046-wind-chill.mp4"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "ab71e2a72c2c"
+     "firma": "5c11971f2510"
     },
     {
      "id": "publicador",
@@ -807,22 +895,22 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 12:30 (29/11).",
-     "cuando": "2026-11-28T19:35",
-     "hace": "hace 18 h",
+     "cuando": "2026-11-29T14:31",
+     "hace": "recién",
      "detalle": [
-      "27/11 19:36 en-039-polar-vortex en la bandeja de TikTok",
-      "27/11 19:36 en-039-polar-vortex paquete para TikTok/YouTube enviado",
-      "28/11 12:36 en-040-powerball-odds publicado: https://www.instagram.com/reel/DgSltpFAEDJ/",
-      "28/11 12:36 en-040-powerball-odds publicado en Facebook: https://www.facebook.com/reel/2281767879050107/",
-      "28/11 12:37 en-040-powerball-odds en la bandeja de TikTok",
       "28/11 12:39 en-040-powerball-odds paquete para TikTok/YouTube enviado",
       "28/11 19:34 en-041-pasta-oil publicado: https://www.instagram.com/reel/DgTVnHAJDY3/",
       "28/11 19:34 en-041-pasta-oil publicado en Facebook: https://www.facebook.com/reel/1622797922371569/",
       "28/11 19:35 en-041-pasta-oil en la bandeja de TikTok",
-      "28/11 19:35 en-041-pasta-oil paquete para TikTok/YouTube enviado"
+      "28/11 19:35 en-041-pasta-oil paquete para TikTok/YouTube enviado",
+      "29/11 14:31 en-042-frozen-pipes apartado: falta en-042-frozen-pipes.mp4",
+      "29/11 14:31 en-043-coffee-math apartado: falta en-043-coffee-math.mp4",
+      "29/11 14:31 en-044-wet-hair apartado: falta en-044-wet-hair.mp4",
+      "29/11 14:31 en-045-car-warmup apartado: falta en-045-car-warmup.mp4",
+      "29/11 14:31 en-046-wind-chill apartado: falta en-046-wind-chill.mp4"
      ],
      "tareas": [
-      "Próximo: en-042-frozen-pipes — Frozen pipes: drip the faucet, open cabinets (FEMA, NWS; own; home)"
+      "Próximo: en-047-dog-people-food — Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)"
      ],
      "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
@@ -948,10 +1036,15 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 12:30 (29/11).",
-     "cuando": "2026-11-29T14:30",
+     "cuando": "2026-11-29T14:31",
      "hace": "recién",
      "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (29/11)."
+      "❗ No salió la publicación del turno de las 12:30 (29/11).",
+      "⚠️ Video apartado: en-042-frozen-pipes — falta en-042-frozen-pipes.mp4",
+      "⚠️ Video apartado: en-043-coffee-math — falta en-043-coffee-math.mp4",
+      "⚠️ Video apartado: en-044-wet-hair — falta en-044-wet-hair.mp4",
+      "⚠️ Video apartado: en-045-car-warmup — falta en-045-car-warmup.mp4",
+      "⚠️ Video apartado: en-046-wind-chill — falta en-046-wind-chill.mp4"
      ],
      "tareas": [],
      "arreglo": null,
