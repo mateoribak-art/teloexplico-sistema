@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:25",
+ "actualizado": "2026-11-29T19:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1226,
-   "listos": 23,
-   "dias": 11.5,
-   "proximo": "069-chicle-siete-anios",
-   "publicados": 67,
+   "listos": 22,
+   "dias": 11.0,
+   "proximo": "070-rayo-despues-lluvia",
+   "publicados": 68,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "069-chicle-siete-anios",
+     "link": "https://www.instagram.com/reel/DgV6Pd7BqqS/",
+     "cuando": "2026-11-29T22:32"
+    },
     {
      "slug": "068-superluna-no-tan-grande",
      "link": "https://www.instagram.com/reel/DgVKHlJtC8k/",
@@ -35,21 +40,9 @@
      "slug": "065-voseo-vos-o-tu",
      "link": "https://www.instagram.com/reel/DgQwrZUshLw/",
      "cuando": "2026-11-27T22:32"
-    },
-    {
-     "slug": "064-nudillos-artritis",
-     "link": "https://www.instagram.com/reel/DgQAjm-F-G8/",
-     "cuando": "2026-11-27T15:32"
     }
    ],
    "linea": [
-    {
-     "slug": "069-chicle-siete-anios",
-     "tema": "¿Tragarte un chicle tarda siete años en salir? No: unas 40 horas (Cleveland Clinic, KidsHealth)",
-     "estado": "listo",
-     "cuando": "2026-11-23T23:41",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "070-rayo-despues-lluvia",
      "tema": "Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)",
@@ -72,11 +65,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "067-dulce-de-leche-origen",
-     "tema": "¿El dulce de leche es argentino? Leyenda de Rosas y Lavalle (1829) y origen discutido con Uruguay y otros",
-     "estado": "publicado",
-     "cuando": "2026-11-28T19:32",
-     "motivo": "https://www.instagram.com/reel/DgTVZgNgtYg/"
+     "slug": "073-muralla-desde-espacio",
+     "tema": "¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)",
+     "estado": "listo",
+     "cuando": "2026-11-24T17:58",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "068-superluna-no-tan-grande",
@@ -84,6 +77,13 @@
      "estado": "publicado",
      "cuando": "2026-11-29T12:32",
      "motivo": "https://www.instagram.com/reel/DgVKHlJtC8k/"
+    },
+    {
+     "slug": "069-chicle-siete-anios",
+     "tema": "¿Tragarte un chicle tarda siete años en salir? No: unas 40 horas (Cleveland Clinic, KidsHealth)",
+     "estado": "publicado",
+     "cuando": "2026-11-29T19:32",
+     "motivo": "https://www.instagram.com/reel/DgV6Pd7BqqS/"
     }
    ],
    "empleados": [
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-11-29T15:28",
-     "hace": "hace 2 h",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 46 pasos · 89,573 tokens nuevos · 1,750,194 de caché · 19,392 escritos · equivale a US$ 0.89 de API",
       "2026-11-29 15:05 Arranca la producción (22 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -139,7 +139,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-11-23T19:13",
-     "hace": "hace 5 días",
+     "hace": "hace 6 días",
      "detalle": [
       "05/11 15:28 Termina Vera (ok).",
       "23/11 19:11 Arranca Vera (referentes).",
@@ -169,7 +169,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026). SIN tema nuevo. Descartados: (a) ",
      "cuando": "2026-11-29T18:25",
-     "hace": "recién",
+     "hace": "hace 1 h",
      "detalle": [
       "27/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): casi todo es de 2025 (el 27/11/2025 fue jueves, no coincide). SIN tema nuevo verificable. Descartados: (a) alertas de tormenta/calor del 27-nov (notas de 2025 o sin año verificable; ya cubiertos 005/024/018/004/019/048/049); (b) Black Friday (viernes 27, solo una fuente no periodística para 2026, es consumo/plata y no hay dato oficial de hoy para chequear; reevaluar con fuente de Defensa del Consumidor si aparece); (c) fin de semana con frío y lluvias (La Nación, es de 2025). Sigue la cola normal.",
       "28/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño intenso nov-dic y posible segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo ni hecho de hoy); (c) fin de semana largo de diciembre -> ya en cola (080). Sigue la cola normal.",
@@ -206,8 +206,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-29T15:28",
-     "hace": "hace 2 h",
+     "cuando": "2026-11-29T19:32",
+     "hace": "hace 3 min",
      "detalle": [
       "084-florero-dengue: aprobado — Todas las afirmaciones de salud verificadas contra las dos páginas oficiales y las atribuciones coinciden: la cita de cepillar paredes es de",
       "085-fideos-pared: aprobado — Segunda pasada con búsqueda web. La atribución a Jeanette Donnarumma (Senior Culinary Producer de The Rachael Ray Show, que llamó al test de",
@@ -239,8 +239,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-11-29T15:28",
-     "hace": "hace 2 h",
+     "cuando": "2026-11-29T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -262,14 +262,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-29 15:28.",
-     "cuando": "2026-11-29T15:28",
-     "hace": "hace 2 h",
+     "resumen": "Último video terminado: 2026-11-29 19:32.",
+     "cuando": "2026-11-29T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "597f62c323e6"
+     "firma": "6de0c1978678"
     },
     {
      "id": "control",
@@ -286,14 +286,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-11-29T15:28",
-     "hace": "hace 2 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-11-29T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "fef3b51186ab"
+     "firma": "205078009dab"
     },
     {
      "id": "publicador",
@@ -310,27 +310,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 068-superluna-no-tan-grande.",
-     "cuando": "2026-11-29T12:33",
-     "hace": "hace 5 h",
+     "resumen": "Último: 069-chicle-siete-anios.",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [
-      "28/11 19:32 067-dulce-de-leche-origen publicado: https://www.instagram.com/reel/DgTVZgNgtYg/",
-      "28/11 19:33 067-dulce-de-leche-origen publicado en Facebook: https://www.facebook.com/reel/1152055634233174/",
-      "28/11 19:33 067-dulce-de-leche-origen en la bandeja de TikTok",
-      "28/11 19:33 067-dulce-de-leche-origen https://youtube.com/shorts/6SYqCazm9m4 | privacidad: public",
-      "28/11 19:33 067-dulce-de-leche-origen paquete para TikTok/YouTube enviado",
       "29/11 12:32 068-superluna-no-tan-grande publicado: https://www.instagram.com/reel/DgVKHlJtC8k/",
       "29/11 12:33 068-superluna-no-tan-grande publicado en Facebook: https://www.facebook.com/reel/2989864341380915/",
       "29/11 12:33 068-superluna-no-tan-grande en la bandeja de TikTok",
       "29/11 12:33 068-superluna-no-tan-grande https://youtube.com/shorts/ZUsAoCTLRl4 | privacidad: public",
-      "29/11 12:33 068-superluna-no-tan-grande paquete para TikTok/YouTube enviado"
+      "29/11 12:33 068-superluna-no-tan-grande paquete para TikTok/YouTube enviado",
+      "29/11 19:32 069-chicle-siete-anios publicado: https://www.instagram.com/reel/DgV6Pd7BqqS/",
+      "29/11 19:33 069-chicle-siete-anios publicado en Facebook: https://www.facebook.com/reel/1123761294024101/",
+      "29/11 19:33 069-chicle-siete-anios en la bandeja de TikTok",
+      "29/11 19:33 069-chicle-siete-anios https://youtube.com/shorts/KQGYp_XMIdY | privacidad: public",
+      "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 069-chicle-siete-anios — ¿Tragarte un chicle tarda siete años en salir? No: unas 40 horas (Cleveland Clinic, KidsHealth)"
+      "Próximo: 070-rayo-despues-lluvia — Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "1c3dea6910ff"
+     "firma": "1829e779a468"
     },
     {
      "id": "redes",
@@ -348,17 +348,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-11-29T12:33",
-     "hace": "hace 5 h",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [
-      "28/11 12:34 066-billetes-animales https://youtube.com/shorts/crL7NiuqXVo | privacidad: public",
-      "28/11 12:34 066-billetes-animales paquete para TikTok/YouTube enviado",
-      "28/11 19:33 067-dulce-de-leche-origen en la bandeja de TikTok",
       "28/11 19:33 067-dulce-de-leche-origen https://youtube.com/shorts/6SYqCazm9m4 | privacidad: public",
       "28/11 19:33 067-dulce-de-leche-origen paquete para TikTok/YouTube enviado",
       "29/11 12:33 068-superluna-no-tan-grande en la bandeja de TikTok",
       "29/11 12:33 068-superluna-no-tan-grande https://youtube.com/shorts/ZUsAoCTLRl4 | privacidad: public",
-      "29/11 12:33 068-superluna-no-tan-grande paquete para TikTok/YouTube enviado"
+      "29/11 12:33 068-superluna-no-tan-grande paquete para TikTok/YouTube enviado",
+      "29/11 19:33 069-chicle-siete-anios en la bandeja de TikTok",
+      "29/11 19:33 069-chicle-siete-anios https://youtube.com/shorts/KQGYp_XMIdY | privacidad: public",
+      "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -381,7 +381,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-11-29T00:02",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "2026-11-28 00:53 serie-cuerpo-1: apartado dato demasiado largo (12 > 10): \"es sensación…\"; números que no están en el cheq",
       "2026-11-28 00:54 serie-cuerpo-1: listo control OK",
@@ -415,7 +415,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-11-29T05:23",
-     "hace": "hace 13 h",
+     "hace": "hace 14 h",
      "detalle": [
       "28/11 19:56 Hay 6 comentarios nuevos: arranca la respuesta.",
       "28/11 00:00 Respondí 6 · salteé 0 · alerté 0. (059-pibe-chango-guri: lautaduartee (Misiones, gurí), juanjogana (Salta, chango), daniel_mansilla (Santiago del Estero, ya está en la descripción), walben542 (peke, no chequeado, no afirmado); 065-voseo-vos-o-tu: carmiboksich, zarchi_arts)",
@@ -454,7 +454,7 @@
      "estado": "ok",
      "resumen": "29/11: 1226 seguidores",
      "cuando": "2026-11-29T04:11",
-     "hace": "hace 14 h",
+     "hace": "hace 15 h",
      "detalle": [
       "26/11: 1175 seguidores",
       "27/11: 1192 seguidores",
@@ -487,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-29T18:25",
+     "cuando": "2026-11-29T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -527,13 +527,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 5,
-   "listos": 23,
-   "dias": 11.5,
-   "proximo": "en-043-coffee-math",
-   "publicados": 44,
+   "listos": 22,
+   "dias": 11.0,
+   "proximo": "en-044-wet-hair",
+   "publicados": 45,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-043-coffee-math",
+     "link": "https://www.instagram.com/reel/DgV6dARhH_P/",
+     "cuando": "2026-11-29T22:34"
+    },
     {
      "slug": "en-042-frozen-pipes",
      "link": "https://www.instagram.com/reel/DgVKd9Vihmm/",
@@ -553,21 +558,9 @@
      "slug": "en-039-polar-vortex",
      "link": "https://www.instagram.com/reel/DgQw6VrhoJe/",
      "cuando": "2026-11-27T22:34"
-    },
-    {
-     "slug": "en-038-lake-effect-snow",
-     "link": "https://www.instagram.com/reel/DgQA3IrNooN/",
-     "cuando": "2026-11-27T15:35"
     }
    ],
    "linea": [
-    {
-     "slug": "en-043-coffee-math",
-     "tema": "How much does a daily five dollar coffee add up to in a year",
-     "estado": "listo",
-     "cuando": "2026-11-24T00:09",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-044-wet-hair",
      "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
@@ -590,11 +583,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-041-pasta-oil",
-     "tema": "Does oil in pasta water stop sticking? (ATK; own; kitchen)",
-     "estado": "publicado",
-     "cuando": "2026-11-28T19:34",
-     "motivo": "https://www.instagram.com/reel/DgTVnHAJDY3/"
+     "slug": "en-047-dog-people-food",
+     "tema": "Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)",
+     "estado": "listo",
+     "cuando": "2026-11-24T21:28",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "en-042-frozen-pipes",
@@ -602,6 +595,13 @@
      "estado": "publicado",
      "cuando": "2026-11-29T12:35",
      "motivo": "https://www.instagram.com/reel/DgVKd9Vihmm/"
+    },
+    {
+     "slug": "en-043-coffee-math",
+     "tema": "How much does a daily five dollar coffee add up to in a year",
+     "estado": "publicado",
+     "cuando": "2026-11-29T19:34",
+     "motivo": "https://www.instagram.com/reel/DgV6dARhH_P/"
     }
    ],
    "empleados": [
@@ -622,7 +622,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-11-29T15:46",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 20 pasos · 19,047 tokens nuevos · 931,073 de caché · 5,756 escritos · equivale a US$ 0.73 de API",
       "2026-11-29 15:28 Arranca la producción (22 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
@@ -657,7 +657,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends ",
      "cuando": "2026-11-29T18:25",
-     "hace": "recién",
+     "hace": "hace 1 h",
      "detalle": [
       "27/11 00:00 Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descartados: (1) clima de Black Friday/fin de semana: sin pronóstico oficial 2026 confirmado (las notas son de 2025); (2) tendencias (CMA Awards, Nvidia/Anthropic, GTA VI): entretenimiento/negocios, GTA ya cubierto; (3) Black Friday: ya cubierto (en-050). Sin tema nuevo.",
       "28/11 00:00 Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. 2025 y snapshots de Google Trends sin fecha (elecciones, deportes, Apple). Descartados: (1) tormenta invernal del fin de semana: sin fecha ni boletín oficial confirmado de hoy, y regional; (2) tendencias de Google Trends: política/deportes/chisme; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
@@ -688,8 +688,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-29T15:46",
-     "hace": "hace 2 h",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [
       "en-058-refreeze-meat: aprobado — Todas las afirmaciones de seguridad alimentaria coinciden con USDA FSIS (Freezing and Food Safety; The Big Thaw): heladera = se puede recong",
       "en-059-generator-garage: aprobado — Todas las afirmaciones de seguridad (20 pies, garage con puerta abierta, ventilación insuficiente, CO invisible/inodoro, porche/carport) est",
@@ -721,8 +721,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-11-29T15:46",
-     "hace": "hace 2 h",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -744,14 +744,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-29 15:46.",
-     "cuando": "2026-11-29T15:46",
-     "hace": "hace 2 h",
+     "resumen": "Último video terminado: 2026-11-29 19:34.",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "9ee94f3b69c7"
+     "firma": "b64602c4c7c7"
     },
     {
      "id": "control",
@@ -768,14 +768,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-11-29T15:46",
-     "hace": "hace 2 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-11-29T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1fec0e34c917"
+     "firma": "ab71e2a72c2c"
     },
     {
      "id": "publicador",
@@ -792,27 +792,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-042-frozen-pipes.",
-     "cuando": "2026-11-29T12:36",
-     "hace": "hace 5 h",
+     "resumen": "Último: en-043-coffee-math.",
+     "cuando": "2026-11-29T19:35",
+     "hace": "recién",
      "detalle": [
-      "28/11 12:37 en-040-powerball-odds en la bandeja de TikTok",
-      "28/11 12:39 en-040-powerball-odds paquete para TikTok/YouTube enviado",
-      "28/11 19:34 en-041-pasta-oil publicado: https://www.instagram.com/reel/DgTVnHAJDY3/",
-      "28/11 19:34 en-041-pasta-oil publicado en Facebook: https://www.facebook.com/reel/1622797922371569/",
       "28/11 19:35 en-041-pasta-oil en la bandeja de TikTok",
       "28/11 19:35 en-041-pasta-oil paquete para TikTok/YouTube enviado",
       "29/11 12:35 en-042-frozen-pipes publicado: https://www.instagram.com/reel/DgVKd9Vihmm/",
       "29/11 12:35 en-042-frozen-pipes publicado en Facebook: https://www.facebook.com/reel/1002586406255706/",
       "29/11 12:36 en-042-frozen-pipes en la bandeja de TikTok",
-      "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado"
+      "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado",
+      "29/11 19:34 en-043-coffee-math publicado: https://www.instagram.com/reel/DgV6dARhH_P/",
+      "29/11 19:35 en-043-coffee-math publicado en Facebook: https://www.facebook.com/reel/1770290247369186/",
+      "29/11 19:35 en-043-coffee-math en la bandeja de TikTok",
+      "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-043-coffee-math — How much does a daily five dollar coffee add up to in a year"
+      "Próximo: en-044-wet-hair — Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "3c8b35da5bb7"
+     "firma": "31b5bb976a91"
     },
     {
      "id": "redes",
@@ -830,17 +830,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-11-29T12:36",
-     "hace": "hace 5 h",
+     "cuando": "2026-11-29T19:35",
+     "hace": "recién",
      "detalle": [
-      "27/11 19:36 en-039-polar-vortex en la bandeja de TikTok",
-      "27/11 19:36 en-039-polar-vortex paquete para TikTok/YouTube enviado",
       "28/11 12:37 en-040-powerball-odds en la bandeja de TikTok",
       "28/11 12:39 en-040-powerball-odds paquete para TikTok/YouTube enviado",
       "28/11 19:35 en-041-pasta-oil en la bandeja de TikTok",
       "28/11 19:35 en-041-pasta-oil paquete para TikTok/YouTube enviado",
       "29/11 12:36 en-042-frozen-pipes en la bandeja de TikTok",
-      "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado"
+      "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado",
+      "29/11 19:35 en-043-coffee-math en la bandeja de TikTok",
+      "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -901,7 +901,7 @@
      "estado": "ok",
      "resumen": "29/11: 5 seguidores",
      "cuando": "2026-11-29T04:11",
-     "hace": "hace 14 h",
+     "hace": "hace 15 h",
      "detalle": [
       "26/11: 5 seguidores",
       "27/11: 5 seguidores",
@@ -934,7 +934,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-29T18:25",
+     "cuando": "2026-11-29T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
