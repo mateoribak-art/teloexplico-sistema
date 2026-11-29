@@ -1,0 +1,23 @@
+{
+  "titulo": "Los huevos no van en la puerta de la heladera",
+  "fondo": "oscuro",
+  "receta": "El que lo hace mal",
+  "pilar": "cocina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda uno que ya sacó los huevos de la puerta a su viejo que los guarda siempre en el huevero de la puerta",
+  "regla_guardable": "Huevos: en la heladera, estante del centro o del fondo, en recipiente hermético. La puerta, para bebidas y salsas.",
+  "fuentes": [
+    "ANMAT, Cómo guardar los alimentos en la heladera (argentina.gob.ar/anmat)"
+  ],
+  "frases": [
+    {"texto": "Guardás los huevos en el huevero de la puerta de la heladera.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Ahí no van.", "estilo": "Seco y contundente."},
+    {"texto": "La ANMAT, la autoridad sanitaria argentina, dice que la puerta no es el mejor lugar para los huevos.", "estilo": "Informativo, con autoridad."},
+    {"texto": "El motivo: los huevos son muy sensibles a las oscilaciones de temperatura, y la puerta es la parte que más se mueve cada vez que abrís.", "estilo": "Claro, didáctico."},
+    {"texto": "Van en los estantes del centro o del fondo, y en un recipiente hermético.", "estilo": "Claro, con ritmo ágil."},
+    {"texto": "La puerta dejala para las bebidas, las salsas y las mermeladas.", "estilo": "Cercano, práctico."},
+    {"texto": "Ojo: lo más importante es que estén en la heladera, no a temperatura ambiente.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "¿Tu heladera trae huevero en la puerta? Contestá sí o no.", "estilo": "Cercano, invitando."},
+    {"texto": "Guardalo y mandáselo al que guarda los huevos en la puerta.", "estilo": "Cómplice, con humor."}
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones son aritmética o geometría verificable; ninguna es falsa, dudosa ni de salud/seguridad. Cifras recalculadas a mano con A = pi x r^2 (pi = 3.14159) y coinciden con guion y caption. Fuentes: Big Think y NPR Planet Money (16 in = 4x un 8 in, 201.06 vs 50.27 sq in), NIST (formula del area del circulo) y Khan Academy (duplicar el radio multiplica el area por 4). Matices presentes: 'about' en el caption, 'almost double' para 14 vs 10, y el aviso de que cuenta el circulo entero con la corteza.",
+  "afirmaciones": [
+    {
+      "texto": "A sixteen-inch pizza is four times as big (in area) as an eight-inch; not twice.",
+      "fuente": "Big Think 'Quick: How much bigger is a 16-inch pizza than an 8-inch pizza?' (bigthink.com/surprising-science/the-science-is-in-you-should-always-order-the-biggest-pizza/); NPR Planet Money 2014 '74,476 Reasons You Should Always Get The Bigger Pizza' (npr.org). Mano: 8 in -> r=4, 16pi = 50.27; 16 in -> r=8, 64pi = 201.06; 201.06/50.27 = 4.00 (64/16 = 4).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The size on the box is the width, but you eat the area.",
+      "fuente": "Convencion de EE. UU.: el tamano nominal de la pizza es el diametro (Big Think y NPR tratan 'N-inch' como diametro). Una pizza real puede variar algo del nominal; la frase habla del tamano de la caja, que es el nominal.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Double the width, and the area doubles twice. Two times two is four. / double the width = four times the pizza.",
+      "fuente": "NIST (nist.gov/pml/owm/circumference-area-and-volume): A = pi x r^2 (o pi/4 x D^2). Khan Academy 'Impact of increasing the radius': duplicar el radio multiplica el area por 4. Mano: (2r)^2 = 4r^2.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "One sixteen-inch pizza is the same amount of pizza as four eight-inch ones.",
+      "fuente": "Mismo calculo: 4 x 50.27 = 201.06 sq in = area de la 16 in. Big Think / NPR.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A fourteen-inch isn't a little bigger than a ten-inch. It's almost double. (154 vs 79 sq in)",
+      "fuente": "Aritmetica: 14 in -> r=7, 49pi = 153.94 (~154); 10 in -> r=5, 25pi = 78.54 (~79 en caption; 78.5 en guion); cociente 49/25 = 1.96, es decir 'casi el doble'. Formula NIST.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: that counts the whole circle, crust included.",
+      "fuente": "Area del circulo completo por definicion de la formula (NIST); el diametro nominal incluye la corteza. Es un matiz, no una afirmacion nueva: la parte comestible con salsa/queso es menor, pero la proporcion 4x se mantiene si la corteza tiene ancho similar en ambos tamanos (en una chica la corteza pesa proporcionalmente mas, lo que refuerza la conclusion).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: A 16-inch pizza has about 201 square inches; an 8-inch has about 50.",
+      "fuente": "Big Think (201.06 y 50.27 sq in); mano: 64pi = 201.06, 16pi = 50.27.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption sources line: area = pi x radius^2: 8 in -> 50.3; 16 in -> 201.1; 10 in -> 78.5; 14 in -> 153.9.",
+      "fuente": "NIST; mano: 16pi = 50.27 (50.3), 64pi = 201.06 (201.1), 25pi = 78.54 (78.5), 49pi = 153.94 (153.9). Redondeos correctos. Guion fuentes: 'x1.96' correcto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Everyday math #7 · Follow @letmeexplain.us so you don't miss #8.",
+      "fuente": "Numeracion interna de la serie de la cuenta, no es afirmacion fáctica externa (sin fuente primaria necesaria; confirmar que el numero coincida con la cola).",
+      "estado": "probable",
+      "matiz_ok": true
+    }
+  ]
+}

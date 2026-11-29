@@ -1,0 +1,26 @@
+{
+  "titulo": "A 16-inch pizza isn't twice an 8-inch: it's four times",
+  "pilar": "plata_hogar",
+  "receta": "cuenta simple de la vida diaria + regla para guardar (el doble de ancho = cuatro veces el área)",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien que pide la pizza chica a su amigo que dice que la grande es 'solo un poquito más grande'.",
+  "interaccion": {
+    "guardar": "Double the width = four times the pizza. 16 in = four 8 in. 14 in vs 10 in = almost double.",
+    "comentar": "What size do you usually order? Give me the inches."
+  },
+  "fuentes": [
+    "Aritmética: área = pi x radio al cuadrado. 8 in: pi x 4^2 = 50.3 sq in; 16 in: pi x 8^2 = 201.1 sq in (x4). 10 in: 78.5; 14 in: 153.9 (x1.96)."
+  ],
+  "frases": [
+    {"texto": "You think a sixteen-inch pizza is twice as big as an eight-inch. It's not.", "estilo": "Casual, a little teasing."},
+    {"texto": "It's four times as big.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Here's why. The size on the box is the width, but you eat the area.", "estilo": "Clear, matter of fact."},
+    {"texto": "Double the width, and the area doubles twice. Two times two is four.", "estilo": "Explaining, steady."},
+    {"texto": "So one sixteen-inch pizza is the same amount of pizza as four eight-inch ones.", "estilo": "Practical, friendly."},
+    {"texto": "Same trick: a fourteen-inch isn't a little bigger than a ten-inch. It's almost double.", "estilo": "Surprised, friendly."},
+    {"texto": "Heads up: that counts the whole circle, crust included.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Save this: double the width, four times the pizza.", "estilo": "Practical, friendly."},
+    {"texto": "So what size do you usually order? Give me the inches.", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who says the large is just a little bigger.", "estilo": "Playful, with humor."}
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud/seguridad atribuidas a ANMAT figuran textualmente en la página fuente (huevos en recipiente hermético y en la heladera, no a temperatura ambiente; puerta no es el mejor lugar por la sensibilidad a oscilaciones de temperatura; mejor elección estantes del centro y del fondo; puerta para bebidas, salsas, aderezos y mermeladas). La descripción de ANMAT como autoridad sanitaria es correcta (organismo descentralizado del Ministerio de Salud). No hay afirmaciones probables, dudosas ni falsas, ni cifras. Observación menor: 'la puerta es la parte que más se mueve' es una explicación física que la página de ANMAT sustenta solo en parte (cambios de temperatura al abrirla) y que fuentes secundarias coinciden en señalar; está dicha como motivo general, sin cifras, y no cambia ninguna recomendación.",
+  "afirmaciones": [
+    {
+      "texto": "Guardás los huevos en el huevero de la puerta de la heladera. (planteo del problema, no afirmación fáctica)",
+      "fuente": "No aplica; es una situación cotidiana que ANMAT menciona al desaconsejar las hueveras de la puerta",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ahí no van. (guion) / Ahí no van. (caption)",
+      "fuente": "ANMAT, Cómo guardar los alimentos en la heladera: la puerta 'no es el mejor lugar' para los huevos. El tono es más tajante que la fuente, pero el matiz se aclara en la frase siguiente ('no es el mejor lugar') y en 'Ojo'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La ANMAT, la autoridad sanitaria argentina, dice que la puerta no es el mejor lugar para los huevos.",
+      "fuente": "https://www.argentina.gob.ar/anmat/comunidad/informacion-de-interes-para-tu-salud/como-guardar-los-alimentos-en-la-heladera ('no es el mejor lugar'); ANMAT es organismo descentralizado del Ministerio de Salud de la Nación (argentina.gob.ar/anmat)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Los huevos son muy sensibles a las oscilaciones de temperatura.",
+      "fuente": "ANMAT, misma página: 'los huevos son muy sensibles a las oscilaciones de temperatura'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La puerta es la parte que más se mueve cada vez que abrís (en temperatura).",
+      "fuente": "ANMAT menciona los cambios de temperatura al abrir la puerta; coincidencia en fuentes secundarias que citan al USDA (la puerta es la zona más cálida y variable). Sin fuente primaria con ese enunciado exacto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Van en los estantes del centro o del fondo, y en un recipiente hermético. / Los mejores lugares son los estantes del centro y del fondo, en un recipiente hermético.",
+      "fuente": "ANMAT: 'La mejor elección son los estantes del centro y al fondo'; 'Los huevos deben colocarse en un recipiente hermético y guardarse en la heladera'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La puerta dejala para las bebidas, las salsas y las mermeladas.",
+      "fuente": "ANMAT: 'En la puerta de la heladera pueden ubicarse bebidas embotelladas y en latas' y 'buen sitio también para ... aderezos, salsas de soja, mermeladas y condimentos'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Lo más importante es que estén en la heladera, no a temperatura ambiente.",
+      "fuente": "ANMAT: 'guardarse en la heladera, no a temperatura ambiente'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Regla guardable (caption): huevos en la heladera, estante del centro o del fondo, en recipiente hermético.",
+      "fuente": "ANMAT, misma página",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: ANMAT (Cómo guardar los alimentos en la heladera, argentina.gob.ar).",
+      "fuente": "La página existe y contiene lo atribuido",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

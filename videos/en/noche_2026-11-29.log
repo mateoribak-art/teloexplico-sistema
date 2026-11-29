@@ -18,3 +18,12 @@ Permisos negados (1):
 2026-11-29 09:46 Render de en-064-gift-card-scam (sin Claude).
 2026-11-29 09:53 en-064-gift-card-scam: listo (render sin Claude)
 2026-11-29 09:53 Termina la producción (ok).
+2026-11-29 15:28 Arranca la producción (22 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Listo: `en-065-pizza-size` (serie mate #7, "¿una pizza de 16 pulgadas es el doble de una de 8?") está en estado `render`.
+- **Chequeo y voz:** el chequeo se aprobó a la primera. La voz dura 40,4 s. `tsc` pasó y revisé los cuadros en 2 vueltas (la primera dejaba las pizzas cortadas, así que alejé la cámara).
+- **Pendiente:** el render lo hace `producir.py`; todavía no está en `listo`. Dejé anotado el `interaccion` (guardar y comentar) en el log.
+- **Rescates:** no había videos apartados por "chequeo rechazado", así que no rescaté ninguno. La cola ya tenía muchos videos en `listo`.
+Uso: 20 pasos · 19,047 tokens nuevos · 931,073 de caché · 5,756 escritos · equivale a US$ 0.73 de API
+2026-11-29 15:33 Render de en-065-pizza-size (sin Claude).
+2026-11-29 15:46 en-065-pizza-size: listo (render sin Claude)
+2026-11-29 15:46 Termina la producción (ok).

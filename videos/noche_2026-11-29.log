@@ -7,3 +7,13 @@ Uso: 20 pasos · 17,837 tokens nuevos · 1,377,184 de caché · 7,313 escritos �
 2026-11-29 09:30 Render de 090-sandia-vino (sin Claude).
 2026-11-29 09:40 090-sandia-vino: listo (render sin Claude)
 2026-11-29 09:40 Termina la producción (ok).
+2026-11-29 15:05 Arranca la producción (22 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Quedó listo para render 1 video: `091-huevos-puerta` (los huevos no van en el huevero de la puerta de la heladera, fuente ANMAT). El chequeo lo aprobó en el primer intento; el render y el control los hace `producir.py` después.
+Rescates: no había ninguno. Los apartados (005, 038, 042, 044, 051, 083-luz) no están por chequeo rechazado, así que no los toqué.
+No produje un segundo video porque hay más de 20 listos en la cola. Descarté la idea de la leche al fondo del súper porque no encontré fuente primaria, y la dejé en `ideas.md` sin marcar.
+
+El único ajuste pendiente que vi es que en la escena de la puerta cerrándose se ve un rato la cara de afuera, sin huevos a la vista. Lo dejé porque ya hice las 2 vueltas de cuadros que permite el skill.
+Uso: 46 pasos · 89,573 tokens nuevos · 1,750,194 de caché · 19,392 escritos · equivale a US$ 0.89 de API
+2026-11-29 15:12 Render de 091-huevos-puerta (sin Claude).
+2026-11-29 15:28 091-huevos-puerta: listo (render sin Claude)
+2026-11-29 15:28 Termina la producción (ok).
