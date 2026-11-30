@@ -1,21 +1,26 @@
 {
- "actualizado": "2026-11-30T14:30",
+ "actualizado": "2026-11-30T14:45",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1226,
-   "listos": 21,
-   "dias": 10.5,
-   "proximo": "073-muralla-desde-espacio",
-   "publicados": 68,
+   "seguidores": 1236,
+   "listos": 20,
+   "dias": 10.0,
+   "proximo": "074-afeitar-pelo-grueso",
+   "publicados": 69,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "073-muralla-desde-espacio",
+     "link": "https://www.instagram.com/reel/DgXvC-bAf1R/",
+     "cuando": "2026-11-30T15:33"
+    },
     {
      "slug": "069-chicle-siete-anios",
      "link": "https://www.instagram.com/reel/DgV6Pd7BqqS/",
@@ -35,21 +40,9 @@
      "slug": "066-billetes-animales",
      "link": "https://www.instagram.com/reel/DgSlcfahTZT/",
      "cuando": "2026-11-28T15:33"
-    },
-    {
-     "slug": "065-voseo-vos-o-tu",
-     "link": "https://www.instagram.com/reel/DgQwrZUshLw/",
-     "cuando": "2026-11-27T22:32"
     }
    ],
    "linea": [
-    {
-     "slug": "073-muralla-desde-espacio",
-     "tema": "¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)",
-     "estado": "listo",
-     "cuando": "2026-11-24T17:58",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "074-afeitar-pelo-grueso",
      "tema": "¿Afeitarse hace que el pelo salga más grueso? No (Cleveland Clinic, Trotter 1928)",
@@ -69,6 +62,13 @@
      "tema": "¿Hay que dejar calentar el motor del auto antes de salir? No: unos 30 segundos y a manejar (US DOE)",
      "estado": "listo",
      "cuando": "2026-11-25T16:45",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "077-apellidos-gonzalez",
+     "tema": "¿Uno de cada diez argentinos tiene uno de solo diez apellidos? González, Rodríguez, Gómez (Dirección Nacional de Población / Renaper)",
+     "estado": "listo",
+     "cuando": "2026-11-25T21:03",
      "motivo": "render sin Claude"
     },
     {
@@ -93,18 +93,18 @@
      "motivo": "falta 072-diez-por-ciento-cerebro.mp4"
     },
     {
-     "slug": "068-superluna-no-tan-grande",
-     "tema": "Superluna del 24/11: se ve apenas más grande de lo normal (NASA: hasta 14 % más grande y 30 % más brillante que la luna llena más chica); la ilusión lunar hace el resto --actualidad",
-     "estado": "publicado",
-     "cuando": "2026-11-29T12:32",
-     "motivo": "https://www.instagram.com/reel/DgVKHlJtC8k/"
-    },
-    {
      "slug": "069-chicle-siete-anios",
      "tema": "¿Tragarte un chicle tarda siete años en salir? No: unas 40 horas (Cleveland Clinic, KidsHealth)",
      "estado": "publicado",
      "cuando": "2026-11-29T19:32",
      "motivo": "https://www.instagram.com/reel/DgV6Pd7BqqS/"
+    },
+    {
+     "slug": "073-muralla-desde-espacio",
+     "tema": "¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)",
+     "estado": "publicado",
+     "cuando": "2026-11-30T12:33",
+     "motivo": "https://www.instagram.com/reel/DgXvC-bAf1R/"
     }
    ],
    "empleados": [
@@ -124,24 +124,17 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T00:15",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T11:13",
+     "hace": "hace 3 h",
      "detalle": [
-      "Uso: 35 pasos · 32,571 tokens nuevos · 1,769,254 de caché · 12,096 escritos · equivale a US$ 1.38 de API",
-      "2026-11-29 23:58 Arranca la producción (20 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "Dejé listo `093-quemadura-manteca`, pero cometí un error: sobrescribí `videos/produccion.log`. Usé Write en vez de agregar una línea, así que el log quedó con solo la línea de hoy y perdí el historial anterior. El archivo estaba limpio en g",
-      "**Resumen**",
-      "- **Listo para render:** `093-quemadura-manteca` (serie cuerpo, interacción guardar + comentar). El chequeo lo rechazó la primera vez porque la lista de cuándo ir a la guardia estaba incompleta; lo corregí y lo aprobó en la segunda pasada. ",
-      "- **Rescates:** ninguno. Los apartados por \"chequeo rechazado\" ya se habían rescatado antes. 072 está apartado ahora solo porque falta el mp4.",
-      "- **Segundo video:** no lo produje, porque hay unos 20 listos en la cola y el tope para producir otro es menos de 10.",
-      "Uso: 35 pasos · 32,571 tokens nuevos · 1,769,254 de caché · 12,096 escritos · equivale a US$ 1.38 de API",
-      "2026-11-30 00:06 Render de 093-quemadura-manteca (sin Claude).",
-      "2026-11-30 00:14 093-quemadura-manteca: listo (render sin Claude)",
-      "2026-11-30 00:14 Termina la producción (ok).",
-      "2026-11-30 00:14 Arranca el carrusel (1 listos, meta 2).",
-      "`golpe-de-calor`: listo (8 placas, salió de 048-golpe-de-calor, publicado y con chequeo aprobado).",
-      "Uso: 22 pasos · 27,375 tokens nuevos · 444,011 de caché · 3,842 escritos · equivale a US$ 0.19 de API",
-      "2026-11-30 00:15 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
+      "2026-11-30 11:12 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "No produje ningún video nuevo en esta corrida. `videos/produccion.log` ya tiene la entrada de hoy (30/11) para `093-quemadura-manteca`, que quedó en `render` con el chequeo aprobado y la voz hecha. Producir otro sería repetir el trabajo del",
+      "1. **Rescates:** no había ninguno pendiente. Los apartados por \"chequeo rechazado\" (070, 071, 072, 078, 079 y otros) ya se rescataron antes. El 072 tiene el guion corregido y el chequeo aprobado, pero sigue apartado porque falta el mp4. Lo ",
+      "2. **Listos:** hay 20 en cola (073 a 093). El 093 sigue en `render` hasta que `producir.py` lo renderice.",
+      "3. **Apartados e incompletos:** siguen apartados 005, 038, 042, 044, 051, 070, 071, 072 y 083-luz. No toqué ninguno.",
+      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
+      "2026-11-30 11:13 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -232,8 +225,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T00:14",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:33",
+     "hace": "hace 2 h",
      "detalle": [
       "086-perito-moreno: aprobado — Las cifras clave (0,34 m/año 2000-2019 y 5,5 m/año 2019-2024) figuran en el resumen del propio paper (registro DLR elib.dlr.de/218638) como ",
       "087-siesta-nasa: aprobado — Segunda pasada con fuentes abiertas. El registro NTRS 19950006379 (Rosekind, Graeber, Dinges y otros, NASA Ames, septiembre de 1994, NASA TM",
@@ -265,8 +258,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-11-30T00:14",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:33",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -288,14 +281,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 00:14.",
-     "cuando": "2026-11-30T00:14",
-     "hace": "hace 14 h",
+     "resumen": "Último video terminado: 2026-11-30 12:33.",
+     "cuando": "2026-11-30T12:33",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ecfd86f03bec"
+     "firma": "5b9ef869b777"
     },
     {
      "id": "control",
@@ -313,8 +306,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 3 video(s) en las últimas 48 h.",
-     "cuando": "2026-11-30T00:14",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:33",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [
       "070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4",
@@ -339,28 +332,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (30/11).",
-     "cuando": "2026-11-29T14:31",
-     "hace": "hace 23 h",
+     "estado": "ok",
+     "resumen": "Último: 073-muralla-desde-espacio.",
+     "cuando": "2026-11-30T12:34",
+     "hace": "hace 2 h",
      "detalle": [
-      "29/11 19:32 069-chicle-siete-anios publicado: https://www.instagram.com/reel/DgV6Pd7BqqS/",
-      "29/11 19:33 069-chicle-siete-anios publicado en Facebook: https://www.facebook.com/reel/1123761294024101/",
-      "29/11 19:33 069-chicle-siete-anios en la bandeja de TikTok",
-      "29/11 19:33 069-chicle-siete-anios https://youtube.com/shorts/KQGYp_XMIdY | privacidad: public",
-      "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado",
       "29/11 14:31 068-superluna-no-tan-grande apartado: falta 068-superluna-no-tan-grande.mp4",
       "29/11 14:31 069-chicle-siete-anios apartado: falta 069-chicle-siete-anios.mp4",
       "29/11 14:31 070-rayo-despues-lluvia apartado: falta 070-rayo-despues-lluvia.mp4",
       "29/11 14:31 071-peces-memoria apartado: falta 071-peces-memoria.mp4",
-      "29/11 14:31 072-diez-por-ciento-cerebro apartado: falta 072-diez-por-ciento-cerebro.mp4"
+      "29/11 14:31 072-diez-por-ciento-cerebro apartado: falta 072-diez-por-ciento-cerebro.mp4",
+      "30/11 12:33 073-muralla-desde-espacio publicado: https://www.instagram.com/reel/DgXvC-bAf1R/",
+      "30/11 12:34 073-muralla-desde-espacio publicado en Facebook: https://www.facebook.com/reel/1494667605876380/",
+      "30/11 12:34 073-muralla-desde-espacio en la bandeja de TikTok",
+      "30/11 12:34 073-muralla-desde-espacio https://youtube.com/shorts/q52XY3UQezM | privacidad: public",
+      "30/11 12:34 073-muralla-desde-espacio paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 073-muralla-desde-espacio — ¿La Muralla China se ve desde el espacio? No a simple vista desde órbita baja (NASA; Yang Liwei 2003)"
+      "Próximo: 074-afeitar-pelo-grueso — ¿Afeitarse hace que el pelo salga más grueso? No (Cleveland Clinic, Trotter 1928)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "ebd3e34e0701"
+     "firma": "b3b62704b6b7"
     },
     {
      "id": "redes",
@@ -378,17 +371,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-11-29T19:34",
-     "hace": "hace 18 h",
+     "cuando": "2026-11-30T12:34",
+     "hace": "hace 2 h",
      "detalle": [
-      "28/11 19:33 067-dulce-de-leche-origen https://youtube.com/shorts/6SYqCazm9m4 | privacidad: public",
-      "28/11 19:33 067-dulce-de-leche-origen paquete para TikTok/YouTube enviado",
-      "29/11 12:33 068-superluna-no-tan-grande en la bandeja de TikTok",
       "29/11 12:33 068-superluna-no-tan-grande https://youtube.com/shorts/ZUsAoCTLRl4 | privacidad: public",
       "29/11 12:33 068-superluna-no-tan-grande paquete para TikTok/YouTube enviado",
       "29/11 19:33 069-chicle-siete-anios en la bandeja de TikTok",
       "29/11 19:33 069-chicle-siete-anios https://youtube.com/shorts/KQGYp_XMIdY | privacidad: public",
-      "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado"
+      "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado",
+      "30/11 12:34 073-muralla-desde-espacio en la bandeja de TikTok",
+      "30/11 12:34 073-muralla-desde-espacio https://youtube.com/shorts/q52XY3UQezM | privacidad: public",
+      "30/11 12:34 073-muralla-desde-espacio paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -444,21 +437,21 @@
      },
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
-     "cuando": "2026-11-29T20:18",
-     "hace": "hace 18 h",
+     "cuando": "2026-11-30T06:32",
+     "hace": "hace 8 h",
      "detalle": [
-      "29/11 05:22 Hay 6 comentarios nuevos: arranca la respuesta.",
-      "29/11 00:00 Respondí 3 · salteé 1 · alerté 2. (059-pibe-chango-guri: francrack_ respondido (La Rioja, \"pendejo\"); alerta: leonardo_navarrobessone, dos comentarios que discuten el uso de chango en Tucumán y changuito en Buenos Aires. 067-dulce-de-leche-origen: enrique.sacco y gregorio_artoni respondidos (desacuerdo educado); tiago.hur salteado (provocación nacionalista))",
-      "29/11 00:00 Termina la respuesta de comentarios (ok).",
-      "29/11 05:23 Termina la respuesta de comentarios (ok).",
       "29/11 20:18 Hay 2 comentarios nuevos: arranca la respuesta.",
       "29/11 00:00 Respondí 2 · salteé 0 · alerté 0. (059-pibe-chango-guri: mariirome1992 (gurizada en Corrientes, con humor) y jachu_gc (vocabulario de Mendoza, agradecido como aporte); sin pedidos de temas, ideas.md sin cambios)",
       "29/11 20:19 Termina la respuesta de comentarios (ok).",
-      "29/11 20:18 Termina la respuesta de comentarios (ok)."
+      "29/11 20:18 Termina la respuesta de comentarios (ok).",
+      "30/11 06:32 Hay 2 comentarios nuevos: arranca la respuesta.",
+      "30/11 00:00 Respondí 2 · salteé 0 · alerté 0. (059-pibe-chango-guri: juliajul12 (Paso de los Libres, gurí) y damaris_chavez20 (Chaco, changuito) respondidos con agradecimiento; sin datos nuevos ni pedidos de temas, ideas.md sin cambios)",
+      "30/11 00:00 Termina la respuesta de comentarios (ok).",
+      "30/11 06:32 Termina la respuesta de comentarios (ok)."
      ],
      "tareas": [
       "12 alerta",
-      "182 respondido",
+      "184 respondido",
       "38 salteado",
       "⚠️ _ingridlopez__: dice que en Corrientes nunca se dijo gurí y que se escucha más pibe o mitai, lo que contradice el guion ",
       "⚠️ leonardo_navarrobessone: dice que en Tucumán chango no es frecuente (le dicen chicos, criatura, niños) y que en Buenos A",
@@ -481,26 +474,26 @@
        "modo": "resumen"
       }
      },
-     "estado": "aviso",
-     "resumen": "Las métricas tienen más de un día.",
-     "cuando": "2026-11-29T04:11",
-     "hace": "hace 34 h",
+     "estado": "ok",
+     "resumen": "30/11: 1236 seguidores",
+     "cuando": "2026-11-30T05:00",
+     "hace": "hace 9 h",
      "detalle": [
-      "26/11: 1175 seguidores",
       "27/11: 1192 seguidores",
       "28/11: 1209 seguidores",
-      "29/11: 1226 seguidores"
+      "29/11: 1226 seguidores",
+      "30/11: 1236 seguidores"
      ],
      "tareas": [
-      "001-heladera: 165.511 vistas · 7585 enviados · 3572 ♥",
-      "026-mediodia-hora-corrida: 159.562 vistas · 502 enviados · 2886 ♥",
-      "059-pibe-chango-guri: 69.762 vistas · 416 enviados · 4570 ♥",
-      "007-bts-13-anios: 30.618 vistas · 617 enviados · 3082 ♥",
-      "006-army-bomb: 8.661 vistas · 55 enviados · 557 ♥"
+      "001-heladera: 165.816 vistas · 7605 enviados · 3580 ♥",
+      "026-mediodia-hora-corrida: 160.071 vistas · 507 enviados · 2899 ♥",
+      "059-pibe-chango-guri: 71.607 vistas · 423 enviados · 4698 ♥",
+      "007-bts-13-anios: 30.647 vistas · 617 enviados · 3088 ♥",
+      "006-army-bomb: 8.665 vistas · 55 enviados · 557 ♥"
      ],
-     "arreglo": "¿Vencido el token de Meta? Relanzá el resumen y mirá si falla.",
+     "arreglo": null,
      "solo": false,
-     "firma": "1f01b26b7eea"
+     "firma": "2ef302916999"
     },
     {
      "id": "vigilante",
@@ -515,20 +508,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (30/11).",
-     "cuando": "2026-11-30T14:30",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-11-30T14:45",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (30/11).",
-      "⚠️ Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
-      "⚠️ Video apartado: 071-peces-memoria — falta 071-peces-memoria.mp4",
-      "⚠️ Video apartado: 072-diez-por-ciento-cerebro — falta 072-diez-por-ciento-cerebro.mp4"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "a47d5961ccc8"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -561,14 +549,19 @@
    "usuario": "letmeexplain.us",
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 5,
+   "seguidores": 6,
    "listos": 24,
    "dias": 12.0,
-   "proximo": "en-044-wet-hair",
-   "publicados": 45,
+   "proximo": "en-045-car-warmup",
+   "publicados": 46,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-044-wet-hair",
+     "link": "https://www.instagram.com/reel/DgXvVcMwsMD/",
+     "cuando": "2026-11-30T15:36"
+    },
     {
      "slug": "en-043-coffee-math",
      "link": "https://www.instagram.com/reel/DgV6dARhH_P/",
@@ -588,21 +581,9 @@
      "slug": "en-040-powerball-odds",
      "link": "https://www.instagram.com/reel/DgSltpFAEDJ/",
      "cuando": "2026-11-28T15:35"
-    },
-    {
-     "slug": "en-039-polar-vortex",
-     "link": "https://www.instagram.com/reel/DgQw6VrhoJe/",
-     "cuando": "2026-11-27T22:34"
     }
    ],
    "linea": [
-    {
-     "slug": "en-044-wet-hair",
-     "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
-     "estado": "listo",
-     "cuando": "2026-11-29T23:50",
-     "motivo": "reintento: el mp4 se baja del Release en cada turno (042 y 043 salieron bien)"
-    },
     {
      "slug": "en-045-car-warmup",
      "tema": "Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)",
@@ -625,11 +606,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-042-frozen-pipes",
-     "tema": "Frozen pipes: drip the faucet, open cabinets (FEMA, NWS; own; home)",
-     "estado": "publicado",
-     "cuando": "2026-11-29T12:35",
-     "motivo": "https://www.instagram.com/reel/DgVKd9Vihmm/"
+     "slug": "en-048-eggs-fridge",
+     "tema": "Should eggs be in the fridge? (USDA ARS, FDA 40 F, 3 weeks; own; kitchen)",
+     "estado": "listo",
+     "cuando": "2026-11-25T02:13",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "en-043-coffee-math",
@@ -637,6 +618,13 @@
      "estado": "publicado",
      "cuando": "2026-11-29T19:34",
      "motivo": "https://www.instagram.com/reel/DgV6dARhH_P/"
+    },
+    {
+     "slug": "en-044-wet-hair",
+     "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
+     "estado": "publicado",
+     "cuando": "2026-11-30T12:36",
+     "motivo": "https://www.instagram.com/reel/DgXvVcMwsMD/"
     }
    ],
    "empleados": [
@@ -656,20 +644,18 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T11:22",
+     "hace": "hace 3 h",
      "detalle": [
-      "Uso: 47 pasos · 77,138 tokens nuevos · 1,813,833 de caché · 15,902 escritos · equivale a US$ 0.82 de API",
-      "2026-11-30 00:15 Arranca la producción (23 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `en-067-windshield-ice`, sobre el agua caliente en un parabrisas congelado (serie ciencia). Pasó el chequeo a la primera, con fuentes AAA, Safelite y AccuWeather. Los cuadros están revisados y `tsc` pasa. Quedó en e",
-      "- **Voz dudosa:** salió de 35,5 s, pero el conteo de palabras oídas fue muy bajo (25 de 121, en dos intentos) aunque los tiempos por frase parecen razonables. Lo anoté en el log. Si el control de `producir.py` la rechaza, el video quedará a",
-      "- **Rescates:** no había videos apartados por chequeo rechazado. Quedan 23 videos `listo` en cola, además de este.",
-      "Uso: 47 pasos · 77,138 tokens nuevos · 1,813,833 de caché · 15,902 escritos · equivale a US$ 0.82 de API",
-      "Permisos negados (1):",
-      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-067-windshield-ice; cat > chequeo.json <<'EOF'\\n{\\n  \\\"veredict",
-      "2026-11-30 00:20 Render de en-067-windshield-ice (sin Claude).",
-      "2026-11-30 00:29 en-067-windshield-ice: listo (render sin Claude)",
-      "2026-11-30 00:29 Termina la producción (ok)."
+      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
+      "2026-11-30 11:13 Arranca la producción (24 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "**Listo:** `en-068-raw-dough` («¿Es seguro el cookie dough crudo? La harina es un alimento crudo», serie cocina #17). Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. El chequeo lo rechazó la primera vez y lo apro",
+      "**Apartados por chequeo:** ninguno, así que no hubo nada que rescatar. En la cola solo había videos listos o publicados.",
+      "**Incompletos:** ninguno. La voz salió bien: 134 palabras del guion, 136 oídas, 41 s. `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Hoy no hubo tema de actualidad en el radar.",
+      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
+      "2026-11-30 11:17 Render de en-068-raw-dough (sin Claude).",
+      "2026-11-30 11:22 en-068-raw-dough: listo (render sin Claude)",
+      "2026-11-30 11:22 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -691,13 +677,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends ",
-     "cuando": "2026-11-29T18:25",
-     "hace": "hace 20 h",
+     "resumen": "Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuev",
+     "cuando": "2026-11-30T00:00",
+     "hace": "hace 14 h",
      "detalle": [
-      "27/11 00:00 Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descartados: (1) clima de Black Friday/fin de semana: sin pronóstico oficial 2026 confirmado (las notas son de 2025); (2) tendencias (CMA Awards, Nvidia/Anthropic, GTA VI): entretenimiento/negocios, GTA ya cubierto; (3) Black Friday: ya cubierto (en-050). Sin tema nuevo.",
       "28/11 00:00 Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. 2025 y snapshots de Google Trends sin fecha (elecciones, deportes, Apple). Descartados: (1) tormenta invernal del fin de semana: sin fecha ni boletín oficial confirmado de hoy, y regional; (2) tendencias de Google Trends: política/deportes/chisme; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
-      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo."
+      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
+      "30/11 00:00 Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -706,7 +692,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "60aa1bde18e0"
+     "firma": "265f702e5e5e"
     },
     {
      "id": "chequeo",
@@ -724,17 +710,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:36",
+     "hace": "hace 2 h",
      "detalle": [
-      "en-060-hot-water-hands: aprobado — Segundo chequeo independiente con busqueda web. Todas las afirmaciones del guion y del caption coinciden con las fuentes: CDC (la temperatur",
       "en-061-cold-phone: aprobado — Todas las afirmaciones fácticas (salud/seguridad incluidas) coinciden con la página de Apple Support 'If your iPhone or iPad gets too hot or",
       "en-062-winter-watch-warning: aprobado — Todas las afirmaciones fácticas están verificadas contra weather.gov (NWS Winter Weather Safety) y atribuidas al NWS o presentadas como defi",
       "en-063-fridge-temp: aprobado — 3.a revision (correccion verificada): la unica objecion era de atribucion y ya se agrego 'FDA: Refrigerator Thermometers: Cold Facts About F",
       "en-064-gift-card-scam: aprobado — Todas las afirmaciones son de plata/estafas y estan verificadas con fuente primaria de EE. UU. (FTC consumer.ftc.gov, IRS). Ninguna es proba",
       "en-065-pizza-size: aprobado — Todas las afirmaciones son aritmética o geometría verificable; ninguna es falsa, dudosa ni de salud/seguridad. Cifras recalculadas a mano co",
       "en-066-oven-heat: aprobado — Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay c",
-      "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu"
+      "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu",
+      "en-068-raw-dough: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página a"
      ],
      "tareas": [],
      "arreglo": null,
@@ -757,8 +743,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:36",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -780,14 +766,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 00:29.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 14 h",
+     "resumen": "Último video terminado: 2026-11-30 12:36.",
+     "cuando": "2026-11-30T12:36",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "e93c9fb6f1a9"
+     "firma": "fdcbeae1b201"
     },
     {
      "id": "control",
@@ -805,8 +791,8 @@
      },
      "estado": "ok",
      "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 14 h",
+     "cuando": "2026-11-30T12:36",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -827,28 +813,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (30/11).",
-     "cuando": "2026-11-29T14:31",
-     "hace": "hace 23 h",
+     "estado": "ok",
+     "resumen": "Último: en-044-wet-hair.",
+     "cuando": "2026-11-30T12:37",
+     "hace": "hace 2 h",
      "detalle": [
-      "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado",
-      "29/11 19:34 en-043-coffee-math publicado: https://www.instagram.com/reel/DgV6dARhH_P/",
-      "29/11 19:35 en-043-coffee-math publicado en Facebook: https://www.facebook.com/reel/1770290247369186/",
-      "29/11 19:35 en-043-coffee-math en la bandeja de TikTok",
       "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado",
       "29/11 14:31 en-042-frozen-pipes apartado: falta en-042-frozen-pipes.mp4",
       "29/11 14:31 en-043-coffee-math apartado: falta en-043-coffee-math.mp4",
       "29/11 14:31 en-044-wet-hair apartado: falta en-044-wet-hair.mp4",
       "29/11 14:31 en-045-car-warmup apartado: falta en-045-car-warmup.mp4",
-      "29/11 14:31 en-046-wind-chill apartado: falta en-046-wind-chill.mp4"
+      "29/11 14:31 en-046-wind-chill apartado: falta en-046-wind-chill.mp4",
+      "30/11 12:36 en-044-wet-hair publicado: https://www.instagram.com/reel/DgXvVcMwsMD/",
+      "30/11 12:37 en-044-wet-hair publicado en Facebook: https://www.facebook.com/reel/2307693563344507/",
+      "30/11 12:37 en-044-wet-hair en la bandeja de TikTok",
+      "30/11 12:37 en-044-wet-hair paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-044-wet-hair — Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)"
+      "Próximo: en-045-car-warmup — Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "dfa6a2bb2376"
+     "firma": "d47f1938a6d0"
     },
     {
      "id": "redes",
@@ -866,17 +852,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-11-29T19:35",
-     "hace": "hace 18 h",
+     "cuando": "2026-11-30T12:37",
+     "hace": "hace 2 h",
      "detalle": [
-      "28/11 12:37 en-040-powerball-odds en la bandeja de TikTok",
-      "28/11 12:39 en-040-powerball-odds paquete para TikTok/YouTube enviado",
       "28/11 19:35 en-041-pasta-oil en la bandeja de TikTok",
       "28/11 19:35 en-041-pasta-oil paquete para TikTok/YouTube enviado",
       "29/11 12:36 en-042-frozen-pipes en la bandeja de TikTok",
       "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado",
       "29/11 19:35 en-043-coffee-math en la bandeja de TikTok",
-      "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado"
+      "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado",
+      "30/11 12:37 en-044-wet-hair en la bandeja de TikTok",
+      "30/11 12:37 en-044-wet-hair paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -935,14 +921,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisado por el técnico: Max (Métricas) estaba en aviso porque el resumen diario no corría; relancé el resumen a mano y todavía no terminó.",
-     "cuando": "2026-11-29T04:11",
-     "hace": "hace 34 h",
+     "resumen": "30/11: 6 seguidores",
+     "cuando": "2026-11-30T05:00",
+     "hace": "hace 9 h",
      "detalle": [
-      "26/11: 5 seguidores",
       "27/11: 5 seguidores",
       "28/11: 5 seguidores",
-      "29/11: 5 seguidores"
+      "29/11: 5 seguidores",
+      "30/11: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.145 vistas · 22 enviados · 52 ♥",
@@ -953,7 +939,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5264890a0965"
+     "firma": "8bdcc94e19d3"
     },
     {
      "id": "vigilante",
@@ -968,17 +954,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (30/11).",
-     "cuando": "2026-11-30T14:30",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-11-30T14:45",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (30/11)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "66332fb87b84"
+     "firma": "3e900f50565c"
     }
    ]
   }
