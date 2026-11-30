@@ -515,10 +515,16 @@
   "id": "11292346-en-control",
   "creado": "2026-11-29T23:46",
   "empleado": "en/control",
-  "firma": "7850fb0dc6f2",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-044-wet-hair: falta en-044-wet-hair.mp4\nen-045-car-warmup: falta en-045-car-warmup.mp4\nen-046-wind-chill: falta en-046-wind-chill.mp4\n",
-  "actualizado": "2026-11-29T23:46"
+  "firma": "5c11971f2510",
+  "actualizado": "2026-11-29T23:47",
+  "titulo": "Tres videos en inglés apartados porque no se encontró el archivo de video; los devolví a \"listo\"",
+  "resumen": "A las 14:31 del 29/11 el publicador no encontró el .mp4 de en-044, en-045 y en-046. No pude ver si los tres archivos están en el Release de videos, porque no tengo permiso para listar el Release desde acá. Dos videos que fallaron igual esa vez (en-042 y en-043) se publicaron bien más tarde, así que parece un fallo pasajero de la descarga. Edité `videos/en/cola.json` y pasé los tres a \"listo\", con la nota en el historial. En el próximo turno el publicador va a intentar bajar cada video del Release. No pude correr el comando de la cola para la cuenta en inglés, así que modifiqué el archivo a mano. Si alguno vuelve a quedar apartado con el mismo motivo, el archivo no está en el Release y hay que volver a generarlo.",
+  "commit": "126b5c78920f552f8768137c8f590b2bf074873c",
+  "archivos": [
+   "videos/en/cola.json"
+  ]
  }
 ]

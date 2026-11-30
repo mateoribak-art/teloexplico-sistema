@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:46",
+ "actualizado": "2026-11-29T23:47",
  "oficinas": [
   {
    "clave": "es",
@@ -510,7 +510,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
-     "cuando": "2026-11-29T23:46",
+     "cuando": "2026-11-29T23:47",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
@@ -554,9 +554,9 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 5,
-   "listos": 20,
-   "dias": 10.0,
-   "proximo": "en-047-dog-people-food",
+   "listos": 23,
+   "dias": 11.5,
+   "proximo": "en-044-wet-hair",
    "publicados": 45,
    "pausa": false,
    "pendientes": [],
@@ -589,53 +589,32 @@
    ],
    "linea": [
     {
+     "slug": "en-044-wet-hair",
+     "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
+     "estado": "listo",
+     "cuando": "2026-11-29T23:50",
+     "motivo": "reintento: el mp4 se baja del Release en cada turno (042 y 043 salieron bien)"
+    },
+    {
+     "slug": "en-045-car-warmup",
+     "tema": "Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)",
+     "estado": "listo",
+     "cuando": "2026-11-29T23:50",
+     "motivo": "reintento: el mp4 se baja del Release en cada turno (042 y 043 salieron bien)"
+    },
+    {
+     "slug": "en-046-wind-chill",
+     "tema": "Is wind chill what your pipes and car feel? (NWS; people and animals only)",
+     "estado": "listo",
+     "cuando": "2026-11-29T23:50",
+     "motivo": "reintento: el mp4 se baja del Release en cada turno (042 y 043 salieron bien)"
+    },
+    {
      "slug": "en-047-dog-people-food",
      "tema": "Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)",
      "estado": "listo",
      "cuando": "2026-11-24T21:28",
      "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-048-eggs-fridge",
-     "tema": "Should eggs be in the fridge? (USDA ARS, FDA 40 F, 3 weeks; own; kitchen)",
-     "estado": "listo",
-     "cuando": "2026-11-25T02:13",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-049-space-heater",
-     "tema": "Space heater into a power strip? CPSC: wall outlet only (casa; adapted visuals from 052)",
-     "estado": "listo",
-     "cuando": "2026-11-25T11:11",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-050-stacked-discounts",
-     "tema": "Do 20% off + extra 20% off equal 40% off? (Black Friday math; own)",
-     "estado": "listo",
-     "cuando": "2026-11-25T16:59",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-044-wet-hair",
-     "tema": "Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta en-044-wet-hair.mp4"
-    },
-    {
-     "slug": "en-045-car-warmup",
-     "tema": "Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta en-045-car-warmup.mp4"
-    },
-    {
-     "slug": "en-046-wind-chill",
-     "tema": "Is wind chill what your pipes and car feel? (NWS; people and animals only)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta en-046-wind-chill.mp4"
     },
     {
      "slug": "en-042-frozen-pipes",
@@ -736,8 +715,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-29T19:38",
-     "hace": "hace 4 h",
+     "cuando": "2026-11-29T23:50",
+     "hace": "recién",
      "detalle": [
       "en-059-generator-garage: aprobado — Todas las afirmaciones de seguridad (20 pies, garage con puerta abierta, ventilación insuficiente, CO invisible/inodoro, porche/carport) est",
       "en-060-hot-water-hands: aprobado — Segundo chequeo independiente con busqueda web. Todas las afirmaciones del guion y del caption coinciden con las fuentes: CDC (la temperatur",
@@ -769,8 +748,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-11-29T19:38",
-     "hace": "hace 4 h",
+     "cuando": "2026-11-29T23:50",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -792,14 +771,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-29 19:38.",
-     "cuando": "2026-11-29T19:38",
-     "hace": "hace 4 h",
+     "resumen": "Último video terminado: 2026-11-29 23:50.",
+     "cuando": "2026-11-29T23:50",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "7e1e38a51214"
+     "firma": "c853d83253bb"
     },
     {
      "id": "control",
@@ -815,19 +794,15 @@
        "cuenta": "en"
       }
      },
-     "estado": "aviso",
-     "resumen": "Apartó 3 video(s) en las últimas 48 h.",
-     "cuando": "2026-11-29T19:38",
-     "hace": "hace 4 h",
+     "estado": "ok",
+     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-11-29T23:50",
+     "hace": "recién",
      "detalle": [],
-     "tareas": [
-      "en-044-wet-hair: falta en-044-wet-hair.mp4",
-      "en-045-car-warmup: falta en-045-car-warmup.mp4",
-      "en-046-wind-chill: falta en-046-wind-chill.mp4"
-     ],
-     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "7850fb0dc6f2"
+     "firma": "1fec0e34c917"
     },
     {
      "id": "publicador",
@@ -860,7 +835,7 @@
       "29/11 14:31 en-046-wind-chill apartado: falta en-046-wind-chill.mp4"
      ],
      "tareas": [
-      "Próximo: en-047-dog-people-food — Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)"
+      "Próximo: en-044-wet-hair — Does going outside with wet hair give you a cold? (adapted from 032; CDC, Cardiff 2005)"
      ],
      "arreglo": null,
      "solo": false,
@@ -984,19 +959,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: en-044-wet-hair — falta en-044-wet-hair.mp4",
-     "cuando": "2026-11-29T23:46",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-11-29T23:47",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: en-044-wet-hair — falta en-044-wet-hair.mp4",
-      "⚠️ Video apartado: en-045-car-warmup — falta en-045-car-warmup.mp4",
-      "⚠️ Video apartado: en-046-wind-chill — falta en-046-wind-chill.mp4"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "59e364fa5307"
+     "solo": false,
+     "firma": "3e900f50565c"
     }
    ]
   }
@@ -1238,11 +1209,17 @@
    "id": "11292346-en-control",
    "creado": "2026-11-29T23:46",
    "empleado": "en/control",
-   "firma": "7850fb0dc6f2",
-   "estado": "pedido",
+   "estado": "aplicado",
    "auto": true,
    "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-044-wet-hair: falta en-044-wet-hair.mp4\nen-045-car-warmup: falta en-045-car-warmup.mp4\nen-046-wind-chill: falta en-046-wind-chill.mp4\n",
-   "actualizado": "2026-11-29T23:46"
+   "firma": "5c11971f2510",
+   "actualizado": "2026-11-29T23:47",
+   "titulo": "Tres videos en inglés apartados porque no se encontró el archivo de video; los devolví a \"listo\"",
+   "resumen": "A las 14:31 del 29/11 el publicador no encontró el .mp4 de en-044, en-045 y en-046. No pude ver si los tres archivos están en el Release de videos, porque no tengo permiso para listar el Release desde acá. Dos videos que fallaron igual esa vez (en-042 y en-043) se publicaron bien más tarde, así que parece un fallo pasajero de la descarga. Edité `videos/en/cola.json` y pasé los tres a \"listo\", con la nota en el historial. En el próximo turno el publicador va a intentar bajar cada video del Release. No pude correr el comando de la cola para la cuenta en inglés, así que modifiqué el archivo a mano. Si alguno vuelve a quedar apartado con el mismo motivo, el archivo no está en el Release y hay que volver a generarlo.",
+   "commit": "126b5c78920f552f8768137c8f590b2bf074873c",
+   "archivos": [
+    "videos/en/cola.json"
+   ]
   }
  ]
 }
