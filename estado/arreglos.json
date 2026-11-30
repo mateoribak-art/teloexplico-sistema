@@ -1,14 +1,5 @@
 [
  {
-  "id": "10272324-es-control",
-  "creado": "2026-10-27T23:25",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-27T23:25"
- },
- {
   "id": "mvrlo9iu-control",
   "creado": "2026-10-28T01:14",
   "estado": "fallo",
@@ -519,5 +510,15 @@
    "videos/en/cola.json",
    "videos/en/en-063-fridge-temp/chequeo.json"
   ]
+ },
+ {
+  "id": "11292346-en-control",
+  "creado": "2026-11-29T23:46",
+  "empleado": "en/control",
+  "firma": "7850fb0dc6f2",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-044-wet-hair: falta en-044-wet-hair.mp4\nen-045-car-warmup: falta en-045-car-warmup.mp4\nen-046-wind-chill: falta en-046-wind-chill.mp4\n",
+  "actualizado": "2026-11-29T23:46"
  }
 ]
