@@ -1,0 +1,26 @@
+{
+  "titulo": "Do you need eight glasses of water a day? (NASEM 2004: total water, about 20% from food)",
+  "pilar": "salud_simple",
+  "receta": "error cotidiano con regla para guardar (numero de tazas) + pregunta de un numero",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien que se obliga a tomar ocho vasos a su amigo que anda con la botella gigante a todos lados.",
+  "interaccion": {
+    "guardar": "Total water per day: about 11.5 cups for women, 15.5 cups for men, and about 20% comes from food. Drink when you're thirsty.",
+    "comentar": "How many glasses of water do you drink a day? Give me a number."
+  },
+  "fuentes": [
+    "National Academies of Sciences, Engineering, and Medicine, Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2004)",
+    "Mayo Clinic, Water: How much should you drink every day?"
+  ],
+  "frases": [
+    {"texto": "You force down eight glasses of water a day because someone said you have to.", "estilo": "Casual, a little teasing."},
+    {"texto": "There's no rule that says that.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The National Academies set an adequate intake for total water: about eleven and a half cups a day for women and fifteen and a half for men.", "estilo": "Clear, matter of fact."},
+    {"texto": "But that's total water. About twenty percent of it comes from food, and the rest from every drink you have, coffee and tea included.", "estilo": "Explaining, steady."},
+    {"texto": "For most healthy people, thirst is a good guide. Drink when you're thirsty.", "estilo": "Practical, friendly."},
+    {"texto": "Heads up: you need more in heat, during exercise, or when you're sick, so listen to your body and your doctor.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Save this for the next time someone tells you to chug.", "estilo": "Practical, friendly."},
+    {"texto": "So how many glasses of water do you drink a day?", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who carries a gallon jug everywhere.", "estilo": "Playful, with humor."}
+  ]
+}

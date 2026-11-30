@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:36",
+ "actualizado": "2026-11-30T20:06",
  "oficinas": [
   {
    "clave": "es",
@@ -7,9 +7,9 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1236,
-   "listos": 19,
-   "dias": 9.5,
-   "proximo": "075-parabrisas-empanado",
+   "listos": 20,
+   "dias": 10.0,
+   "proximo": "072-diez-por-ciento-cerebro",
    "publicados": 70,
    "pausa": false,
    "pendientes": [
@@ -44,6 +44,13 @@
    ],
    "linea": [
     {
+     "slug": "072-diez-por-ciento-cerebro",
+     "tema": "¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)",
+     "estado": "listo",
+     "cuando": "2026-11-30T19:58",
+     "motivo": "render sin Claude"
+    },
+    {
      "slug": "075-parabrisas-empanado",
      "tema": "¿Por qué se empaña el parabrisas? Aire acondicionado prendido y recirculación apagada (manuales Mazda y Kia)",
      "estado": "listo",
@@ -65,13 +72,6 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "078-piedra-papel-tijera",
-     "tema": "Piedra, papel o tijera: el que gana repite, el que pierde cambia en orden (Universidad de Zhejiang, 2014)",
-     "estado": "listo",
-     "cuando": "2026-11-26T10:09",
-     "motivo": "render sin Claude"
-    },
-    {
      "slug": "070-rayo-despues-lluvia",
      "tema": "Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)",
      "estado": "apartado",
@@ -84,13 +84,6 @@
      "estado": "apartado",
      "cuando": "2026-11-29T14:31",
      "motivo": "falta 071-peces-memoria.mp4"
-    },
-    {
-     "slug": "072-diez-por-ciento-cerebro",
-     "tema": "¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta 072-diez-por-ciento-cerebro.mp4"
     },
     {
      "slug": "073-muralla-desde-espacio",
@@ -124,17 +117,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T11:13",
-     "hace": "hace 8 h",
+     "cuando": "2026-11-30T19:58",
+     "hace": "hace 8 min",
      "detalle": [
-      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
-      "2026-11-30 11:12 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "No produje ningún video nuevo en esta corrida. `videos/produccion.log` ya tiene la entrada de hoy (30/11) para `093-quemadura-manteca`, que quedó en `render` con el chequeo aprobado y la voz hecha. Producir otro sería repetir el trabajo del",
-      "1. **Rescates:** no había ninguno pendiente. Los apartados por \"chequeo rechazado\" (070, 071, 072, 078, 079 y otros) ya se rescataron antes. El 072 tiene el guion corregido y el chequeo aprobado, pero sigue apartado porque falta el mp4. Lo ",
-      "2. **Listos:** hay 20 en cola (073 a 093). El 093 sigue en `render` hasta que `producir.py` lo renderice.",
-      "3. **Apartados e incompletos:** siguen apartados 005, 038, 042, 044, 051, 070, 071, 072 y 083-luz. No toqué ninguno.",
-      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
-      "2026-11-30 11:13 Termina la producción (ok)."
+      "Uso: 9 pasos · 6,549 tokens nuevos · 366,653 de caché · 1,091 escritos · equivale a US$ 0.49 de API",
+      "2026-11-30 19:50 Arranca la producción (19 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "- **072-diez-por-ciento-cerebro:** lo rescaté y quedó en `render`. El guion y el caption ya decían \"un neurólogo de Johns Hopkins\", en singular. Un chequeo nuevo, hecho por un subagente aparte, lo aprobó. Después hice la voz (127 palabras, ",
+      "- **Sin segundo video:** la cola ya tiene 19 listos, así que no produje otro.",
+      "- **Siguen apartados:** 070 y 071 fallaron por falta del mp4, 083-luz por falta de fuente, y 038, 042, 044 y 051 por otros motivos. Los miré solo por el motivo en `cola.json`: no leí sus `chequeo.json` ni los toqué.",
+      "Anoté la corrida en `videos/produccion.log` (interacción elegida: comentar). No medí el ritmo de seguidores este turno.",
+      "Uso: 9 pasos · 6,549 tokens nuevos · 366,653 de caché · 1,091 escritos · equivale a US$ 0.49 de API",
+      "2026-11-30 19:52 Render de 072-diez-por-ciento-cerebro (sin Claude).",
+      "2026-11-30 19:58 072-diez-por-ciento-cerebro: listo (render sin Claude)",
+      "2026-11-30 19:58 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -225,8 +220,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T19:33",
-     "hace": "hace 3 min",
+     "cuando": "2026-11-30T19:58",
+     "hace": "hace 8 min",
      "detalle": [
       "086-perito-moreno: aprobado — Las cifras clave (0,34 m/año 2000-2019 y 5,5 m/año 2019-2024) figuran en el resumen del propio paper (registro DLR elib.dlr.de/218638) como ",
       "087-siesta-nasa: aprobado — Segunda pasada con fuentes abiertas. El registro NTRS 19950006379 (Rosekind, Graeber, Dinges y otros, NASA Ames, septiembre de 1994, NASA TM",
@@ -258,8 +253,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-11-30T19:33",
-     "hace": "hace 3 min",
+     "cuando": "2026-11-30T19:58",
+     "hace": "hace 8 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -281,14 +276,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 19:33.",
-     "cuando": "2026-11-30T19:33",
-     "hace": "hace 3 min",
+     "resumen": "Último video terminado: 2026-11-30 19:58.",
+     "cuando": "2026-11-30T19:58",
+     "hace": "hace 8 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "abd63ed050bc"
+     "firma": "154764d31764"
     },
     {
      "id": "control",
@@ -305,18 +300,17 @@
       }
      },
      "estado": "aviso",
-     "resumen": "Apartó 3 video(s) en las últimas 48 h.",
-     "cuando": "2026-11-30T19:33",
-     "hace": "hace 3 min",
+     "resumen": "Apartó 2 video(s) en las últimas 48 h.",
+     "cuando": "2026-11-30T19:58",
+     "hace": "hace 8 min",
      "detalle": [],
      "tareas": [
       "070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4",
-      "071-peces-memoria: falta 071-peces-memoria.mp4",
-      "072-diez-por-ciento-cerebro: falta 072-diez-por-ciento-cerebro.mp4"
+      "071-peces-memoria: falta 071-peces-memoria.mp4"
      ],
      "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "a42a94baf0b2"
+     "firma": "09edd90dcb53"
     },
     {
      "id": "publicador",
@@ -335,7 +329,7 @@
      "estado": "ok",
      "resumen": "Último: 074-afeitar-pelo-grueso.",
      "cuando": "2026-11-30T19:34",
-     "hace": "hace 2 min",
+     "hace": "hace 32 min",
      "detalle": [
       "30/11 12:33 073-muralla-desde-espacio publicado: https://www.instagram.com/reel/DgXvC-bAf1R/",
       "30/11 12:34 073-muralla-desde-espacio publicado en Facebook: https://www.facebook.com/reel/1494667605876380/",
@@ -349,7 +343,7 @@
       "30/11 19:34 074-afeitar-pelo-grueso paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 075-parabrisas-empanado — ¿Por qué se empaña el parabrisas? Aire acondicionado prendido y recirculación apagada (manuales Mazda y Kia)"
+      "Próximo: 072-diez-por-ciento-cerebro — ¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)"
      ],
      "arreglo": null,
      "solo": false,
@@ -372,7 +366,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-11-30T19:34",
-     "hace": "hace 2 min",
+     "hace": "hace 32 min",
      "detalle": [
       "29/11 19:33 069-chicle-siete-anios https://youtube.com/shorts/KQGYp_XMIdY | privacidad: public",
       "29/11 19:34 069-chicle-siete-anios paquete para TikTok/YouTube enviado",
@@ -477,7 +471,7 @@
      "estado": "ok",
      "resumen": "30/11: 1236 seguidores",
      "cuando": "2026-11-30T05:00",
-     "hace": "hace 14 h",
+     "hace": "hace 15 h",
      "detalle": [
       "27/11: 1192 seguidores",
       "28/11: 1209 seguidores",
@@ -510,7 +504,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-30T19:36",
+     "cuando": "2026-11-30T20:06",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -550,8 +544,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 23,
-   "dias": 11.5,
+   "listos": 24,
+   "dias": 12.0,
    "proximo": "en-046-wind-chill",
    "publicados": 47,
    "pausa": false,
@@ -644,18 +638,16 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T11:22",
-     "hace": "hace 8 h",
+     "cuando": "2026-11-30T20:06",
+     "hace": "recién",
      "detalle": [
-      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
-      "2026-11-30 11:13 Arranca la producción (24 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "**Listo:** `en-068-raw-dough` («¿Es seguro el cookie dough crudo? La harina es un alimento crudo», serie cocina #17). Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. El chequeo lo rechazó la primera vez y lo apro",
-      "**Apartados por chequeo:** ninguno, así que no hubo nada que rescatar. En la cola solo había videos listos o publicados.",
-      "**Incompletos:** ninguno. La voz salió bien: 134 palabras del guion, 136 oídas, 41 s. `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Hoy no hubo tema de actualidad en el radar.",
-      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
-      "2026-11-30 11:17 Render de en-068-raw-dough (sin Claude).",
-      "2026-11-30 11:22 en-068-raw-dough: listo (render sin Claude)",
-      "2026-11-30 11:22 Termina la producción (ok)."
+      "Uso: 2 pasos · 464 tokens nuevos · 206,143 de caché · 236 escritos · equivale a US$ 1.13 de API",
+      "2026-11-30 19:58 Arranca la producción (23 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "Ese paso ya estaba hecho. El `chequeo.json` de `en-069-eight-glasses` figura como aprobado, y la voz, `tsc`, los cuadros, el caption y `meta.json` están listos. El video está en estado `render` y lo renderiza `producir.py`, así que no hay n",
+      "Uso: 2 pasos · 464 tokens nuevos · 206,143 de caché · 236 escritos · equivale a US$ 1.13 de API",
+      "2026-11-30 20:03 Render de en-069-eight-glasses (sin Claude).",
+      "2026-11-30 20:06 en-069-eight-glasses: listo (render sin Claude)",
+      "2026-11-30 20:06 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -679,7 +671,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuev",
      "cuando": "2026-11-30T00:00",
-     "hace": "hace 19 h",
+     "hace": "hace 20 h",
      "detalle": [
       "28/11 00:00 Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. 2025 y snapshots de Google Trends sin fecha (elecciones, deportes, Apple). Descartados: (1) tormenta invernal del fin de semana: sin fecha ni boletín oficial confirmado de hoy, y regional; (2) tendencias de Google Trends: política/deportes/chisme; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
       "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
@@ -710,17 +702,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T19:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-11-30T20:06",
+     "hace": "recién",
      "detalle": [
-      "en-061-cold-phone: aprobado — Todas las afirmaciones fácticas (salud/seguridad incluidas) coinciden con la página de Apple Support 'If your iPhone or iPad gets too hot or",
       "en-062-winter-watch-warning: aprobado — Todas las afirmaciones fácticas están verificadas contra weather.gov (NWS Winter Weather Safety) y atribuidas al NWS o presentadas como defi",
       "en-063-fridge-temp: aprobado — 3.a revision (correccion verificada): la unica objecion era de atribucion y ya se agrego 'FDA: Refrigerator Thermometers: Cold Facts About F",
       "en-064-gift-card-scam: aprobado — Todas las afirmaciones son de plata/estafas y estan verificadas con fuente primaria de EE. UU. (FTC consumer.ftc.gov, IRS). Ninguna es proba",
       "en-065-pizza-size: aprobado — Todas las afirmaciones son aritmética o geometría verificable; ninguna es falsa, dudosa ni de salud/seguridad. Cifras recalculadas a mano co",
       "en-066-oven-heat: aprobado — Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay c",
       "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu",
-      "en-068-raw-dough: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página a"
+      "en-068-raw-dough: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página a",
+      "en-069-eight-glasses: aprobado — Segundo chequeo. Las cifras corregidas (11.5 y 15.5 cups) coinciden con la fuente: NASEM 2004 da 2.7 L (91 oz) para mujeres y 3.7 L (125 oz)"
      ],
      "tareas": [],
      "arreglo": null,
@@ -743,8 +735,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-11-30T19:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-11-30T20:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -766,14 +758,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 19:35.",
-     "cuando": "2026-11-30T19:35",
-     "hace": "hace 1 min",
+     "resumen": "Último video terminado: 2026-11-30 20:06.",
+     "cuando": "2026-11-30T20:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "8847976a7bfa"
+     "firma": "f29ee37390ab"
     },
     {
      "id": "control",
@@ -790,14 +782,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-11-30T19:35",
-     "hace": "hace 1 min",
+     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-11-30T20:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1fec0e34c917"
+     "firma": "8f4e6ddaa50f"
     },
     {
      "id": "publicador",
@@ -816,7 +808,7 @@
      "estado": "ok",
      "resumen": "Último: en-045-car-warmup.",
      "cuando": "2026-11-30T19:36",
-     "hace": "recién",
+     "hace": "hace 30 min",
      "detalle": [
       "29/11 14:31 en-045-car-warmup apartado: falta en-045-car-warmup.mp4",
       "29/11 14:31 en-046-wind-chill apartado: falta en-046-wind-chill.mp4",
@@ -853,7 +845,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-11-30T19:36",
-     "hace": "recién",
+     "hace": "hace 30 min",
      "detalle": [
       "29/11 12:36 en-042-frozen-pipes en la bandeja de TikTok",
       "29/11 12:36 en-042-frozen-pipes paquete para TikTok/YouTube enviado",
@@ -923,7 +915,7 @@
      "estado": "ok",
      "resumen": "30/11: 6 seguidores",
      "cuando": "2026-11-30T05:00",
-     "hace": "hace 14 h",
+     "hace": "hace 15 h",
      "detalle": [
       "27/11: 5 seguidores",
       "28/11: 5 seguidores",
@@ -956,7 +948,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-30T19:36",
+     "cuando": "2026-11-30T20:06",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segundo chequeo. Las cifras corregidas (11.5 y 15.5 cups) coinciden con la fuente: NASEM 2004 da 2.7 L (91 oz) para mujeres y 3.7 L (125 oz) para hombres de agua total, y Mayo Clinic las expresa como 11.5 y 15.5 cups (11.4 y 15.6 cups exactos, redondeo de Mayo). El 20% de agua que viene de la comida figura en el comunicado de NASEM y en Mayo. Que la sed es buena guia para la mayoria de gente sana y que se necesita mas con calor o ejercicio figura en NASEM. Todas las afirmaciones de salud estan verificadas y presentadas con el matiz correcto (adequate intake, total water, la salvedad de calor, ejercicio y enfermedad con consulta al medico). No hay afirmaciones probables, dudosas ni falsas, ni anecdotas de origen.",
+  "afirmaciones": [
+    {
+      "texto": "You force down eight glasses of water a day because someone said you have to. / You don't have to drink eight glasses of water a day",
+      "fuente": "Mayo Clinic, Water: How much should you drink every day? (mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256): las necesidades varian por persona, no hay un numero unico; NASEM 2004 tampoco fija ocho vasos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "There's no rule that says that.",
+      "fuente": "NASEM (nationalacademies.org, comunicado 2004 sobre DRI de agua) y Mayo Clinic: ninguna recomendacion oficial de EE. UU. fija ocho vasos; la guia es ingesta adecuada de agua total",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The National Academies set an adequate intake for total water: about eleven and a half cups a day for women and fifteen and a half for men.",
+      "fuente": "NASEM, Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2004; libro NAP 2005; nationalacademies.org/read/10925): 2.7 L (91 oz) mujeres y 3.7 L (125 oz) hombres de agua total. Mayo Clinic: 11.5 cups (2.7 L) y 15.5 cups (3.7 L). Conversion correcta (11.4 y 15.6 exactos, 'about' cubre el redondeo)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "But that's total water. About twenty percent of it comes from food, and the rest from every drink you have, coffee and tea included.",
+      "fuente": "NASEM comunicado: 'the other 20 percent is derived from food'; Mayo Clinic: cerca del 20% viene de la comida. NASEM: las bebidas con cafeina contribuyen tanto como las sin cafeina (efecto diuretico de corta duracion)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "For most healthy people, thirst is a good guide. Drink when you're thirsty.",
+      "fuente": "NASEM comunicado 2004: la mayoria de la gente sana cubre sus necesidades 'letting thirst be their guide'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: you need more in heat, during exercise, or when you're sick, so listen to your body and your doctor.",
+      "fuente": "NASEM comunicado 2004 (muy activos o clima caluroso necesitan mas); Mayo Clinic (ejercicio, clima, enfermedad como fiebre, vomitos o diarrea; consultar al profesional de salud)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Total water ≈ 11.5 cups (women) · 15.5 cups (men) · about 20% from food' y 'The National Academies (2004) set an adequate intake of total water... about 11.5 cups ... about 15.5 cups'",
+      "fuente": "NASEM 2004 y Mayo Clinic, igual que arriba; unidades en cups y porcentaje coinciden con las fuentes",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this for the next time someone tells you to chug. / Send this to the friend who carries a gallon jug everywhere. / How many glasses do you drink a day?",
+      "fuente": "No son afirmaciones fácticas (llamados a la accion y humor)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

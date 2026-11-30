@@ -6,3 +6,13 @@ No produje ningún video nuevo en esta corrida. `videos/produccion.log` ya tiene
 3. **Apartados e incompletos:** siguen apartados 005, 038, 042, 044, 051, 070, 071, 072 y 083-luz. No toqué ninguno.
 Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API
 2026-11-30 11:13 Termina la producción (ok).
+2026-11-30 19:50 Arranca la producción (19 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **072-diez-por-ciento-cerebro:** lo rescaté y quedó en `render`. El guion y el caption ya decían "un neurólogo de Johns Hopkins", en singular. Un chequeo nuevo, hecho por un subagente aparte, lo aprobó. Después hice la voz (127 palabras, 44 s) y `tlx tsc` salió sin errores. La hoja de cuadros se ve bien. El render, la portada y el control los hace `producir.py`, así que todavía no está en `listo`.
+- **Sin segundo video:** la cola ya tiene 19 listos, así que no produje otro.
+- **Siguen apartados:** 070 y 071 fallaron por falta del mp4, 083-luz por falta de fuente, y 038, 042, 044 y 051 por otros motivos. Los miré solo por el motivo en `cola.json`: no leí sus `chequeo.json` ni los toqué.
+
+Anoté la corrida en `videos/produccion.log` (interacción elegida: comentar). No medí el ritmo de seguidores este turno.
+Uso: 9 pasos · 6,549 tokens nuevos · 366,653 de caché · 1,091 escritos · equivale a US$ 0.49 de API
+2026-11-30 19:52 Render de 072-diez-por-ciento-cerebro (sin Claude).
+2026-11-30 19:58 072-diez-por-ciento-cerebro: listo (render sin Claude)
+2026-11-30 19:58 Termina la producción (ok).
