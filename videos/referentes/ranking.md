@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
+Actualizado 2026-11-30. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -10,6 +10,9 @@ Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
 - **777.1x** @proyecto_atom (44803 seg.) · 463914 ♥ · ? s · 2026-10-26 · https://www.instagram.com/reel/De8JGsYNKG_/
   hoja: `videos/referentes/proyecto_atom/17941325961379581_hoja.jpg`
   caption: ¿Por qué el brazo se levanta solo después de empujar el marco de una puerta? 🚪  Haz el reto mientras ves el video: 30 segundos empujando y luego suelta. Es un efecto que un neurólogo describió en 1915
+- **623.9x** @proyecto_atom (136582 seg.) · 121968 ♥ · 74 s · 2026-11-26 · https://www.instagram.com/reel/DgNicbeThmO/
+  hoja: `videos/referentes/proyecto_atom/18052962917820397_hoja.jpg`
+  caption: ¿Estacionas en una cuesta y solo pones la P? Todo tu auto queda colgado de un pestillo del tamaño de tu dedo.  Por eso la palanca no quiere salir y suena «clac». Primero el freno de mano y recién desp
 - **548.7x** @proyecto_atom (122888 seg.) · 105078 ♥ · 71 s · 2026-11-20 · https://www.instagram.com/reel/Df8baHyCkNo/
   hoja: `videos/referentes/proyecto_atom/17900040912412354_hoja.jpg`
   caption: ¿Por qué salen las ojeras? 👀 Si tienes ojeras, dormir más no te las va a quitar.  La piel debajo de tu ojo es de las más finas de tu cuerpo y deja ver tus venas. Dormir poco las empeora, pero no las c
@@ -19,6 +22,12 @@ Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
 - **280.6x** @spott.ar (1764 seg.) · 38997 ♥ · ? s · 2026-10-21 · https://www.instagram.com/reel/DexfUKMgtId/
   hoja: `videos/referentes/spott.ar/18127655830846211_hoja.jpg`
   caption: Tenias este dato?  La próxima no seas tan optimista cuando buscas estacionar, o mejor, bajate Spott 🚗  📎 Link a la waitlist en la Bio!
+- **260.9x** @proyecto_atom (136582 seg.) · 51004 ♥ · 81 s · 2026-11-22 · https://www.instagram.com/reel/DgBk1bZjZSB/
+  hoja: `videos/referentes/proyecto_atom/18654230626006834_hoja.jpg`
+  caption: ¿Afeitarte hace que te salga más barba? No: solo la hace raspar más. El pelo cortado queda plano, y se ve más oscuro porque es pelo nuevo.  Tu barba la deciden tus raíces y lo que heredaste de tus pap
+- **242.4x** @proyecto_atom (136582 seg.) · 47381 ♥ · 70 s · 2026-11-22 · https://www.instagram.com/reel/DgDPQGODULS/
+  hoja: `videos/referentes/proyecto_atom/18133124686700995_hoja.jpg`
+  caption: ¿Se le puede echar agua al radiador? 🚗 Si lo haces por costumbre, oxidas tu motor por dentro.  El agua sola no tiene anticorrosivo y la de la llave deja sarro. Revisa el nivel con el motor frío y usa 
 - **140.8x** @escuela.evo (6718 seg.) · 11264 ♥ · 94 s · 2026-10-22 · https://www.instagram.com/reel/DeyGX3oonkt/
   hoja: `videos/referentes/escuela.evo/18360081337220891_hoja.jpg`
   caption: Un jet privado con 16 dueños, y cada uno vuela como si fuera solo suyo.  Un jet ligero nuevo cuesta unos 14 millones de dólares, y los pilotos, el hangar y el seguro se pagan vueles o no.   Si vuelas 
@@ -85,6 +94,9 @@ Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
 - **15.1x** @posta.explica (71853 seg.) · 52888 ♥ · 74 s · 2026-11-14 · https://www.instagram.com/reel/DfvLStDiJ6c/
   hoja: `videos/referentes/posta.explica/18127739776901383_hoja.jpg`
   caption: "¡Yo venía por la derecha!" Sí, pero estabas doblando. 🚗↪️  La Ley de Tránsito (art. 41) dice que se le cede el paso al que CRUZA desde la derecha. Y el inciso g, punto 3, es claro: pierde la priorida
+- **14.8x** @posta.explica (75607 seg.) · 51957 ♥ · 67 s · 2026-10-30 · https://www.instagram.com/reel/DfIpd6uOxkk/
+  hoja: `videos/referentes/posta.explica/18135421504673944_hoja.jpg`
+  caption: Frenás justo en la cámara, pasás a 80 y después volvés a acelerar. Hay un radar al que ese truco no le sirve: no te mide en un punto, te mide el reloj. ⏱️  Son dos cámaras separadas por varios kilómet
 - **14.0x** @posta.explica (36353 seg.) · 44594 ♥ · 80 s · 2026-10-15 · https://www.instagram.com/reel/DehMjliCo4o/
   hoja: `videos/referentes/posta.explica/18179149906442733_hoja.jpg`
   caption: El vivo que se mete al final de la fila tiene razón. 🚗  Cuando se cierra un carril, usar los dos hasta el final y entrar de a uno (el famoso cierre en cremallera) puede achicar la fila hasta un 40%. L
@@ -97,6 +109,9 @@ Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
 - **9.1x** @1action1reaction (205274 seg.) · 18358 ♥ · 73 s · 2026-10-14 · https://www.instagram.com/reel/Defkd5-lnVI/
   hoja: `videos/referentes/1action1reaction/18125333212677900_hoja.jpg`
   caption: Si las palomas vuelan dentro del camión… ¿pesa menos? 🕊️.  Un camión lleva trescientas palomas: cien kilos de pájaros. En la báscula, el conductor da un golpe a la caja y todas echan a volar. Parece q
+- **7.5x** @porquetuperro (55889 seg.) · 45203 ♥ · 76 s · 2026-11-17 · https://www.instagram.com/reel/Df2cc46O1_3/
+  hoja: `videos/referentes/porquetuperro/18038904245854524_hoja.jpg`
+  caption: El perro más listo del mundo aprende una orden en menos de cinco repeticiones. Y eso tiene letra pequeña. 🧠🐾 Chaser se aprendió el nombre de 1.022 juguetes, Striker bajó una ventanilla a manivela en 1
 - **7.3x** @porquetuperro (35783 seg.) · 38098 ♥ · ? s · 2026-10-22 · https://www.instagram.com/reel/DezeHhBMzPv/
   hoja: `videos/referentes/porquetuperro/17913651657508183_hoja.jpg`
   caption: Tu perro puede volver agotado del parque y aun así no poder calmarse.  No es falta de ejercicio: es falta de trabajo para su cabeza. Un perro está hecho para buscar, oler y resolver, y si no puede, su
@@ -106,6 +121,12 @@ Actualizado 2026-11-23. Hoja de cuadros = `hoja`.
 - **6.9x** @porquetuperro (44061 seg.) · 37429 ♥ · 52 s · 2026-10-27 · https://www.instagram.com/reel/DfAQ16rxOhY/
   hoja: `videos/referentes/porquetuperro/18078856388679074_hoja.jpg`
   caption: Para saber si tu perro está en su peso no necesitas báscula: necesitas tu mano.  Haz las tres pruebas hoy: 1. Costillas: si se notan como el dorso de tu mano, está en su peso. Como los nudillos del pu
+- **6.0x** @1action1reaction (204903 seg.) · 11390 ♥ · 152 s · 2026-10-26 · https://www.instagram.com/reel/De9wQ_fDugA/
+  hoja: `videos/referentes/1action1reaction/17884372395528489_hoja.jpg`
+  caption: Ese bajón en el avión que te hace sentir que caes… casi siempre son unos pocos metros  La turbulencia no es un hueco en el cielo: los "pozos de aire" no existen. Es aire en movimiento, como un río: co
+- **5.8x** @1action1reaction (204903 seg.) · 10915 ♥ · 160 s · 2026-10-15 · https://www.instagram.com/reel/DehNwDBCuFn/
+  hoja: `videos/referentes/1action1reaction/18639364558005129_hoja.jpg`
+  caption: ¿Por qué duele más pegarle a una pared que a una almohada?  Mismo puño, misma velocidad… y uno duele muchísimo más. Lo que te duele es la fuerza con que la pared te devuelve el golpe: la tercera ley d
 - **4.8x** @la_ciencia_dice (6324475 seg.) · 226823 ♥ · 64 s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
   hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
   caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
