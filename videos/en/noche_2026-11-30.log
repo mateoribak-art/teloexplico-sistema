@@ -1,0 +1,10 @@
+2026-11-30 00:15 Arranca la producción (23 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-067-windshield-ice`, sobre el agua caliente en un parabrisas congelado (serie ciencia). Pasó el chequeo a la primera, con fuentes AAA, Safelite y AccuWeather. Los cuadros están revisados y `tsc` pasa. Quedó en estado `render` para que lo renderice `producir.py`.
+- **Voz dudosa:** salió de 35,5 s, pero el conteo de palabras oídas fue muy bajo (25 de 121, en dos intentos) aunque los tiempos por frase parecen razonables. Lo anoté en el log. Si el control de `producir.py` la rechaza, el video quedará apartado por voz.
+- **Rescates:** no había videos apartados por chequeo rechazado. Quedan 23 videos `listo` en cola, además de este.
+Uso: 47 pasos · 77,138 tokens nuevos · 1,813,833 de caché · 15,902 escritos · equivale a US$ 0.82 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-067-windshield-ice; cat > chequeo.json <<'EOF'\n{\n  \"veredict
+2026-11-30 00:20 Render de en-067-windshield-ice (sin Claude).
+2026-11-30 00:29 en-067-windshield-ice: listo (render sin Claude)
+2026-11-30 00:29 Termina la producción (ok).

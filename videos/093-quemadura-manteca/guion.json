@@ -1,0 +1,26 @@
+{
+  "titulo": "Quemadura: la manteca no, agua fresca corriendo veinte minutos",
+  "serie": "cuerpo",
+  "fondo": "oscuro",
+  "receta": "Mito + zoom adentro (el 'creés X, en realidad es Y' con una acción de 20 minutos)",
+  "pilar": "salud_simple",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda alguien a su abuela o a su mamá, la que corre con la manteca cuando te quemás, para decirle que lo que sirve es agua fresca veinte minutos",
+  "regla_guardable": "Quemadura: agua fresca corriendo veinte minutos, empezando ya. Nada de manteca, aceites ni cremas. Si es grande, profunda, en cara o genitales, o química o eléctrica: guardia.",
+  "pregunta_comentarios": "¿Qué te pusieron a vos cuando te quemaste de chico?",
+  "fuentes": [
+    "NHS (Reino Unido): Burns and scalds, tratamiento: agua fresca corriendo 20 minutos, no usar cremas, aceites ni manteca, no reventar ampollas, cuándo ir a urgencias",
+    "UNICEF Costa Rica: enfriar con agua por al menos 20 minutos, no aplicar cremas ni ungüentos"
+  ],
+  "frases": [
+    {"texto": "Te quemaste con la pava, y alguien corre con la manteca.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Error. Es al revés.", "estilo": "Golpe seco."},
+    {"texto": "El servicio de salud británico, el NHS, dice que no le pongas cremas, aceites ni manteca.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Lo que sí: agua fresca de la canilla, corriendo, durante veinte minutos.", "estilo": "Claro, con ritmo ágil."},
+    {"texto": "Y empezá ya: cuanto antes, mejor.", "estilo": "Cercano, urgente pero calmo."},
+    {"texto": "Sacá la ropa o los anillos de la zona, menos lo que esté pegado, y no revientes las ampollas.", "estilo": "Práctico, didáctico."},
+    {"texto": "Ojo: andá a la guardia si la quemadura es muy grande o profunda, si está en la cara, los genitales o la cola, o si fue por ácido, un químico o electricidad.", "estilo": "Matiz honesto, firme."},
+    {"texto": "¿Qué te pusieron a vos cuando te quemaste de chico?", "estilo": "Cercano, invitando."},
+    {"texto": "Guardalo, y mandáselo al que corre con la manteca.", "estilo": "Cómplice, con humor."}
+  ]
+}

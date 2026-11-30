@@ -88,6 +88,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-045-car-warmup] Do you need to warm up your car in winter? (fueleconomy.gov: ~30 s)
 - [usada → en-061-cold-phone] Why does your phone die in the cold? (Apple Support: 32–95 °F)
 - [usada → en-064-gift-card-scam (casa/celular_estafas; FTC)] Pay with a gift card? Only scammers ask for that
+- [usada → en-067-windshield-ice] Hot water on a frozen windshield can crack it (AAA, Safelite; thermal shock)
 - [ ] Does hot water freeze faster than cold? (Mpemba effect: evidence is mixed → "scientists still argue")
 - [ ] Why is the sky blue but sunsets orange?
 - [usada → en-022-ears-pop] Why do your ears pop on a plane?

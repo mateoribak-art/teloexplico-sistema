@@ -487,5 +487,24 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "golpe-de-calor",
+  "estado": "listo",
+  "origen": [
+   "048-golpe-de-calor"
+  ],
+  "historial": [
+   {
+    "estado": "apartado",
+    "cuando": "2026-11-30T00:15",
+    "motivo": "dato demasiado largo (11 > 10): \"40 °C o más…\"; números que no están en el chequeo de los reels de origen: 3 (titulo)"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-11-30T00:15",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

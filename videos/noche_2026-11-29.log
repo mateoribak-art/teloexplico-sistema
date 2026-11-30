@@ -25,3 +25,18 @@ Uso: 32 pasos · 26,732 tokens nuevos · 1,913,832 de caché · 11,520 escritos 
 2026-11-29 19:23 Render de 092-pavimento-perro (sin Claude).
 2026-11-29 19:30 092-pavimento-perro: listo (render sin Claude)
 2026-11-29 19:30 Termina la producción (ok).
+2026-11-29 23:58 Arranca la producción (20 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Dejé listo `093-quemadura-manteca`, pero cometí un error: sobrescribí `videos/produccion.log`. Usé Write en vez de agregar una línea, así que el log quedó con solo la línea de hoy y perdí el historial anterior. El archivo estaba limpio en git al empezar. Se recupera con `git checkout videos/produccion.log` y volviendo a pegar la línea de hoy (el texto está arriba). Yo no pude restaurarlo: git no está entre los comandos permitidos.
+
+**Resumen**
+- **Listo para render:** `093-quemadura-manteca` (serie cuerpo, interacción guardar + comentar). El chequeo lo rechazó la primera vez porque la lista de cuándo ir a la guardia estaba incompleta; lo corregí y lo aprobó en la segunda pasada. Tiene voz de 44 s (119 palabras), escenas 3D, caption y `tsc` sin errores. Quedó en estado `render`; `producir.py` lo renderiza y corre el control después.
+- **Rescates:** ninguno. Los apartados por "chequeo rechazado" ya se habían rescatado antes. 072 está apartado ahora solo porque falta el mp4.
+- **Segundo video:** no lo produje, porque hay unos 20 listos en la cola y el tope para producir otro es menos de 10.
+Uso: 35 pasos · 32,571 tokens nuevos · 1,769,254 de caché · 12,096 escritos · equivale a US$ 1.38 de API
+2026-11-30 00:06 Render de 093-quemadura-manteca (sin Claude).
+2026-11-30 00:14 093-quemadura-manteca: listo (render sin Claude)
+2026-11-30 00:14 Termina la producción (ok).
+2026-11-30 00:14 Arranca el carrusel (1 listos, meta 2).
+`golpe-de-calor`: listo (8 placas, salió de 048-golpe-de-calor, publicado y con chequeo aprobado).
+Uso: 22 pasos · 27,375 tokens nuevos · 444,011 de caché · 3,842 escritos · equivale a US$ 0.19 de API
+2026-11-30 00:15 Termina el carrusel (ok; quedan 2 listos).

@@ -1,0 +1,90 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada con fuentes leídas en esta pasada (NHS tratamiento y página principal; UNICEF parenting es). Todas las afirmaciones están verificadas y ninguna es dudosa ni falsa. La lista de cuándo ir a la guardia ahora coincide con la del NHS (muy grande o profunda; cara, genitales o cola; ácido/químico/electricidad) en guion, caption y regla_guardable. Notas no bloqueantes: (1) el NHS además sugiere llamar al 111 para consultar si es un menor de 5 años o hay dudas, y no manejar uno mismo hasta la guardia; no es una afirmación del guion y su omisión no vuelve falsa ninguna frase. (2) El caption dice 'un químico' sin 'ácido': el ácido es un químico, así que no cambia el sentido. (3) El PDF de UNICEF Costa Rica no se pudo leer; el respaldo de UNICEF es la página unicef.org/parenting/es, que confirma 20 minutos y no aplicar lociones, pomadas ni cremas (no menciona manteca ni aceites, por eso la atribución de manteca/aceites es solo al NHS, como figura en la frase).",
+  "afirmaciones": [
+    {
+      "texto": "Te quemaste con la pava, y alguien corre con la manteca.",
+      "fuente": "Escenario ilustrativo, sin dato fáctico propio. La práctica de la manteca queda desmentida por NHS: https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Error. Es al revés.",
+      "fuente": "NHS: 'do not put any creams, oils or butter on burns or scalds' y enfriar con agua corriente 20 minutos. https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El servicio de salud británico, el NHS, dice que no le pongas cremas, aceites ni manteca.",
+      "fuente": "NHS (servicio nacional de salud del Reino Unido), página de tratamiento: 'do not put any creams, oils or butter on burns or scalds'. Atribución correcta. UNICEF refuerza lo de cremas: 'No apliques ninguna loción, pomada o crema' (https://www.unicef.org/parenting/es/seguridad/quemaduras-lesiones-relacionadas-con-fuego)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Lo que sí: agua fresca de la canilla, corriendo, durante veinte minutos.",
+      "fuente": "NHS: 'Hold the burn or scald under cool running water for 20 minutes'. UNICEF: 'manteniéndola bajo un grifo de agua fresca durante al menos 20 minutos'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y empezá ya: cuanto antes, mejor.",
+      "fuente": "NHS: empezar 'as soon as possible, within 3 hours of it happening'. https://www.nhs.uk/conditions/burns-and-scalds/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sacá la ropa o los anillos de la zona, menos lo que esté pegado,",
+      "fuente": "NHS: retirar ropa y joyas cercanas a la zona, pero 'do not remove anything that is stuck to the affected area'. https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "y no revientes las ampollas.",
+      "fuente": "NHS: 'do not burst any blisters'. https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: andá a la guardia si la quemadura es muy grande o profunda, si está en la cara, los genitales o la cola, o si fue por ácido, un químico o electricidad.",
+      "fuente": "NHS: 'Call 999 or go to A&E if the burn or scald is very large or deep; is on your face, genitals or bottom; has been caused by an acid or chemical, or by electricity'. https://www.nhs.uk/conditions/burns-and-scalds/treatment/ y /burns-and-scalds/. Lista completa y coincidente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Qué te pusieron a vos cuando te quemaste de chico?",
+      "fuente": "Pregunta, no es afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo, y mandáselo al que corre con la manteca.",
+      "fuente": "Llamado a la acción, no es afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'El NHS, el servicio de salud del Reino Unido, dice que no hay que poner cremas, aceites ni manteca... agua fresca corriendo durante veinte minutos, empezando lo antes posible. También recomienda sacar la ropa o los anillos... (menos lo que esté pegado) y no reventar las ampollas.'",
+      "fuente": "NHS tratamiento y página principal (ver arriba). Coincide punto por punto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Ojo: andá a la guardia si la quemadura es muy grande o profunda, si está en la cara, los genitales o la cola, o si fue por un químico o electricidad.'",
+      "fuente": "NHS (lista de urgencias). 'Un químico' abarca el ácido.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "regla_guardable: 'agua fresca corriendo veinte minutos, empezando ya. Nada de manteca, aceites ni cremas. Si es grande, profunda, en cara o genitales, o química o eléctrica: guardia.'",
+      "fuente": "NHS y UNICEF (ver arriba). Resumen fiel; no agrega medidas inventadas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Fuentes: NHS (Burns and scalds), UNICEF.'",
+      "fuente": "NHS https://www.nhs.uk/conditions/burns-and-scalds/treatment/ ; UNICEF https://www.unicef.org/parenting/es/seguridad/quemaduras-lesiones-relacionadas-con-fuego",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

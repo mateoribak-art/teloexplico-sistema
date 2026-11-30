@@ -1,0 +1,27 @@
+{
+  "titulo": "Hot water on a frozen windshield",
+  "serie": "ciencia",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de invierno",
+  "pilar": "casa",
+  "destinatario": "se lo manda quien alguna vez rajó un vidrio a su amigo o familiar que le tira agua caliente al parabrisas congelado",
+  "regla_guardable": "Frozen windshield: start the car, defroster on, scrape. Never hot water.",
+  "interaccion": {
+    "guardar": "Frozen windshield: start the car, defroster on, scrape. Never hot water.",
+    "comentar": "Do you scrape, pour, or just wait? Tell me which one."
+  },
+  "fuentes": [
+    "Thermal shock in glass: uneven temperature change creates stress that can crack it (general materials science; to be confirmed by fact-check against AAA / Safelite / NWS winter car tips)"
+  ],
+  "frases": [
+    {"texto": "Your windshield is frozen, so you pour a kettle of hot water on it to melt the ice.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "That's how you crack it.", "estilo": "Punchy."},
+    {"texto": "Glass swells when it heats up. Hot water hits freezing glass, so one spot swells while the rest stays cold.", "estilo": "Informative, clear."},
+    {"texto": "That uneven stress is called thermal shock, and it can crack a windshield, especially one that already has a tiny chip.", "estilo": "Firm, serious."},
+    {"texto": "Even when it doesn't crack, the water can refreeze on the glass.", "estilo": "Brisk."},
+    {"texto": "Instead, start the car, turn the defroster on, and scrape the ice with a scraper.", "estilo": "Practical, friendly."},
+    {"texto": "Save this for the next frosty morning.", "estilo": "Friendly."},
+    {"texto": "Do you scrape, pour, or just wait? Tell me which one.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who grabs the kettle at six a.m.", "estilo": "Playful and funny."}
+  ]
+}
