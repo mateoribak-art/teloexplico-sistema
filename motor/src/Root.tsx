@@ -119,6 +119,7 @@ import { DURACION as DUR_EN060, FPS as FPS_EN060, HotWaterEn060, PortadaEn060 } 
 import { DURACION as DUR_EN061, FPS as FPS_EN061, ColdPhoneEn061, PortadaEn061 } from "./videos/en-061-cold-phone/Video";
 import { DURACION as DUR_EN066, FPS as FPS_EN066, OvenHeatEn066, PortadaEn066 } from "./videos/en-066-oven-heat/Video";
 import { DURACION as DUR_EN067, FPS as FPS_EN067, WindshieldIceEn067, PortadaEn067 } from "./videos/en-067-windshield-ice/Video";
+import { DURACION as DUR_EN068, FPS as FPS_EN068, RawDoughEn068, PortadaEn068 } from "./videos/en-068-raw-dough/Video";
 import { DURACION as DUR_EN058,FPS as FPS_EN058, RefreezeEn058, PortadaEn058 } from "./videos/en-058-refreeze-meat/Video";
 import { DURACION as DUR_EN043, FPS as FPS_EN043, CoffeeMathEn043, PortadaEn043 } from "./videos/en-043-coffee-math/Video";
 import { DURACION as DUR_EN050, FPS as FPS_EN050, StackedDiscountsEn050, PortadaEn050 } from "./videos/en-050-stacked-discounts/Video";
@@ -372,6 +373,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-066-oven-heat" component={PortadaEn066} width={ANCHO} height={ALTO} />
         <Composition id="hen-067-windshield-ice" component={WindshieldIceEn067} durationInFrames={DUR_EN067} fps={FPS_EN067} width={ANCHO} height={ALTO} />
         <Still id="pen-067-windshield-ice" component={PortadaEn067} width={ANCHO} height={ALTO} />
+        <Composition id="hen-068-raw-dough" component={RawDoughEn068} durationInFrames={DUR_EN068} fps={FPS_EN068} width={ANCHO} height={ALTO} />
+        <Still id="pen-068-raw-dough" component={PortadaEn068} width={ANCHO} height={ALTO} />
         <Composition id="hen-034-alcohol-cook-off"component={AlcoholEn034} durationInFrames={DUR_EN034} fps={FPS_EN034} width={ANCHO} height={ALTO} />
         <Still id="pen-034-alcohol-cook-off" component={PortadaEn034} width={ANCHO} height={ALTO} />
         <Composition id="hen-035-turkey-stuffing" component={StuffingEn035} durationInFrames={DUR_EN035} fps={FPS_EN035} width={ANCHO} height={ALTO} />

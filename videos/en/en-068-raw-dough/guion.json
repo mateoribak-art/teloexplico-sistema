@@ -1,0 +1,29 @@
+{
+  "titulo": "Is raw cookie dough safe? The flour is the problem",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de temporada (galletas)",
+  "pilar": "cocina",
+  "destinatario": "se lo manda quien horneó galletas en Navidad a su amigo o hermano que come la masa cruda directo del bowl",
+  "regla_guardable": "Bake it first, then eat it. Raw flour is a raw food, not just the eggs.",
+  "interaccion": {
+    "guardar": "Raw dough or batter: don't taste it. Bake first, then eat. Wash hands and bowls after.",
+    "comentar": "Did you eat the cookie dough as a kid? Yes or no?"
+  },
+  "fuentes": [
+    "FDA: Handling Flour Safely: What You Need to Know",
+    "CDC: Raw Flour and Dough (no raw dough)",
+    "CDC: 2016 E. coli outbreak linked to flour (63 people, 24 states)"
+  ],
+  "frases": [
+    {"texto": "You taste the cookie dough off the spoon, and you think the raw eggs are the only risk.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "It's the flour too.", "estilo": "Punchy."},
+    {"texto": "Flour is a raw food. Wheat grows in a field, and the FDA says grinding it into flour doesn't kill germs like Salmonella and E. coli.", "estilo": "Informative, clear."},
+    {"texto": "Baking kills them. Raw dough hasn't been baked yet.", "estilo": "Firm, serious."},
+    {"texto": "In twenty sixteen, the CDC linked an E. coli outbreak to flour. Sixty-three people got sick in twenty-four states.", "estilo": "Brisk, serious."},
+    {"texto": "Heads up: even if you've done it before and felt fine, the FDA says never eat or taste raw flour, dough, or batter.", "estilo": "Honest, calm."},
+    {"texto": "Save this for baking season: bake it first, then eat it.", "estilo": "Practical, friendly."},
+    {"texto": "Did you eat the dough as a kid? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who eats the dough straight from the bowl.", "estilo": "Playful and funny."}
+  ]
+}

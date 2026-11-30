@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T10:59",
+ "actualizado": "2026-11-30T11:22",
  "oficinas": [
   {
    "clave": "es",
@@ -124,24 +124,17 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T00:15",
-     "hace": "hace 10 h",
+     "cuando": "2026-11-30T11:13",
+     "hace": "hace 9 min",
      "detalle": [
-      "Uso: 35 pasos · 32,571 tokens nuevos · 1,769,254 de caché · 12,096 escritos · equivale a US$ 1.38 de API",
-      "2026-11-29 23:58 Arranca la producción (20 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "Dejé listo `093-quemadura-manteca`, pero cometí un error: sobrescribí `videos/produccion.log`. Usé Write en vez de agregar una línea, así que el log quedó con solo la línea de hoy y perdí el historial anterior. El archivo estaba limpio en g",
-      "**Resumen**",
-      "- **Listo para render:** `093-quemadura-manteca` (serie cuerpo, interacción guardar + comentar). El chequeo lo rechazó la primera vez porque la lista de cuándo ir a la guardia estaba incompleta; lo corregí y lo aprobó en la segunda pasada. ",
-      "- **Rescates:** ninguno. Los apartados por \"chequeo rechazado\" ya se habían rescatado antes. 072 está apartado ahora solo porque falta el mp4.",
-      "- **Segundo video:** no lo produje, porque hay unos 20 listos en la cola y el tope para producir otro es menos de 10.",
-      "Uso: 35 pasos · 32,571 tokens nuevos · 1,769,254 de caché · 12,096 escritos · equivale a US$ 1.38 de API",
-      "2026-11-30 00:06 Render de 093-quemadura-manteca (sin Claude).",
-      "2026-11-30 00:14 093-quemadura-manteca: listo (render sin Claude)",
-      "2026-11-30 00:14 Termina la producción (ok).",
-      "2026-11-30 00:14 Arranca el carrusel (1 listos, meta 2).",
-      "`golpe-de-calor`: listo (8 placas, salió de 048-golpe-de-calor, publicado y con chequeo aprobado).",
-      "Uso: 22 pasos · 27,375 tokens nuevos · 444,011 de caché · 3,842 escritos · equivale a US$ 0.19 de API",
-      "2026-11-30 00:15 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
+      "2026-11-30 11:12 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "No produje ningún video nuevo en esta corrida. `videos/produccion.log` ya tiene la entrada de hoy (30/11) para `093-quemadura-manteca`, que quedó en `render` con el chequeo aprobado y la voz hecha. Producir otro sería repetir el trabajo del",
+      "1. **Rescates:** no había ninguno pendiente. Los apartados por \"chequeo rechazado\" (070, 071, 072, 078, 079 y otros) ya se rescataron antes. El 072 tiene el guion corregido y el chequeo aprobado, pero sigue apartado porque falta el mp4. Lo ",
+      "2. **Listos:** hay 20 en cola (073 a 093). El 093 sigue en `render` hasta que `producir.py` lo renderice.",
+      "3. **Apartados e incompletos:** siguen apartados 005, 038, 042, 044, 051, 070, 071, 072 y 083-luz. No toqué ninguno.",
+      "Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API",
+      "2026-11-30 11:13 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -233,7 +226,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-11-30T00:14",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "086-perito-moreno: aprobado — Las cifras clave (0,34 m/año 2000-2019 y 5,5 m/año 2019-2024) figuran en el resumen del propio paper (registro DLR elib.dlr.de/218638) como ",
       "087-siesta-nasa: aprobado — Segunda pasada con fuentes abiertas. El registro NTRS 19950006379 (Rosekind, Graeber, Dinges y otros, NASA Ames, septiembre de 1994, NASA TM",
@@ -266,7 +259,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-11-30T00:14",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -290,7 +283,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-11-30 00:14.",
      "cuando": "2026-11-30T00:14",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -314,7 +307,7 @@
      "estado": "aviso",
      "resumen": "Apartó 3 video(s) en las últimas 48 h.",
      "cuando": "2026-11-30T00:14",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [],
      "tareas": [
       "070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4",
@@ -411,7 +404,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-11-30T00:15",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "2026-11-29 00:02 serie-casa-1: apartado etiqueta demasiado largo (36 > 30): \"// mito 4: la zapatilla aguanta todo…\"",
       "2026-11-29 00:02 serie-casa-1: listo control OK",
@@ -484,7 +477,7 @@
      "estado": "ok",
      "resumen": "30/11: 1236 seguidores",
      "cuando": "2026-11-30T05:00",
-     "hace": "hace 5 h",
+     "hace": "hace 6 h",
      "detalle": [
       "27/11: 1192 seguidores",
       "28/11: 1209 seguidores",
@@ -517,7 +510,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
-     "cuando": "2026-11-30T10:59",
+     "cuando": "2026-11-30T11:22",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 070-rayo-despues-lluvia — falta 070-rayo-despues-lluvia.mp4",
@@ -561,8 +554,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 24,
-   "dias": 12.0,
+   "listos": 25,
+   "dias": 12.5,
    "proximo": "en-044-wet-hair",
    "publicados": 45,
    "pausa": false,
@@ -655,20 +648,18 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 10 h",
+     "cuando": "2026-11-30T11:22",
+     "hace": "recién",
      "detalle": [
-      "Uso: 47 pasos · 77,138 tokens nuevos · 1,813,833 de caché · 15,902 escritos · equivale a US$ 0.82 de API",
-      "2026-11-30 00:15 Arranca la producción (23 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `en-067-windshield-ice`, sobre el agua caliente en un parabrisas congelado (serie ciencia). Pasó el chequeo a la primera, con fuentes AAA, Safelite y AccuWeather. Los cuadros están revisados y `tsc` pasa. Quedó en e",
-      "- **Voz dudosa:** salió de 35,5 s, pero el conteo de palabras oídas fue muy bajo (25 de 121, en dos intentos) aunque los tiempos por frase parecen razonables. Lo anoté en el log. Si el control de `producir.py` la rechaza, el video quedará a",
-      "- **Rescates:** no había videos apartados por chequeo rechazado. Quedan 23 videos `listo` en cola, además de este.",
-      "Uso: 47 pasos · 77,138 tokens nuevos · 1,813,833 de caché · 15,902 escritos · equivale a US$ 0.82 de API",
-      "Permisos negados (1):",
-      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-067-windshield-ice; cat > chequeo.json <<'EOF'\\n{\\n  \\\"veredict",
-      "2026-11-30 00:20 Render de en-067-windshield-ice (sin Claude).",
-      "2026-11-30 00:29 en-067-windshield-ice: listo (render sin Claude)",
-      "2026-11-30 00:29 Termina la producción (ok)."
+      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
+      "2026-11-30 11:13 Arranca la producción (24 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "**Listo:** `en-068-raw-dough` («¿Es seguro el cookie dough crudo? La harina es un alimento crudo», serie cocina #17). Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. El chequeo lo rechazó la primera vez y lo apro",
+      "**Apartados por chequeo:** ninguno, así que no hubo nada que rescatar. En la cola solo había videos listos o publicados.",
+      "**Incompletos:** ninguno. La voz salió bien: 134 palabras del guion, 136 oídas, 41 s. `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Hoy no hubo tema de actualidad en el radar.",
+      "Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API",
+      "2026-11-30 11:17 Render de en-068-raw-dough (sin Claude).",
+      "2026-11-30 11:22 en-068-raw-dough: listo (render sin Claude)",
+      "2026-11-30 11:22 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -690,13 +681,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends ",
-     "cuando": "2026-11-29T18:25",
-     "hace": "hace 16 h",
+     "resumen": "Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuev",
+     "cuando": "2026-11-30T00:00",
+     "hace": "hace 11 h",
      "detalle": [
-      "27/11 00:00 Pasada del radar (Black Friday): la búsqueda solo devolvió pronósticos de Black Friday/viaje de 2025 y tendencias del 13–19/11; nada verificable de 2026. Descartados: (1) clima de Black Friday/fin de semana: sin pronóstico oficial 2026 confirmado (las notas son de 2025); (2) tendencias (CMA Awards, Nvidia/Anthropic, GTA VI): entretenimiento/negocios, GTA ya cubierto; (3) Black Friday: ya cubierto (en-050). Sin tema nuevo.",
       "28/11 00:00 Pasada del radar: la búsqueda solo devolvió páginas del NWS sin fecha (tormenta invernal en WV/Filadelfia, posiblemente en caché de otro evento), notas de dic. 2025 y snapshots de Google Trends sin fecha (elecciones, deportes, Apple). Descartados: (1) tormenta invernal del fin de semana: sin fecha ni boletín oficial confirmado de hoy, y regional; (2) tendencias de Google Trends: política/deportes/chisme; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
-      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo."
+      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
+      "30/11 00:00 Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -705,7 +696,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "60aa1bde18e0"
+     "firma": "265f702e5e5e"
     },
     {
      "id": "chequeo",
@@ -723,17 +714,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 10 h",
+     "cuando": "2026-11-30T11:22",
+     "hace": "recién",
      "detalle": [
-      "en-060-hot-water-hands: aprobado — Segundo chequeo independiente con busqueda web. Todas las afirmaciones del guion y del caption coinciden con las fuentes: CDC (la temperatur",
       "en-061-cold-phone: aprobado — Todas las afirmaciones fácticas (salud/seguridad incluidas) coinciden con la página de Apple Support 'If your iPhone or iPad gets too hot or",
       "en-062-winter-watch-warning: aprobado — Todas las afirmaciones fácticas están verificadas contra weather.gov (NWS Winter Weather Safety) y atribuidas al NWS o presentadas como defi",
       "en-063-fridge-temp: aprobado — 3.a revision (correccion verificada): la unica objecion era de atribucion y ya se agrego 'FDA: Refrigerator Thermometers: Cold Facts About F",
       "en-064-gift-card-scam: aprobado — Todas las afirmaciones son de plata/estafas y estan verificadas con fuente primaria de EE. UU. (FTC consumer.ftc.gov, IRS). Ninguna es proba",
       "en-065-pizza-size: aprobado — Todas las afirmaciones son aritmética o geometría verificable; ninguna es falsa, dudosa ni de salud/seguridad. Cifras recalculadas a mano co",
       "en-066-oven-heat: aprobado — Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay c",
-      "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu"
+      "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu",
+      "en-068-raw-dough: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página a"
      ],
      "tareas": [],
      "arreglo": null,
@@ -756,8 +747,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 10 h",
+     "cuando": "2026-11-30T11:22",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -779,14 +770,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 00:29.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 10 h",
+     "resumen": "Último video terminado: 2026-11-30 11:22.",
+     "cuando": "2026-11-30T11:22",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "e93c9fb6f1a9"
+     "firma": "2a454dee3aaf"
     },
     {
      "id": "control",
@@ -803,14 +794,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-11-30T00:29",
-     "hace": "hace 10 h",
+     "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-11-30T11:22",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "8f4e6ddaa50f"
+     "firma": "503a65a78edd"
     },
     {
      "id": "publicador",
@@ -936,7 +927,7 @@
      "estado": "ok",
      "resumen": "30/11: 6 seguidores",
      "cuando": "2026-11-30T05:00",
-     "hace": "hace 5 h",
+     "hace": "hace 6 h",
      "detalle": [
       "27/11: 5 seguidores",
       "28/11: 5 seguidores",
@@ -969,7 +960,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-11-30T10:59",
+     "cuando": "2026-11-30T11:22",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

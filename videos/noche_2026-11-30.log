@@ -1,0 +1,8 @@
+2026-11-30 11:12 Arranca la producción (21 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+No produje ningún video nuevo en esta corrida. `videos/produccion.log` ya tiene la entrada de hoy (30/11) para `093-quemadura-manteca`, que quedó en `render` con el chequeo aprobado y la voz hecha. Producir otro sería repetir el trabajo del turno, y la cola ya tiene unos 20 videos listos, bastante más que los 10 del umbral.
+
+1. **Rescates:** no había ninguno pendiente. Los apartados por "chequeo rechazado" (070, 071, 072, 078, 079 y otros) ya se rescataron antes. El 072 tiene el guion corregido y el chequeo aprobado, pero sigue apartado porque falta el mp4. Lo debe retomar el render nocturno.
+2. **Listos:** hay 20 en cola (073 a 093). El 093 sigue en `render` hasta que `producir.py` lo renderice.
+3. **Apartados e incompletos:** siguen apartados 005, 038, 042, 044, 051, 070, 071, 072 y 083-luz. No toqué ninguno.
+Uso: 16 pasos · 35,286 tokens nuevos · 341,398 de caché · 2,387 escritos · equivale a US$ 0.20 de API
+2026-11-30 11:13 Termina la producción (ok).

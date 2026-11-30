@@ -8,3 +8,13 @@ Permisos negados (1):
 2026-11-30 00:20 Render de en-067-windshield-ice (sin Claude).
 2026-11-30 00:29 en-067-windshield-ice: listo (render sin Claude)
 2026-11-30 00:29 Termina la producción (ok).
+2026-11-30 11:13 Arranca la producción (24 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+**Listo:** `en-068-raw-dough` («¿Es seguro el cookie dough crudo? La harina es un alimento crudo», serie cocina #17). Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. El chequeo lo rechazó la primera vez y lo aprobó en el segundo intento. Rechazó una sola frase, «most of the time, nothing happens», que no tenía fuente. La cambié por la versión respaldada por la FDA, en el guion y en el caption.
+
+**Apartados por chequeo:** ninguno, así que no hubo nada que rescatar. En la cola solo había videos listos o publicados.
+
+**Incompletos:** ninguno. La voz salió bien: 134 palabras del guion, 136 oídas, 41 s. `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Hoy no hubo tema de actualidad en el radar.
+Uso: 20 pasos · 13,889 tokens nuevos · 1,065,163 de caché · 4,793 escritos · equivale a US$ 1.11 de API
+2026-11-30 11:17 Render de en-068-raw-dough (sin Claude).
+2026-11-30 11:22 en-068-raw-dough: listo (render sin Claude)
+2026-11-30 11:22 Termina la producción (ok).

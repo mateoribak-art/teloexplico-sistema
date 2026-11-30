@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página archivada del CDC: 63 personas, 24 estados, 2016 (el mapa lista 24 estados y los casos suman 63). La frase 6 ahora coincide textualmente con la FDA ('Never eat or taste raw flour, dough, or batter'). Sin afirmaciones falsas ni dudosas. Nota: el guion atribuye a la FDA que moler no mata gérmenes (correcto) y a nadie en particular 'baking kills them' (respaldado por el CDC: los gérmenes se matan solo al hornear/cocinar).",
+  "afirmaciones": [
+    {
+      "texto": "Flour is a raw food. (guion f3 / caption)",
+      "fuente": "FDA, 'Handling Flour Safely: What You Need to Know' https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know ; CDC 'Raw Flour and Dough' (most flour is raw, not treated to kill germs)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Wheat grows in a field / the grains are grown in fields (atribuido a la FDA)",
+      "fuente": "FDA, Handling Flour Safely: 'grains ... are grown in fields'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The FDA says grinding/processing grain into flour doesn't kill germs like Salmonella and E. coli",
+      "fuente": "FDA, Handling Flour Safely: 'Processing raw grains into flour does not kill harmful bacteria' (Salmonella y E. coli patógena)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Baking kills them. Raw dough hasn't been baked yet. / Baking does.",
+      "fuente": "CDC 'Raw Flour and Dough' https://www.cdc.gov/food-safety/foods/no-raw-dough.html (los gérmenes se matan solo al hornear o cocinar); FDA: 'Cooking is the only way to be sure'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In 2016, the CDC linked an E. coli outbreak to flour",
+      "fuente": "CDC, '2016 E. coli Outbreak Linked to Flour' https://archive.cdc.gov/www_cdc_gov/ecoli/2016/o121-06-16/index.html (STEC O121/O26, update final 29 sept 2016)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sixty-three people got sick in twenty-four states (63 / 24 / 2016)",
+      "fuente": "CDC archivo índice y mapa https://archive.cdc.gov/www_cdc_gov/ecoli/2016/o121-06-16/map.html : 63 personas, 24 estados al 28-sep-2016; 24 filas de estados suman 63. Atribución al CDC correcta (no a la FDA). Otra cifra (56 casos/24 estados, NEJM) es de un estudio distinto y no se usa.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: even if you've done it before and felt fine, the FDA says never eat or taste raw flour, dough, or batter.",
+      "fuente": "FDA, Handling Flour Safely: 'Never eat or taste raw flour, dough, or batter.' (también CDC). La parte 'even if you've felt fine' es el encuadre del guion, no una cita: es coherente con el consejo universal y no afirma un dato nuevo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Raw eggs are a risk (la frase 1 dice que se piensa que es el único riesgo)",
+      "fuente": "CDC 'Raw Flour and Dough': huevos crudos o poco cocidos pueden contener Salmonella; FDA: harina cruda y huevos crudos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Bake it first, then eat it; wash hands and bowls after (caption/guardar)",
+      "fuente": "CDC 'Raw Flour and Dough' y FDA: lavarse manos, utensilios y superficies tras tocar harina/masa cruda",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources line del caption: FDA 'Handling Flour Safely: What You Need to Know'; CDC 'Raw Flour and Dough'; CDC 2016 E. coli outbreak investigation",
+      "fuente": "Los tres documentos existen con esos títulos (FDA y CDC consultados)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
