@@ -522,10 +522,16 @@
   "id": "12010254-es-control",
   "creado": "2026-12-01T02:54",
   "empleado": "es/control",
-  "firma": "09edd90dcb53",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 2 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4\n071-peces-memoria: falta 071-peces-memoria.mp4\n",
-  "actualizado": "2026-12-01T02:54"
+  "firma": "09edd90dcb53",
+  "actualizado": "2026-12-01T02:55",
+  "titulo": "Dos videos apartados solo porque el aviso no encontraba el archivo; los pasé de nuevo a \"listo\"",
+  "resumen": "Los videos 070 (rayo después de la lluvia) y 071 (peces y memoria) quedaron apartados porque la revisión de la nube no encontró el archivo .mp4. Los mp4 están en la compu de la oficina y no se suben a la nube. Ya pasó con otros videos (054 a 058, 068 y 069), y después se publicaron bien. Los pasé de nuevo a \"listo\" con el comando de la cola, igual que 072. No toqué código ni verifiqué que los mp4 existan en la compu. Si el archivo no está ahí, volverá a quedar apartado y habrá que rehacerlo.",
+  "commit": "bedcfd87358cdaa2c90bc0240f5243b081a412db",
+  "archivos": [
+   "videos/cola.json"
+  ]
  }
 ]

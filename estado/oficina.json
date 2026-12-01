@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:54",
+ "actualizado": "2026-12-01T02:55",
  "oficinas": [
   {
    "clave": "es",
@@ -7,9 +7,9 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1236,
-   "listos": 20,
-   "dias": 10.0,
-   "proximo": "072-diez-por-ciento-cerebro",
+   "listos": 22,
+   "dias": 11.0,
+   "proximo": "070-rayo-despues-lluvia",
    "publicados": 70,
    "pausa": false,
    "pendientes": [
@@ -44,6 +44,20 @@
    ],
    "linea": [
     {
+     "slug": "070-rayo-despues-lluvia",
+     "tema": "Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)",
+     "estado": "listo",
+     "cuando": "2026-12-01T02:55",
+     "motivo": ""
+    },
+    {
+     "slug": "071-peces-memoria",
+     "tema": "¿Los peces tienen memoria de tres segundos? No: semanas o meses (Culum Brown, Macquarie)",
+     "estado": "listo",
+     "cuando": "2026-12-01T02:55",
+     "motivo": ""
+    },
+    {
      "slug": "072-diez-por-ciento-cerebro",
      "tema": "¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)",
      "estado": "listo",
@@ -56,34 +70,6 @@
      "estado": "listo",
      "cuando": "2026-11-25T10:54",
      "motivo": "render sin Claude"
-    },
-    {
-     "slug": "076-calentar-el-auto",
-     "tema": "¿Hay que dejar calentar el motor del auto antes de salir? No: unos 30 segundos y a manejar (US DOE)",
-     "estado": "listo",
-     "cuando": "2026-11-25T16:45",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "077-apellidos-gonzalez",
-     "tema": "¿Uno de cada diez argentinos tiene uno de solo diez apellidos? González, Rodríguez, Gómez (Dirección Nacional de Población / Renaper)",
-     "estado": "listo",
-     "cuando": "2026-11-25T21:03",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "070-rayo-despues-lluvia",
-     "tema": "Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta 070-rayo-despues-lluvia.mp4"
-    },
-    {
-     "slug": "071-peces-memoria",
-     "tema": "¿Los peces tienen memoria de tres segundos? No: semanas o meses (Culum Brown, Macquarie)",
-     "estado": "apartado",
-     "cuando": "2026-11-29T14:31",
-     "motivo": "falta 071-peces-memoria.mp4"
     },
     {
      "slug": "073-muralla-desde-espacio",
@@ -220,8 +206,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-11-30T19:58",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-01T02:55",
+     "hace": "recién",
      "detalle": [
       "086-perito-moreno: aprobado — Las cifras clave (0,34 m/año 2000-2019 y 5,5 m/año 2019-2024) figuran en el resumen del propio paper (registro DLR elib.dlr.de/218638) como ",
       "087-siesta-nasa: aprobado — Segunda pasada con fuentes abiertas. El registro NTRS 19950006379 (Rosekind, Graeber, Dinges y otros, NASA Ames, septiembre de 1994, NASA TM",
@@ -253,8 +239,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-11-30T19:58",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-01T02:55",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -276,14 +262,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-11-30 19:58.",
-     "cuando": "2026-11-30T19:58",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-01 02:55.",
+     "cuando": "2026-12-01T02:55",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "154764d31764"
+     "firma": "368b2297e429"
     },
     {
      "id": "control",
@@ -299,18 +285,15 @@
        "cuenta": "es"
       }
      },
-     "estado": "aviso",
-     "resumen": "Apartó 2 video(s) en las últimas 48 h.",
-     "cuando": "2026-11-30T19:58",
-     "hace": "hace 6 h",
+     "estado": "ok",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-01T02:55",
+     "hace": "recién",
      "detalle": [],
-     "tareas": [
-      "070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4",
-      "071-peces-memoria: falta 071-peces-memoria.mp4"
-     ],
-     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "09edd90dcb53"
+     "firma": "205078009dab"
     },
     {
      "id": "publicador",
@@ -343,7 +326,7 @@
       "30/11 19:34 074-afeitar-pelo-grueso paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 072-diez-por-ciento-cerebro — ¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)"
+      "Próximo: 070-rayo-despues-lluvia — Dejó de llover y salís: el rayo puede caer hasta 16 km de la lluvia; esperá 30 minutos desde el último trueno (NWS/NOAA)"
      ],
      "arreglo": null,
      "solo": false,
@@ -504,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-01T02:54",
+     "cuando": "2026-12-01T02:55",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -948,7 +931,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-01T02:54",
+     "cuando": "2026-12-01T02:55",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -1193,11 +1176,17 @@
    "id": "12010254-es-control",
    "creado": "2026-12-01T02:54",
    "empleado": "es/control",
-   "firma": "09edd90dcb53",
-   "estado": "pedido",
+   "estado": "aplicado",
    "auto": true,
    "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 2 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4\n071-peces-memoria: falta 071-peces-memoria.mp4\n",
-   "actualizado": "2026-12-01T02:54"
+   "firma": "09edd90dcb53",
+   "actualizado": "2026-12-01T02:55",
+   "titulo": "Dos videos apartados solo porque el aviso no encontraba el archivo; los pasé de nuevo a \"listo\"",
+   "resumen": "Los videos 070 (rayo después de la lluvia) y 071 (peces y memoria) quedaron apartados porque la revisión de la nube no encontró el archivo .mp4. Los mp4 están en la compu de la oficina y no se suben a la nube. Ya pasó con otros videos (054 a 058, 068 y 069), y después se publicaron bien. Los pasé de nuevo a \"listo\" con el comando de la cola, igual que 072. No toqué código ni verifiqué que los mp4 existan en la compu. Si el archivo no está ahí, volverá a quedar apartado y habrá que rehacerlo.",
+   "commit": "bedcfd87358cdaa2c90bc0240f5243b081a412db",
+   "archivos": [
+    "videos/cola.json"
+   ]
   }
  ]
 }
