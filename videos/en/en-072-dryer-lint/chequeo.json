@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud/seguridad quedaron verificadas con fuentes de EE. UU. (USFA, NFPA, CPSC). La cifra 34 %, el período 2008-2010 y 'failure to clean' como factor principal coinciden con el informe USFA 'Clothes Dryer Fires in Residential Buildings (2008-2010)'. Los consejos (filtro antes o después de cada carga; ducto una vez al año) coinciden con NFPA/CPSC y bomberos locales. No hay afirmaciones probables, dudosas ni falsas; el matiz de alcance (factor principal, no el único; datos 2008-2010) ya está en guion y caption. Observación menor, no bloqueante: el informe USFA dice 'residential buildings' y la frase dice 'homes'; es equivalente.",
+  "afirmaciones": [
+    {
+      "texto": "Lint builds up and blocks the airflow, so the dryer runs hotter than it should. (caption: 'Lint builds up, blocks the airflow, and the dryer runs hotter.')",
+      "fuente": "CPSC (clothes dryer safety, cpsc.gov): lint can block the flow of air, cause excessive heat build-up and result in a fire; NFPA dryer/washer safety tips (hosted on energy.gov)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That's a fire risk.",
+      "fuente": "CPSC: approx. 15,500 clothes dryer fires per year, lint build-up a central cause; USFA 2012 report (~2,900 residential dryer fires per year in 2008-2010); NFPA",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The U.S. Fire Administration looked at dryer fires in homes, and the leading factor was failure to clean.",
+      "fuente": "USFA, Clothes Dryer Fires in Residential Buildings (2008-2010), 2012 (usfa.fema.gov statistics page and 8/7/2012 press release): failure to clean was the leading factor contributing to ignition",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Thirty-four percent of them. (caption: '34% of them')",
+      "fuente": "USFA, Clothes Dryer Fires in Residential Buildings (2008-2010): failure to clean (34%); también Safety+Health Magazine. Otras fuentes NFPA con otros años y alcance dan 31-32 %, sin contradecir el dato USFA citado con su período",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: that's the leading factor, not the only one, and the data covers two thousand eight to twenty ten.",
+      "fuente": "USFA 2008-2010 report (período 2008-2010; el 34 % implica que el resto tiene otros factores)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Clear the lint filter before or after every load.",
+      "fuente": "NFPA dryer/washer safety tips (clean the lint filter before or after each use); CPSC; Montgomery County MD Fire & Rescue (before or after each load)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Clean the vent pipe once a year.",
+      "fuente": "NFPA dryer/washer safety tips (energy.gov): vent pipe about once a year, o más seguido si la ropa tarda más en secarse; San Diego Fire-Rescue y Charleston SC igual. CPSC dice solo 'periodically'; algunos bomberos locales sugieren cada 3 meses (más estricto, no contradictorio)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "You only clean the dryer's lint filter when it starts to look gross. / Save this for laundry day. / How often do you clean it? / Send this to the friend whose lint filter looks like a gray fur coat.",
+      "fuente": "No son afirmaciones fácticas (gancho, humor, llamado a la acción, pregunta)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

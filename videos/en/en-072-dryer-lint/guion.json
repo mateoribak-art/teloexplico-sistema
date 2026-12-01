@@ -1,0 +1,29 @@
+{
+  "titulo": "Dryer lint filter",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de la casa",
+  "pilar": "casa",
+  "destinatario": "se lo manda alguien que hace la ropa a un roommate o familiar que solo limpia el filtro de la secadora cuando se ve asqueroso",
+  "regla_guardable": "Dryer: clean the lint filter before or after every load; clean the vent pipe once a year.",
+  "interaccion": {
+    "guardar": "Dryer: clean the lint filter before or after every load; clean the vent pipe once a year.",
+    "comentar": "How often do you clean your dryer's lint filter? Every load, sometimes, or never?"
+  },
+  "fuentes": [
+    "U.S. Fire Administration, Clothes Dryer Fires in Residential Buildings (2008-2010)",
+    "NFPA, Home Fires Involving Clothes Dryers and Washing Machines",
+    "CPSC, Clothes Dryer report"
+  ],
+  "frases": [
+    {"texto": "You only clean the dryer's lint filter when it starts to look gross.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "That's a fire risk.", "estilo": "Punchy."},
+    {"texto": "Lint builds up and blocks the airflow, so the dryer runs hotter than it should.", "estilo": "Informative, clear."},
+    {"texto": "The U.S. Fire Administration looked at dryer fires in homes, and the leading factor was failure to clean. Thirty-four percent of them.", "estilo": "Firm, serious."},
+    {"texto": "Heads up: that's the leading factor, not the only one, and the data covers two thousand eight to twenty ten.", "estilo": "Brisk."},
+    {"texto": "The fix is simple: clear the lint filter before or after every load, and clean the vent pipe once a year.", "estilo": "Practical, friendly."},
+    {"texto": "Save this for laundry day.", "estilo": "Friendly."},
+    {"texto": "How often do you clean it? Every load, sometimes, or never?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend whose lint filter looks like a gray fur coat.", "estilo": "Playful and funny."}
+  ]
+}

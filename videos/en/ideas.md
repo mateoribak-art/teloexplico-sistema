@@ -45,6 +45,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-028-turkey-sleepy] Does turkey make you sleepy? (tryptophan myth) — cerca de Thanksgiving
 
 ## Temas de EE. UU. — serie: casa (Home myths)
+- [usada → en-072-dryer-lint] Dryer lint filter: clean every load, vent once a year (USFA 34 % failure to clean; NFPA, CPSC)
 - [usada → en-059-generator-garage] Portable generator: outside only, 20 feet from the house, never in the garage even with the door open (CPSC; own)
 - [usada → en-056-smoke-alarm] Smoke alarms expire: replace 10 years after the manufacture date, test monthly (NFPA; own)
 - [usada → en-054-tree-lights] Christmas tree lights: off when leaving/sleeping, water the tree daily (NIST; own)

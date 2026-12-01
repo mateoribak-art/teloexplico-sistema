@@ -19,3 +19,19 @@ Uso: 52 pasos · 97,083 tokens nuevos · 2,028,429 de caché · 18,655 escritos 
 2026-12-01 07:18 Render de 095-aire-auto-ventanas (sin Claude).
 2026-12-01 07:24 095-aire-auto-ventanas: listo (render sin Claude)
 2026-12-01 07:24 Termina la producción (ok).
+2026-12-01 18:49 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Produje un video, `096-heladera-abierta`, y quedó en estado `render`. El render, la portada y el control los hace `producir.py` al terminar el turno.
+
+- **Listo para render:** `096-heladera-abierta` (serie casa #18). Dice que quedarte frente a la heladera abierta no enfría la cocina, la calienta.
+  - El chequeo de datos lo aprobó en el primer intento, con Physics Van (Universidad de Illinois, 2007) y A Moment of Science (Indiana, 2019).
+  - La voz dura 37 s y salieron las 109 palabras del guion.
+  - `tlx tsc` pasó sin errores y hice dos vueltas de cuadros.
+  - Después de la segunda vuelta moví la cámara ancha para que el termómetro de la izquierda no quedara cortado, y no volví a mirar los cuadros.
+- **Apartados:** no rescaté ninguno, porque ninguno estaba por "chequeo rechazado". 038, 042, 044 y 051 están por mp4 faltante o actualidad vencida, 005 por actualidad vencida y 083-luz por descartada sin fuente.
+- **Segundo video:** no lo produje, porque ya había más de 10 videos listos en la cola.
+
+El ritmo de seguidores quedó anotado en `videos/produccion.log` como unos +22 por día contra unos +95 por día necesarios; no lo medí de nuevo este turno.
+Uso: 24 pasos · 23,193 tokens nuevos · 1,560,351 de caché · 8,940 escritos · equivale a US$ 1.32 de API
+2026-12-01 18:55 Render de 096-heladera-abierta (sin Claude).
+2026-12-01 19:04 096-heladera-abierta: listo (render sin Claude)
+2026-12-01 19:04 Termina la producción (ok).

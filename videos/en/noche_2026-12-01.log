@@ -15,3 +15,13 @@ Uso: 15 pasos · 10,292 tokens nuevos · 584,261 de caché · 2,473 escritos · 
 2026-12-01 07:27 Render de en-070-bridge-ice (sin Claude).
 2026-12-01 07:32 en-070-bridge-ice: listo (render sin Claude)
 2026-12-01 07:32 Termina la producción (ok).
+2026-12-01 19:04 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-072-dryer-lint` (casa #16, filtro de pelusa de la secadora). El chequeo la aprobó a la primera: USFA 2008–2010 dice que no limpiar es el factor principal, con 34 %. La voz tiene 125 palabras en 38,8 s y `tsc` da OK. Revisé los cuadros en 2 vueltas y lo dejé en estado `render`; el render y el control los hace `producir.py`.
+- **Apartados:** `en-070-bridge-ice` ya lo rescataron antes en esta corrida y quedó en `render`. En la cola no había ningún otro video apartado por chequeo para rescatar.
+- **Incompletos:** ninguno. Agregué la secadora 3D nueva (`Secadora.tsx`), registré el video en `Root.tsx` y anoté el log y `ideas.md`.
+Uso: 47 pasos · 86,878 tokens nuevos · 1,808,289 de caché · 16,942 escritos · equivale a US$ 0.89 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-072-dryer-lint; cat > chequeo.json <<'EOF'\n{\n  \"veredicto\":
+2026-12-01 19:09 Render de en-072-dryer-lint (sin Claude).
+2026-12-01 19:16 en-072-dryer-lint: listo (render sin Claude)
+2026-12-01 19:16 Termina la producción (ok).
