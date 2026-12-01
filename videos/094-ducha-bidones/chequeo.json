@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "La cifra central (ducha de cinco minutos: 50 a 100 litros según el caudal) figura textualmente en la página del ERAS y está presentada como rango con atribución. El resto es aritmética verificable (100/20 = 5 bidones; balde de 10 L en un minuto = 10 L/min; 10 L/min x 5 min = 50 L) o un dato comercial de sentido común (bidón de dispenser de 20 L). No hay afirmaciones dudosas ni falsas, y el matiz de rango ('es un rango, no un número fijo') está en el guion y en el caption. Observación menor, que no bloquea: la fuente AySA del caption (ducha breve de 10 minutos = 100 litros) no se encontró en el sitio primario de AySA, solo reproducida por economiasustentable.com. Es consistente con el extremo bajo del rango del ERAS y el caption no le atribuye ninguna cifra, pero si se quiere blindar, se puede dejar solo ERAS en 'Fuentes'.",
+  "afirmaciones": [
+    {
+      "texto": "Tu ducha de cinco minutos se lleva hasta cien litros de agua.",
+      "fuente": "ERAS, https://www.argentina.gob.ar/eras/cuidado-del-agua: 'Ducha de cinco minutos: aproximadamente 50 a 100 litros, según el caudal de la ducha' (consultado hoy)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Son cinco bidones de veinte litros, los del dispenser.",
+      "fuente": "Cálculo verificable: 100 L / 20 L = 5. Bidón de dispenser de 20 L: formato estándar en el comercio argentino (Mercado Libre, Easy, Frávega). Sin fuente primaria institucional para el formato, pero es dato comercial de verificación directa. Corresponde al tope del rango, y la frase anterior ya dice 'hasta'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Lo dice el ERAS, el ente regulador del agua de la Nación: entre cincuenta y cien litros, según el caudal.",
+      "fuente": "ERAS (Presidencia de la Nación), https://www.argentina.gob.ar/eras/cuidado-del-agua. Atribución y cifra coinciden con la página",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tu ducha puede estar en la punta de abajo o en la de arriba. Probalo en un minuto.",
+      "fuente": "Se deriva del rango del ERAS (50 a 100 L según caudal); no agrega cifras",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Poné un balde de diez litros bajo la ducha y contá cuánto tarda en llenarse.",
+      "fuente": "Instrucción práctica, sin afirmación fáctica; método de medición de caudal por volumen/tiempo",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si se llena en un minuto, gastás diez litros por minuto: cincuenta en una ducha de cinco.",
+      "fuente": "Cálculo verificable: 10 L / 1 min = 10 L/min; x 5 min = 50 L. Coincide con el extremo bajo del rango del ERAS",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: es un rango, no un número fijo. Cada ducha y cada presión da distinto.",
+      "fuente": "ERAS: 'aproximadamente 50 a 100 litros, según el caudal de la ducha'. 'Presión' es una paráfrasis razonable de caudal",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo, y mandáselo al que se queda veinte minutos bajo el agua.",
+      "fuente": "Hipérbole humorística dirigida a una persona hipotética, no afirmación fáctica sobre datos; sin fuente necesaria",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: El ERAS, el Ente Regulador de Agua y Saneamiento de la Nación, dice que una ducha de cinco minutos gasta entre cincuenta y cien litros, según el caudal.",
+      "fuente": "ERAS (Presidencia de la Nación), https://www.argentina.gob.ar/eras/cuidado-del-agua",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Ducha de cinco minutos = entre 50 y 100 litros. Balde de 10 litros en un minuto = 10 litros por minuto.",
+      "fuente": "ERAS para el rango; cálculo verificable para el balde",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Fuentes: ERAS (Presidencia de la Nación), AySA.",
+      "fuente": "AySA, campaña ¡Activá! (2022): 'En una ducha breve (de 10 minutos) se consumen 100 lts.', reproducido en https://economiasustentable.com/noticias/activa-la-nueva-campana-de-aysa-para-concientizar-sobre-el-cuidado-del-agua. No se encontró la pieza original en aysa.com.ar. Consistente con el ERAS, pero el caption no usa esa cifra",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

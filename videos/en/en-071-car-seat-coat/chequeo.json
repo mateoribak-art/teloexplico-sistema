@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad infantil quedan verificadas en fuente primaria y ninguna es falsa. Frase 4 coincide con la AAP HealthyChildren.org (Winter Car Seat Safety Tips): 'bulky clothing, including winter coats and snowsuits, should not be worn underneath the harness of a car seat'. Punto fino de la frase 6: la pagina de la AAP dice 'If you can pinch the straps of the car seat harness, then it needs to be tightened to fit snugly against your child's chest' y NO dice 'shoulder'. El lugar exacto (hombro) lo respalda el CDC (cdc.gov/child-passenger-safety/prevention): 'If you can pinch the harness straps between your fingers at the child's shoulders, this means that the harness is too loose'. Combinadas, AAP (si se puede pellizcar, ajustar) + CDC (pellizco en el hombro) respaldan 'pinch the strap at the shoulder... tighten', sin decir mas que las fuentes. Recomendacion no bloqueante: la linea 'Sources' del caption y 'fuentes' del guion nombran solo a la AAP; conviene agregar 'CDC' para que el detalle del hombro no quede atribuido solo a la AAP (ej. 'Sources: American Academy of Pediatrics (HealthyChildren.org, Winter Car Seat Safety Tips); CDC (Child Passenger Safety)'). Alternativa: decir 'pinch the strap' sin 'at the shoulder'. NHTSA devolvio 403, no se uso.",
+  "afirmaciones": [
+    {
+      "texto": "It's freezing out, so you buckle your kid into the car seat with their puffy winter coat on.",
+      "fuente": "Escenario de apertura, no afirmacion factica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That's a mistake.",
+      "fuente": "AAP HealthyChildren.org, Winter Car Seat Safety Tips: bulky clothing, including winter coats and snowsuits, should not be worn underneath the harness of a car seat",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A puffy coat is full of air. In a crash, the coat can squash flat, and the harness suddenly has slack.",
+      "fuente": "AAP HealthyChildren.org: 'In a car crash, fluffy padding in a coat immediately flattens out from the force, leaving extra space under the harness'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The American Academy of Pediatrics' parent site says bulky clothing, including winter coats and snowsuits, should not be worn underneath the harness.",
+      "fuente": "AAP HealthyChildren.org, Winter Car Seat Safety Tips (cita casi textual; la pagina esta acreditada a la American Academy of Pediatrics)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: a coat or blanket is fine over the buckled harness.",
+      "fuente": "AAP HealthyChildren.org: 'You can add a blanket over the top of the harness straps'; tambien el abrigo puesto al reves sobre las correas ya abrochadas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Here's the check: take the coat off, buckle them in, and try to pinch the strap at the shoulder. If you can pinch it, tighten the straps.",
+      "fuente": "AAP HealthyChildren.org: 'If you can pinch the straps of the car seat harness, then it needs to be tightened' (la AAP ubica el ajuste contra el pecho, no menciona hombro); CDC cdc.gov/child-passenger-safety/prevention: 'pinch the harness straps between your fingers at the child's shoulders... too loose'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this for the next cold morning. / Did you ever buckle your kid in a puffy coat? Yes or no? / Send this to the parent who bundles their kid up like a marshmallow.",
+      "fuente": "Llamados a la accion, no afirmaciones facticas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Puffy coat + car seat = loose straps.'",
+      "fuente": "AAP HealthyChildren.org: el relleno se aplasta y deja espacio bajo el arnes",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Pinch test: if you can pinch the strap at the shoulder, tighten it.'",
+      "fuente": "CDC (hombro, 'too loose') + AAP (tighten). Atribuir solo a AAP en 'Sources' no cubre el hombro; agregar CDC.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Sources: American Academy of Pediatrics (HealthyChildren.org, Winter Car Seat Safety Tips).'",
+      "fuente": "Pagina abierta y leida; incompleta respecto del detalle del hombro (CDC)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

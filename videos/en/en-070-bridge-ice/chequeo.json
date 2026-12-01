@@ -1,0 +1,84 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "Las frases de mecanismo, congelamiento y black ice ahora quedan dentro de lo que dicen NWS/FHWA. Pero la frase 1 del guion ('The road ahead looks wet and fine, but the bridge on it can be covered in ice') y la primera linea del caption ('That wet-looking bridge can be icy') siguen diciendo que el hielo/camino se ve mojado. Es la afirmacion rechazada antes (ice looks like wet road). Ninguna fuente NWS/FHWA que lei dice eso. NWS dice que el black ice suele ser transparente, con el asfalto negro visible debajo, y que no se ve facilmente. Por eso no se puede afirmar que el camino 'parece mojado'. Ademas, el campo 'fuentes' del guion todavia dice 'black ice looks like wet pavement (to be confirmed)'. Tambien: el consejo de no frenar a fondo SOBRE el puente viene de NWS Western Region en un grafico de snow squall ('Slow down, but avoid slamming the brakes') y de 'Slow down before the bridge, as changing speed on ice is dangerous'; combinarlos es una extension razonable pero no es texto literal para puentes. Correccion sugerida: abrir con algo como 'The road ahead looks fine, but the bridge on it can be covered in ice you can't easily see' y en el caption 'That bridge can be icy and you may not see it'. Nota: la frase 'No ground underneath...' NO esta en weather.gov/safety/winter-ice-frost (verificado: esa pagina no contiene 'surrounded' ni 'structure'); esta en la infografia de NWS Western Region (weather.gov/wrn/winter-driving-sm). La linea Sources del caption cita ambas paginas, asi que alcanza, pero ninguna es una pagina que diga lo de la tierra en winter-ice-frost. FHWA: solo verifique un case study (ops.fhwa.dot.gov/weather/resources/publications/tech_briefs/cs037.htm) que dice que los tableros de puentes 'often freeze before the adjacent roadway' en Michigan, sin explicar el mecanismo; citarla es aceptable pero respalda solo ese punto.",
+  "afirmaciones": [
+    {
+      "texto": "The road ahead looks wet and fine, but the bridge on it can be covered in ice. (guion frase 1)",
+      "fuente": "weather.gov/safety/winter-ice-frost: black ice 'cannot easily be seen', 'often clear (not white) with the black road surface visible underneath'. Ninguna fuente dice que se vea mojado.",
+      "estado": "dudosa",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Bridges freeze first. (frase 2 / caption linea 1)",
+      "fuente": "NWS weather.gov/safety/winter-ice-frost: 'Bridges and overpasses are particularly dangerous because they freeze before other surfaces.' Tambien FHWA case study cs037 (bridge decks often freeze before the adjacent roadway).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That wet-looking bridge can be icy. (caption linea 1)",
+      "fuente": "sin fuente primaria para 'wet-looking'; NWS dice que el black ice suele ser claro y dificil de ver.",
+      "estado": "dudosa",
+      "matiz_ok": false
+    },
+    {
+      "texto": "A regular road sits on the ground. A bridge has no ground underneath it, so cold air can surround the whole structure. (frase 3 / caption)",
+      "fuente": "NWS Western Region, weather.gov/wrn/winter-driving-sm: 'No ground underneath means the entire structure can be surrounded by cold air.' Lo de 'a regular road sits on the ground' es el contraste implicito, no texto literal, pero es trivial.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So a bridge deck can drop to freezing sooner / its surface can drop to freezing sooner (frase 4 / caption)",
+      "fuente": "Inferencia directa de NWS ('freeze before other surfaces') y NWS WRN (aire frio alrededor). Redactada con 'can', sin cifras.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The National Weather Service says bridges and overpasses freeze before other surfaces. (frase 4 / caption)",
+      "fuente": "weather.gov/safety/winter-ice-frost, cita casi literal.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Black ice is often clear. (frase 5 / caption)",
+      "fuente": "weather.gov/safety/winter-ice-frost: 'It is often clear (not white)...'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "...so the road can look like plain dark pavement and you often can't see it. (frase 5 / caption)",
+      "fuente": "weather.gov/safety/winter-ice-frost: 'black road surface visible underneath' y 'cannot easily be seen'. 'Often can't see it' esta suavizado respecto de 'cannot easily be seen'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Slow down before you reach the bridge. (frase 6 / caption)",
+      "fuente": "NWS Western Region, weather.gov/wrn/winter-driving-sm: 'Slow down before the bridge, as changing speed on ice is dangerous.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "...and don't slam the brakes on it. (frase 6 / caption)",
+      "fuente": "NWS Western Region: 'Slow down, but avoid slamming the brakes' (grafico de snow squall) + 'changing speed on ice is dangerous'. Aplicarlo al puente es una extension leve; no es cita literal para puentes.",
+      "estado": "probable",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Save this for the next freezing morning. / on a freezing morning (frase 7 / caption)",
+      "fuente": "NWS: black ice 'most prevalent during the early morning hours'; NWS WRN: puede quedar para el viaje de la manana. Es un CTA, no afirmacion fuerte.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Do you slow down at the bridge...? / Send this to the friend who drives like every road is dry. (frases 8-9)",
+      "fuente": "Preguntas y CTA, sin afirmacion factica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: National Weather Service (weather.gov winter ice and frost safety; NWS Western Region winter driving tips), Federal Highway Administration.",
+      "fuente": "Las tres fuentes fueron abiertas y verificadas (weather.gov/safety/winter-ice-frost, weather.gov/wrn/winter-driving-sm, ops.fhwa.dot.gov cs037). Nota: la frase de 'no ground underneath' esta en la pagina WRN, no en winter-ice-frost. FHWA solo respalda 'bridge decks often freeze before the adjacent roadway' (Michigan).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

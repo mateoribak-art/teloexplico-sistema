@@ -72,6 +72,7 @@ import { DURACION as DUR_090, FPS as FPS_090, SandiaVino3D, Portada090 } from ".
 import { DURACION as DUR_091, FPS as FPS_091, HuevosPuerta3D, Portada091 } from "./videos/091-huevos-puerta/Video";
 import { DURACION as DUR_092, FPS as FPS_092, PavimentoPerro3D, Portada092 } from "./videos/092-pavimento-perro/Video";
 import { DURACION as DUR_093, FPS as FPS_093, Quemadura3D, Portada093 } from "./videos/093-quemadura-manteca/Video";
+import { DURACION as DUR_094, FPS as FPS_094, Ducha3D, Portada094 } from "./videos/094-ducha-bidones/Video";
 import { DURACION as DUR_085, FPS as FPS_085, FideosPared3D, Portada085 } from "./videos/085-fideos-pared/Video";
 import { DURACION as DUR_084, FPS as FPS_084, FloreroDengue3D, Portada084 } from "./videos/084-florero-dengue/Video";
 import { DURACION as DUR_086, FPS as FPS_086, PeritoMoreno3D, Portada086 } from "./videos/086-perito-moreno/Video";
@@ -121,6 +122,7 @@ import { DURACION as DUR_EN066, FPS as FPS_EN066, OvenHeatEn066, PortadaEn066 } 
 import { DURACION as DUR_EN067, FPS as FPS_EN067, WindshieldIceEn067, PortadaEn067 } from "./videos/en-067-windshield-ice/Video";
 import { DURACION as DUR_EN068, FPS as FPS_EN068, RawDoughEn068, PortadaEn068 } from "./videos/en-068-raw-dough/Video";
 import { DURACION as DUR_EN069, FPS as FPS_EN069, EightGlassesEn069, PortadaEn069 } from "./videos/en-069-eight-glasses/Video";
+import { DURACION as DUR_EN071, FPS as FPS_EN071, CarSeatCoatEn071, PortadaEn071 } from "./videos/en-071-car-seat-coat/Video";
 import { DURACION as DUR_EN058,FPS as FPS_EN058, RefreezeEn058, PortadaEn058 } from "./videos/en-058-refreeze-meat/Video";
 import { DURACION as DUR_EN043, FPS as FPS_EN043, CoffeeMathEn043, PortadaEn043 } from "./videos/en-043-coffee-math/Video";
 import { DURACION as DUR_EN050, FPS as FPS_EN050, StackedDiscountsEn050, PortadaEn050 } from "./videos/en-050-stacked-discounts/Video";
@@ -263,6 +265,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p092-pavimento-perro" component={Portada092} width={ANCHO} height={ALTO} />
         <Composition id="h093-quemadura-manteca" component={Quemadura3D} durationInFrames={DUR_093} fps={FPS_093} width={ANCHO} height={ALTO} />
         <Still id="p093-quemadura-manteca" component={Portada093} width={ANCHO} height={ALTO} />
+        <Composition id="h094-ducha-bidones" component={Ducha3D} durationInFrames={DUR_094} fps={FPS_094} width={ANCHO} height={ALTO} />
+        <Still id="p094-ducha-bidones" component={Portada094} width={ANCHO} height={ALTO} />
         <Composition id="h086-perito-moreno" component={PeritoMoreno3D} durationInFrames={DUR_086} fps={FPS_086} width={ANCHO} height={ALTO} />
         <Still id="p086-perito-moreno" component={Portada086} width={ANCHO} height={ALTO} />
         <Composition id="h087-siesta-nasa" component={SiestaNasa3D} durationInFrames={DUR_087} fps={FPS_087} width={ANCHO} height={ALTO} />
@@ -378,6 +382,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-068-raw-dough" component={PortadaEn068} width={ANCHO} height={ALTO} />
         <Composition id="hen-069-eight-glasses" component={EightGlassesEn069} durationInFrames={DUR_EN069} fps={FPS_EN069} width={ANCHO} height={ALTO} />
         <Still id="pen-069-eight-glasses" component={PortadaEn069} width={ANCHO} height={ALTO} />
+        <Composition id="hen-071-car-seat-coat" component={CarSeatCoatEn071} durationInFrames={DUR_EN071} fps={FPS_EN071} width={ANCHO} height={ALTO} />
+        <Still id="pen-071-car-seat-coat" component={PortadaEn071} width={ANCHO} height={ALTO} />
         <Composition id="hen-034-alcohol-cook-off"component={AlcoholEn034} durationInFrames={DUR_EN034} fps={FPS_EN034} width={ANCHO} height={ALTO} />
         <Still id="pen-034-alcohol-cook-off" component={PortadaEn034} width={ANCHO} height={ALTO} />
         <Composition id="hen-035-turkey-stuffing" component={StuffingEn035} durationInFrames={DUR_EN035} fps={FPS_EN035} width={ANCHO} height={ALTO} />

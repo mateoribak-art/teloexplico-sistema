@@ -1,0 +1,8 @@
+2026-12-01 03:35 Arranca la producción (24 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-071-car-seat-coat` (abrigo gordo en la silla de auto, AAP y CDC). El chequeo lo aprobó en el 2.º intento. La voz salió 136/136 palabras (41,6 s) y `tsc` pasa. Quedó en estado `render` para `producir.py`.
+- **Apartado:** `en-070-bridge-ice` (los puentes se congelan antes). El chequeo lo rechazó 2 veces: "looks wet" no tiene fuente del NWS ni de la FHWA, y "no frenes de golpe" solo está respaldado como "probable" para puentes. No tiene voz y no está registrado en `Root.tsx`. El `log` y `ideas.md` dicen cómo rescatarlo.
+- **Sin rescates previos:** no había videos apartados por "chequeo rechazado" al empezar. Hoy tampoco hubo tema de actualidad en el radar.
+Uso: 24 pasos · 19,349 tokens nuevos · 1,747,216 de caché · 4,720 escritos · equivale a US$ 1.77 de API
+2026-12-01 03:43 Render de en-071-car-seat-coat (sin Claude).
+2026-12-01 03:51 en-071-car-seat-coat: listo (render sin Claude)
+2026-12-01 03:51 Termina la producción (ok).

@@ -1,0 +1,26 @@
+{
+  "titulo": "Tu ducha de cinco minutos gasta hasta cien litros: cinco bidones",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "Escala doméstica (cifra traducida a bidones de veinte litros) + prueba en casa con balde",
+  "pilar": "plata_hogar",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda alguien a su pareja o a su hijo adolescente, el que se queda una eternidad bajo la ducha, para mostrarle cuántos bidones se fueron",
+  "regla_guardable": "Ducha de cinco minutos: entre cincuenta y cien litros según el caudal. Probá con un balde de diez litros: si se llena en un minuto, tu ducha gasta diez litros por minuto.",
+  "pregunta_comentarios": "¿Cuántos minutos te bañás vos?",
+  "fuentes": [
+    "ERAS, Ente Regulador de Agua y Saneamiento (Presidencia de la Nación): 'Ducha de cinco minutos: aproximadamente 50 a 100 litros, según el caudal de la ducha' (argentina.gob.ar/eras/cuidado-del-agua)",
+    "AySA, campaña ¡Activá!: ducha breve de diez minutos, unos 100 litros (economiasustentable.com)"
+  ],
+  "frases": [
+    {"texto": "Tu ducha de cinco minutos se lleva hasta cien litros de agua.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Son cinco bidones de veinte litros, los del dispenser.", "estilo": "Golpe seco."},
+    {"texto": "Lo dice el ERAS, el ente regulador del agua de la Nación: entre cincuenta y cien litros, según el caudal.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Tu ducha puede estar en la punta de abajo o en la de arriba. Probalo en un minuto.", "estilo": "Cercano, con ritmo ágil."},
+    {"texto": "Poné un balde de diez litros bajo la ducha y contá cuánto tarda en llenarse.", "estilo": "Práctico, didáctico."},
+    {"texto": "Si se llena en un minuto, gastás diez litros por minuto: cincuenta en una ducha de cinco.", "estilo": "Claro, con ritmo."},
+    {"texto": "Ojo: es un rango, no un número fijo. Cada ducha y cada presión da distinto.", "estilo": "Matiz honesto, firme."},
+    {"texto": "¿Cuántos minutos te bañás vos?", "estilo": "Cercano, invitando."},
+    {"texto": "Guardalo, y mandáselo al que se queda veinte minutos bajo el agua.", "estilo": "Cómplice, con humor."}
+  ]
+}

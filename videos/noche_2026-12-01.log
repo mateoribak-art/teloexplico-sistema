@@ -1,0 +1,11 @@
+2026-12-01 03:13 Arranca la producción (22 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Quedó 1 video producido y 0 rescates: **`094-ducha-bidones`** está en `render`, con las escenas 3D listas. El render y el control los hace `producir.py` al terminar el turno.
+- **094-ducha-bidones:** una ducha de cinco minutos gasta entre 50 y 100 litros (fuente: ERAS, Presidencia de la Nación). El chequeo aprobó al primer intento, y `tsc` y los cuadros dieron bien, con la voz generada (40,4 s, 123 de 123 palabras).
+- **Rescates:** ninguno. Los apartados `038`, `042`, `044` y `051` quedaron por mp4 faltante, y `083-luz-prendida-apagada` fue descartado por no tener fuente primaria. No hay ninguno por chequeo rechazado.
+- **Segundo video:** no lo produje porque la cola tiene más de 10 listos (20).
+
+Todo quedó anotado en `videos/produccion.log`.
+Uso: 52 pasos · 99,986 tokens nuevos · 1,969,416 de caché · 20,552 escritos · equivale a US$ 0.98 de API
+2026-12-01 03:19 Render de 094-ducha-bidones (sin Claude).
+2026-12-01 03:35 094-ducha-bidones: listo (render sin Claude)
+2026-12-01 03:35 Termina la producción (ok).
