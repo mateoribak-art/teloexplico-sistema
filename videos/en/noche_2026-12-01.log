@@ -6,3 +6,12 @@ Uso: 24 pasos · 19,349 tokens nuevos · 1,747,216 de caché · 4,720 escritos �
 2026-12-01 03:43 Render de en-071-car-seat-coat (sin Claude).
 2026-12-01 03:51 en-071-car-seat-coat: listo (render sin Claude)
 2026-12-01 03:51 Termina la producción (ok).
+2026-12-01 07:24 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Rescaté en-070-bridge-ice y no produje ningún video nuevo, porque la instrucción era rescatar primero y la cola ya tiene 20 en `listo`. El chequeo del subagente salió aprobado.
+- **Rescate:** saqué "se ve mojado" y "no frenes a fondo" del guion, el caption, los chips y la portada. El consejo ahora cita al NWS ("changing speed on ice is dangerous"). Pasó voz (136/136 palabras, 43,6 s), `tlx tsc` sin errores y revisión de cuadros.
+- **Estado:** quedó en `render`, que lo toma `producir.py` para renderizar, controlar y pasarlo a `listo` o `apartado`. Todavía no pasó el control ni se renderizó.
+- **Pendientes:** en-071-car-seat-coat sigue en `render` desde antes. El `portada_ms` de en-070 lo puse en 5000 a ojo, sin medirlo. El ritmo de seguidores contra la meta no lo medí en detalle; el log lo dice.
+Uso: 15 pasos · 10,292 tokens nuevos · 584,261 de caché · 2,473 escritos · equivale a US$ 0.54 de API
+2026-12-01 07:27 Render de en-070-bridge-ice (sin Claude).
+2026-12-01 07:32 en-070-bridge-ice: listo (render sin Claude)
+2026-12-01 07:32 Termina la producción (ok).

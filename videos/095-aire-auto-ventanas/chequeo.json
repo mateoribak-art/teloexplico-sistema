@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "El único dato atribuido (RAC) coincide con su guía publicada: ventanas abiertas uno o dos minutos con el aire en marcha, y cuando sale aire realmente frío, cerrar y poner recirculación. Es consejo de confort, sin salud, seguridad ni plata. No hay cifras inventadas ni afirmaciones falsas o dudosas. Dos observaciones menores, no bloqueantes: (1) el RAC dice que el aire está encendido en frío con las ventanas abiertas, mientras que la frase 7 dice 'antes de arrancar, ventanas abiertas y contá hasta sesenta' (el RAC también sugiere 30 a 60 segundos con puertas abiertas para ventilar, así que es compatible). (2) En caption.txt las líneas 14 y 15 están duplicadas y la 15 tiene el marcador sin reemplazar '#SERIE': conviene dejar una sola antes de publicar (no es un problema fáctico).",
+  "afirmaciones": [
+    {
+      "texto": "Subís al auto que estuvo al sol y prendés el aire con todo cerrado. Estás tratando de enfriar un horno.",
+      "fuente": "RAC, 'The quickest way to cool your car down' (https://www.rac.co.uk/drive/advice/driving-advice/the-quickest-way-to-cool-your-car-down/): describe el auto al sol como un horno y dice que cerrar todo con recirculación de entrada no es siempre lo más rápido.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Adentro se junta aire muy caliente, y el aire acondicionado tiene que enfriar todo eso.",
+      "fuente": "RAC (misma guía); coinciden Kia UK, AAA, Consumer Reports en que el aire atrapado en la cabina está más caliente que el de afuera.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El RAC, el auto club británico, recomienda abrir las ventanas un minuto o dos para dejar salir el aire caliente.",
+      "fuente": "RAC (misma guía): 'keep the windows open for a minute or two' mientras el sistema empieza a funcionar; el RAC también sugiere abrir puertas 30 a 60 segundos.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Después cerrás todo, y cuando ya sale aire frío, ponés la recirculación.",
+      "fuente": "RAC (misma guía): cuando el aire es realmente frío, cerrar las ventanas y pasar a recirculación. Coinciden Halfords, ALA y AAA.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: igual el aire tarda unos minutos en enfriar; no es magia, es sacarle ventaja.",
+      "fuente": "RAC (misma guía): el aire acondicionado 'tarda unos minutos' en ser efectivo; el período de ventanas abiertas es una guía aproximada.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La próxima vez, antes de arrancar, ventanas abiertas y contá hasta sesenta.",
+      "fuente": "RAC (misma guía): abrir ventanas o puertas 30 a 60 segundos para ventilar antes o durante el arranque. Es un consejo práctico, no una cifra de estudio.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Ventanas abiertas uno o dos minutos → cerrás → aire frío → recirculación.",
+      "fuente": "RAC (misma guía)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Fuentes: RAC (Royal Automobile Club, Reino Unido).",
+      "fuente": "RAC es el Royal Automobile Club del Reino Unido, un auto club con guías de consejos al conductor (rac.co.uk).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

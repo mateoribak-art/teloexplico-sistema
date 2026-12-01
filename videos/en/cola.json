@@ -2313,7 +2313,7 @@
  {
   "slug": "en-070-bridge-ice",
   "tema": "Do bridges freeze before the road? (NWS; own; clima)",
-  "estado": "apartado",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -2329,6 +2329,21 @@
     "estado": "apartado",
     "cuando": "2026-12-01T03:38",
     "motivo": "chequeo rechazado 2 veces: 'looks wet' sin fuente NWS/FHWA y 'don't slam the brakes' solo probable para puentes; rescatar con apertura 'looks fine, but ice you can't easily see' y 'changing speed on ice is dangerous' (ver chequeo.json)"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-01T07:24",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-01T07:27",
+    "motivo": "escenas 3D listas (rescatado tras chequeo aprobado)"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-01T07:32",
+    "motivo": "render sin Claude"
    }
   ]
  },

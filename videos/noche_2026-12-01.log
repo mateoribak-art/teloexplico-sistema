@@ -9,3 +9,13 @@ Uso: 52 pasos · 99,986 tokens nuevos · 1,969,416 de caché · 20,552 escritos 
 2026-12-01 03:19 Render de 094-ducha-bidones (sin Claude).
 2026-12-01 03:35 094-ducha-bidones: listo (render sin Claude)
 2026-12-01 03:35 Termina la producción (ok).
+2026-12-01 07:13 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `095-aire-auto-ventanas` (serie ciencia #9, 41 s de voz, fuente RAC). Pasó el chequeo al primer intento, la voz salió bien, `tsc` dio OK y miré 2 vueltas de cuadros. Queda en estado `render`: `producir.py` lo renderiza y lo pasa a `listo`.
+- **Apartados:** ninguno por "chequeo rechazado", así que no hubo rescates. Los demás apartados tienen otros motivos, como `038`, `042`, `044` y `051` por mp4 faltante, y `083-luz`, descartada sin fuente.
+- **Segundo video:** no lo produje porque ya hay más de 10 videos listos en la cola, unos 24. Quedó anotado en `videos/produccion.log`, junto con la `interaccion` elegida (guardar y comentar).
+
+Revisá la animación del auto antes de publicar. En los cuadros se lee como una caja con ruedas más que como un auto.
+Uso: 52 pasos · 97,083 tokens nuevos · 2,028,429 de caché · 18,655 escritos · equivale a US$ 0.93 de API
+2026-12-01 07:18 Render de 095-aire-auto-ventanas (sin Claude).
+2026-12-01 07:24 095-aire-auto-ventanas: listo (render sin Claude)
+2026-12-01 07:24 Termina la producción (ok).

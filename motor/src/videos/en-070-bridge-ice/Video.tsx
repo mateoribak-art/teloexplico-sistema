@@ -1,4 +1,3 @@
-// @ts-nocheck  (APARTADO: sin voz todavía; sacar esta línea al rescatar y registrar de nuevo en Root.tsx)
 import React from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio } from "@remotion/media";
@@ -82,7 +81,7 @@ export const BridgeIceEn070: React.FC = () => {
         <PisoSombra y={-0.25} />
       </Estudio>
       <Chip desde={0} hasta={E.golpe} x={540} y={330}>
-        wet road + <span style={{ color: ACENTO }}>bridge</span>
+        looks fine + <span style={{ color: ACENTO }}>bridge</span>
       </Chip>
       <Chip desde={E.golpe} hasta={E.mecanismo} x={540} y={330} color="#5fd2ff">
         bridges <span style={{ color: "#5fd2ff" }}>freeze first</span>
@@ -106,7 +105,7 @@ export const BridgeIceEn070: React.FC = () => {
         slow down, or <span style={{ color: ACENTO }}>trust the road</span>?
       </Chip>
       <Chip desde={E.cta} hasta={E.fin + 4} x={540} y={330}>
-        SAVE: <span style={{ color: ACENTO }}>bridges ice first · slow down · no hard braking</span>
+        SAVE: <span style={{ color: ACENTO }}>bridges ice first · slow down before them</span>
       </Chip>
       <Subtitulo3D tiempos={tiempos} destacar={DESTACAR} cifras={CIFRAS} />
       <Marco3D total={DURACION} />
@@ -120,7 +119,7 @@ export const BridgeIceEn070: React.FC = () => {
 
 const TOMA_PORTADA: Toma[] = [{ f: 0, pos: [0, 2.0, 12.0], mira: [0, 1.5, 0], fov: 42 }];
 export const PortadaEn070: React.FC = () => (
-  <Portada arriba="Wet-looking bridge?" grande="IT FREEZES FIRST" sello="SAVE THIS" colorSello={C.azul}>
+  <Portada arriba="Safe-looking bridge?" grande="IT FREEZES FIRST" sello="SAVE THIS" colorSello={C.azul}>
     <Estudio fondo={false}>
       <Camara tomas={TOMA_PORTADA} deriva={0} />
       <Puente e={{ ...PuenteVacio, frame: 60, frio: 1, tierra: 0, hielo: 1, auto: 0.5 }} />

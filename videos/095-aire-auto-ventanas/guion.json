@@ -1,0 +1,25 @@
+{
+  "titulo": "Subís al auto al sol y prendés el aire con todo cerrado: primero sacá el aire caliente",
+  "serie": "ciencia",
+  "fondo": "oscuro",
+  "receta": "Mito + zoom adentro (corte del auto con semáforo de color: rojo a azul) + acción de un minuto con contador",
+  "pilar": "clima_accion",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda un hijo a su viejo que sube al auto recalentado, cierra todo y pone el aire a full",
+  "regla_guardable": "Auto al sol: ventanas o puertas abiertas uno o dos minutos para sacar el aire caliente; después cerrá y, cuando sale aire frío, recirculación.",
+  "pregunta_comentarios": "¿Vos qué hacés primero: aire o ventanas?",
+  "fuentes": [
+    "RAC (Royal Automobile Club, Reino Unido): 'The quickest way to cool your car down' (ventanas abiertas uno o dos minutos; con el aire frío, cerrar y recirculación)"
+  ],
+  "frases": [
+    {"texto": "Subís al auto que estuvo al sol y prendés el aire con todo cerrado.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Estás tratando de enfriar un horno.", "estilo": "Golpe seco."},
+    {"texto": "Adentro se junta aire muy caliente, y el aire acondicionado tiene que enfriar todo eso.", "estilo": "Explicativo, claro."},
+    {"texto": "El RAC, el auto club británico, recomienda abrir las ventanas un minuto o dos para dejar salir el aire caliente.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Después cerrás todo, y cuando ya sale aire frío, ponés la recirculación.", "estilo": "Práctico, con ritmo."},
+    {"texto": "Ojo: igual el aire tarda unos minutos en enfriar; no es magia, es sacarle ventaja.", "estilo": "Matiz honesto, firme."},
+    {"texto": "La próxima vez, antes de arrancar, ventanas abiertas y contá hasta sesenta.", "estilo": "Cercano, con ritmo ágil."},
+    {"texto": "¿Vos qué hacés primero: aire o ventanas?", "estilo": "Cercano, invitando."},
+    {"texto": "Guardalo, y mandáselo al que sube al auto recalentado y pone el aire a full.", "estilo": "Cómplice, con humor."}
+  ]
+}
