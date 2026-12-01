@@ -1,14 +1,5 @@
 [
  {
-  "id": "mvrlo9iu-control",
-  "creado": "2026-10-28T01:14",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-28T01:14"
- },
- {
   "id": "10280229-es-control",
   "creado": "2026-10-28T02:29",
   "empleado": "es/control",
@@ -526,5 +517,15 @@
   "archivos": [
    "videos/en/cola.json"
   ]
+ },
+ {
+  "id": "12010254-es-control",
+  "creado": "2026-12-01T02:54",
+  "empleado": "es/control",
+  "firma": "09edd90dcb53",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 2 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n070-rayo-despues-lluvia: falta 070-rayo-despues-lluvia.mp4\n071-peces-memoria: falta 071-peces-memoria.mp4\n",
+  "actualizado": "2026-12-01T02:54"
  }
 ]
