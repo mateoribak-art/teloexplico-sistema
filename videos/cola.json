@@ -3509,7 +3509,7 @@
  {
   "slug": "097-persianas-verano",
   "tema": "Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -3525,6 +3525,11 @@
     "estado": "apartado",
     "cuando": "2026-12-02T04:13",
     "motivo": "chequeo rechazado"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-02T06:09",
+    "motivo": "gancho condicionado tras chequeo; falta voz, escenas y render"
    }
   ]
  }

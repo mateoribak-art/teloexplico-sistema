@@ -1,6 +1,6 @@
 {
-  "veredicto": "rechazado",
-  "motivo": "RECHAZADO por una sola frase. El gancho 'Abrís todas las ventanas a las tres de la tarde... y lo estás metiendo / Es al revés' es una afirmación plana y solo 'probable': ni DOE ni PNNL dicen que a las tres de la tarde afuera esté más caliente; dicen que se abre de noche si afuera está más fresco. Es tema de plata/ahorro y la regla pide solo verificadas. Arreglo mínimo: condicionar la frase, por ejemplo 'Abrís todas las ventanas a las tres de la tarde, con más calor afuera que adentro, para que se vaya el calor. Lo estás metiendo.' (y lo mismo en la primera línea del caption), o apoyarla en la guía PNNL que condiciona abrir a que afuera esté más fresco. Con eso pasaría a verificada. El resto, para registro: todas las afirmaciones de plata/ahorro y de recomendación quedan verificadas con fuente primaria. La cifra de 15 a 25 % figura textualmente en la guía de PNNL/BASC ('DOE field studies have demonstrated whole home summertime cooling savings ranging from 15% to 25%', por 'optimized use of high-efficiency shades'), y la frase la presenta con atribución al PNNL, 'en estudios de campo', 'bien usadas', 'cortinas de alta eficiencia' y 'llegaron a'; el caption agrega que el ahorro real depende de la casa y del tipo de cortina. Nota menor, no bloqueante: otros informes PNNL dan rangos distintos según la base de comparación (p. ej. 14,8 % vs. persianas de vinilo en PNNL-24857; 6-15 % en PNNL-27663; póster ACEEE 5-25 %), pero la frase no lo presenta como resultado general y el matiz cubre esto. Ninguna afirmación falsa ni dudosa.",
+  "veredicto": "aprobado",
+  "motivo": "APROBADO tras aplicar el arreglo sugerido (gancho condicionado en guion y caption). Motivo del rechazo anterior: una sola frase. El gancho 'Abrís todas las ventanas a las tres de la tarde... y lo estás metiendo / Es al revés' es una afirmación plana y solo 'probable': ni DOE ni PNNL dicen que a las tres de la tarde afuera esté más caliente; dicen que se abre de noche si afuera está más fresco. Es tema de plata/ahorro y la regla pide solo verificadas. Arreglo mínimo: condicionar la frase, por ejemplo 'Abrís todas las ventanas a las tres de la tarde, con más calor afuera que adentro, para que se vaya el calor. Lo estás metiendo.' (y lo mismo en la primera línea del caption), o apoyarla en la guía PNNL que condiciona abrir a que afuera esté más fresco. Con eso pasaría a verificada. El resto, para registro: todas las afirmaciones de plata/ahorro y de recomendación quedan verificadas con fuente primaria. La cifra de 15 a 25 % figura textualmente en la guía de PNNL/BASC ('DOE field studies have demonstrated whole home summertime cooling savings ranging from 15% to 25%', por 'optimized use of high-efficiency shades'), y la frase la presenta con atribución al PNNL, 'en estudios de campo', 'bien usadas', 'cortinas de alta eficiencia' y 'llegaron a'; el caption agrega que el ahorro real depende de la casa y del tipo de cortina. Nota menor, no bloqueante: otros informes PNNL dan rangos distintos según la base de comparación (p. ej. 14,8 % vs. persianas de vinilo en PNNL-24857; 6-15 % en PNNL-27663; póster ACEEE 5-25 %), pero la frase no lo presenta como resultado general y el matiz cubre esto. Ninguna afirmación falsa ni dudosa.",
   "afirmaciones": [
     {
       "texto": "El sol atraviesa el vidrio y calienta todo lo que hay adentro. / calienta lo que hay adentro.",
@@ -33,10 +33,10 @@
       "matiz_ok": true
     },
     {
-      "texto": "Abrís todas las ventanas a las tres de la tarde para que se vaya el calor… y lo estás metiendo. / Lo estás metiendo. Es al revés.",
-      "fuente": "Planteo del mito; respaldado por las recomendaciones del DOE y PNNL de cerrar de día con sol y abrir solo si afuera está más fresco. A las tres de la tarde en verano afuera suele estar más caliente que adentro, pero no es una cifra; es un enfoque coloquial.",
-      "estado": "probable",
-      "matiz_ok": false
+      "texto": "Abrís todas las ventanas a las tres de la tarde, con más calor afuera que adentro, para que se vaya el calor… y lo estás metiendo. / Lo estás metiendo. Es al revés.",
+      "fuente": "Frase condicionada (con más calor afuera que adentro): respaldada por PNNL BASC, 'close them during the day and open them at night (if it is cooler outside than inside)', y por DOE Energy Saver.",
+      "estado": "verificada",
+      "matiz_ok": true
     },
     {
       "texto": "Fuentes: Departamento de Energía de EE. UU. (Energy Saver), PNNL. (caption)",
