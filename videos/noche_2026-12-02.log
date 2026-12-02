@@ -7,3 +7,14 @@ Hoy no quedó ningún video nuevo listo: `097-persianas-verano` (persianas cerra
 - **Log:** quedó anotado en `videos/produccion.log`.
 Uso: 4 pasos · 4,081 tokens nuevos · 419,526 de caché · 1,237 escritos · equivale a US$ 1.32 de API
 2026-12-02 04:13 Termina la producción (ok).
+2026-12-02 10:18 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+**097-persianas-verano** quedó en estado `render`. Todavía no es un mp4: `producir.py` lo renderiza y lo controla al terminar el turno, y recién ahí pasa a `listo` o a `apartado`.
+- **Rescate:** el chequeo ya estaba aprobado con el gancho condicionado. Generé la voz (49,1 s, 137 de 139 palabras oídas), compilé con `tlx tsc` sin errores y miré una hoja de cuadros. Escribí `meta.json`. El Video.tsx y el caption ya estaban escritos y no los toqué.
+- **Sin segundo video:** la cola tiene más de 10 videos listos.
+- **Apartados sin rescatar:** 038, 042, 044, 051 y 083. Solo rescaté el 097 y no leí sus motivos ni sus `chequeo.json`.
+
+Una cosa a tener en cuenta: el video quedó algo largo, y en los cuadros el sol y la luna quedan fuera de plano (solo se ven los rayos). Lo dejé así por una sola vuelta de revisión. Todo quedó anotado en `videos/produccion.log`.
+Uso: 29 pasos · 55,359 tokens nuevos · 870,861 de caché · 3,681 escritos · equivale a US$ 0.35 de API
+2026-12-02 10:20 Render de 097-persianas-verano (sin Claude).
+2026-12-02 10:28 097-persianas-verano: listo (render sin Claude)
+2026-12-02 10:28 Termina la producción (ok).

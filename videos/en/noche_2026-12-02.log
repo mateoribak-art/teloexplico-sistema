@@ -9,3 +9,12 @@ Uso: 45 pasos · 78,732 tokens nuevos · 1,658,928 de caché · 14,778 escritos 
 Permisos negados (1):
   Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-073-soda-pop-coke; cat > chequeo.json <<'EOF'\n{\n  \"veredicto
 2026-12-02 04:16 Termina la producción (ok).
+2026-12-02 10:28 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+**Resumen:**
+- **Listo para render:** `en-073-soda-pop-coke` (propio, interacción: comentar). El chequeo ya estaba aprobado, la voz estaba hecha y tsc pasó sin errores. Revisé los cuadros, agregué la línea de seguir y la serie al caption, y lo pasé a `render` para que lo tome `producir.py`.
+- **Apartados:** no había ninguno por "chequeo rechazado", así que no hubo nada que rescatar.
+- **Pendiente:** el ritmo de seguidores de la semana no lo medí en este turno. En el log, la línea 84 es de una corrida anterior y quedó desactualizada; la línea 85 es la vigente.
+Uso: 25 pasos · 37,535 tokens nuevos · 458,264 de caché · 2,315 escritos · equivale a US$ 0.22 de API
+2026-12-02 10:30 Render de en-073-soda-pop-coke (sin Claude).
+2026-12-02 11:07 en-073-soda-pop-coke: listo (render sin Claude)
+2026-12-02 11:07 Termina la producción (ok).

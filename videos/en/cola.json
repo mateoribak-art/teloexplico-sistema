@@ -2409,7 +2409,7 @@
  {
   "slug": "en-073-soda-pop-coke",
   "tema": "What do you call it: pop, soda, or coke? (regional words; own)",
-  "estado": "produccion",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -2420,6 +2420,16 @@
     "estado": "produccion",
     "cuando": "2026-12-02T04:14",
     "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-02T10:30",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-02T11:07",
+    "motivo": "render sin Claude"
    }
   ]
  }
