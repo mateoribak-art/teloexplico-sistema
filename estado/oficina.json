@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T06:09",
+ "actualizado": "2026-12-02T08:55",
  "oficinas": [
   {
    "clave": "es",
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-02T04:13",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 4 pasos · 4,081 tokens nuevos · 419,526 de caché · 1,237 escritos · equivale a US$ 1.32 de API",
       "2026-12-02 04:09 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -146,7 +146,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-11-30T20:37",
-     "hace": "hace 33 h",
+     "hace": "hace 36 h",
      "detalle": [
       "23/11 19:13 Termina Vera (ok).",
       "30/11 20:35 Arranca Vera (referentes).",
@@ -174,13 +174,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y econo",
-     "cuando": "2026-12-01T01:02",
-     "hace": "hace 29 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2025 o sin año). SIN tema nuevo. Descartados: (a) a",
+     "cuando": "2026-12-02T08:55",
+     "hace": "recién",
      "detalle": [
-      "28/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño intenso nov-dic y posible segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo ni hecho de hoy); (c) fin de semana largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "29/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño pico nov-dic / segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo); (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
-      "01/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y economía). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) economía/política (swap con China, pobreza, acuerdo con EE. UU.) -> no encajan; (c) inicio de diciembre/aguinaldo/finde largo -> finde largo ya en cola (080), sin dato oficial nuevo. Sigue la cola normal."
+      "01/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y economía). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) economía/política (swap con China, pobreza, acuerdo con EE. UU.) -> no encajan; (c) inicio de diciembre/aguinaldo/finde largo -> finde largo ya en cola (080), sin dato oficial nuevo. Sigue la cola normal.",
+      "02/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2025 o sin año). SIN tema nuevo. Descartados: (a) alerta roja/amarilla por tormentas y granizo en Cuyo/San Luis y noroeste (Cronista, sin año verificable; tormenta/granizo ya cubiertos 005/024/018/004); (b) asuetos de diciembre y fechas de cobro ANSES -> trámite/plata, sin \"¿por qué?\"; finde largo ya en cola (080); (c) política y economía (Milei, bolsa) -> no encajan. Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -195,7 +195,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "aaab58192fcb"
+     "firma": "6954d591b915"
     },
     {
      "id": "chequeo",
@@ -214,7 +214,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-01T19:34",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "090-sandia-vino: aprobado — Todas las afirmaciones de salud (la mezcla no es mortal; el exceso puede caer mal) y las atribuciones estan verificadas en el articulo de Ch",
       "091-huevos-puerta: aprobado — Todas las afirmaciones de salud/seguridad atribuidas a ANMAT figuran textualmente en la página fuente (huevos en recipiente hermético y en l",
@@ -247,7 +247,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-12-01T19:34",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -271,7 +271,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-01 19:34.",
      "cuando": "2026-12-01T19:34",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -295,7 +295,7 @@
      "estado": "ok",
      "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-01T19:34",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -319,7 +319,7 @@
      "estado": "ok",
      "resumen": "Último: 071-peces-memoria.",
      "cuando": "2026-12-01T19:35",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "01/12 12:32 070-rayo-despues-lluvia publicado: https://www.instagram.com/reel/DgaTtzKgm8-/",
       "01/12 12:33 070-rayo-despues-lluvia publicado en Facebook: https://www.facebook.com/reel/29689748830709647/",
@@ -356,7 +356,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-01T19:35",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "30/11 19:34 074-afeitar-pelo-grueso https://youtube.com/shorts/hDet5ZA4O8o | privacidad: public",
       "30/11 19:34 074-afeitar-pelo-grueso paquete para TikTok/YouTube enviado",
@@ -422,7 +422,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-01T14:06",
-     "hace": "hace 16 h",
+     "hace": "hace 18 h",
      "detalle": [
       "30/11 06:32 Termina la respuesta de comentarios (ok).",
       "01/12 04:53 Hay 4 comentarios nuevos: arranca la respuesta.",
@@ -461,7 +461,7 @@
      "estado": "ok",
      "resumen": "01/12: 1240 seguidores",
      "cuando": "2026-12-01T12:55",
-     "hace": "hace 17 h",
+     "hace": "hace 20 h",
      "detalle": [
       "28/11: 1209 seguidores",
       "29/11: 1226 seguidores",
@@ -494,7 +494,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-02T06:09",
+     "cuando": "2026-12-02T08:55",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -636,7 +636,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-02T04:16",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 45 pasos · 78,732 tokens nuevos · 1,658,928 de caché · 14,778 escritos · equivale a US$ 0.77 de API",
       "2026-12-02 04:13 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
@@ -670,13 +670,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) torm",
-     "cuando": "2026-12-01T01:03",
-     "hace": "hace 29 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025 y snapshots de Google Trends sin fecha. Descartados: (1) tormenta ",
+     "cuando": "2026-12-02T08:55",
+     "hace": "recién",
      "detalle": [
-      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
       "30/11 00:00 Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuevo.",
-      "01/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) tormenta invernal 1/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, Anthropic IPO, midterms, GTA VI): deportes/negocios/política, GTA ya cubierto; (3) White Christmas / invierno El Niño: ya en cola (en-026), sin fuente del día. Sin tema nuevo."
+      "01/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) tormenta invernal 1/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, Anthropic IPO, midterms, GTA VI): deportes/negocios/política, GTA ya cubierto; (3) White Christmas / invierno El Niño: ya en cola (en-026), sin fuente del día. Sin tema nuevo.",
+      "02/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025 y snapshots de Google Trends sin fecha. Descartados: (1) tormenta invernal 2/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, midterms): deportes/política; (3) El Niño/invierno: ya en cola (en-026). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -685,7 +685,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5402ec1bc60a"
+     "firma": "3a9a94cda997"
     },
     {
      "id": "chequeo",
@@ -704,7 +704,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-01T19:37",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "en-066-oven-heat: aprobado — Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay c",
       "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu",
@@ -737,7 +737,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-01T19:37",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -761,7 +761,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-01 19:37.",
      "cuando": "2026-12-01T19:37",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -785,7 +785,7 @@
      "estado": "ok",
      "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-01T19:37",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -809,7 +809,7 @@
      "estado": "ok",
      "resumen": "Último: en-047-dog-people-food.",
      "cuando": "2026-12-01T19:39",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "30/11 19:36 en-045-car-warmup en la bandeja de TikTok",
       "30/11 19:36 en-045-car-warmup paquete para TikTok/YouTube enviado",
@@ -846,7 +846,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-01T19:39",
-     "hace": "hace 10 h",
+     "hace": "hace 13 h",
      "detalle": [
       "30/11 12:37 en-044-wet-hair en la bandeja de TikTok",
       "30/11 12:37 en-044-wet-hair paquete para TikTok/YouTube enviado",
@@ -881,7 +881,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-01T04:54",
-     "hace": "hace 25 h",
+     "hace": "hace 28 h",
      "detalle": [
       "24/11 22:33 Termina la respuesta de comentarios (ok).",
       "26/11 22:08 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -916,7 +916,7 @@
      "estado": "ok",
      "resumen": "01/12: 6 seguidores",
      "cuando": "2026-12-01T12:56",
-     "hace": "hace 17 h",
+     "hace": "hace 19 h",
      "detalle": [
       "28/11: 5 seguidores",
       "29/11: 5 seguidores",
@@ -949,7 +949,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-02T06:09",
+     "cuando": "2026-12-02T08:55",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
