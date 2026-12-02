@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segundo chequeo con busqueda web. Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra fuentes primarias (Poison Control/poison.org, ASPCA, MedlinePlus). Ninguna falsa. Ambos telefonos confirmados; la cita de la ASPCA es textual; el cargo de consulta de la ASPCA esta aclarado en el caption. Nota menor sin bloqueo: la pagina de la ASPCA rotula la planta como 'Toxic to Dogs, Cats' (categoria de irritante), pero su texto dice 'generally over-rated in toxicity'; el guion cita ese texto y no afirma 'no toxica', y el aviso de llamar al veterinario esta incluido.",
+  "afirmaciones": [
+    {
+      "texto": "Poison Control says poinsettias are not deadly.",
+      "fuente": "Poison Control / America's Poison Centers, poison.org/articles/poinsettias ('not deadly... not fatal if eaten')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The milky sap can irritate the mouth or skin",
+      "fuente": "poison.org/articles/poinsettias (irritacion de boca, sarpullido en piel); MedlinePlus 002885 (diterpene esters en hojas, tallo y savia; rash, picazon)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "a bite can give kids or pets an upset stomach",
+      "fuente": "poison.org/articles/poinsettias (ninos y mascotas que lo comen pueden tener sintomas de boca y estomago; tipicamente nausea, vomito o diarrea leves); MedlinePlus 002885 (nausea leve, vomito, dolor de estomago)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The ASPCA says the same: irritating, sometimes vomiting, but generally over-rated in toxicity.",
+      "fuente": "ASPCA, aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/poinsettia: 'Irritating to the mouth and stomach, sometimes causing vomiting, but generally over-rated in toxicity.' Cita textual (resumida, sin alterar el sentido). Aclaracion: la misma pagina rotula 'Toxic to Dogs, Toxic to Cats'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "if your pet keeps vomiting or you're worried, don't wait. Call your vet or the ASPCA. For a child, call Poison Control.",
+      "fuente": "ASPCA (llamar a ASPCA Poison Control o al veterinario lo antes posible); MedlinePlus 002885 (llamar a Poison Help o emergencias)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Poison Control for people, 1-800-222-1222",
+      "fuente": "MedlinePlus 002885 y poison.org: linea nacional Poison Help, gratuita y confidencial, desde cualquier lugar de EE. UU.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "ASPCA for pets, 888-426-4435 (a fee may apply)",
+      "fuente": "ASPCA, aspca.org/pet-care/animal-poison-control: (888) 426-4435, 24 h, 365 dias; 'A consultation fee may apply'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Poinsettias are not deadly to your dog, cat or kid. That's a myth. (caption / frase 'You've been told a poinsettia can kill your dog or your kid... myth')",
+      "fuente": "poison.org (no fatal al ingerirse); MedlinePlus (no venenosa, rara vez requiere hospital); ASPCA ('generally over-rated in toxicity'). Los tres no reportan muertes tipicas; se ensena con matiz de irritacion leve y aviso de llamar si hay sintomas persistentes.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: Poison Control (poison.org), ASPCA Animal Poison Control, MedlinePlus.",
+      "fuente": "Las tres instituciones existen y contienen lo atribuido (ver arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Las 8 afirmaciones fácticas del guion y del caption están verificadas contra el texto de la Ley 27.399 (argentina.gob.ar) y, para 2026, contra medios serios. Ninguna es probable, dudosa o falsa, así que no hace falta matiz. El feriado del 20/11/2026 (viernes) se trasladó efectivamente al lunes 23/11/2026. Sobre lunes, sábado o domingo: el art. 6 no los menciona, o sea que no se mueven por omisión. La frase es correcta, aunque la ley no dice 'no se mueven' en esas palabras. Observación menor sin impacto en el veredicto: iProfesional (junio de 2026) habló de otras fechas para noviembre, pero quedó desactualizada frente a La Nación y Perfil.",
+  "afirmaciones": [
+    {
+      "texto": "Hay feriados que caen un miércoles y ese miércoles se trabaja (se mueven). [guion frases 1-2 y caption]",
+      "fuente": "Ley 27.399, art. 6 (https://www.argentina.gob.ar/normativa/nacional/norma-281835/texto): los trasladables que caen martes o miércoles pasan al lunes anterior, así que ese miércoles es día laborable.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La ley de feriados (Ley 27.399) separa los que no se tocan de los que se trasladan.",
+      "fuente": "Ley 27.399, art. 1: separa 'feriados nacionales inamovibles' de 'feriados nacionales trasladables' (argentina.gob.ar/normativa/nacional/norma-281835/texto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se trasladan cuatro: 17 de junio, 17 de agosto, 12 de octubre y 20 de noviembre.",
+      "fuente": "Ley 27.399, art. 1, sección 'Feriados nacionales trasladables': Güemes (17/6), San Martín (17/8), Diversidad Cultural (12/10), Soberanía Nacional (20/11) (argentina.gob.ar/normativa/nacional/norma-281835/texto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si caen martes o miércoles, pasan al lunes anterior.",
+      "fuente": "Ley 27.399, art. 6, primera oración (argentina.gob.ar/normativa/nacional/norma-281835/texto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si caen jueves o viernes, al lunes siguiente.",
+      "fuente": "Ley 27.399, art. 6, segunda oración (argentina.gob.ar/normativa/nacional/norma-281835/texto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si caen lunes, sábado o domingo, no se mueven.",
+      "fuente": "Ley 27.399, art. 6 (argentina.gob.ar/normativa/nacional/norma-281835/texto): solo prevé traslado para martes, miércoles, jueves y viernes. Lunes, sábado y domingo no tienen regla de traslado, por lo que quedan en su fecha.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: el 25 de mayo, el 9 de julio o Navidad caen el día que caen.",
+      "fuente": "Ley 27.399, art. 1, sección 'Feriados nacionales inamovibles' (25/5, 9/7 y 25/12 figuran ahí) (argentina.gob.ar/normativa/nacional/norma-281835/texto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Este año el veinte de noviembre fue viernes y se pasó al lunes veintitrés.",
+      "fuente": "Perfil (20/11/2026): 'Día de la Soberanía Nacional 2026: cuándo es el feriado y qué pasa el viernes 20', cita Ley 27.399 art. 6. La Nación, calendario de feriados de noviembre 2026 (https://www.lanacion.com.ar/feriados/2026/noviembre/): lunes 23 de noviembre, Día de la Soberanía Nacional (20/11). Infozona y Contexto Tucumán lo confirman. El 20/11/2026 cayó viernes. Los resultados mostraron además un feriado bancario del BCRA el lunes 23.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

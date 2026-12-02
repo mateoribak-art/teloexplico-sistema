@@ -1,0 +1,28 @@
+{
+  "titulo": "Are poinsettias deadly to your dog or kid? No, that's a myth",
+  "serie": "ciencia",
+  "fondo": "oscuro",
+  "receta": "mito de temporada + regla guardable (numeros de ayuda) + pregunta si/no",
+  "pilar": "mascotas / casa (Navidad)",
+  "destinatario": "se lo manda alguien que tiro su poinsettia por miedo a su perro a un amigo que cree que son letales, o al reves, para saber que hacer",
+  "interaccion": {
+    "guardar": "Poinsettia: not deadly, mild mouth/stomach upset at most. People: Poison Control 1-800-222-1222. Pets: ASPCA 888-426-4435",
+    "comentar": "Do you have a poinsettia in your house right now? Yes or no?"
+  },
+  "fuentes": [
+    "Poison Control / America's Poison Centers (poison.org/articles/poinsettias): not deadly; sap may irritate mouth and skin, stomach upset; helpline 1-800-222-1222",
+    "ASPCA Animal Poison Control, poinsettia page: sap irritating to mouth and stomach, sometimes causing vomiting, but generally over-rated in toxicity; hotline 888-426-4435 (a fee may apply)",
+    "MedlinePlus, Poinsettia plant poisoning"
+  ],
+  "frases": [
+    {"texto": "You've been told a poinsettia can kill your dog or your kid.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "That's a myth.", "estilo": "Short and flat."},
+    {"texto": "Poison Control says poinsettias are not deadly.", "estilo": "Clear, confident."},
+    {"texto": "The milky sap can irritate the mouth or skin, and a bite can give kids or pets an upset stomach.", "estilo": "Informative, calm."},
+    {"texto": "The ASPCA says the same: irritating, sometimes vomiting, but generally over-rated in toxicity.", "estilo": "Informative, calm."},
+    {"texto": "Heads up: if your pet keeps vomiting or you're worried, don't wait. Call your vet or the ASPCA. For a child, call Poison Control.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save these: Poison Control for people, one, eight hundred, two two two, one two two two. ASPCA for pets, eight eight eight, four two six, four four three five.", "estilo": "Clear, steady, helpful."},
+    {"texto": "So, is there a poinsettia in your house right now? Yes or no?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the friend who threw theirs out because of the dog.", "estilo": "Playful and funny."}
+  ]
+}

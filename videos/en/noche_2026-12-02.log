@@ -18,3 +18,11 @@ Uso: 25 pasos · 37,535 tokens nuevos · 458,264 de caché · 2,315 escritos · 
 2026-12-02 10:30 Render de en-073-soda-pop-coke (sin Claude).
 2026-12-02 11:07 en-073-soda-pop-coke: listo (render sin Claude)
 2026-12-02 11:07 Termina la producción (ok).
+2026-12-02 14:25 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+**Listo:** `en-074-poinsettia`, el mito de que la poinsettia mata a mascotas y chicos. Está en estado `render`, con escena 3D nueva (`Poinsettia.tsx`), y `producir.py` lo renderiza. No lo rendericé yo.
+**Rescate:** no había videos apartados por "chequeo rechazado", así que no tuve nada que rescatar. El nuevo sí fue rechazado en el primer chequeo, porque el 1-800-222-1222 es la línea para personas y "mildly toxic" no es textual de la ASPCA. Lo reescribí con las versiones verificadas (ASPCA 888-426-4435) y el segundo chequeo lo aprobó.
+**Pendiente:** el render y el control final (portada incluida) los hace `producir.py`. Después de la última corrección del medidor, la primera hoja de cuadros ya no se repitió, solo pasó `tlx tsc`. La voz dura 47,7 s, un poco por encima de los 45 s del objetivo.
+Uso: 43 pasos · 77,387 tokens nuevos · 1,466,682 de caché · 17,126 escritos · equivale a US$ 0.93 de API
+2026-12-02 14:30 Render de en-074-poinsettia (sin Claude).
+2026-12-02 14:37 en-074-poinsettia: listo (render sin Claude)
+2026-12-02 14:37 Termina la producción (ok).
