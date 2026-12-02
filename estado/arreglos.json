@@ -1,17 +1,5 @@
 [
  {
-  "id": "10280229-es-control",
-  "creado": "2026-10-28T02:29",
-  "empleado": "es/control",
-  "estado": "explicado",
-  "auto": true,
-  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n005-granizo-calor: tema de actualidad vencido (más de 48 h)\n",
-  "firma": "819ca40fd239",
-  "actualizado": "2026-10-28T02:29",
-  "titulo": "El video del granizo (005) quedó vencido y apartado, y ya hay una versión corta lista para reemplazarlo; no cambié nada.",
-  "resumen": "Ramiro apartó el 005-granizo-calor porque era un tema de actualidad y pasaron más de 48 h sin publicarse. No es un error de código. En la cola ya está listo 024-granizo-corto, que trata el mismo tema, así que dejo el 005 apartado para que no salga fuera de tiempo. El 024 sale en su turno normal."
- },
- {
   "id": "mvsbq20y-animador",
   "creado": "2026-10-28T13:23",
   "estado": "fallo",
@@ -533,5 +521,15 @@
   "archivos": [
    "videos/cola.json"
   ]
+ },
+ {
+  "id": "12020609-es-chequeo",
+  "creado": "2026-12-02T06:09",
+  "empleado": "es/chequeo",
+  "firma": "8475ecde0c8e",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 097-persianas-verano.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n097-persianas-verano: chequeo rechazado\nRegistro:\n090-sandia-vino: aprobado — Todas las afirmaciones de salud (la mezcla no es mortal; el exceso puede caer mal) y las atribuciones estan verificadas en el articulo de Ch\n091-huevos-puerta: aprobado — Todas las afirmaciones de salud/seguridad atribuidas a ANMAT figuran textualmente en la página fuente (huevos en recipiente hermético y en l\n092-pavimento-perro: aprobado — Todas las afirmaciones de salud y seguridad estan verificadas contra las dos paginas primarias (leidas el 2026-11-29) y bien atribuidas: 25 \n093-quemadura-manteca: aprobado — Segunda pasada con fuentes leídas en esta pasada (NHS tratamiento y página principal; UNICEF parenting es). Todas las afirmaciones están ver\n094-ducha-bidones: aprobado — La cifra central (ducha de cinco minutos: 50 a 100 litros según el caudal) figura textualmente en la página del ERAS y está presentada como \n095-aire-auto-ventanas: aprobado — El único dato atribuido (RAC) coincide con su guía publicada: ventanas abiertas uno o dos minutos con el aire en marcha, y cuando sale aire \n096-heladera-abierta: aprobado — Todas las afirmaciones fácticas están respaldadas por las dos fuentes primarias (Physics Van UIUC 2007 y A Moment of Scie",
+  "actualizado": "2026-12-02T06:09"
  }
 ]
