@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:36",
+ "actualizado": "2026-12-01T21:30",
  "oficinas": [
   {
    "clave": "es",
@@ -9,23 +9,13 @@
    "seguidores": 1240,
    "listos": 23,
    "dias": 11.5,
-   "proximo": "075-parabrisas-empanado",
-   "publicados": 73,
+   "proximo": "071-peces-memoria",
+   "publicados": 71,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "072-diez-por-ciento-cerebro",
-     "link": "https://www.instagram.com/reel/Dgc4hN_uR0p/",
-     "cuando": "2026-12-02T15:32"
-    },
-    {
-     "slug": "071-peces-memoria",
-     "link": "https://www.instagram.com/reel/DgbECnbhCG2/",
-     "cuando": "2026-12-01T22:34"
-    },
     {
      "slug": "070-rayo-despues-lluvia",
      "link": "https://www.instagram.com/reel/DgaTtzKgm8-/",
@@ -40,9 +30,33 @@
      "slug": "073-muralla-desde-espacio",
      "link": "https://www.instagram.com/reel/DgXvC-bAf1R/",
      "cuando": "2026-11-30T15:33"
+    },
+    {
+     "slug": "069-chicle-siete-anios",
+     "link": "https://www.instagram.com/reel/DgV6Pd7BqqS/",
+     "cuando": "2026-11-29T22:32"
+    },
+    {
+     "slug": "068-superluna-no-tan-grande",
+     "link": "https://www.instagram.com/reel/DgVKHlJtC8k/",
+     "cuando": "2026-11-29T15:32"
     }
    ],
    "linea": [
+    {
+     "slug": "071-peces-memoria",
+     "tema": "¿Los peces tienen memoria de tres segundos? No: semanas o meses (Culum Brown, Macquarie)",
+     "estado": "listo",
+     "cuando": "2026-12-01T02:55",
+     "motivo": ""
+    },
+    {
+     "slug": "072-diez-por-ciento-cerebro",
+     "tema": "¿Usamos solo el 10 % del cerebro? No: usamos casi todo, en distintos momentos (Queensland Brain Institute, Johns Hopkins, Scientific American)",
+     "estado": "listo",
+     "cuando": "2026-11-30T19:58",
+     "motivo": "render sin Claude"
+    },
     {
      "slug": "075-parabrisas-empanado",
      "tema": "¿Por qué se empaña el parabrisas? Aire acondicionado prendido y recirculación apagada (manuales Mazda y Kia)",
@@ -55,20 +69,6 @@
      "tema": "¿Hay que dejar calentar el motor del auto antes de salir? No: unos 30 segundos y a manejar (US DOE)",
      "estado": "listo",
      "cuando": "2026-11-25T16:45",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "077-apellidos-gonzalez",
-     "tema": "¿Uno de cada diez argentinos tiene uno de solo diez apellidos? González, Rodríguez, Gómez (Dirección Nacional de Población / Renaper)",
-     "estado": "listo",
-     "cuando": "2026-11-25T21:03",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "078-piedra-papel-tijera",
-     "tema": "Piedra, papel o tijera: el que gana repite, el que pierde cambia en orden (Universidad de Zhejiang, 2014)",
-     "estado": "listo",
-     "cuando": "2026-11-26T10:09",
      "motivo": "render sin Claude"
     },
     {
@@ -103,20 +103,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-02T10:28",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-01T07:24",
+     "hace": "hace 14 h",
      "detalle": [
-      "Uso: 29 pasos · 55,359 tokens nuevos · 870,861 de caché · 3,681 escritos · equivale a US$ 0.35 de API",
-      "2026-12-02 10:18 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "**097-persianas-verano** quedó en estado `render`. Todavía no es un mp4: `producir.py` lo renderiza y lo controla al terminar el turno, y recién ahí pasa a `listo` o a `apartado`.",
-      "- **Rescate:** el chequeo ya estaba aprobado con el gancho condicionado. Generé la voz (49,1 s, 137 de 139 palabras oídas), compilé con `tlx tsc` sin errores y miré una hoja de cuadros. Escribí `meta.json`. El Video.tsx y el caption ya esta",
-      "- **Sin segundo video:** la cola tiene más de 10 videos listos.",
-      "- **Apartados sin rescatar:** 038, 042, 044, 051 y 083. Solo rescaté el 097 y no leí sus motivos ni sus `chequeo.json`.",
-      "Una cosa a tener en cuenta: el video quedó algo largo, y en los cuadros el sol y la luna quedan fuera de plano (solo se ven los rayos). Lo dejé así por una sola vuelta de revisión. Todo quedó anotado en `videos/produccion.log`.",
-      "Uso: 29 pasos · 55,359 tokens nuevos · 870,861 de caché · 3,681 escritos · equivale a US$ 0.35 de API",
-      "2026-12-02 10:20 Render de 097-persianas-verano (sin Claude).",
-      "2026-12-02 10:28 097-persianas-verano: listo (render sin Claude)",
-      "2026-12-02 10:28 Termina la producción (ok)."
+      "Uso: 52 pasos · 97,083 tokens nuevos · 2,028,429 de caché · 18,655 escritos · equivale a US$ 0.93 de API",
+      "2026-12-01 07:13 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "- **Listo para render:** `095-aire-auto-ventanas` (serie ciencia #9, 41 s de voz, fuente RAC). Pasó el chequeo al primer intento, la voz salió bien, `tsc` dio OK y miré 2 vueltas de cuadros. Queda en estado `render`: `producir.py` lo render",
+      "- **Apartados:** ninguno por \"chequeo rechazado\", así que no hubo rescates. Los demás apartados tienen otros motivos, como `038`, `042`, `044` y `051` por mp4 faltante, y `083-luz`, descartada sin fuente.",
+      "- **Segundo video:** no lo produje porque ya hay más de 10 videos listos en la cola, unos 24. Quedó anotado en `videos/produccion.log`, junto con la `interaccion` elegida (guardar y comentar).",
+      "Revisá la animación del auto antes de publicar. En los cuadros se lee como una caja con ruedas más que como un auto.",
+      "Uso: 52 pasos · 97,083 tokens nuevos · 2,028,429 de caché · 18,655 escritos · equivale a US$ 0.93 de API",
+      "2026-12-01 07:18 Render de 095-aire-auto-ventanas (sin Claude).",
+      "2026-12-01 07:24 095-aire-auto-ventanas: listo (render sin Claude)",
+      "2026-12-01 07:24 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -140,7 +139,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-11-30T20:37",
-     "hace": "hace 39 h",
+     "hace": "hace 24 h",
      "detalle": [
       "23/11 19:13 Termina Vera (ok).",
       "30/11 20:35 Arranca Vera (referentes).",
@@ -168,13 +167,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2025 o sin año). SIN tema nuevo. Descartados: (a) a",
-     "cuando": "2026-12-02T08:55",
-     "hace": "hace 3 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y econo",
+     "cuando": "2026-12-01T01:02",
+     "hace": "hace 20 h",
      "detalle": [
+      "28/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño intenso nov-dic y posible segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo ni hecho de hoy); (c) fin de semana largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "29/11 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) El Niño pico nov-dic / segundo pico 2027 (tema de fondo, ya está 016, sin giro nuevo); (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
-      "01/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y economía). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) economía/política (swap con China, pobreza, acuerdo con EE. UU.) -> no encajan; (c) inicio de diciembre/aguinaldo/finde largo -> finde largo ya en cola (080), sin dato oficial nuevo. Sigue la cola normal.",
-      "02/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2025 o sin año). SIN tema nuevo. Descartados: (a) alerta roja/amarilla por tormentas y granizo en Cuyo/San Luis y noroeste (Cronista, sin año verificable; tormenta/granizo ya cubiertos 005/024/018/004); (b) asuetos de diciembre y fechas de cobro ANSES -> trámite/plata, sin \"¿por qué?\"; finde largo ya en cola (080); (c) política y economía (Milei, bolsa) -> no encajan. Sigue la cola normal."
+      "01/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2024/2025/feb 2026; tendencias solo de octubre y economía). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) economía/política (swap con China, pobreza, acuerdo con EE. UU.) -> no encajan; (c) inicio de diciembre/aguinaldo/finde largo -> finde largo ya en cola (080), sin dato oficial nuevo. Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -189,7 +188,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6954d591b915"
+     "firma": "aaab58192fcb"
     },
     {
      "id": "chequeo",
@@ -207,17 +206,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-02T12:32",
-     "hace": "hace 4 min",
+     "cuando": "2026-12-01T12:32",
+     "hace": "hace 8 h",
      "detalle": [
+      "088-colectivo-invento: aprobado — Segunda pasada con busqueda web. Todas las afirmaciones facticas (fecha 24/9/1928, taxistas con poco trabajo, recorrido Primera Junta a Laca",
+      "089-hola-cambie-de-numero: aprobado — Segunda revisión contra el texto de La Nación (1/12/2023, Alejo Zagalsky). Todas las afirmaciones de estafa y de plata están verificadas en ",
       "090-sandia-vino: aprobado — Todas las afirmaciones de salud (la mezcla no es mortal; el exceso puede caer mal) y las atribuciones estan verificadas en el articulo de Ch",
       "091-huevos-puerta: aprobado — Todas las afirmaciones de salud/seguridad atribuidas a ANMAT figuran textualmente en la página fuente (huevos en recipiente hermético y en l",
       "092-pavimento-perro: aprobado — Todas las afirmaciones de salud y seguridad estan verificadas contra las dos paginas primarias (leidas el 2026-11-29) y bien atribuidas: 25 ",
       "093-quemadura-manteca: aprobado — Segunda pasada con fuentes leídas en esta pasada (NHS tratamiento y página principal; UNICEF parenting es). Todas las afirmaciones están ver",
       "094-ducha-bidones: aprobado — La cifra central (ducha de cinco minutos: 50 a 100 litros según el caudal) figura textualmente en la página del ERAS y está presentada como ",
-      "095-aire-auto-ventanas: aprobado — El único dato atribuido (RAC) coincide con su guía publicada: ventanas abiertas uno o dos minutos con el aire en marcha, y cuando sale aire ",
-      "096-heladera-abierta: aprobado — Todas las afirmaciones fácticas están respaldadas por las dos fuentes primarias (Physics Van UIUC 2007 y A Moment of Science, Indiana Public",
-      "097-persianas-verano: aprobado — APROBADO tras aplicar el arreglo sugerido (gancho condicionado en guion y caption). Motivo del rechazo anterior: una sola frase. El gancho '"
+      "095-aire-auto-ventanas: aprobado — El único dato atribuido (RAC) coincide con su guía publicada: ventanas abiertas uno o dos minutos con el aire en marcha, y cuando sale aire "
      ],
      "tareas": [],
      "arreglo": null,
@@ -240,8 +239,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-02T12:32",
-     "hace": "hace 4 min",
+     "cuando": "2026-12-01T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -263,14 +262,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-02 12:32.",
-     "cuando": "2026-12-02T12:32",
-     "hace": "hace 4 min",
+     "resumen": "Último video terminado: 2026-12-01 12:32.",
+     "cuando": "2026-12-01T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ebc7c8ccfaf4"
+     "firma": "ca263e660366"
     },
     {
      "id": "control",
@@ -288,8 +287,8 @@
      },
      "estado": "ok",
      "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-02T12:32",
-     "hace": "hace 4 min",
+     "cuando": "2026-12-01T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -310,28 +309,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 072-diez-por-ciento-cerebro.",
-     "cuando": "2026-12-02T12:34",
-     "hace": "hace 2 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (01/12).",
+     "cuando": "2026-12-01T12:33",
+     "hace": "hace 8 h",
      "detalle": [
-      "01/12 19:34 071-peces-memoria publicado: https://www.instagram.com/reel/DgbECnbhCG2/",
-      "01/12 19:35 071-peces-memoria falló Facebook: Página: 1437834376072526 | video: 071-peces-memoria.mp4 (9.6 MB) | publicar",
-      "01/12 19:35 071-peces-memoria en la bandeja de TikTok",
-      "01/12 19:35 071-peces-memoria https://youtube.com/shorts/Mwd7MX5ATRA | privacidad: public",
-      "01/12 19:35 071-peces-memoria paquete para TikTok/YouTube enviado",
-      "02/12 12:32 072-diez-por-ciento-cerebro publicado: https://www.instagram.com/reel/Dgc4hN_uR0p/",
-      "02/12 12:33 072-diez-por-ciento-cerebro publicado en Facebook: https://www.facebook.com/reel/1023914383401984/",
-      "02/12 12:33 072-diez-por-ciento-cerebro en la bandeja de TikTok",
-      "02/12 12:33 072-diez-por-ciento-cerebro https://youtube.com/shorts/hxU_eXgvCZ0 | privacidad: public",
-      "02/12 12:34 072-diez-por-ciento-cerebro paquete para TikTok/YouTube enviado"
+      "30/11 19:33 074-afeitar-pelo-grueso publicado: https://www.instagram.com/reel/DgYfEuHSExi/",
+      "30/11 19:33 074-afeitar-pelo-grueso publicado en Facebook: https://www.facebook.com/reel/1035364979613109/",
+      "30/11 19:34 074-afeitar-pelo-grueso en la bandeja de TikTok",
+      "30/11 19:34 074-afeitar-pelo-grueso https://youtube.com/shorts/hDet5ZA4O8o | privacidad: public",
+      "30/11 19:34 074-afeitar-pelo-grueso paquete para TikTok/YouTube enviado",
+      "01/12 12:32 070-rayo-despues-lluvia publicado: https://www.instagram.com/reel/DgaTtzKgm8-/",
+      "01/12 12:33 070-rayo-despues-lluvia publicado en Facebook: https://www.facebook.com/reel/29689748830709647/",
+      "01/12 12:33 070-rayo-despues-lluvia en la bandeja de TikTok",
+      "01/12 12:33 070-rayo-despues-lluvia https://youtube.com/shorts/BfvcPSDU-i0 | privacidad: public",
+      "01/12 12:33 070-rayo-despues-lluvia paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 075-parabrisas-empanado — ¿Por qué se empaña el parabrisas? Aire acondicionado prendido y recirculación apagada (manuales Mazda y Kia)"
+      "Próximo: 071-peces-memoria — ¿Los peces tienen memoria de tres segundos? No: semanas o meses (Culum Brown, Macquarie)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "e24a8e18476f"
+     "firma": "054e0b659da8"
     },
     {
      "id": "redes",
@@ -349,17 +348,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-02T12:34",
-     "hace": "hace 2 min",
+     "cuando": "2026-12-01T12:33",
+     "hace": "hace 8 h",
      "detalle": [
+      "30/11 12:34 073-muralla-desde-espacio https://youtube.com/shorts/q52XY3UQezM | privacidad: public",
+      "30/11 12:34 073-muralla-desde-espacio paquete para TikTok/YouTube enviado",
+      "30/11 19:34 074-afeitar-pelo-grueso en la bandeja de TikTok",
+      "30/11 19:34 074-afeitar-pelo-grueso https://youtube.com/shorts/hDet5ZA4O8o | privacidad: public",
+      "30/11 19:34 074-afeitar-pelo-grueso paquete para TikTok/YouTube enviado",
+      "01/12 12:33 070-rayo-despues-lluvia en la bandeja de TikTok",
       "01/12 12:33 070-rayo-despues-lluvia https://youtube.com/shorts/BfvcPSDU-i0 | privacidad: public",
-      "01/12 12:33 070-rayo-despues-lluvia paquete para TikTok/YouTube enviado",
-      "01/12 19:35 071-peces-memoria en la bandeja de TikTok",
-      "01/12 19:35 071-peces-memoria https://youtube.com/shorts/Mwd7MX5ATRA | privacidad: public",
-      "01/12 19:35 071-peces-memoria paquete para TikTok/YouTube enviado",
-      "02/12 12:33 072-diez-por-ciento-cerebro en la bandeja de TikTok",
-      "02/12 12:33 072-diez-por-ciento-cerebro https://youtube.com/shorts/hxU_eXgvCZ0 | privacidad: public",
-      "02/12 12:34 072-diez-por-ciento-cerebro paquete para TikTok/YouTube enviado"
+      "01/12 12:33 070-rayo-despues-lluvia paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -382,7 +381,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-11-30T00:15",
-     "hace": "hace 2 días",
+     "hace": "hace 45 h",
      "detalle": [
       "2026-11-29 00:02 serie-casa-1: apartado etiqueta demasiado largo (36 > 30): \"// mito 4: la zapatilla aguanta todo…\"",
       "2026-11-29 00:02 serie-casa-1: listo control OK",
@@ -415,22 +414,22 @@
      },
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
-     "cuando": "2026-12-02T11:37",
-     "hace": "hace 59 min",
+     "cuando": "2026-12-01T14:06",
+     "hace": "hace 7 h",
      "detalle": [
+      "30/11 06:32 Termina la respuesta de comentarios (ok).",
+      "01/12 04:53 Hay 4 comentarios nuevos: arranca la respuesta.",
+      "01/12 00:00 Respondí 4 · salteé 0 · alerté 0. (059-pibe-chango-guri: marcelitaslm (San Juan), matias_hadbe (Córdoba), velizpablo30 (muchacho) y cabreralautaro00 (matiz de zona) respondidos; sin alertas ni salteos.)",
+      "01/12 04:54 Termina la respuesta de comentarios (ok).",
       "01/12 14:06 Hay 1 comentarios nuevos: arranca la respuesta.",
       "01/12 00:00 Respondí 1 · salteé 0 · alerté 0. (059-pibe-chango-guri: frutillinazz (Tucumán, lista de nombres regionales), respondido con humor y complicidad.)",
       "01/12 00:00 Termina la respuesta de comentarios (ok).",
-      "01/12 14:06 Termina la respuesta de comentarios (ok).",
-      "02/12 11:36 Hay 4 comentarios nuevos: arranca la respuesta.",
-      "02/12 00:00 Respondí 3 · salteé 1 · alerté 0. (059-pibe-chango-guri: gomezde9h (NQN, anotado como pedido de aporte regional), renatorres84 (Santiago del Estero, agradecido) y chelaminoz (una palabra, salteado); 070-rayo-despues-lluvia: andresx_fulx (desacuerdo, repetido el dato del NWS: 30 min desde el último trueno).)",
-      "02/12 00:00 Termina la respuesta de comentarios (ok).",
-      "02/12 11:37 Termina la respuesta de comentarios (ok)."
+      "01/12 14:06 Termina la respuesta de comentarios (ok)."
      ],
      "tareas": [
       "12 alerta",
-      "192 respondido",
-      "39 salteado",
+      "189 respondido",
+      "38 salteado",
       "⚠️ _ingridlopez__: dice que en Corrientes nunca se dijo gurí y que se escucha más pibe o mitai, lo que contradice el guion ",
       "⚠️ leonardo_navarrobessone: dice que en Tucumán chango no es frecuente (le dicen chicos, criatura, niños) y que en Buenos A",
       "⚠️ leonardo_navarrobessone: mismo hilo — dice que chango no es frecuente en Tucumán y que 'villerín'; discute la regla de c"
@@ -455,7 +454,7 @@
      "estado": "ok",
      "resumen": "01/12: 1240 seguidores",
      "cuando": "2026-12-01T12:55",
-     "hace": "hace 23 h",
+     "hace": "hace 8 h",
      "detalle": [
       "28/11: 1209 seguidores",
       "29/11: 1226 seguidores",
@@ -486,15 +485,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-02T12:36",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (01/12).",
+     "cuando": "2026-12-01T21:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (01/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cf3a22f5d39c"
+     "firma": "d261fa5e92dc"
     },
     {
      "id": "planb",
@@ -530,21 +531,11 @@
    "seguidores": 6,
    "listos": 25,
    "dias": 12.5,
-   "proximo": "en-049-space-heater",
-   "publicados": 50,
+   "proximo": "en-047-dog-people-food",
+   "publicados": 48,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-048-eggs-fridge",
-     "link": "https://www.instagram.com/reel/Dgc4yGPhHs5/",
-     "cuando": "2026-12-02T15:34"
-    },
-    {
-     "slug": "en-047-dog-people-food",
-     "link": "https://www.instagram.com/reel/DgbEZQmsKxX/",
-     "cuando": "2026-12-01T22:37"
-    },
     {
      "slug": "en-046-wind-chill",
      "link": "https://www.instagram.com/reel/DgaT8pohx9z/",
@@ -559,9 +550,33 @@
      "slug": "en-044-wet-hair",
      "link": "https://www.instagram.com/reel/DgXvVcMwsMD/",
      "cuando": "2026-11-30T15:36"
+    },
+    {
+     "slug": "en-043-coffee-math",
+     "link": "https://www.instagram.com/reel/DgV6dARhH_P/",
+     "cuando": "2026-11-29T22:34"
+    },
+    {
+     "slug": "en-042-frozen-pipes",
+     "link": "https://www.instagram.com/reel/DgVKd9Vihmm/",
+     "cuando": "2026-11-29T15:35"
     }
    ],
    "linea": [
+    {
+     "slug": "en-047-dog-people-food",
+     "tema": "Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)",
+     "estado": "listo",
+     "cuando": "2026-11-24T21:28",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-048-eggs-fridge",
+     "tema": "Should eggs be in the fridge? (USDA ARS, FDA 40 F, 3 weeks; own; kitchen)",
+     "estado": "listo",
+     "cuando": "2026-11-25T02:13",
+     "motivo": "render sin Claude"
+    },
     {
      "slug": "en-049-space-heater",
      "tema": "Space heater into a power strip? CPSC: wall outlet only (casa; adapted visuals from 052)",
@@ -577,32 +592,18 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-051-reheated-rice",
-     "tema": "Does reheating rice left out fix it? (adapted from 034; USDA 2-hour rule, CDC MMWR)",
-     "estado": "listo",
-     "cuando": "2026-11-25T21:17",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-052-cloudy-sunscreen",
-     "tema": "Do you need sunscreen on cloudy days? (AAD: up to 80% UV through clouds; own; body)",
-     "estado": "listo",
-     "cuando": "2026-11-26T01:19",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-047-dog-people-food",
-     "tema": "Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)",
+     "slug": "en-045-car-warmup",
+     "tema": "Do you need to warm up your car in winter? (DOE fueleconomy.gov: 30 s)",
      "estado": "publicado",
-     "cuando": "2026-12-01T19:37",
-     "motivo": "https://www.instagram.com/reel/DgbEZQmsKxX/"
+     "cuando": "2026-11-30T19:35",
+     "motivo": "https://www.instagram.com/reel/DgYfT32TM-l/"
     },
     {
-     "slug": "en-048-eggs-fridge",
-     "tema": "Should eggs be in the fridge? (USDA ARS, FDA 40 F, 3 weeks; own; kitchen)",
+     "slug": "en-046-wind-chill",
+     "tema": "Is wind chill what your pipes and car feel? (NWS; people and animals only)",
      "estado": "publicado",
-     "cuando": "2026-12-02T12:35",
-     "motivo": "https://www.instagram.com/reel/Dgc4yGPhHs5/"
+     "cuando": "2026-12-01T12:34",
+     "motivo": "https://www.instagram.com/reel/DgaT8pohx9z/"
     }
    ],
    "empleados": [
@@ -622,19 +623,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-02T11:07",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-01T07:32",
+     "hace": "hace 13 h",
      "detalle": [
-      "Uso: 25 pasos · 37,535 tokens nuevos · 458,264 de caché · 2,315 escritos · equivale a US$ 0.22 de API",
-      "2026-12-02 10:28 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "**Resumen:**",
-      "- **Listo para render:** `en-073-soda-pop-coke` (propio, interacción: comentar). El chequeo ya estaba aprobado, la voz estaba hecha y tsc pasó sin errores. Revisé los cuadros, agregué la línea de seguir y la serie al caption, y lo pasé a `r",
-      "- **Apartados:** no había ninguno por \"chequeo rechazado\", así que no hubo nada que rescatar.",
-      "- **Pendiente:** el ritmo de seguidores de la semana no lo medí en este turno. En el log, la línea 84 es de una corrida anterior y quedó desactualizada; la línea 85 es la vigente.",
-      "Uso: 25 pasos · 37,535 tokens nuevos · 458,264 de caché · 2,315 escritos · equivale a US$ 0.22 de API",
-      "2026-12-02 10:30 Render de en-073-soda-pop-coke (sin Claude).",
-      "2026-12-02 11:07 en-073-soda-pop-coke: listo (render sin Claude)",
-      "2026-12-02 11:07 Termina la producción (ok)."
+      "Uso: 15 pasos · 10,292 tokens nuevos · 584,261 de caché · 2,473 escritos · equivale a US$ 0.54 de API",
+      "2026-12-01 07:24 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "Rescaté en-070-bridge-ice y no produje ningún video nuevo, porque la instrucción era rescatar primero y la cola ya tiene 20 en `listo`. El chequeo del subagente salió aprobado.",
+      "- **Rescate:** saqué \"se ve mojado\" y \"no frenes a fondo\" del guion, el caption, los chips y la portada. El consejo ahora cita al NWS (\"changing speed on ice is dangerous\"). Pasó voz (136/136 palabras, 43,6 s), `tlx tsc` sin errores y revis",
+      "- **Estado:** quedó en `render`, que lo toma `producir.py` para renderizar, controlar y pasarlo a `listo` o `apartado`. Todavía no pasó el control ni se renderizó.",
+      "- **Pendientes:** en-071-car-seat-coat sigue en `render` desde antes. El `portada_ms` de en-070 lo puse en 5000 a ojo, sin medirlo. El ritmo de seguidores contra la meta no lo medí en detalle; el log lo dice.",
+      "Uso: 15 pasos · 10,292 tokens nuevos · 584,261 de caché · 2,473 escritos · equivale a US$ 0.54 de API",
+      "2026-12-01 07:27 Render de en-070-bridge-ice (sin Claude).",
+      "2026-12-01 07:32 en-070-bridge-ice: listo (render sin Claude)",
+      "2026-12-01 07:32 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -656,13 +657,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025 y snapshots de Google Trends sin fecha. Descartados: (1) tormenta ",
-     "cuando": "2026-12-02T08:55",
-     "hace": "hace 3 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) torm",
+     "cuando": "2026-12-01T01:03",
+     "hace": "hace 20 h",
      "detalle": [
+      "29/11 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió páginas del NWS sin fecha, notas de años anteriores y snapshots de Trends sin fecha (deportes, elecciones, Apple). Descartados: (1) tormenta invernal / viaje de regreso de Thanksgiving: sin boletín oficial fechado de hoy; (2) tendencias: deportes/política/negocios, sin ángulo de guardar/comentar; (3) El Niño y nieve: ya en cola (en-026). Sin tema nuevo.",
       "30/11 00:00 Pasada del radar: la búsqueda (alertas de tormenta invernal 30/11) solo devolvió notas de 2025 y enero 2026; nada verificable de las últimas 48 h. Sin tema nuevo.",
-      "01/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) tormenta invernal 1/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, Anthropic IPO, midterms, GTA VI): deportes/negocios/política, GTA ya cubierto; (3) White Christmas / invierno El Niño: ya en cola (en-026), sin fuente del día. Sin tema nuevo.",
-      "02/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025 y snapshots de Google Trends sin fecha. Descartados: (1) tormenta invernal 2/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, midterms): deportes/política; (3) El Niño/invierno: ya en cola (en-026). Sin tema nuevo."
+      "01/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) tormenta invernal 1/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, Anthropic IPO, midterms, GTA VI): deportes/negocios/política, GTA ya cubierto; (3) White Christmas / invierno El Niño: ya en cola (en-026), sin fuente del día. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -671,7 +672,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "3a9a94cda997"
+     "firma": "5402ec1bc60a"
     },
     {
      "id": "chequeo",
@@ -689,17 +690,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-02T12:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-12-01T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "en-064-gift-card-scam: aprobado — Todas las afirmaciones son de plata/estafas y estan verificadas con fuente primaria de EE. UU. (FTC consumer.ftc.gov, IRS). Ninguna es proba",
+      "en-065-pizza-size: aprobado — Todas las afirmaciones son aritmética o geometría verificable; ninguna es falsa, dudosa ni de salud/seguridad. Cifras recalculadas a mano co",
       "en-066-oven-heat: aprobado — Todas las afirmaciones de salud/seguridad están verificadas contra páginas del CDC y las atribuciones a la institución son exactas. No hay c",
       "en-067-windshield-ice: aprobado — Todas las afirmaciones de seguridad (no usar agua caliente, choque térmico, defroster + raspador) están respaldadas por AAA, Safelite y Accu",
       "en-068-raw-dough: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuente primaria de EE. UU. (FDA y CDC). Cifras confirmadas en la página a",
       "en-069-eight-glasses: aprobado — Segundo chequeo. Las cifras corregidas (11.5 y 15.5 cups) coinciden con la fuente: NASEM 2004 da 2.7 L (91 oz) para mujeres y 3.7 L (125 oz)",
       "en-070-bridge-ice: aprobado — Todas las afirmaciones de seguridad (puentes se congelan primero, hielo negro a menudo transparente y dificil de ver, bajar la velocidad ant",
-      "en-071-car-seat-coat: aprobado — Todas las afirmaciones de seguridad infantil quedan verificadas en fuente primaria y ninguna es falsa. Frase 4 coincide con la AAP HealthyCh",
-      "en-072-dryer-lint: aprobado — Todas las afirmaciones de salud/seguridad quedaron verificadas con fuentes de EE. UU. (USFA, NFPA, CPSC). La cifra 34 %, el período 2008-201",
-      "en-073-soda-pop-coke: aprobado — Todas las afirmaciones regionales y la línea pop/soda por el oeste de Nueva York y Pennsylvania coinciden con Wikipedia (Names for soft drin"
+      "en-071-car-seat-coat: aprobado — Todas las afirmaciones de seguridad infantil quedan verificadas en fuente primaria y ninguna es falsa. Frase 4 coincide con la AAP HealthyCh"
      ],
      "tareas": [],
      "arreglo": null,
@@ -722,8 +723,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-02T12:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-12-01T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -745,14 +746,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-02 12:35.",
-     "cuando": "2026-12-02T12:35",
-     "hace": "hace 1 min",
+     "resumen": "Último video terminado: 2026-12-01 12:34.",
+     "cuando": "2026-12-01T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "96f2d4c28520"
+     "firma": "ed934c483630"
     },
     {
      "id": "control",
@@ -770,8 +771,8 @@
      },
      "estado": "ok",
      "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-02T12:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-12-01T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -792,28 +793,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-048-eggs-fridge.",
-     "cuando": "2026-12-02T12:36",
-     "hace": "recién",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (01/12).",
+     "cuando": "2026-12-01T12:35",
+     "hace": "hace 8 h",
      "detalle": [
+      "30/11 12:37 en-044-wet-hair en la bandeja de TikTok",
+      "30/11 12:37 en-044-wet-hair paquete para TikTok/YouTube enviado",
+      "30/11 19:35 en-045-car-warmup publicado: https://www.instagram.com/reel/DgYfT32TM-l/",
+      "30/11 19:36 en-045-car-warmup publicado en Facebook: https://www.facebook.com/reel/3340100916201117/",
+      "30/11 19:36 en-045-car-warmup en la bandeja de TikTok",
+      "30/11 19:36 en-045-car-warmup paquete para TikTok/YouTube enviado",
+      "01/12 12:34 en-046-wind-chill publicado: https://www.instagram.com/reel/DgaT8pohx9z/",
+      "01/12 12:35 en-046-wind-chill publicado en Facebook: https://www.facebook.com/reel/1564841515403733/",
       "01/12 12:35 en-046-wind-chill en la bandeja de TikTok",
-      "01/12 12:35 en-046-wind-chill paquete para TikTok/YouTube enviado",
-      "01/12 19:37 en-047-dog-people-food publicado: https://www.instagram.com/reel/DgbEZQmsKxX/",
-      "01/12 19:38 en-047-dog-people-food publicado en Facebook: https://www.facebook.com/reel/2449640019197029/",
-      "01/12 19:39 en-047-dog-people-food en la bandeja de TikTok",
-      "01/12 19:39 en-047-dog-people-food paquete para TikTok/YouTube enviado",
-      "02/12 12:35 en-048-eggs-fridge publicado: https://www.instagram.com/reel/Dgc4yGPhHs5/",
-      "02/12 12:35 en-048-eggs-fridge publicado en Facebook: https://www.facebook.com/reel/2981640555533978/",
-      "02/12 12:36 en-048-eggs-fridge en la bandeja de TikTok",
-      "02/12 12:36 en-048-eggs-fridge paquete para TikTok/YouTube enviado"
+      "01/12 12:35 en-046-wind-chill paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-049-space-heater — Space heater into a power strip? CPSC: wall outlet only (casa; adapted visuals from 052)"
+      "Próximo: en-047-dog-people-food — Which people foods are dangerous for dogs? (ASPCA; adapted from 046; pets)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "e5f63c2117d0"
+     "firma": "93918e0059b9"
     },
     {
      "id": "redes",
@@ -831,17 +832,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-02T12:36",
-     "hace": "recién",
+     "cuando": "2026-12-01T12:35",
+     "hace": "hace 8 h",
      "detalle": [
+      "29/11 19:35 en-043-coffee-math en la bandeja de TikTok",
+      "29/11 19:35 en-043-coffee-math paquete para TikTok/YouTube enviado",
+      "30/11 12:37 en-044-wet-hair en la bandeja de TikTok",
+      "30/11 12:37 en-044-wet-hair paquete para TikTok/YouTube enviado",
       "30/11 19:36 en-045-car-warmup en la bandeja de TikTok",
       "30/11 19:36 en-045-car-warmup paquete para TikTok/YouTube enviado",
       "01/12 12:35 en-046-wind-chill en la bandeja de TikTok",
-      "01/12 12:35 en-046-wind-chill paquete para TikTok/YouTube enviado",
-      "01/12 19:39 en-047-dog-people-food en la bandeja de TikTok",
-      "01/12 19:39 en-047-dog-people-food paquete para TikTok/YouTube enviado",
-      "02/12 12:36 en-048-eggs-fridge en la bandeja de TikTok",
-      "02/12 12:36 en-048-eggs-fridge paquete para TikTok/YouTube enviado"
+      "01/12 12:35 en-046-wind-chill paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -867,7 +868,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-01T04:54",
-     "hace": "hace 31 h",
+     "hace": "hace 16 h",
      "detalle": [
       "24/11 22:33 Termina la respuesta de comentarios (ok).",
       "26/11 22:08 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -902,7 +903,7 @@
      "estado": "ok",
      "resumen": "01/12: 6 seguidores",
      "cuando": "2026-12-01T12:56",
-     "hace": "hace 23 h",
+     "hace": "hace 8 h",
      "detalle": [
       "28/11: 5 seguidores",
       "29/11: 5 seguidores",
@@ -933,20 +934,38 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-02T12:36",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (01/12).",
+     "cuando": "2026-12-01T21:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (01/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "268c53a5d040"
     }
    ]
   }
  ],
  "arreglos": [
+  {
+   "id": "11050333-en-animador",
+   "creado": "2026-11-05T03:35",
+   "empleado": "en/animador",
+   "estado": "aplicado",
+   "auto": true,
+   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ava (Animación y render) está en \"falla\": Falló el render de en-022-power-outage-fridge.\nLo que sugiere la oficina: Relanzá la producción: los videos en estado render se vuelven a renderizar solos.\nTareas:\nen-012-thunder-count: render/control: o: If you can hear thunder, the National Weather Service says you're likely within striking distance. Use the count for fun. If it thunders, go indoors. Send this to the friend who ste\nen-022-power-outage-fridge: render/control: he next storm. Send this to the friend who opens the fridge every ten minutes during a blackout. if it stayed at 40 degrees or below. Do it today before the next storm. Send this to th\n",
+   "firma": "c0e49dd73124",
+   "actualizado": "2026-11-05T03:36",
+   "titulo": "El control de voz rechazaba mal dos videos en inglés; los devolví a render.",
+   "resumen": "En `en-012-thunder-count` y `en-022-power-outage-fridge` no falló el render. El control de voz los rechazaba con 40 % y 33 % de coincidencia, siempre los mismos números. Otra corrida del técnico ya había cambiado `herramientas/control.py` para corregir eso (no lo vi en mi copia, así que no pude comprobarlo). Yo pasé los dos videos de \"apartado\" a \"render\" en `videos/en/cola.json`. En la próxima producción en inglés se renderizan y se controlan con el control nuevo. No pude correr el render ni el control acá, así que no sé si pasan. Si vuelven a dar ese porcentaje, el problema está en la voz que se generó.",
+   "commit": "c488ea3687ad04451d76b81cfb2f109197860e20",
+   "archivos": [
+    "videos/en/cola.json"
+   ]
+  },
   {
    "id": "11051550-es-redes",
    "creado": "2026-11-05T15:51",
@@ -1173,25 +1192,6 @@
    "resumen": "Los videos 070 (rayo después de la lluvia) y 071 (peces y memoria) quedaron apartados porque la revisión de la nube no encontró el archivo .mp4. Los mp4 están en la compu de la oficina y no se suben a la nube. Ya pasó con otros videos (054 a 058, 068 y 069), y después se publicaron bien. Los pasé de nuevo a \"listo\" con el comando de la cola, igual que 072. No toqué código ni verifiqué que los mp4 existan en la compu. Si el archivo no está ahí, volverá a quedar apartado y habrá que rehacerlo.",
    "commit": "bedcfd87358cdaa2c90bc0240f5243b081a412db",
    "archivos": [
-    "videos/cola.json"
-   ]
-  },
-  {
-   "id": "12020609-es-chequeo",
-   "creado": "2026-12-02T06:09",
-   "empleado": "es/chequeo",
-   "estado": "aplicado",
-   "auto": true,
-   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 097-persianas-verano.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n097-persianas-verano: chequeo rechazado\nRegistro:\n090-sandia-vino: aprobado — Todas las afirmaciones de salud (la mezcla no es mortal; el exceso puede caer mal) y las atribuciones estan verificadas en el articulo de Ch\n091-huevos-puerta: aprobado — Todas las afirmaciones de salud/seguridad atribuidas a ANMAT figuran textualmente en la página fuente (huevos en recipiente hermético y en l\n092-pavimento-perro: aprobado — Todas las afirmaciones de salud y seguridad estan verificadas contra las dos paginas primarias (leidas el 2026-11-29) y bien atribuidas: 25 \n093-quemadura-manteca: aprobado — Segunda pasada con fuentes leídas en esta pasada (NHS tratamiento y página principal; UNICEF parenting es). Todas las afirmaciones están ver\n094-ducha-bidones: aprobado — La cifra central (ducha de cinco minutos: 50 a 100 litros según el caudal) figura textualmente en la página del ERAS y está presentada como \n095-aire-auto-ventanas: aprobado — El único dato atribuido (RAC) coincide con su guía publicada: ventanas abiertas uno o dos minutos con el aire en marcha, y cuando sale aire \n096-heladera-abierta: aprobado — Todas las afirmaciones fácticas están respaldadas por las dos fuentes primarias (Physics Van UIUC 2007 y A Moment of Scie",
-   "firma": "8475ecde0c8e",
-   "actualizado": "2026-12-02T06:09",
-   "titulo": "Bea frenó el video de las persianas por una frase; la corregí y lo devolví a producción",
-   "resumen": "Bea rechazó el gancho \"Abrís todas las ventanas a las tres de la tarde… y lo estás metiendo\". Decía de forma tajante que a esa hora afuera hace más calor, y las fuentes (DOE y PNNL) no dicen eso. Apliqué el arreglo que ella sugirió: ahora dice \"…con más calor afuera que adentro…\", tanto en el guion como en el caption. Actualicé el chequeo a aprobado a mano, sin repasarlo con Bea, y pasé el video de \"apartado\" a \"producción\". Falta hacer la voz, las escenas y el render. Intenté la voz y falló porque en esta máquina falta una librería (numpy), así que la va a retomar el próximo turno de producción.",
-   "commit": "c2387d1c65a90f7f241c8a96014dc25aeb8fbc8d",
-   "archivos": [
-    "videos/097-persianas-verano/caption.txt",
-    "videos/097-persianas-verano/chequeo.json",
-    "videos/097-persianas-verano/guion.json",
     "videos/cola.json"
    ]
   }
