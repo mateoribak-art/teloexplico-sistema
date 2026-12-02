@@ -1,0 +1,9 @@
+2026-12-02 04:09 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Hoy no quedó ningún video nuevo listo: `097-persianas-verano` (persianas cerradas de día, ventanas abiertas de noche) quedó **apartado**. El chequeo lo rechazó dos veces.
+- **Por qué:** la cifra de ahorro de 15 a 25 % (PNNL) quedó verificada. El gancho «abrir a las 3 de la tarde mete calor» quedó solo como probable, y como el tema es plata, tiene que estar verificado.
+- **Qué quedó hecho:** el guion, el caption y la escena 3D (`VentanaSol.tsx`, `Video.tsx`, registrados en `Root.tsx`). No generé la voz ni rendericé, así que no gasté pedidos de Gemini. No corrí `tsc`: las escenas no se compilaron.
+- **Rescate futuro:** se arregla condicionando el gancho («con más calor afuera que adentro») y repitiendo el chequeo.
+- **Otros apartados:** no había ninguno por «chequeo rechazado» para rescatar (038, 042, 044 y 051 por mp4 faltante, 083-luz sin fuente). No produje un segundo video porque hay más de 10 listos en la cola.
+- **Log:** quedó anotado en `videos/produccion.log`.
+Uso: 4 pasos · 4,081 tokens nuevos · 419,526 de caché · 1,237 escritos · equivale a US$ 1.32 de API
+2026-12-02 04:13 Termina la producción (ok).

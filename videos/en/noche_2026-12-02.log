@@ -1,0 +1,11 @@
+2026-12-02 04:13 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+**Resumen:**
+- **Incompleto:** `en-073-soda-pop-coke` (¿pop, soda o coke?, comentario) quedó en `produccion`. Tiene guion, caption y chequeo aprobado, la voz está hecha (38,5 s) y el `Video.tsx` está escrito y registrado en `Root.tsx`. Falta revisar los cuadros y pasarlo a `render`.
+- **Por qué quedó así:** `tlx cuadros` y `tlx tsc` fallan porque `097-persianas-verano`, que es de otra corrida, está registrado en `Root.tsx` sin su `tiempos.json` ni voz. Con eso tampoco puede compilar un render. Además `motor/.bundle-cuadros` quedó a medias de un intento y no tengo permiso para borrarlo. Dejé el `Root.tsx` del 097 como estaba.
+- **Listos y apartados:** en la cola no había videos apartados para rescatar (hay 25 listos, `en-048` a `en-072`). No quedó ninguno nuevo listo.
+
+Para retomarlo: borrar `motor/.bundle-cuadros` y generar la voz del 097 (o sacarlo de `Root.tsx`), y después correr `tlx cuadros`, `tlx serie asignar en-073-soda-pop-coke ciencia`, `tlx serie textos` y `tlx cola estado ... render`. Con el chequeo, el `Video.tsx` y la voz ya hechos, queda poco.
+Uso: 45 pasos · 78,732 tokens nuevos · 1,658,928 de caché · 14,778 escritos · equivale a US$ 0.77 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-073-soda-pop-coke; cat > chequeo.json <<'EOF'\n{\n  \"veredicto
+2026-12-02 04:16 Termina la producción (ok).

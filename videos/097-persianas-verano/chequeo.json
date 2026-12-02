@@ -1,0 +1,48 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "RECHAZADO por una sola frase. El gancho 'Abrís todas las ventanas a las tres de la tarde... y lo estás metiendo / Es al revés' es una afirmación plana y solo 'probable': ni DOE ni PNNL dicen que a las tres de la tarde afuera esté más caliente; dicen que se abre de noche si afuera está más fresco. Es tema de plata/ahorro y la regla pide solo verificadas. Arreglo mínimo: condicionar la frase, por ejemplo 'Abrís todas las ventanas a las tres de la tarde, con más calor afuera que adentro, para que se vaya el calor. Lo estás metiendo.' (y lo mismo en la primera línea del caption), o apoyarla en la guía PNNL que condiciona abrir a que afuera esté más fresco. Con eso pasaría a verificada. El resto, para registro: todas las afirmaciones de plata/ahorro y de recomendación quedan verificadas con fuente primaria. La cifra de 15 a 25 % figura textualmente en la guía de PNNL/BASC ('DOE field studies have demonstrated whole home summertime cooling savings ranging from 15% to 25%', por 'optimized use of high-efficiency shades'), y la frase la presenta con atribución al PNNL, 'en estudios de campo', 'bien usadas', 'cortinas de alta eficiencia' y 'llegaron a'; el caption agrega que el ahorro real depende de la casa y del tipo de cortina. Nota menor, no bloqueante: otros informes PNNL dan rangos distintos según la base de comparación (p. ej. 14,8 % vs. persianas de vinilo en PNNL-24857; 6-15 % en PNNL-27663; póster ACEEE 5-25 %), pero la frase no lo presenta como resultado general y el matiz cubre esto. Ninguna afirmación falsa ni dudosa.",
+  "afirmaciones": [
+    {
+      "texto": "El sol atraviesa el vidrio y calienta todo lo que hay adentro. / calienta lo que hay adentro.",
+      "fuente": "DOE Energy Saver, 'Energy Performance Ratings for Windows' (https://www.energy.gov/node/373651): la radiación solar que entra por la ventana se convierte en calor al ser absorbida por las superficies; ENERGY STAR (energystar.gov/windows) sobre ganancia solar en ventanas. PNNL BASC, shading and solar control.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El Departamento de Energía de Estados Unidos recomienda, en verano, cerrar las cortinas de las ventanas con sol directo. / recomienda cerrar las cortinas de las ventanas que reciben sol directo en verano.",
+      "fuente": "DOE Energy Saver, Energy Efficient Window Coverings (https://www.energy.gov/energysaver/energy-efficient-window-attachments): 'draperies on windows receiving direct sunlight should be closed on summer days'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Según el Laboratorio Nacional del Noroeste del Pacífico, en estudios de campo, bien usadas, las cortinas de alta eficiencia llegaron a ahorrar entre quince y veinticinco por ciento al enfriar la casa. (caption: 15 y 25 %, 'El ahorro real depende de la casa y del tipo de cortina')",
+      "fuente": "PNNL Building America Solution Center, Window Attachments: Solar Control and Energy Efficiency (https://basc.pnnl.gov/resource-guides/window-attachments-solar-control-and-energy-efficiency): 'DOE field studies have demonstrated whole home summertime cooling savings ranging from 15% to 25%' from optimized use of high-efficiency shades; cita Cort et al. 2018 y Hunt y Cort 2020.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: abrir sí sirve, pero de noche, y solo si afuera está más fresco (que adentro).",
+      "fuente": "PNNL BASC (misma guía): 'close them during the day and open them at night (if it is cooler outside than inside)'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "De día, persianas cerradas. De noche, ventanas abiertas. (regla guardable)",
+      "fuente": "PNNL BASC (misma guía); la regla conserva la condición de noche con 'ojo... solo si afuera está más fresco' en la frase anterior y en el caption.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Abrís todas las ventanas a las tres de la tarde para que se vaya el calor… y lo estás metiendo. / Lo estás metiendo. Es al revés.",
+      "fuente": "Planteo del mito; respaldado por las recomendaciones del DOE y PNNL de cerrar de día con sol y abrir solo si afuera está más fresco. A las tres de la tarde en verano afuera suele estar más caliente que adentro, pero no es una cifra; es un enfoque coloquial.",
+      "estado": "probable",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Fuentes: Departamento de Energía de EE. UU. (Energy Saver), PNNL. (caption)",
+      "fuente": "Verificada: ambas fuentes existen y contienen lo atribuido.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
