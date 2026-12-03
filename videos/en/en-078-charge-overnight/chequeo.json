@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada con fuentes primarias (Apple Support 105105 y 108055 leidas via web). Todas las afirmaciones de seguridad (bateria) estan verificadas textualmente, las atribuciones 'Apple says' coinciden con el texto de Apple, y no hay afirmaciones falsas ni dudosas. Observacion menor no bloqueante: Optimized Battery Charging solo esta disponible con el limite de carga en 100% en iPhone 15 y posteriores, y viene activado por defecto; el consejo 'turn on' sigue siendo correcto.",
+  "afirmaciones": [
+    {
+      "texto": "On an iPhone, Apple says that's safe (leaving it charging all night).",
+      "fuente": "support.apple.com/105105: \"so it's safe to keep your iPhone connected to a charger overnight.\"",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Apple says the iPhone stops charging when the battery is full, so it's safe to leave it plugged in overnight.",
+      "fuente": "support.apple.com/105105: \"iPhone automatically stops charging when the battery is fully charged\" + \"safe to keep your iPhone connected to a charger overnight\"",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Apple also says Optimized Battery Charging is designed to reduce battery wear by cutting the time your iPhone spends fully charged.",
+      "fuente": "support.apple.com/105105 (\"reduces the time that your iPhone spends fully charged\") y 108055 (\"reduce the wear on your battery and improve its lifespan\")",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "It learns your routine (Optimized Battery Charging).",
+      "fuente": "support.apple.com/108055: on-device machine learning adapts to your regular charging times",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In certain situations, it delays charging past 80 percent.",
+      "fuente": "support.apple.com/108055: \"delay charging past 80 percent in certain situations\"",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "This is what Apple says about iPhones (alcance limitado a iPhone, sin generalizar a otros telefonos).",
+      "fuente": "support.apple.com/105105 y 108055 (ambas paginas son de iPhone)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A charge limit of 80 percent is only on iPhone 15 and later.",
+      "fuente": "support.apple.com/108055: Charge Limit disponible en iPhone 15 y posteriores, configurable entre 80% y 100% en pasos de 5%",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Turn on Optimized Battery Charging in your battery settings.",
+      "fuente": "support.apple.com/108055: Ajustes > Bateria (> Carga en iPhone 15+, > Salud de la bateria y carga en iPhone 14 o anterior)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: Apple Support (support.apple.com/105105 and support.apple.com/108055).",
+      "fuente": "Ambas URLs existen y contienen el contenido atribuido",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

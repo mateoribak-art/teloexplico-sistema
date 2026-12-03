@@ -1,0 +1,28 @@
+{
+  "titulo": "Burned your hand? Skip the butter",
+  "serie": "cuerpo",
+  "fondo": "oscuro",
+  "receta": "Mito + accion concreta + pregunta de una palabra",
+  "pilar": "salud_simple",
+  "destinatario": "se lo manda alguien a su mama o abuela, la que corre con la manteca cuando te quemas, para decirle que lo que sirve es agua fresca corriendo",
+  "interaccion": {
+    "guardar": "Minor burn: cool (not cold) running water for 10 to 15 minutes. No butter, oil or ice. Deep, bigger than 3 inches, or on face/hands/feet/groin: get medical help.",
+    "comentar": "What did your family put on a burn when you were a kid?"
+  },
+  "fuentes": [
+    "American Red Cross: butter or greasy substances don't help and can seal in the heat",
+    "MedlinePlus (National Library of Medicine): minor burn, cool running water 10 to 15 minutes; don't use butter or oil or ice; deep, large, or on hands, feet, face, groin: medical care",
+    "Mayo Clinic, Burns: First aid: cool, not cold, water; larger than 3 inches"
+  ],
+  "frases": [
+    {"texto": "You burn your hand on the stove, and somebody yells, \"Get the butter!\"", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "That's backwards.", "estilo": "Short and flat."},
+    {"texto": "The American Red Cross says butter or oil doesn't help a burn. Greasy stuff can seal in the heat.", "estilo": "Informative, confident."},
+    {"texto": "MedlinePlus says to hold a minor burn under cool running water for ten to fifteen minutes.", "estilo": "Clear, steady."},
+    {"texto": "Cool, not cold, and no ice on it either.", "estilo": "Clear, simple."},
+    {"texto": "Heads up: if it's deep, bigger than three inches, or on your face, hands, feet, or groin, get medical help.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this for the next time somebody grabs the butter.", "estilo": "Helpful, steady."},
+    {"texto": "What did your family put on a burn when you were a kid?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the friend who reaches for the butter.", "estilo": "Playful and funny."}
+  ]
+}

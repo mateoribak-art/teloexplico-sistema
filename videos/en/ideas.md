@@ -30,6 +30,8 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [ ] 020-pava-se-corta (3D) · Why does an electric kettle switch itself off? (las pavas eléctricas son menos comunes en EE. UU.: evaluar; si el gancho no funciona allá, descartar) — serie: pordentro
 - [usada → en-047-dog-people-food] 046-perro-no-comas · Foods dogs can't eat (ASPCA) — serie: casa
 - [usada → en-051-reheated-rice] 034-arroz-recalentado · Reheating rice left out doesn't fix it (USDA 2 h rule, CDC MMWR 1994) — serie: cocina
+- [usada → en-078-charge-overnight] 060-celular-carga-noche · Is charging your iPhone overnight bad? (Apple Support) — serie: casa
+- [intentada → en-077-burn-butter, apartado 3/12: chequeo rechazado 2 veces; rescatar con la versión verificada de su chequeo.json] 093-quemadura-manteca · Burn: butter no, cool running water (Red Cross, MedlinePlus: 10 to 15 min, 2 in) — serie: cuerpo
 - No adaptar: 006 y 007 (BTS en Argentina), 005 (apartado), 010/011/013 (sin video o chequeo rechazado).
 
 ## Temas de EE. UU. — serie: cocina (Kitchen myths)

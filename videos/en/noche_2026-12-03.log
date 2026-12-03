@@ -19,3 +19,11 @@ Uso: 27 pasos · 18,316 tokens nuevos · 1,132,134 de caché · 6,310 escritos �
 2026-12-03 09:17 Render de en-076-best-by-date (sin Claude).
 2026-12-03 09:27 en-076-best-by-date: listo (render sin Claude)
 2026-12-03 09:27 Termina la producción (ok).
+2026-12-03 14:51 Arranca la producción (26 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+**Listo:** `en-078-charge-overnight` (adaptado de 060, serie casa #17) quedó en estado `render`. El chequeo se aprobó en el segundo intento, la voz salió 45 s, `tsc` está limpio y los cuadros están revisados. Falta que `producir.py` lo renderice y corra el control.
+**Apartado:** `en-077-burn-butter` (quemaduras) falló el chequeo dos veces: el umbral de tamaño era 3 in contra 2 in de MedlinePlus, y había atribuciones inexactas a la Cruz Roja y a Mayo. Dejé en el log la versión verificada para rescatarlo. No tiene voz y su `Video.tsx` quedó con `@ts-nocheck` y sin registrar en `Root.tsx`.
+**Al empezar** no había videos apartados por chequeo rechazado para rescatar. Anoté también el log y `ideas.md`. El ritmo de seguidores contra la meta no lo medí este turno.
+Uso: 15 pasos · 9,646 tokens nuevos · 1,353,108 de caché · 3,239 escritos · equivale a US$ 1.84 de API
+2026-12-03 14:59 Render de en-078-charge-overnight (sin Claude).
+2026-12-03 15:06 en-078-charge-overnight: listo (render sin Claude)
+2026-12-03 15:06 Termina la producción (ok).

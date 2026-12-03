@@ -8,3 +8,13 @@ Uso: 21 pasos · 16,708 tokens nuevos · 1,283,106 de caché · 8,507 escritos �
 2026-12-03 09:03 Render de 100-ola-de-calor (sin Claude).
 2026-12-03 09:11 100-ola-de-calor: listo (render sin Claude)
 2026-12-03 09:11 Termina la producción (ok).
+2026-12-03 14:37 Arranca la producción (24 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `101-domingos-con-tu-viejo` quedó en estado `render`. Muestra una grilla de 234 cuadraditos: cuántas veces ves a tu viejo si tiene 60 años (INDEC, 19,5 años más en promedio, datos 2019). El chequeo de datos lo aprobó al primer intento, con la salvedad de que la cifra se confirmó por notas que citan el dossier del INDEC y no por la tabla directa. La voz salió de 37 s y `tlx tsc` pasa. La tanda nocturna lo renderiza.
+- **Apartados:** 038, 042, 044 y 051 siguen apartados por mp4 faltante, y 083-luz por falta de fuente. Ninguno por chequeo rechazado, así que no hubo rescates.
+- **Segundo video:** no lo produje, porque la cola tiene más de 10 listos (24 antes de este).
+Uso: 51 pasos · 89,782 tokens nuevos · 2,566,348 de caché · 16,220 escritos · equivale a US$ 0.96 de API
+Permisos negados (1):
+  Bash: {"command": "cd /tmp && mkdir -p pdfx && f=/home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/f95e12de-5a03-4bf4-
+2026-12-03 14:42 Render de 101-domingos-con-tu-viejo (sin Claude).
+2026-12-03 14:51 101-domingos-con-tu-viejo: listo (render sin Claude)
+2026-12-03 14:51 Termina la producción (ok).

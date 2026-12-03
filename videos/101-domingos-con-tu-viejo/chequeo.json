@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "La cifra central (varón de 60 años: 19,5 años más, datos 2019) está confirmada por el dossier Personas mayores 2026 del INDEC y por tres notas que lo citan (memo.com.ar, infonegocios, baenegocios). La aritmética es correcta: 19,5 x 12 = 234 exacto; una vez por año son 19,5, que la frase redondea a 19 ('apenas diecinueve', redondeo hacia abajo, no distorsiona). Ninguna afirmación es falsa, dudosa ni probable: las cifras están verificadas y los matices ('promedio', 'no una predicción', '2019', 'unos') ya están en las frases. Limitación: el PDF oficial del INDEC no se pudo leer como texto en esta corrida (solo binario), así que el valor 19,5 se confirmó por la cobertura que cita el dossier, no por la tabla directa; se recomienda ojear la tabla de esperanza de vida a los 60 años antes de publicar si se quiere fuente 100% primaria.",
+  "afirmaciones": [
+    {
+      "texto": "Tenés menos domingos con tu viejo de los que creés.",
+      "fuente": "Gancho de opinión; se apoya en la cuenta posterior (no es una afirmación fáctica independiente)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Según el INDEC, un varón de sesenta años vive, en promedio, diecinueve coma cinco años más.",
+      "fuente": "INDEC, dosier Personas mayores 2026 (https://www.indec.gob.ar/ftp/cuadros/poblacion/dosier_personas_mayores_2026.pdf); confirmado en https://www.memo.com.ar/bancos/la-argentina-envejece-las-personas-viven-mas-pero-la-vejez-sigue-marcada-por-desigualdades/ (19,5 varones / 23,8 mujeres, año 2019), infonegocios.info y baenegocios.com",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si lo ves una vez por mes, son unos doscientos treinta y cuatro encuentros.",
+      "fuente": "Cálculo: 19,5 x 12 = 234 (aritmética verificada); 'unos' marca la aproximación",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y si lo ves una vez por año, apenas diecinueve.",
+      "fuente": "Cálculo: 19,5 x 1 = 19,5, redondeado a 19 (aceptable; 'apenas')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: es un promedio de dos mil diecinueve, no una predicción. Tu viejo puede tener muchos más.",
+      "fuente": "INDEC: la esperanza de vida a los 60 es el promedio de años adicionales según las condiciones de mortalidad del momento; datos 2019",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pero la cuenta sirve para algo: ver cuántas veces lo ves de verdad.",
+      "fuente": "Opinión/consejo, no fáctica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Hoy mismo, fijá un domingo con él. / ¿Cada cuánto ves a tu viejo? / Y mandáselo al hermano que siempre dice: el domingo voy.",
+      "fuente": "Llamados a la acción y preguntas, no fácticos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Según el INDEC, un varón de 60 años vive en promedio 19,5 años más (tablas de mortalidad de 2019). Si lo ves una vez por mes, son unos 234 encuentros. Si lo ves una vez por año, 19.",
+      "fuente": "Igual que arriba: INDEC, dosier Personas mayores 2026 (datos 2019)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Ojo: es un promedio, no una predicción. Tu viejo puede tener muchos más. / Guardalo: 19,5 años × 12 meses = unos 234 encuentros.",
+      "fuente": "Definición INDEC del indicador; aritmética 19,5 x 12 = 234",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Fuentes: INDEC, dossier Personas mayores 2026 (datos 2019). / Costumbres argentinas #14",
+      "fuente": "Dossier existente (INDEC, publicado septiembre 2026 según metadatos del PDF); la numeración #14 es interna de la serie, no verificable externamente ni fáctica",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
