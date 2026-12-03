@@ -1,0 +1,48 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revision independiente con busqueda web. Todas las cifras quedaron verificadas. Los umbrales de Buenos Aires (32,3 y 22 C) los atribuyen al SMN dos medios serios independientes: Infobae 30/12/2025 (vocera Cindy Fernandez, SMN) y La Gaceta ('segun los criterios del SMN'); Meteored, El Economista y MDZ los repiten sin atribuir. La tabla primaria del SMN y el informe GCBA siguen sin poder leerse (403/404), pero el criterio de dos medios independientes se cumple. La redaccion 'llegar a / igualan o superan' coincide con la definicion oficial de SINAGIR/SMN ('superan o igualan'); los medios y la pagina del Ministerio dicen 'superan', y el guion no contradice ninguna: con la minima de 21,8 el resultado es el mismo en ambas lecturas. El caso del 29/12/2025 (21,8 C a las 6:00, Observatorio Central) esta en Infobae y 'cortó el conteo' es fiel al texto ('reinicio el conteo'). La distincion alerta por temperaturas extremas (riesgo para la salud, percentiles P90/P95/P99) vs ola (criterio meteorologico) esta en Infobae. Salud/seguridad/plata: solo hay una afirmacion de salud y esta verificada. Unico punto blando, no numerico ni de salud: el gancho 'Hace un calor de locos y el SMN dice que no es ola de calor' es un encuadre que solo es literalmente cierto cuando se publica en un dia con calor sin ola; no pude confirmar el estado actual (3/12/2026, sin resultados). Recomendacion: publicar en un dia de calor sin ola declarada.",
+  "afirmaciones": [
+    {
+      "texto": "Hace un calor de locos y el Servicio Meteorologico dice que no es ola de calor. Y tiene razon. (guion y caption)",
+      "fuente": "Patron real: el SMN dijo que no habia ola de calor en el AMBA pese a alerta naranja (Infobae 30/12/2025; MDZ). Estado actual de diciembre 2026 no hallado en la busqueda; es un encuadre, no un dato puntual.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Una ola de calor son tres dias seguidos con la maxima y la minima altas, las dos a la vez. / en el caption: igualan o superan los valores de tu localidad",
+      "fuente": "argentina.gob.ar/sinagir/riesgos-frecuentes/ola-de-calor (cita al SMN: 'superan o igualan', al menos 3 dias consecutivos, en forma simultanea, umbral por localidad, percentil 90 del semestre calido oct-mar); Ministerio de Salud argentina.gob.ar/salud/verano/olas-de-calor ('superan', 3 dias consecutivos y simultaneo)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Buenos Aires, segun el SMN, la maxima tiene que llegar a 32,3 grados y la minima a 22 (caption: maxima de 32,3 C o mas y minima de 22 C o mas)",
+      "fuente": "Infobae 30/12/2025 (vocera del SMN Cindy Fernandez: minimas superiores a 22 y maximas mayores a 32,3) y La Gaceta (nota 1118875, 'segun los criterios del SMN': 32,3 de maxima y 22 de minima, 3 dias consecutivos). Repetidos sin atribucion por Meteored, El Economista, MDZ. Definicion oficial 'superan o igualan' (SINAGIR).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A fines de diciembre de 2025, una minima de 21,8 C cortó el conteo (en Buenos Aires)",
+      "fuente": "Infobae 30/12/2025: lunes 29/12/2025, 6:00, Observatorio Central de Buenos Aires, 21,8 C, 0,2 C bajo el umbral de 22, impidio registrar la ola y reinicio el conteo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La alerta por temperaturas extremas es otra cosa: mide el riesgo para la salud, no la ola (guion y caption)",
+      "fuente": "Infobae 30/12/2025: la alerta es un nivel de riesgo para la salud (verde a rojo) basado en percentiles P90/P95/P99 locales; la ola es un criterio meteorologico. En CABA rigio alerta naranja sin ola. SMN SAT-TE.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y cada ciudad tiene sus propios numeros / los valores de tu localidad",
+      "fuente": "argentina.gob.ar/sinagir y Ministerio de Salud: umbrales dependen de cada localidad (P90 local).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: atribucion de fuentes (Ministerio de Salud de la Nacion; SMN via Infobae 30/12/2025; Infobae umbrales citados del SMN)",
+      "fuente": "Infobae 30/12/2025 atribuye a la vocera del SMN los umbrales y el caso del 21,8; confirmado ademas por La Gaceta. Atribucion correcta.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

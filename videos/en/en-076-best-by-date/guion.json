@@ -1,0 +1,29 @@
+{
+  "titulo": "Is 'best by' an expiration date?",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "situacion cotidiana + regla guardable + pregunta de una palabra",
+  "pilar": "cocina",
+  "destinatario": "se lo manda alguien que tira comida el dia que vence la fecha a un amigo que no tira nada",
+  "interaccion": {
+    "guardar": "'Best by' is about quality. Except for infant formula, dates aren't a safety indicator. Keep food at 40 F or below; looks and smells aren't proof of safety, so when in doubt, throw it out.",
+    "comentar": "Do you throw it out on the date, or check it first?"
+  },
+  "fuentes": [
+    "USDA FSIS, Food Product Dating: except for infant formula, dates are not a safety indicator and are not required by federal law",
+    "USDA FSIS: if the date passes during home storage, a product should still be safe and wholesome if handled properly until spoilage is evident",
+    "FDA: infant formula must carry a use-by date, tied to nutrient content",
+    "USDA FSIS, Refrigeration and Food Safety: keep the fridge at 40 F or below"
+  ],
+  "frases": [
+    {"texto": "You throw out food the day the date on the label says to, even though that date isn't about safety.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "That date is not what you think.", "estilo": "Short and flat."},
+    {"texto": "The USDA says that, except for infant formula, a food date is not a safety date.", "estilo": "Informative, confident."},
+    {"texto": "It's the maker's guess for when the food tastes its best.", "estilo": "Clear, simple."},
+    {"texto": "And the USDA says food handled properly should still be safe past the date, until it spoils.", "estilo": "Informative, calm."},
+    {"texto": "Heads up: infant formula is the exception, so never use it past its date.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: keep it at forty degrees Fahrenheit or below. A clean sniff doesn't prove it's safe, so when in doubt, throw it out.", "estilo": "Clear, steady, helpful."},
+    {"texto": "So, do you throw it out on the date, or check it first?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the friend who tosses the milk the minute the date hits.", "estilo": "Playful and funny."}
+  ]
+}

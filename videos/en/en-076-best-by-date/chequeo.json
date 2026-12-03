@@ -1,0 +1,114 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra USDA FSIS y FDA; ninguna es falsa o dudosa. Los problemas del rechazo previo (generalizacion 'most of it was fine', 'trust your nose', 'only infant formula matters') ya no estan: el guion y el caption dicen 'even though that date isn't about safety', 'check it first', y aclaran que oler no prueba seguridad. El 40 F esta bien (FSIS: refrigerador a 40 °F o menos) y la voz lo dice como 'forty degrees Fahrenheit'. El matiz de la formula infantil esta en frase 3, frase 6 y caption. Salvedades menores no bloqueantes: (a) 'it' en 'keep it at 40 F' se refiere a la comida (la heladera a 40 F); (b) 'maker's guess' es coloquial pero fiel a FSIS ('Best if Used By' = mejor sabor o calidad segun el fabricante); (c) la verificacion se hizo con resultados de busqueda de paginas FSIS/FDA; la frase de patogenos/olor proviene de la hoja FSIS de refrigeracion (copia archivada), no se abrio la pagina viva (WebFetch suele dar 403 en fsis.usda.gov). Se verifico en la sesion actual con WebSearch; no se edito el guion.",
+  "afirmaciones": [
+    {
+      "texto": "You throw out food the day the date on the label says to, even though that date isn't about safety.",
+      "fuente": "USDA FSIS, Food Product Dating (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating): salvo la formula infantil, las fechas no son indicador de seguridad. La primera mitad es una situacion cotidiana, no un dato. La excepcion se aclara en las frases 3 y 6.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That date is not what you think.",
+      "fuente": "gancho; sin afirmacion factica verificable por si sola",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The USDA says that, except for infant formula, a food date is not a safety date.",
+      "fuente": "USDA FSIS, Food Product Dating (https://www.fsis.usda.gov/sites/default/files/media_file/2020-08/Food-Product-Dating.pdf): 'except for infant formula, product dates are not safety dates'. Atribucion correcta a USDA e incluye la excepcion.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "It's the maker's guess for when the food tastes its best.",
+      "fuente": "USDA FSIS, Food Product Dating: 'Best if Used By' indica cuando el producto tendra mejor sabor o calidad, segun el fabricante (fechado voluntario). 'Guess' es coloquial pero fiel.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And the USDA says food handled properly should still be safe past the date, until it spoils.",
+      "fuente": "USDA FSIS, Food Product Dating: 'If the date passes during home storage, a product should still be safe, wholesome and of good quality if handled properly' hasta que haya deterioro evidente. Conserva 'handled properly' y 'should'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: infant formula is the exception, so never use it past its date.",
+      "fuente": "FDA, Infant Formula Safety Dos and Don'ts (https://www.fda.gov/consumers/consumer-updates/infant-formula-safety-dos-and-donts) y FDA 21 CFR 107.20: la fecha 'use by' es obligatoria en cada envase y garantiza nutrientes y calidad; pasada la fecha no debe darse a bebes.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: keep it at forty degrees Fahrenheit or below.",
+      "fuente": "USDA FSIS, Refrigeration and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration): refrigerador a 40 °F o menos. Cifra y unidad (°F) confirmadas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A clean sniff doesn't prove it's safe, so when in doubt, throw it out.",
+      "fuente": "USDA FSIS, Refrigeration and Food Safety / How Temperatures Affect Food: los patogenos que enferman generalmente no alteran sabor, olor ni aspecto; solo el deterioro (bacterias de descomposicion) se nota. 'When in doubt, throw it out' es consejo estandar de FSIS. Copia archivada de la hoja de refrigeracion: https://webarchive.library.unt.edu/web/20121014010316/http:/www.fsis.usda.gov/PDF/Refrigeration_and_Food_Safety.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So, do you throw it out on the date, or check it first?",
+      "fuente": "pregunta de interaccion; no afirma nada factico y ya no presupone que la nariz decide",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Send this to the friend who tosses the milk the minute the date hits.",
+      "fuente": "CTA, sin afirmacion factica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(interaccion.guardar) 'Best by' is about quality. Except for infant formula, dates aren't a safety indicator. Keep food at 40 F or below; looks and smells aren't proof of safety, so when in doubt, throw it out.",
+      "fuente": "USDA FSIS, Food Product Dating y Refrigeration and Food Safety (idem). Con la excepcion de formula infantil, 40 F y el matiz olfato/seguridad.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(fuentes) Except for infant formula, dates are not required by federal law.",
+      "fuente": "USDA FSIS, Food Product Dating: salvo formula infantil, el fechado no lo exige la ley federal (formula: 21 CFR 107.20, FDA). Es la nota de fuentes, no se dice en el video.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) That \"best by\" date isn't an expiration date.",
+      "fuente": "USDA FSIS, Food Product Dating: 'Best if Used By' no es fecha de compra ni de seguridad. Salvo formula infantil (se aclara en el mismo caption).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) The USDA says that, except for infant formula, a food date is not a safety indicator. It's about quality, the maker's guess for when it tastes best. Properly handled food should still be safe past the date, until it spoils.",
+      "fuente": "USDA FSIS, Food Product Dating (idem). Incluye 'properly handled' y 'should'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Heads up: infant formula is the exception. Never use it past its date.",
+      "fuente": "FDA, Infant Formula Safety Dos and Don'ts (idem).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Save this: keep it at 40°F or below. A clean sniff doesn't prove it's safe, so when in doubt, throw it out.",
+      "fuente": "USDA FSIS, Refrigeration and Food Safety (idem): 40 °F o menos confirmado; olfato no detecta patogenos.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Date or check first? Tell me which one you do.",
+      "fuente": "pregunta de interaccion, sin afirmacion factica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Sources: USDA FSIS \"Food Product Dating\" and \"Refrigeration and Food Safety\"; FDA.",
+      "fuente": "Las tres fuentes existen y respaldan lo citado (FSIS Food Product Dating, FSIS Refrigeration, FDA infant formula).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

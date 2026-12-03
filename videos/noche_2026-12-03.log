@@ -1,0 +1,10 @@
+2026-12-03 08:55 Arranca la producción (24 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `100-ola-de-calor` quedó en estado `render` y la tanda nocturna lo renderiza. El tema es qué cuenta como ola de calor para el SMN: tres días seguidos con máxima y mínima altas. El chequeo de datos lo aprobó en el 2.º intento. El primero lo rechazó por "pasar" contra "igualar o superar" y porque las cifras de Buenos Aires (32,3 y 22 °C) solo salían en fuentes secundarias. Ya escribí el guion, la voz, el caption, la portada y el `Video.tsx` 3D, y `tlx tsc` pasa. Vi una sola hoja de cuadros y ajusté la cámara después, sin volver a mirarla.
+- **Rescates:** no había apartados por "chequeo rechazado". Los apartados 038, 042, 044 y 051 están por mp4 faltante y 083-luz por falta de fuente.
+- **Segundo video:** no lo hice, porque ya hay más de 10 listos en cola (24).
+- **Pedidos de Mateo:** los que figuran sin marcar en `videos/ideas.md` ya estaban hechos. Quedaron sin tildar, así que no había pedidos pendientes.
+- **Seguidores:** el ritmo es ~+22 por día contra ~+95 necesarios; no lo medí de nuevo. Anoté todo en `videos/produccion.log`.
+Uso: 21 pasos · 16,708 tokens nuevos · 1,283,106 de caché · 8,507 escritos · equivale a US$ 1.50 de API
+2026-12-03 09:03 Render de 100-ola-de-calor (sin Claude).
+2026-12-03 09:11 100-ola-de-calor: listo (render sin Claude)
+2026-12-03 09:11 Termina la producción (ok).

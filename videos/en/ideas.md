@@ -33,6 +33,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - No adaptar: 006 y 007 (BTS en Argentina), 005 (apartado), 010/011/013 (sin video o chequeo rechazado).
 
 ## Temas de EE. UU. — serie: cocina (Kitchen myths)
+- [usada → en-076-best-by-date] "Best by" is not an expiration date (USDA FSIS; infant formula exception; own)
 - [usada → en-006-five-second-rule] Is the 5-second rule real? (Rutgers study 2016: transfer can be instant; depends on food and surface)
 - [usada → en-013-searing-juices] Does searing meat "seal in the juices"? (myth)
 - [usada → en-034-alcohol-cook-off] Does alcohol fully cook off? (USDA retention table: it depends on time)

@@ -10,3 +10,12 @@ Uso: 59 pasos · 86,706 tokens nuevos · 1,867,996 de caché · 19,465 escritos 
 2026-12-03 00:17 Render de en-075-tire-pressure-cold (sin Claude).
 2026-12-03 00:24 en-075-tire-pressure-cold: listo (render sin Claude)
 2026-12-03 00:24 Termina la producción (ok).
+2026-12-03 09:11 Arranca la producción (26 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Quedó un video listo para render; no hubo apartados ni incompletos.
+- **Listo:** `en-076-best-by-date`, "Best by" no es una fecha de vencimiento (USDA FSIS), serie cocina #18, en estado `render`. `producir.py` lo renderiza. El chequeo lo rechazó la primera vez por una frase sin fuente y por sugerir que oler basta, y lo aprobó en el segundo intento. La voz salió 136/136 palabras, 44.4 s, y `tlx tsc` pasó.
+- **Apartados:** ninguno. No había videos rechazados para rescatar al empezar.
+- **Pendiente:** no corrí el radar de EE. UU. este turno; las últimas pasadas del 30/11 al 2/12 no encontraron tema. En el log anoté el ritmo de seguidores como no medido en detalle.
+Uso: 27 pasos · 18,316 tokens nuevos · 1,132,134 de caché · 6,310 escritos · equivale a US$ 1.17 de API
+2026-12-03 09:17 Render de en-076-best-by-date (sin Claude).
+2026-12-03 09:27 en-076-best-by-date: listo (render sin Claude)
+2026-12-03 09:27 Termina la producción (ok).

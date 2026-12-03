@@ -1,0 +1,27 @@
+{
+  "titulo": "Ola de calor: tres días seguidos con máxima y mínima altas",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "El acusado equivocado + pasos numerados (tres días con termómetros de máxima y mínima contra el umbral)",
+  "pilar": "clima_accion",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda alguien a su amigo que grita 'ola de calor' el primer día de calor para decirle que hacen falta tres días seguidos con máxima y mínima altas",
+  "regla_guardable": "Ola de calor (SMN): tres días seguidos con la máxima y la mínima por encima del umbral de tu ciudad. En Buenos Aires: máxima sobre 32,3 y mínima sobre 22 grados.",
+  "pregunta_comentarios": "¿A cuántos grados dormiste anoche?",
+  "fuentes": [
+    "Ministerio de Salud de la Nación, argentina.gob.ar/salud/verano/olas-de-calor",
+    "Servicio Meteorológico Nacional (vocera Cindy Fernández), vía Infobae 30/12/2025",
+    "Infobae 30/12/2025, MDZ, El Economista (umbrales de Buenos Aires citando al SMN)"
+  ],
+  "frases": [
+    {"texto": "Un día de calor de locos no es una ola de calor.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Hay una regla, y es del Servicio Meteorológico.", "estilo": "Golpe seco."},
+    {"texto": "Una ola de calor son tres días seguidos con la máxima y la mínima altas, las dos a la vez.", "estilo": "Explicativo, claro, ritmo marcado."},
+    {"texto": "En Buenos Aires, según el Servicio Meteorológico, la máxima tiene que llegar a treinta y dos coma tres grados, y la mínima, a veintidós.", "estilo": "Informativo, con ritmo marcado."},
+    {"texto": "A fines de diciembre de dos mil veinticinco, una mínima de veintiuno coma ocho cortó el conteo.", "estilo": "Cercano, con ejemplo."},
+    {"texto": "Ojo: la alerta por temperaturas extremas es otra cosa. Mide el riesgo para la salud, no la ola.", "estilo": "Matiz honesto, firme."},
+    {"texto": "Y cada ciudad tiene sus propios números.", "estilo": "Seco y claro."},
+    {"texto": "¿A cuántos grados dormiste anoche?", "estilo": "Cercano, invitando."},
+    {"texto": "Guardalo: tres días, máxima y mínima. Y mandáselo al que grita ola de calor el primer día.", "estilo": "Cómplice, con humor."}
+  ]
+}
