@@ -1,0 +1,60 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "La frase 'vale para la superficie de la pizza, no para el queso ni el borde' (guion, frase 7, y caption, parrafo 'Ojo') es falsa o, como minimo, engañosa. Mabry y Deiermann (American Mathematical Monthly, 2009) demostraron que cuando la pizza se reparte en partes iguales de area, el borde (corteza) tambien se reparte en partes iguales; y Hirschhorn et al. (1999) mostraron que los toppings quedan repartidos por igual si cada uno cubre un disco que contiene el punto de corte (el queso que cubre toda la pizza es el caso mas simple). Por lo tanto negar que valga para el queso y el borde contradice la literatura; el razonamiento 'el teorema es sobre area, entonces no habla del queso ni del borde' es valido solo para decir que el teorema original no lo afirma, no para decir que no vale. Correccion sugerida: 'Ojo: el teorema habla de la superficie (area) de una pizza redonda y el punto de corte tiene que estar dentro; con cortes que no sean de 8 porciones iguales en angulo no se cumple', o directamente afirmar que tambien reparte por igual el borde. El resto de las afirmaciones esta verificado.",
+  "afirmaciones": [
+    {
+      "texto": "Hay un corte torcido que reparte justo (cortes por un punto que no es el centro dan mitades de igual area).",
+      "fuente": "Wikipedia, Pizza theorem (https://en.wikipedia.org/wiki/Pizza_theorem); Upton, Mathematics Magazine 40(3), problema 660 (1967); Goldberg, Mathematics Magazine 41(1), 1968",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Elegí un punto dentro de la pizza, aunque no sea el centro.",
+      "fuente": "Wikipedia, Pizza theorem: 'p an interior point of a disk'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cuatro cortes rectos por ese punto con el mismo ángulo entre cada uno dan ocho porciones.",
+      "fuente": "Wikipedia, Pizza theorem (n = 8 sectores de igual angulo, n/2 = 4 rectas); MathWorld, Pizza Theorem",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Uno se come las porciones alternadas, el otro las que quedan, y cada uno come exactamente la mitad (del area).",
+      "fuente": "Wikipedia, Pizza theorem: la suma de areas de sectores impares = pares; caso de 8 sectores con dos comensales",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se llama el teorema de la pizza.",
+      "fuente": "Wikipedia, Pizza theorem; MathWorld, Pizza Theorem",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El problema lo planteó Upton en 1967 (corregido previamente).",
+      "fuente": "Wikipedia, Pizza theorem: Upton, problema 660, Mathematics Magazine vol. 40 no. 3 (1967)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Larry Carter y Stan Wagon lo mostraron con una prueba sin palabras en 1994 (Mathematics Magazine) (caption y fuentes del guion).",
+      "fuente": "Carter y Wagon, 'Proof without Words: Fair Allocation of a Pizza', Mathematics Magazine 67(4), p. 267 (1994); Wikipedia, Pizza theorem",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Vale para la superficie de la pizza (area), pizza redonda.",
+      "fuente": "Wikipedia, Pizza theorem: el teorema se enuncia para un disco (area de sectores)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No vale para el queso ni el borde.",
+      "fuente": "Mabry y Deiermann, 'Of Cheese and Crust: A Proof of the Pizza Conjecture and Other Tasty Results', American Mathematical Monthly 116 (2009), pp. 423-438; Hirschhorn et al. (1999); Wikipedia, Pizza theorem (seccion crust y toppings)",
+      "estado": "falsa",
+      "matiz_ok": false
+    }
+  ]
+}

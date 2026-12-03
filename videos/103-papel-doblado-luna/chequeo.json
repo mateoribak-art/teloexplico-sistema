@@ -1,0 +1,15 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Ninguna afirmación es falsa y todas las cifras clave se sostienen. Aritmética: 2^42 = 4.398.046.511.104; por 0,1 mm = 4,398e11 mm = 439.805 km, o sea unos 440.000 km (más que 384.400 km). Récord de Gallivan: 12 dobleces, 27/01/2002, papel higiénico/tisú de unos 1.219 m (Guinness), coincide con 'doce', '2002' y '~1.200 m'. Nota opcional (no bloquea): St. Mark's School logró 13 dobleces después, pero pegando rollos, y Gallivan sostiene que su marca de una sola hoja sigue en pie. Si se quiere blindar, decir 'el récord de una sola hoja continua'. Además la cuenta supone doblado ideal en dos, y la frase ya dice 'en la cuenta' y 'en la vida real no se puede'.",
+  "afirmaciones": [
+    {"texto": "Doblá una hoja de papel cuarenta y dos veces y, en la cuenta, llegás a la Luna.", "fuente": "Cálculo: 0,1 mm × 2^42 ≈ 439.805 km > 384.400 km (verificado aritméticamente)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Una hoja común tiene unos cero coma uno milímetros de grosor.", "fuente": "WJEC (papel de copia 80 g/m² = 100 micras); Canon, tabla de papel estándar 80 g/m²: 0,106 mm", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Cada doblez duplica el grosor: dos, cuatro, ocho, dieciséis.", "fuente": "Matemática básica (potencias de 2), idealizando el doblado", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Con cuarenta y dos dobleces, la pila mide unos cuatrocientos cuarenta mil kilómetros.", "fuente": "Cálculo propio: 0,1 mm × 4.398.046.511.104 = 439.805 km; 'unos' cubre el redondeo", "estado": "verificada", "matiz_ok": true},
+    {"texto": "La Luna está, en promedio, a trescientos ochenta y cuatro mil kilómetros, según la NASA.", "fuente": "NASA Space Place, https://spaceplace.nasa.gov/moon-distance/en/ (238.855 mi / 384.400 km promedio)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Ojo: en la vida real no se puede. El récord son doce dobleces, de Britney Gallivan, en dos mil dos, con un papel higiénico larguísimo.", "fuente": "Guinness World Records, https://guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper (12 dobleces, 27/01/2002, Pomona, ~1.219 m); MathWorld", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: 'cada doblez duplica el grosor... 0,1 mm × 2 elevado a 42 = más que la Luna'", "fuente": "Cálculo propio con supuestos explícitos (0,1 mm, doblado ideal)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: 'Fuentes: NASA; Britney Gallivan, 2002 (MathWorld); cuenta propia con hoja de 0,1 mm'", "fuente": "NASA Space Place; MathWorld/Guinness; cuenta propia", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Parece mentira, pero se resuelve con una calculadora. / Probá con una hoja y contá hasta dónde llegás. / ¿Cuántos dobleces creías...? / Mandáselo al que dice...", "fuente": "No son afirmaciones fácticas (opinión, invitación, pregunta)", "estado": "verificada", "matiz_ok": true}
+  ]
+}

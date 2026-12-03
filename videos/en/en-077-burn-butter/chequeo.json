@@ -1,73 +1,54 @@
 {
-  "veredicto": "rechazado",
-  "motivo": "Dos problemas. (1) Umbral de tamano: el guion y el caption dicen 'bigger than 3 inches' para buscar ayuda medica, pero MedlinePlus (000662) dice 'Larger than 2 inches (5 cm)' y Mayo Clinic en su Q&A define como menor solo hasta 2 pulgadas de diametro; el 3 in sale solo de la lista de emergencia de la pagina Mayo 'Burns: First aid'. En primeros auxilios hay que usar el umbral conservador, y con 3 in una quemadura de 2 a 3 in quedaria sin advertencia. (2) Atribucion: 'The American Red Cross says butter or oil doesn't help' - la Cruz Roja nombra 'butter, mayonnaise, petroleum jelly or any other greasy substance'; la palabra 'oil' no pude confirmarla literalmente en la Cruz Roja (redcross.org dio 403; solo confirme por el extracto de busqueda). 'Oil' si esta en MedlinePlus ('Do not use cream, lotion, oil, cortisone, butter, or egg white') y en Mayo. Ademas, el caption dice que MedlinePlus dice 'not to use ice' (verificado: 'Using cool water, not ice'), y 'cool (not cold)' esta en Mayo (no se menciona 'not cold' literal en MedlinePlus, que dice 'cool water, not ice'); el caption lo pone dentro de la oracion atribuida a MedlinePlus, atribucion imprecisa. Nota: paginas de Mayo y Red Cross dieron 403 en fetch directo; se verifico con extractos de busqueda de esas paginas y fetch directo de MedlinePlus.",
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones (salud/seguridad) están verificadas con fuentes de EE. UU. (Cruz Roja Americana, MedlinePlus/NLM, Mayo Clinic) y las atribuciones, cifras y unidades coinciden con cada institución. No hay afirmaciones probables, dudosas ni falsas. Nota: la página de la Cruz Roja dio 403 al fetch directo; el texto se confirmó con extractos de búsqueda del propio redcross.org. Observación menor: las guías generales de la Cruz Roja sugieren enfriar al menos 10 min (idealmente 20), pero el guion atribuye los 10 a 15 min solo a MedlinePlus, lo cual es fiel.",
   "afirmaciones": [
     {
-      "texto": "The American Red Cross says butter or oil doesn't help a burn.",
-      "fuente": "Red Cross FAQ (redcross.org/take-a-class/resources/learn-first-aid/burns), via extracto de busqueda: 'Butter, mayonnaise, petroleum jelly or any other greasy substance does not help relieve pain or promote healing.' 'Oil' no confirmado literalmente.",
-      "estado": "probable",
-      "matiz_ok": false
+      "texto": "Somebody yells 'Get the butter!' (escena de apertura / mito popular)",
+      "fuente": "Planteo del mito; no es afirmación fáctica verificable. El mito de la manteca es desaconsejado por Cruz Roja, MedlinePlus y Mayo Clinic.",
+      "estado": "verificada",
+      "matiz_ok": true
     },
     {
-      "texto": "Greasy stuff can seal in the heat.",
-      "fuente": "Red Cross: 'Using a greasy substance can seal in the heat and make the burn worse.' Tambien American Burn Association.",
+      "texto": "That's backwards. (butter on a burn is the wrong move)",
+      "fuente": "MedlinePlus: 'Do not use cream, lotion, oil, cortisone, butter, or egg white' (https://medlineplus.gov/ency/patientinstructions/000662.htm); Mayo Clinic Burns: First aid: butter, toothpaste, oil can trap heat",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The American Red Cross says butter or other greasy stuff doesn't help a burn. It can seal in the heat.",
+      "fuente": "American Red Cross, Burns: How To Help (https://www.redcross.org/take-a-class/resources/learn-first-aid/burns): 'Butter, mayonnaise, petroleum jelly or any other greasy substance does not help relieve pain or promote healing. Using a greasy substance can seal in the heat and make the burn worse.' (confirmado por extracto de búsqueda; fetch directo dio 403)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
       "texto": "MedlinePlus says to hold a minor burn under cool running water for ten to fifteen minutes.",
-      "fuente": "MedlinePlus 000662: 'Holding the burned skin under cool running water for 10 to 15 minutes, if possible' (si no se puede: pano frio mojado o bano de agua fresca 5 min). Nota: MedlinePlus 000030 dice 'at least 5 to 30 minutes'; 10-15 es consistente con 000662 y Mayo.",
+      "fuente": "MedlinePlus (NLM), Burns - self-care: 'Holding the burned skin under cool running water for 10 to 15 minutes, if possible.' (https://medlineplus.gov/ency/patientinstructions/000662.htm)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Cool, not cold, and no ice on it either.",
-      "fuente": "MedlinePlus 000662: 'Using cool water, not ice. The extreme cold from ice can injure the tissue even more.' Mayo: 'Run cool - not cold - water'. Red Cross: never use ice.",
+      "texto": "Cool water, not ice.",
+      "fuente": "MedlinePlus: 'Avoid ice... The extreme cold from ice can injure the tissue even more'; Red Cross y Mayo Clinic coinciden (cool, not cold)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "MedlinePlus ... not to use ice (caption; dentro de la oracion atribuida a MedlinePlus junto con 'cool (not cold)')",
-      "fuente": "MedlinePlus 000662 dice 'cool water, not ice'; 'not cold' literal es de Mayo.",
+      "texto": "If it's deep, bigger than two inches, or on your face, hands, feet, or groin, get medical help.",
+      "fuente": "MedlinePlus: seek care for burns 'Larger than 2 inches (5 cm)' and burns 'deeper, larger, or on the hand, foot, face, groin' (https://medlineplus.gov/ency/patientinstructions/000662.htm)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "If it's deep ... get medical help.",
-      "fuente": "MedlinePlus 000030: full-thickness/severe burn = call 911; 000662 lista profundidad entre las causas de atencion medica.",
+      "texto": "Caption: 'cool water, not ice' atribuido a MedlinePlus; 'Mayo Clinic Burns: First aid (cool, not cold, water)'; 'No butter, oil, or ice'",
+      "fuente": "MedlinePlus (no butter/oil/cream, avoid ice); Mayo Clinic https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649 (cool, not cold water; no butter, toothpaste, oil; no ice)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "If it's ... bigger than three inches ... get medical help.",
-      "fuente": "Mayo 'Burns: First aid' (emergencia: larger than 3 inches / 8 cm) PERO MedlinePlus 000662: 'Larger than 2 inches (5 cm)'; Mayo Q&A: menor = hasta 2 in.",
-      "estado": "dudosa",
-      "matiz_ok": false
-    },
-    {
-      "texto": "... or on your face, hands, feet, or groin, get medical help.",
-      "fuente": "MedlinePlus 000662: 'On the hand, foot, face, groin, buttocks, hip, knee, ankle, shoulder, elbow, or wrist'; 000030: major burns on hands, feet, face, groin, buttocks, or major joint.",
+      "texto": "Caption: 'MedlinePlus ... 2-inch threshold'; 'minor burn = cool running water, 10 to 15 minutes'",
+      "fuente": "MedlinePlus patient instructions 000662; cifras y unidades (2 inches / 5 cm, 10 to 15 minutes) coinciden",
       "estado": "verificada",
       "matiz_ok": true
-    },
-    {
-      "texto": "No butter, oil, or ice (guardar / caption)",
-      "fuente": "MedlinePlus 000662: 'Do not use cream, lotion, oil, cortisone, butter, or egg white' y 'cool water, not ice'; Mayo tambien desaconseja butter/oil.",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Sources: Mayo Clinic 'Burns: First aid' (cool, not cold, water; 3 inches)",
-      "fuente": "Mayo: 'Run cool - not cold - water over the area for about 10 minutes' (otras paginas Mayo: 10 a 15 min); 3 in en lista de emergencia.",
-      "estado": "verificada",
-      "matiz_ok": false
     }
-  ],
-  "version_verificada_sugerida": {
-    "frase_red_cross": "The American Red Cross says butter or other greasy stuff doesn't help a burn. It can seal in the heat.",
-    "frase_medlineplus_cool_ice": "MedlinePlus says to hold a minor burn under cool running water for ten to fifteen minutes. Cool water, not ice.",
-    "frase_caveat": "Heads up: if it's deep, bigger than two inches, or on your face, hands, feet, or groin, get medical help.",
-    "guardar": "Minor burn: cool (not cold) running water for 10 to 15 minutes. No butter, oil or ice. Deep, bigger than 2 inches, or on face/hands/feet/groin: get medical help.",
-    "caption": "Reemplazar '3 inches' por '2 inches' (en ambos lugares), cambiar 'butter or oil' por 'butter or other greasy stuff' en la oracion atribuida a la Red Cross, y mover 'cool (not cold)' fuera de la atribucion a MedlinePlus (p. ej. 'MedlinePlus says cool running water for 10 to 15 minutes, and cool water, not ice'). En fuentes, citar el umbral de 2 in a MedlinePlus."
-  }
+  ]
 }

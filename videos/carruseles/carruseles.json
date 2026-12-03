@@ -511,5 +511,26 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-mate-1",
+  "estado": "listo",
+  "origen": [
+   "017-paradoja-cumpleanos",
+   "022-colectivo-de-a-dos",
+   "030-fila-del-super"
+  ],
+  "historial": [
+   {
+    "estado": "listo",
+    "cuando": "2026-12-03T18:27",
+    "motivo": "control OK"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-03T18:27",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

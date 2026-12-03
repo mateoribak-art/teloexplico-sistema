@@ -1,4 +1,3 @@
-// @ts-nocheck (apartado: sin voz; al rescatar, sacar esto y registrar en Root.tsx)
 import React from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio } from "@remotion/media";
@@ -86,7 +85,7 @@ const Contador: React.FC = () => {
 };
 
 const DESTACAR = ["butter", "backwards.", "Red", "cool", "fifteen", "ice", "Heads", "Save", "Send"];
-const CIFRAS: [string, string][] = [["ten to fifteen", "10 to 15"], ["three", "3"]];
+const CIFRAS: [string, string][] = [["ten to fifteen", "10 to 15"], ["two", "2"]];
 
 const efectos: Efecto[] = [
   [E.gancho + 4, "pop", 0.4],
@@ -117,17 +116,17 @@ export const QuemaduraEn077: React.FC = () => {
         Burn: <span style={{ color: "#ff8a7a" }}>grab the butter?</span>
       </Chip>
       <Chip desde={E.mayo + 4} hasta={E.agua - 2} x={540} y={300} color="#ff5a4a">
-        Red Cross · <span style={{ color: "#ff8a7a" }}>no butter or oil</span>
+        Red Cross · <span style={{ color: "#ff8a7a" }}>no butter or grease</span>
       </Chip>
       <Chip desde={E.agua + 4} hasta={E.frio - 2} x={540} y={300}>
         Cool running water · <span style={{ color: ACENTO }}>10 to 15 min</span>
       </Chip>
       <Contador />
       <Chip desde={E.frio + 4} hasta={E.ojo - 2} x={540} y={300}>
-        Cool, <span style={{ color: ACENTO }}>not cold</span> · no ice
+        Cool water, <span style={{ color: ACENTO }}>not ice</span>
       </Chip>
       <Chip desde={E.ojo + 4} hasta={E.guardar - 2} x={540} y={300} color="#ff5a4a">
-        Deep, over 3 in, face, hands, feet, groin: <span style={{ color: "#ff8a7a" }}>get help</span>
+        Deep, over 2 in, hands, face: <span style={{ color: "#ff8a7a" }}>get help</span>
       </Chip>
       <Chip desde={E.guardar + 4} hasta={E.pregunta - 2} x={540} y={300}>
         Save: <span style={{ color: ACENTO }}>cool water, 10 to 15 min</span>

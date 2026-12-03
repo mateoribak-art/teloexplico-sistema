@@ -1,0 +1,28 @@
+{
+  "titulo": "Doblá una hoja cuarenta y dos veces y llegás a la Luna (en la cuenta)",
+  "serie": "mate",
+  "fondo": "oscuro",
+  "receta": "A vs B con gráfico (la pila que se duplica contra la distancia a la Luna; un solo acento)",
+  "pilar": "argentina",
+  "interaccion": ["comentar", "guardar"],
+  "destinatario": "se lo manda un pibe a su amigo que dice que con una hoja no se llega a ningún lado, para apostarle cuántos dobleces hacen falta",
+  "regla_guardable": "Cada doblez duplica el grosor: cuarenta y dos dobleces de una hoja de 0,1 mm son unos 440.000 km, más que la distancia a la Luna (384.400 km). En la vida real el récord es doce.",
+  "pregunta_comentarios": "¿Cuántos dobleces creías que hacían falta?",
+  "fuentes": [
+    "NASA: distancia media Tierra-Luna, 384.400 km",
+    "Britney Gallivan, 2002: doce dobleces con papel higiénico de unos 1.200 m (MathWorld, Wikipedia)",
+    "Grosor de una hoja de oficina de 80 g/m²: unos 0,1 mm (cuenta propia: 0,1 mm por 2 elevado a 42)"
+  ],
+  "frases": [
+    {"texto": "Doblá una hoja de papel cuarenta y dos veces y, en la cuenta, llegás a la Luna.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Parece mentira, pero se resuelve con una calculadora.", "estilo": "Cercano, ritmo marcado."},
+    {"texto": "Una hoja común tiene unos cero coma uno milímetros de grosor.", "estilo": "Informativo, claro."},
+    {"texto": "Cada doblez duplica el grosor: dos, cuatro, ocho, dieciséis.", "estilo": "Ritmo marcado, acelerando."},
+    {"texto": "Con cuarenta y dos dobleces, la pila mide unos cuatrocientos cuarenta mil kilómetros.", "estilo": "Golpe seco, con asombro."},
+    {"texto": "La Luna está, en promedio, a trescientos ochenta y cuatro mil kilómetros, según la NASA.", "estilo": "Informativo, claro."},
+    {"texto": "Ojo: en la vida real no se puede. El récord con una sola hoja son doce dobleces, de Britney Gallivan, en dos mil dos, con un papel higiénico larguísimo.", "estilo": "Matiz honesto, cercano."},
+    {"texto": "Probá con una hoja y contá hasta dónde llegás.", "estilo": "Directo, cómplice."},
+    {"texto": "¿Cuántos dobleces creías que hacían falta?", "estilo": "Cercano, invitando."},
+    {"texto": "Y mandáselo al que dice que con una hoja no se llega a ningún lado.", "estilo": "Cómplice, con humor."}
+  ]
+}

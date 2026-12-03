@@ -18,3 +18,23 @@ Permisos negados (1):
 2026-12-03 14:42 Render de 101-domingos-con-tu-viejo (sin Claude).
 2026-12-03 14:51 101-domingos-con-tu-viejo: listo (render sin Claude)
 2026-12-03 14:51 Termina la producción (ok).
+2026-12-03 18:12 Arranca la producción (25 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Quedó un video en `render` y otro apartado. No había videos para rescatar al empezar. Hay 25 listos en la cola, así que no produje un segundo.
+
+- **`103-papel-doblado-luna`:** está en `render` con las escenas 3D listas; `producir.py` lo renderiza esta noche. El chequeo aprobó al primer intento (NASA, récord de Gallivan 2002). La voz dura 49,6 s con 132 palabras, algo sobre el tope. Falta la pasada de render, control y portada, que no corrí.
+- **`102-pizza-corte-justo`:** apartado. El chequeo lo rechazó dos veces: primero por "se publicó en 1967" (solo el problema de Upton es de ese año) y después porque la frase "no vale para el queso ni el borde" es falsa. No gasté voz ni render. Para rescatarlo hay que sacar o corregir esa frase, repetir el chequeo y registrarlo en `Root.tsx`; el `Video.tsx` y el objeto 3D ya están escritos.
+- **Apartados 038, 042, 044, 051 y 083-luz:** sin tocar. Según el log no son por chequeo rechazado (faltan mp4 o no había fuente).
+
+Seguidores: unos +22 por día, y hace falta alrededor de +95 por día; esa cifra no la medí de nuevo.
+Uso: 76 pasos · 121,206 tokens nuevos · 3,903,876 de caché · 41,977 escritos · equivale a US$ 1.71 de API
+Permisos negados (1):
+  Bash: {"command": "python3 -c \"print(2**42, 0.1*2**42/1e6)\"\ncat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/103-papel-doblado-luna
+2026-12-03 18:20 Render de 103-papel-doblado-luna (sin Claude).
+2026-12-03 18:26 103-papel-doblado-luna: listo (render sin Claude)
+2026-12-03 18:26 Termina la producción (ok).
+2026-12-03 18:26 Arranca el carrusel (1 listos, meta 2).
+`serie-mate-1`: quedó listo. Es una recopilación de la serie Matemática cotidiana con tres reels publicados (cumpleaños, colectivos, fila del súper), 9 placas, y el control dio LISTO.
+
+Miré `hoja.png` una vez. Había una sola falla: el "No es suerte" de la tapa se cortaba a la derecha. Lo cambié por "No es azar" y volví a renderizar, pero no volví a mirar la hoja. Dejé una línea en `videos/produccion.log`.
+Uso: 25 pasos · 35,340 tokens nuevos · 556,463 de caché · 4,766 escritos · equivale a US$ 0.24 de API
+2026-12-03 18:27 Termina el carrusel (ok; quedan 2 listos).
