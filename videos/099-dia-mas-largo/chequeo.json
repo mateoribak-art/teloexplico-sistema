@@ -1,0 +1,84 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las cifras coinciden con timeanddate.com y con una segunda fuente independiente (sunrise-sunset.org; Ushuaia además WeatherSpark): Ushuaia 4:51-22:11 = 17 h 20 min en las tres fuentes; Buenos Aires 5:37-20:06 = 14 h 28 min en las dos; Salta 13 h 40 min en timeanddate y 13 h 42 min 47 s (puesta 20:07:55) en sunrise-sunset.org. Esa diferencia de 2-3 min en Salta es de convención (timeanddate usa el horizonte estándar de -0,833 grados; mi cálculo a mano con latitud 24,79 S y declinación -23,44 da 13 h 40,6 min, o sea coincide con timeanddate), así que 'ocho y diez' y '13 h 40' se sostienen, pero conviene saber que otra tabla da 20:08. Aritmética correcta: 17:20 - 13:40 = 3:40 (con la otra tabla de Salta serían 3:37, igual redondea a 'tres horas y cuarenta' solo con timeanddate; es consistente con la fuente declarada). Explicación del eje y 'en junio, al revés' correctas. No hay afirmaciones de salud, seguridad ni plata, ni afirmaciones dudosas o falsas. Pendiente no bloqueante: no hay tabla oficial argentina (SHN/Observatorio) para 2026; la verificación cruzada es con tablas astronómicas calculadas, no con una institución local. El campo 'destinatario' dice 'casi cuatro horas' (3 h 40), pero es metadata interna y no se dice en el video ni en el caption.",
+  "afirmaciones": [
+    {
+      "texto": "El 21 de diciembre (2026), en Ushuaia amanece casi a las cinco (4:51) y anochece pasadas las diez (22:11).",
+      "fuente": "timeanddate.com/sun/argentina/ushuaia; sunrise-sunset.org (4:51:25 y 22:11:28); WeatherSpark (4:51 y 22:11)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Salta, ese mismo día, el sol se va a las ocho y diez.",
+      "fuente": "timeanddate.com/sun/argentina/salta (20:10); sunrise-sunset.org da 20:07:55; cálculo propio con horizonte estándar da 20:10",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Es el solsticio, el día más largo del año (en el hemisferio sur).",
+      "fuente": "NASA Watch the Skies (December solstice brings winter/summer seasons); timeanddate.com/calendar/december-solstice.html; sunrise-sunset.org marca el 21/12 como día más largo en Ushuaia, Buenos Aires y Salta. Solsticio 2026: 21/12 a las 20:50 UTC (17:50 hora argentina)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El día más largo no dura lo mismo en todo el país.",
+      "fuente": "Se deduce de las tres duraciones verificadas (timeanddate.com y sunrise-sunset.org)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ushuaia tiene 17 h 20 min de luz.",
+      "fuente": "timeanddate.com (17:20:01); sunrise-sunset.org (17:20:03); WeatherSpark (17 h 20 min)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Buenos Aires tiene 14 h 28 min de luz (puesta 20:06 en el contexto del pedido).",
+      "fuente": "timeanddate.com (14:28:51, puesta 20:06); sunrise-sunset.org (14:28:52, puesta 20:06:06)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Salta tiene 13 h 40 min de luz.",
+      "fuente": "timeanddate.com (13:40:52); sunrise-sunset.org (13:42:47, diferencia de convención de horizonte); cálculo propio 13 h 40,6 min",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Entre Ushuaia y Salta hay 3 h 40 min más de sol, el mismo día.",
+      "fuente": "Aritmética: 17:20 - 13:40 = 3:40, sobre cifras de timeanddate.com (con sunrise-sunset.org serían 3 h 37 min)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En diciembre el sur de la Tierra apunta hacia el sol (inclinación del eje).",
+      "fuente": "NASA Watch the Skies (nasa.gov/blogs/watch-the-skies/2021/12/20/december-solstice-brings-winter-summer-seasons/); Big Think; EarthSky. Simplificación correcta: el hemisferio sur está inclinado hacia el Sol",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cuanto más al sur, más largo el día (en diciembre, dentro de Argentina).",
+      "fuente": "timeanddate.com/calendar/december-solstice.html (la diferencia crece con la distancia al ecuador); coincide con las tres duraciones verificadas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Las horas son entre que sale y se pone el sol; después queda un rato de luz de atardecer.",
+      "fuente": "Definición estándar de duración del día y crepúsculo civil (sunrise-sunset.org Salta: crepúsculo civil termina 20:33, unos 25 min después de la puesta)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En junio, al revés (cuanto más al sur, menos luz).",
+      "fuente": "Simetría estacional del mismo mecanismo, NASA Watch the Skies (solsticio de junio: hemisferio sur con el día más corto); timeanddate.com/calendar/december-solstice.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'cálculo para 2026' y fuente timeanddate.com (21/12/2026).",
+      "fuente": "timeanddate.com/sun/argentina/{ushuaia,buenos-aires,salta}?month=12&year=2026",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "titulo": "Why your tire pressure light comes on when it gets cold",
+  "serie": "ciencia",
+  "fondo": "oscuro",
+  "receta": "situacion cotidiana + regla guardable con numero + pregunta de una palabra",
+  "pilar": "casa / auto (invierno)",
+  "destinatario": "se lo manda alguien cuyo tablero se prendio con la primera helada a un amigo que ignora esa luz",
+  "interaccion": {
+    "guardar": "Pressure drops about 1 psi for every 10 F drop in air temperature. Check monthly with a gauge, tires cold, and inflate to the number on the driver's door jamb sticker.",
+    "comentar": "Has your tire light come on this week? Yes or no?"
+  },
+  "fuentes": [
+    "AAA, How Temperature Changes Affect Your Tire Pressure (about 1 psi per 10 F drop)",
+    "Consumer Reports: check tires with a gauge at least once a month",
+    "NHTSA: recommended pressure is on the vehicle placard (driver door jamb), not the tire sidewall"
+  ],
+  "frases": [
+    {"texto": "That tire light came on the first cold morning, and your tires probably aren't leaking.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "It's just physics.", "estilo": "Short and flat."},
+    {"texto": "Cold air takes up less room, so the pressure in your tires drops.", "estilo": "Clear, simple."},
+    {"texto": "AAA says about one psi for every ten degrees the temperature falls.", "estilo": "Informative, confident."},
+    {"texto": "So a thirty degree drop overnight can cost you around three psi.", "estilo": "Informative, calm."},
+    {"texto": "Heads up: the light can also mean a real leak, so check the tires with a gauge instead of guessing.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: check them at least once a month, when the tires are cold, and fill to the number on the sticker inside your driver's door, not the number on the tire.", "estilo": "Clear, steady, helpful."},
+    {"texto": "So, has your tire light come on this week? Yes or no?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the friend who's been driving around with that light on since November.", "estilo": "Playful and funny."}
+  ]
+}

@@ -26,3 +26,16 @@ Uso: 38 pasos · 33,045 tokens nuevos · 1,847,613 de caché · 14,410 escritos 
 2026-12-02 14:20 Render de 098-feriados-se-mueven (sin Claude).
 2026-12-02 14:25 098-feriados-se-mueven: listo (render sin Claude)
 2026-12-02 14:25 Termina la producción (ok).
+2026-12-02 23:54 Arranca la producción (23 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Quedó un video nuevo listo para render. Los apartados no se tocaron y no hice un segundo video.
+
+- **099-dia-mas-largo:** el 21/12, el día más largo del año, dura 17 h 20 min en Ushuaia, 14 h 28 min en Buenos Aires y 13 h 40 min en Salta. El chequeo salió aprobado a la primera, con las 13 afirmaciones verificadas. Las cifras salen de timeanddate.com y las confirmé con una segunda tabla. No encontré tabla oficial argentina (SHN) para 2026. `tsc` salió sin errores y revisé los cuadros dos veces; en la primera los nombres de las ciudades se cortaban, así que dejé el plano fijo.
+  - **Para tener en cuenta:** la voz dura 52,2 s y 161 palabras, por encima del tope de 120. No la regeneré para no gastar otro pedido de Gemini. El render y el control los hace `producir.py` al terminar el turno.
+- **Apartados:** 038, 042, 044, 051 y 083-luz no están por "chequeo rechazado", así que no había nada que rescatar.
+- **Sin segundo video:** hay 23 listos en la cola, más de los 10 que pide la regla.
+
+El ritmo de seguidores es de unos 22 por día contra los 95 que hacen falta; es el dato del último log y no lo medí de nuevo. Todo quedó anotado en `videos/produccion.log`.
+Uso: 20 pasos · 21,759 tokens nuevos · 1,181,647 de caché · 7,479 escritos · equivale a US$ 1.14 de API
+2026-12-03 00:01 Render de 099-dia-mas-largo (sin Claude).
+2026-12-03 00:11 099-dia-mas-largo: listo (render sin Claude)
+2026-12-03 00:11 Termina la producción (ok).

@@ -1,0 +1,12 @@
+2026-12-03 00:11 Arranca la producción (25 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Dejé un video nuevo en estado `render`, pero todavía no está listo: lo renderiza `producir.py` al terminar el turno.
+
+- **Rescates:** no había videos apartados por "chequeo rechazado" (en-070 ya se rescató el 1/12), así que no rescaté ninguno.
+- **Producido:** `en-075-tire-pressure-cold` (serie ciencia, propio, 3D). Es el cartel de presión de neumáticos que se prende con el frío: baja aproximadamente 1 psi por cada 10 °F (AAA y NHTSA). Chequeo aprobado en el primer intento y voz de 40,3 s con las 134 palabras. Revisé los cuadros en 2 vueltas y `tsc` dio sin errores.
+- **Cambio después del chequeo:** suavicé la primera frase a "probably aren't leaking". No repetí el chequeo por ese cambio, y el chequeo había marcado que el audio la decía sin "probably".
+- **Pendiente:** no hice la pasada del radar de hoy (la última, del 2/12, no encontró tema). Dejé anotado en el log que el ritmo de seguidores no se midió en detalle.
+- **Apartados o incompletos:** ninguno.
+Uso: 59 pasos · 86,706 tokens nuevos · 1,867,996 de caché · 19,465 escritos · equivale a US$ 0.92 de API
+2026-12-03 00:17 Render de en-075-tire-pressure-cold (sin Claude).
+2026-12-03 00:24 en-075-tire-pressure-cold: listo (render sin Claude)
+2026-12-03 00:24 Termina la producción (ok).

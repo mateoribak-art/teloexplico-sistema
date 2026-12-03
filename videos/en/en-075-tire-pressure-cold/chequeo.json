@@ -1,0 +1,61 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (AAA, NHTSA, Consumer Reports). Unidades en F y psi correctas; 1 psi por 10 F es consistente con 'a 30 F drop = around 3 psi'. Sin afirmaciones falsas ni anecdotas dudosas. Observacion menor (no bloqueante): algunas paginas de AAA dan 1-2 psi por 10 F; la frase dice 'about one psi', que es la cifra principal de AAA, y 'around three psi' queda dentro de lo respaldado. Ademas el TPMS suele encenderse recien con ~25% menos de la presion recomendada, por eso la frase dice 'can also mean a real leak' y 'can cost you', con el matiz correcto.",
+  "afirmaciones": [
+    {
+      "texto": "Cold air takes up less room, so the pressure in your tires drops.",
+      "fuente": "AAA, How Temperature Changes Affect Your Tire Pressure (https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure); ley de los gases (aire contraido al enfriarse)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "AAA says about one psi for every ten degrees the temperature falls. (caption: about 1 psi for every 10°F)",
+      "fuente": "AAA (Club Alliance): 'Tire pressure decreases about 1 PSI for every 10-degree Fahrenheit drop in temperature.' Otras paginas de AAA dan 1-2 psi por 10 F; la atribucion 'about one psi' es textual de AAA.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So a thirty degree drop overnight can cost you around three psi. (caption: a 30°F drop can cost you around 3 psi)",
+      "fuente": "Calculo directo de AAA (1 psi / 10 F x 30 F = 3 psi). AAA tambien indica que un descenso de 20-30 grados puede bajar la presion por debajo de lo recomendado de un dia para otro. Frase en F en el audio ('degrees') y caption en °F: consistente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That tire light came on the first cold morning, and your tires are not leaking. / Your tires probably aren't leaking, it's physics (caption)",
+      "fuente": "AAA y Consumer Reports: la baja de temperatura reduce la presion y puede encender el TPMS; el TPMS suele alertar con ~25% por debajo de la presion recomendada. El audio afirma 'are not leaking' sin 'probably', pero el matiz de fuga real se aclara en la frase siguiente y el caption dice 'probably'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: the light can also mean a real leak, so check the tires with a gauge instead of guessing.",
+      "fuente": "AAA (la luz no se debe ignorar aunque se apague) y Consumer Reports (usar manometro; el TPMS es solo una alerta)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "check them at least once a month",
+      "fuente": "AAA: 'at least once a month and always before a long road trip'; NHTSA: 'Check the pressure of all tires, including your spare, at least once a month when the tires are cold'; Consumer Reports: manometro en las cuatro ruedas y el repuesto al menos una vez al mes",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "when the tires are cold",
+      "fuente": "NHTSA y AAA: 'cold' = el auto no se manejo por al menos tres horas. La frase no define 'cold'; sugerencia opcional: 'when the tires are cold, meaning the car hasn't been driven for a few hours'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "fill to the number on the sticker inside your driver's door, not the number on the tire.",
+      "fuente": "NHTSA (https://www.nhtsa.gov/vehicle-safety/tires y summer driving tips): la presion recomendada esta en la etiqueta/placard del lado del conductor (borde de puerta/pilar B) o en el manual; el numero del costado del neumatico es la presion maxima, no la recomendada. 49 CFR 571.110 define la ubicacion del placard.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: AAA; Consumer Reports; NHTSA. (caption)",
+      "fuente": "AAA, NHTSA y Consumer Reports confirmados (CR via excerpts; algunas paginas de CR estan tras paywall, el contenido de mensualidad con manometro coincide con AAA y NHTSA)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ],
+  "version_verificada": null
+}

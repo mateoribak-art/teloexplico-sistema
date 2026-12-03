@@ -96,5 +96,6 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-067-windshield-ice] Hot water on a frozen windshield can crack it (AAA, Safelite; thermal shock)
 - [ ] Does hot water freeze faster than cold? (Mpemba effect: evidence is mixed → "scientists still argue")
 - [ ] Why is the sky blue but sunsets orange?
+- [usada → en-075-tire-pressure-cold] Tire pressure light in the cold: ~1 psi per 10 °F (AAA, NHTSA)
 - [usada → en-074-poinsettia] Are poinsettias deadly to pets and kids? (Poison Control, ASPCA; myth)
 - [usada → en-022-ears-pop] Why do your ears pop on a plane?
