@@ -1,14 +1,5 @@
 [
  {
-  "id": "10281413-es-animador",
-  "creado": "2026-10-28T14:14",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-28T14:14"
- },
- {
   "id": "mvswmo1x-voz",
   "creado": "2026-10-28T23:23",
   "empleado": "en/voz",
@@ -551,5 +542,15 @@
    "videos/102-pizza-corte-justo/guion.json",
    "videos/cola.json"
   ]
+ },
+ {
+  "id": "12040544-en-chequeo",
+  "creado": "2026-12-04T05:44",
+  "empleado": "en/chequeo",
+  "firma": "bef503fc0c1b",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Nueva York (@letmeexplain.us), Grace (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): en-079-fireplace-ashes.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\nen-079-fireplace-ashes: chequeo rechazado 2 veces: cifra de 4 dias de Fairfax sin fuente leida (PDF ilegible)\nRegistro:\nen-073-soda-pop-coke: aprobado — Todas las afirmaciones regionales y la línea pop/soda por el oeste de Nueva York y Pennsylvania coinciden con Wikipedia (Names for soft drin\nen-074-poinsettia: aprobado — Segundo chequeo con busqueda web. Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra fuentes primarias (Poison C\nen-075-tire-pressure-cold: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (AAA, NHTSA, Consumer Reports). Unidades en F y psi correctas;\nen-076-best-by-date: aprobado — Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra USDA FSIS y FDA; ninguna es falsa o dudosa. Los problemas del\nen-077-burn-butter: aprobado — Todas las afirmaciones (salud/seguridad) están verificadas con fuentes de EE. UU. (Cruz Roja Americana, MedlinePlus/NLM, Mayo Clinic) y las \nen-078-charge-overnight: aprobado — Segunda pasada con fuentes primarias (Apple Support 105105 y 108055 leidas via web). Todas las afirmaciones de seguridad (bateria) estan ver\nen-079-fireplace-ashes: rechazado — Por una sola afirmacion: 'Fairfax ",
+  "actualizado": "2026-12-04T05:44"
  }
 ]
