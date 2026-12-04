@@ -25,3 +25,16 @@ Uso: 19 pasos · 18,055 tokens nuevos · 1,102,160 de caché · 6,557 escritos �
 2026-12-04 15:20 Render de 105-comida-afuera-dos-horas (sin Claude).
 2026-12-04 15:25 105-comida-afuera-dos-horas: listo (render sin Claude)
 2026-12-04 15:25 Termina la producción (ok).
+2026-12-04 19:46 Arranca la producción (26 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Produje un video (`106-perro-pirotecnia`) y quedó en estado `render`. El render real y el control los hace `producir.py` al terminar el turno, así que todavía no está en `listo`.
+
+- **Rescates:** no había ninguno. Los apartados (038, 042, 044, 051, 083-luz) no fueron por chequeo rechazado. Con ~25 videos listos en la cola, no produje un segundo video.
+- **`106-perro-pirotecnia`:**
+  - Tema: los cohetes de Nochebuena y el perro atado en el patio. Antes descarté la batería del auto parado, porque solo había blogs y las cifras no coincidían.
+  - Chequeo: lo hizo un subagente aparte y lo aprobó al primer intento con RSPCA, PDSA y Humane Society International. Una observación menor: la RSPCA es de Inglaterra y Gales, así que "británica" es una simplificación.
+  - Voz y control técnico: 39,6 s, 109 de 109 palabras, `tsc` sin errores, 2 vueltas de cuadros. Objeto 3D nuevo en `motor/src/kit3d/objetos/PerroCohetes.tsx`.
+- **Pendiente:** en la hoja final hay un sol sobre cielo nocturno en la escena del paseo, que es una licencia visual. Quedó así por el tope de 2 vueltas de revisión.
+Uso: 46 pasos · 108,502 tokens nuevos · 2,549,536 de caché · 20,862 escritos · equivale a US$ 1.16 de API
+2026-12-04 19:52 Render de 106-perro-pirotecnia (sin Claude).
+2026-12-04 20:03 106-perro-pirotecnia: listo (render sin Claude)
+2026-12-04 20:03 Termina la producción (ok).

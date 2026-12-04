@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Chequeo nuevo con busqueda y lectura de las fuentes (no copiado del video 075). Todas las afirmaciones, incluidas las de seguridad vial (visibilidad al manejar), estan verificadas en manuales de Mazda (mazdausa.com / owners-manual.mazda.com) y Kia (ownersmanual.kia.com) y en AAA. Las atribuciones a Mazda y Kia son fieles: Mazda3 dice 'Use the air-conditioning system to defog the windows and dehumidify the air'; Kia SG2 2027 US dice 'decrease the humidity inside the vehicle by operating the air conditioning system'; Mazda (MX-30, Mazda3 2022) lista 'Switching to recirculate mode' entre lo que empaña mas facil el vidrio; Mazda dice que desempanar con la temperatura en frio 'will cause the outside of the windshield to fog up'. No hay cifras, anecdotas ni afirmaciones probables/dudosas/falsas. Aclaracion: los manuales varian por modelo y año; el texto del video dice 'manuals say' en general, y las frases especificas de recirculacion y frio estan correctamente atribuidas solo a Mazda. Nota menor: Kia advierte ademas bajar el ventilador/cambiar de modo en clima muy humedo con enfriamiento; el video lo atribuye solo a Mazda y no lo contradice. 'Use warm air' es el consejo de AAA ('full heat') y de Mazda (opuesto al frio, que llama peligroso).",
+  "afirmaciones": [
+    {
+      "texto": "Your windshield fogs up, and you wipe it with your hand. And it fogs right back, because the moisture is still there.",
+      "fuente": "AAA (cluballiance.aaa.com/the-extra-mile/advice/car/defog-your-vehicles-windows): el vidrio empaña cuando contrasta con el aire y la humedad condensa; la solucion es sacar la humedad (aire seco de afuera, calor). Univ. de Illinois (van.physics.illinois.edu/qa/listing.php?id=1511). Sin cifra de tiempo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fog is moisture inside the car sticking to cold glass.",
+      "fuente": "AAA (mismo articulo): 'Fogged windows occur whenever the temperature of your windows contrasts greatly with the air around it' y la humedad condensa en gotas. Kia TK1 2026 (ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00254.html): humedad en la cabina puede generar condensacion en el parabrisas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Mazda and Kia owner's manuals say the same thing: turn the air conditioner on, because it dries the air.",
+      "fuente": "Mazda3 (owners-manual.mazda.com/gen/en/mazda3/mazda3_8gd7ee17h/contents/06010100.html): 'Use the air-conditioning system to defog the windows and dehumidify the air.' Kia SG2 2027 US (ownersmanual.kia.com/full_webhelp/SG2/2027/en_US/topics/t00309.html): 'Turn on the air conditioning system', 'decrease the humidity inside the vehicle by operating the air conditioning system', 'dehumidified heating'. Mazda CX-5 (mazdausa.com/static/manuals/2020/cx-5/contents/06010305.html) y Kia TK1 2026: en desempanar el A/C se activa automaticamente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And switch off recirculation. Mazda says that with it on, the glass fogs up more easily.",
+      "fuente": "Mazda MX-30 (mazdausa.com/static/manuals/2023/mx-30/contents/06011204.html) y Mazda3 2022 (mazdausa.com/static/manuals/2022/mazda3/contents/06010403.html): 'Be careful that the windows do not fog up when doing any of the following: Switching to recirculate mode, Turning off the air conditioner.' La atribucion es solo a Mazda, como corresponde. Respaldo de la parte 'switch off recirculation': AAA (apagar recirculacion para traer aire seco de afuera); Kia TK1 2026: recirculacion con A/C apagado puede aumentar la humedad y la condensacion en el parabrisas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: Mazda warns that defogging with the temperature set to cold can fog the outside of the windshield. Use warm air.",
+      "fuente": "Mazda MX-30 (06011204.html) y Mazda3 2022 (06010403.html): usar el desempañador con la temperatura en frio 'is dangerous as it will cause the outside of the windshield to fog up. Your vision will be hampered, which could lead to a serious accident.' El video dice 'can fog' (mas suave que el manual, sin exagerar). Kia BD 2022 (ownersmanual.kia.com/full_webhelp/BD/2022/en_GB/topics/chapter4_25.html) coincide: en enfriamiento con clima muy humedo el exterior del parabrisas puede empañarse con perdida de visibilidad. 'Use warm air': AAA recomienda calor al maximo para empañado interior.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: A/C on, recirculation off, warm air.",
+      "fuente": "Sintesis de las fuentes anteriores (Mazda3/MX-30/CX-5: en desempanar A/C se enciende y se selecciona aire exterior automaticamente; Kia TK1 2026 igual; AAA: calor y sin recirculacion).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Do you wipe it with your hand or your sleeve? One word. / Send this to the friend who drives with a foggy windshield.",
+      "fuente": "Pregunta y llamado a la accion, sin contenido factico.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: Mazda owner's manual (Windshield Defrosting and Defogging), Kia owner's manual (Defrosting/defogging the windshield). Everyday science #10 · Follow @letmeexplain.us so you don't miss #11.",
+      "fuente": "Los manuales existen con esos titulos (Mazda: 'Windshield Defrosting and Defogging' en mazdausa.com; Kia: tema de defrosting/defogging en ownersmanual.kia.com). Numeracion #10/#11 es interna de la serie (no verificable externamente, no es afirmacion factica del mundo).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

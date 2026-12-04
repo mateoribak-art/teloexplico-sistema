@@ -28,3 +28,11 @@ Uso: 15 pasos · 10,438 tokens nuevos · 854,221 de caché · 2,500 escritos · 
 2026-12-04 15:29 Render de en-081-ice-thickness (sin Claude).
 2026-12-04 15:34 en-081-ice-thickness: listo (render sin Claude)
 2026-12-04 15:34 Termina la producción (ok).
+2026-12-04 20:03 Arranca la producción (28 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo:** `en-082-foggy-windshield` (adaptado de 075, serie ciencia #10, 3D) quedó en estado `render`. El chequeo lo aprobó a la primera, la voz dura 39,5 s, `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Falta el render, que hace `producir.py`.
+- **Rescates:** no había ningún video apartado por chequeo rechazado, así que no rescaté ninguno.
+- **Incompletos o apartados:** ninguno. Recorté el `log` de hoy porque ya había tres entradas (en-079, en-080, en-081) y la cola tiene muchos `listo`, así que este es el cuarto video del día.
+Uso: 43 pasos · 100,148 tokens nuevos · 1,901,425 de caché · 12,816 escritos · equivale a US$ 0.90 de API
+2026-12-04 20:08 Render de en-082-foggy-windshield (sin Claude).
+2026-12-04 20:29 en-082-foggy-windshield: listo (render sin Claude)
+2026-12-04 20:29 Termina la producción (ok).

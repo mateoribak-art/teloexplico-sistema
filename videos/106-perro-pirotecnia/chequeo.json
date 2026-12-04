@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad y salud estan verificadas contra las fuentes citadas, las tres atribuciones (RSPCA, PDSA, Humane Society International) corresponden a quien lo dice, no hay cifras ni anecdotas dudosas, y ninguna afirmacion es falsa. Observaciones menores no bloqueantes: (1) la RSPCA opera en Inglaterra y Gales (Escocia tiene la SSPCA), asi que 'britanica' / 'del Reino Unido' es una simplificacion aceptable pero mas exacto seria 'de Inglaterra y Gales'; (2) la pagina de HSI sobre fuegos artificiales (hsi.org/news-media/fireworks-how-to-keep-animals-safe) redirige a humaneworld.org y no pude abrirla completa; el consejo de tele/musica y cortinas de HSI se confirmo por el resumen de busqueda del sitio de HSI y, de forma independiente, por la pagina de la RSPCA que dice lo mismo.",
+  "afirmaciones": [
+    {
+      "texto": "Empiezan los cohetes de Nochebuena, y tu perro esta atado en el patio.",
+      "fuente": "Escenario/situacion planteada, no una afirmacion fáctica verificable (sin fuente primaria necesaria)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La RSPCA, la protectora de animales britanica, aconseja no dejarlo atado afuera con los fuegos artificiales.",
+      "fuente": "RSPCA: Pets and fireworks, https://www.rspca.org.uk/adviceandwelfare/fireworks/pets ('Never tie a dog outside, leave it in a car, or take it to a display')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Adentro, armale un rincon seguro antes de que empiecen.",
+      "fuente": "RSPCA (https://www.rspca.org.uk/adviceandwelfare/fireworks/pets: crear un espacio seguro y llevar al perro ahi antes de que empiecen) y PDSA (https://pdsa.org.uk/get-involved/our-campaigns/fireworks-leaflet/pets-and-fireworks: lugar para esconderse)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cerra cortinas y persianas para tapar los destellos.",
+      "fuente": "RSPCA (cerrar ventanas y cortinas para reducir ruido y destellos); PDSA (cerrar cortinas); HSI (cortinas o persianas)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Prende la tele o musica: el ruido de fondo ayuda a disimular los estallidos, dice Humane Society International.",
+      "fuente": "Humane Society International, 'Fireworks: how to keep animals safe' (hsi.org, hoy redirigida a humaneworld.org): cerrar cortinas y poner TV o musica tranquila para tapar el ruido. Coincide con RSPCA ('Play music or TV to mask the bangs') y PDSA (musica con ritmo constante)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y sacalo a pasear con luz, mucho antes de que empiecen, aconseja la PDSA.",
+      "fuente": "PDSA, https://pdsa.org.uk/get-involved/our-campaigns/fireworks-leaflet/pets-and-fireworks ('well before dark and before fireworks start'); tambien RSPCA y HSI",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: si cada vez se desespera, consultá a tu veterinario.",
+      "fuente": "PDSA ('Contact your vet if your pet is very distressed') y RSPCA (consultar al veterinario por miedo a largo plazo)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: La RSPCA (protectora de animales del Reino Unido) aconseja no dejarlo atado afuera durante los fuegos artificiales.",
+      "fuente": "RSPCA, https://www.rspca.org.uk/adviceandwelfare/fireworks/pets",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: rincon seguro adentro, cortinas cerradas, tele o musica (Humane Society International) y el paseo con luz, mucho antes (PDSA).",
+      "fuente": "HSI (tele/musica, cortinas), PDSA (paseo antes de oscurecer), RSPCA (rincon seguro)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Ojo: si cada vez se desespera, consultá a tu veterinario. / Fuentes: RSPCA, PDSA, Humane Society International.",
+      "fuente": "PDSA y RSPCA; las tres fuentes listadas existen y dicen lo atribuido",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Tu perro se esconde o se te pega encima? / Guardalo y mandaselo al que deja al perro atado en el patio.",
+      "fuente": "Pregunta y llamado a la accion, no afirmaciones fácticas",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

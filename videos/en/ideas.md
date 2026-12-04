@@ -27,6 +27,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-015-rain-smell (rescatado: "some people can pick up geosmin at as little as five ppt")] 004-olor-a-lluvia · Why rain smells like that (petrichor, geosmin) — serie: ciencia
 - [intentada → en-014-birthday-pairs, apartado: solo atribución de fuentes (citar solo Wikipedia "Birthday problem" para 23/40/70 y el efecto no uniforme); cifras verificadas] 017-paradoja-cumpleanos · How many people for two to share a birthday? (23 → 50 %) — serie: mate
 - [usada → en-026-el-nino-winter] 016-el-nino-clima · El Niño / La Niña: what it means for your winter in the U.S. (NOAA CPC: verificar el estado ENSO ACTUAL) — serie: clima
+- [usada → en-082-foggy-windshield] 075-parabrisas-empanado · Foggy windshield: A/C on, recirculation off, warm air (Mazda/Kia manuals) — serie: ciencia
 - [ ] 020-pava-se-corta (3D) · Why does an electric kettle switch itself off? (las pavas eléctricas son menos comunes en EE. UU.: evaluar; si el gancho no funciona allá, descartar) — serie: pordentro
 - [usada → en-047-dog-people-food] 046-perro-no-comas · Foods dogs can't eat (ASPCA) — serie: casa
 - [usada → en-051-reheated-rice] 034-arroz-recalentado · Reheating rice left out doesn't fix it (USDA 2 h rule, CDC MMWR 1994) — serie: cocina
