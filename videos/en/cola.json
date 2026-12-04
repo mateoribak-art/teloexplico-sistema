@@ -2596,7 +2596,7 @@
  {
   "slug": "en-079-fireplace-ashes",
   "tema": "Fireplace ashes: metal container, outside, 10 ft, wait days (USFA; own; casa)",
-  "estado": "produccion",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -2617,6 +2617,16 @@
     "estado": "produccion",
     "cuando": "2026-12-04T12:00",
     "motivo": "oficina: cifra de Fairfax quitada del guion y caption, chequeo aprobado; falta voz/escenas/render"
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-04T08:11",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-04T08:21",
+    "motivo": "render sin Claude"
    }
   ]
  },

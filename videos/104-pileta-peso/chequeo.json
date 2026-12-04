@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones son verificadas o aritmética comprobada, y la frase ya lleva el matiz que corresponde. Aritmética: V = pi x 1,5^2 x 0,5 = 3,534 m3 = 3.534 L, redondeado a unos 3.500 L; 1 L de agua = ~1 kg, así que ~3.500 kg (más de 3 toneladas); 3.500 / 20 = 175 bidones (con 3.534 serían 176,7, el redondeo es coherente con el 'unos'). El bidón de dispenser de 20 L es el estándar en tiendas argentinas (Easy, Fravega, Mercado Libre). Las piletas reales de 305 cm x 76 cm tienen entre 3.638 L (Bestway 57266) y 4.485 L (Intex) a tope, así que con 0,5 m de agua (~3.500 L) el orden de magnitud es correcto y el 'más de tres toneladas' es conservador. El supuesto de 0,5 m de agua está explícito en el guion y el caption, y el aviso 'es una cuenta aproximada, mirá la capacidad en la caja' cubre la variación por modelo. Seguridad: el consejo de piso firme y consultar a un profesional en balcón o terraza es prudente y no hace afirmaciones numéricas riesgosas. Sin correcciones necesarias. Observación menor opcional: el guion dice 'de ancho' para una pileta redonda (es diámetro); no es error fáctico.",
+  "afirmaciones": [
+    {
+      "texto": "Esa pileta de lona de tres metros que armás en el patio, llena, pesa más de tres toneladas.",
+      "fuente": "Cuenta propia (cilindro 3,53 m3 = ~3.534 kg) contrastada con fichas de piletas de 305 x 76 cm en Argentina: Bestway 57266 3.638 L, Intex 4.485 L (Megatone, Fravega); con 0,5 m de agua >3 t se sostiene",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Un litro de agua pesa, más o menos, un kilo.",
+      "fuente": "NIST (nist.gov, historia de la definición del kilogramo: masa de un litro de agua); BIPM, el kilo se definió históricamente así y hoy sigue dentro de ~30 ppm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tres metros de ancho y medio metro de agua son unos tres mil quinientos litros.",
+      "fuente": "Aritmética: pi x 1,5^2 x 0,5 = 3,534 m3 = 3.534 L; redondeo a 'unos' 3.500",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tres mil quinientos litros son unos tres mil quinientos kilos.",
+      "fuente": "Aritmética + densidad del agua ~1 kg/L (NIST)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Es como juntar ciento setenta y cinco bidones de veinte litros, los del dispenser.",
+      "fuente": "3.500 / 20 = 175; bidón de dispenser de 20 L: Easy Argentina (dispenser pedestal 20 Lts), Fravega, Mercado Libre Argentina (bidón/botellón 20 lts)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: es una cuenta aproximada. Cada modelo tiene su capacidad real, mirá la de tu pileta en la caja.",
+      "fuente": "Capacidades reales de piletas de ~305 cm varían de 3.638 a 4.678 L según modelo (Megatone, Fravega)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Armala sobre un piso firme y parejo, y si es un balcón o una terraza, consultá antes con un profesional.",
+      "fuente": "Recomendación de prudencia, sin cifra; el peso (>3 t) justifica la consulta estructural. Sin fuente primaria específica, pero no afirma un hecho riesgoso: deriva de la cuenta verificada",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardate la regla: litros de agua, kilos de peso. / Guardalo: litros de agua = kilos de peso.",
+      "fuente": "NIST (densidad del agua ~1 kg/L); la igualdad es aproximada y a temperatura ambiente la diferencia es menor al 1 por ciento",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Una pileta de 3 metros de ancho con medio metro de agua tiene unos 3.500 litros, o sea unos 3.500 kilos. Es como juntar 175 bidones de 20 litros.",
+      "fuente": "Misma aritmética que arriba (3.534 L)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Fuentes: NIST / BIPM (el kilo y el litro de agua); cuenta propia con el volumen de un cilindro (radio 1,5 m, altura 0,5 m).",
+      "fuente": "NIST kilogram history (nist.gov/si-redefinition/kilogram-focus-history); no se abrió página del BIPM directamente, pero NIST confirma el dato",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

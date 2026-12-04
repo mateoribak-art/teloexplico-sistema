@@ -1,0 +1,28 @@
+{
+  "titulo": "Tu pileta de lona de tres metros, llena, pesa más de tres toneladas",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "Escala doméstica (tarjetas lado a lado: litros, kilos, bidones) + pasos numerados; un solo acento",
+  "pilar": "casa",
+  "interaccion": ["comentar", "guardar"],
+  "destinatario": "se lo manda una vecina a su vecino que quiere armar la pileta de lona en el balcón o la terraza, para que haga la cuenta antes de llenarla",
+  "regla_guardable": "Un litro de agua pesa un kilo: una pileta de tres metros de ancho con medio metro de agua tiene unos tres mil quinientos litros, o sea unos tres mil quinientos kilos.",
+  "pregunta_comentarios": "¿De qué tamaño es la pileta de tu casa?",
+  "fuentes": [
+    "Densidad del agua: cerca de 1 kg por litro (NIST / BIPM, el kilo se definió históricamente como la masa de un litro de agua)",
+    "Cuenta propia: volumen de un cilindro, pi por radio al cuadrado por altura (1,5 m de radio, 0,5 m de agua = unos 3,5 m3)",
+    "Bidón de dispenser: 20 litros"
+  ],
+  "frases": [
+    {"texto": "Esa pileta de lona de tres metros que armás en el patio, llena, pesa más de tres toneladas.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "La cuenta es fácil: un litro de agua pesa, más o menos, un kilo.", "estilo": "Cercano, claro."},
+    {"texto": "Tres metros de ancho y medio metro de agua son unos tres mil quinientos litros.", "estilo": "Informativo, ritmo marcado."},
+    {"texto": "Tres mil quinientos litros son unos tres mil quinientos kilos.", "estilo": "Golpe seco, con asombro."},
+    {"texto": "Es como juntar ciento setenta y cinco bidones de veinte litros, los del dispenser.", "estilo": "Cómplice, imagen clara."},
+    {"texto": "Ojo: es una cuenta aproximada. Cada modelo tiene su capacidad real, mirá la de tu pileta en la caja.", "estilo": "Matiz honesto, cercano."},
+    {"texto": "Armala sobre un piso firme y parejo, y si es un balcón o una terraza, consultá antes con un profesional.", "estilo": "Directo, claro."},
+    {"texto": "Guardate la regla: litros de agua, kilos de peso.", "estilo": "Directo, cómplice."},
+    {"texto": "¿De qué tamaño es la pileta de tu casa?", "estilo": "Cercano, invitando."},
+    {"texto": "Y mandáselo al vecino que la quiere armar en el balcón.", "estilo": "Cómplice, con humor."}
+  ]
+}

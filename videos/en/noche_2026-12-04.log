@@ -11,3 +11,11 @@ Uso: 2 pasos · 4,190 tokens nuevos · 257,482 de caché · 408 escritos · equi
 2026-12-04 02:33 Render de en-080-bogo-half-off (sin Claude).
 2026-12-04 02:40 en-080-bogo-half-off: listo (render sin Claude)
 2026-12-04 02:40 Termina la producción (ok).
+2026-12-04 08:09 Arranca la producción (28 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para renderizar:** `en-079-fireplace-ashes` (cenizas de chimenea, serie casa). Es el rescate del video apartado por chequeo rechazado. Saqué el "four days" de Fairfax, que no se pudo verificar, del guion y del caption. El re-chequeo lo aprobó. Hice la voz (31,8 s), lo registré en `Root.tsx`, pasó `tlx tsc`, revisé los cuadros y lo dejé en estado `render` para `producir.py`.
+- **Apartados:** ninguno. No produje un video nuevo adicional, porque el rescate fue el video del turno.
+- **Pendiente:** el render y el control todavía no corrieron. En los cuadros que miré no se ve bien el balde con tapa, solo las cenizas y la casa. Conviene mirarlo cuando salga el render.
+Uso: 34 pasos · 46,446 tokens nuevos · 767,460 de caché · 4,967 escritos · equivale a US$ 0.31 de API
+2026-12-04 08:12 Render de en-079-fireplace-ashes (sin Claude).
+2026-12-04 08:21 en-079-fireplace-ashes: listo (render sin Claude)
+2026-12-04 08:21 Termina la producción (ok).

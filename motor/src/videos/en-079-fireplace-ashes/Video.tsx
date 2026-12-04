@@ -59,7 +59,7 @@ const estado = (f: number): EstadoCenizas => ({
 });
 
 const DESTACAR = ["hot", "ashes", "days", "metal", "outside", "feet", "week", "Save", "Send", "Heads"];
-const CIFRAS: [string, string][] = [["ten", "10"], ["four", "4"]];
+const CIFRAS: [string, string][] = [["ten", "10"], ["seven", "7"]];
 
 const efectos: Efecto[] = [
   [E.gancho + 4, "tic", 0.4],
@@ -95,7 +95,7 @@ export const FireplaceAshesEn079: React.FC = () => {
         <span style={{ color: ACENTO }}>USFA:</span> metal container · outside · <span style={{ color: ACENTO }}>10 ft</span>
       </Chip>
       <Chip desde={E.espera + 4} hasta={E.ojo} x={540} y={330} color="#ffb23d">
-        wait <span style={{ color: "#ffb23d" }}>4 days – 1 week</span>
+        wait <span style={{ color: "#ffb23d" }}>days</span> · one county says 7+
       </Chip>
       <Chip desde={E.ojo + 4} hasta={E.guardar} x={540} y={330} color="#ffb23d">
         wait time <span style={{ color: "#ffb23d" }}>varies</span> · check your fire dept

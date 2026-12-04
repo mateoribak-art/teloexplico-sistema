@@ -6,3 +6,13 @@ Uso: 25 pasos · 19,913 tokens nuevos · 998,259 de caché · 4,406 escritos · 
 2026-12-04 02:11 Render de 102-pizza-corte-justo (sin Claude).
 2026-12-04 02:24 102-pizza-corte-justo: listo (render sin Claude)
 2026-12-04 02:24 Termina la producción (ok).
+2026-12-04 07:50 Arranca la producción (26 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Quedó listo para render el `104-pileta-peso` y no hubo nada que rescatar. El render lo hace `producir.py` al terminar el turno, así que todavía no pasó a `listo`.
+
+- **Listo para render:** `104-pileta-peso` (serie casa #20). El tema es el peso de una pileta de lona de 3 m con medio metro de agua: 3.500 L, 3.500 kg, 175 bidones de 20 L. El chequeo aprobó a la primera. La voz dura 47,1 s y 139 palabras, por encima del tope de 120. Revisé los cuadros en dos vueltas y el `tsc` pasó sin errores.
+- **Apartados sin rescatar:** `005`, `038`, `042`, `044`, `051` y `083-luz`. Ninguno está apartado por chequeo rechazado (faltan mp4, venció la actualidad o falta fuente).
+- **Segundo video:** no lo produje porque ya hay 26 listos en la cola. Ritmo de seguidores anotado en el log: unos +22 por día, y hacen falta unos +95 por día. No lo medí de nuevo en este turno.
+Uso: 22 pasos · 19,264 tokens nuevos · 1,231,859 de caché · 6,588 escritos · equivale a US$ 0.97 de API
+2026-12-04 07:55 Render de 104-pileta-peso (sin Claude).
+2026-12-04 08:09 104-pileta-peso: listo (render sin Claude)
+2026-12-04 08:09 Termina la producción (ok).
