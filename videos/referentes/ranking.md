@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-11-30. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -28,9 +28,15 @@ Actualizado 2026-11-30. Hoja de cuadros = `hoja`.
 - **242.4x** @proyecto_atom (136582 seg.) · 47381 ♥ · 70 s · 2026-11-22 · https://www.instagram.com/reel/DgDPQGODULS/
   hoja: `videos/referentes/proyecto_atom/18133124686700995_hoja.jpg`
   caption: ¿Se le puede echar agua al radiador? 🚗 Si lo haces por costumbre, oxidas tu motor por dentro.  El agua sola no tiene anticorrosivo y la de la llave deja sarro. Revisa el nivel con el motor frío y usa 
+- **222.1x** @proyecto_atom (140989 seg.) · 21988 ♥ · 67 s · 2026-12-01 · https://www.instagram.com/reel/DgbMPQbh65C/
+  hoja: `videos/referentes/proyecto_atom/17898915915616077_hoja.jpg`
+  caption: ¿Calientas tu auto cada mañana? 🚗 Le estás haciendo daño: con el motor frío echa gasolina de más, y esa gasolina le lava el aceite.  Con inyección bastan 30 segundos: lo que de verdad lo calienta es m
 - **140.8x** @escuela.evo (6718 seg.) · 11264 ♥ · 94 s · 2026-10-22 · https://www.instagram.com/reel/DeyGX3oonkt/
   hoja: `videos/referentes/escuela.evo/18360081337220891_hoja.jpg`
   caption: Un jet privado con 16 dueños, y cada uno vuela como si fuera solo suyo.  Un jet ligero nuevo cuesta unos 14 millones de dólares, y los pilotos, el hangar y el seguro se pagan vueles o no.   Si vuelas 
+- **124.6x** @proyecto_atom (140989 seg.) · 12333 ♥ · 75 s · 2026-12-02 · https://www.instagram.com/reel/DgdGFF1Brix/
+  hoja: `videos/referentes/proyecto_atom/18129806218677140_hoja.jpg`
+  caption: Si vas en quinta a 30 «para ahorrar», estás martillando tu motor. 🔨  Con pocas vueltas y el acelerador pisado, cada explosión le cae al pistón como un golpe, y la bomba manda menos aceite justo cuando
 - **115.5x** @escuela.evo (6718 seg.) · 9242 ♥ · 56 s · 2026-10-19 · https://www.instagram.com/reel/DerLxmoI4Kk/
   hoja: `videos/referentes/escuela.evo/17864046651692468_hoja.jpg`
   caption: En las tiendas Apple, todos los portátiles están inclinados 70 grados.   No es un descuido: así la pantalla queda un poco fuera de sitio, la arreglas y ya lo estás tocando.  Según un estudio de Joann 
@@ -40,6 +46,9 @@ Actualizado 2026-11-30. Hoja de cuadros = `hoja`.
 - **94.0x** @escuela.evo (8343 seg.) · 4983 ♥ · 71 s · 2026-10-19 · https://www.instagram.com/reel/DeqS3ZEI8W-/
   hoja: `videos/referentes/escuela.evo/18077927315476330_hoja.jpg`
   caption: Tesla enseña un coche volador que casi nadie podrá comprar.   Su trabajo es otro: que el coche de 50.000 $ que sí se conduce parezca razonable.  Se llama efecto anclaje, y también funciona en un negoc
+- **93.6x** @proyecto_atom (140989 seg.) · 9270 ♥ · 74 s · 2026-12-03 · https://www.instagram.com/reel/Dgd5yT_BAXx/
+  hoja: `videos/referentes/proyecto_atom/17958784368340568_hoja.jpg`
+  caption: Si pasas corriente así, haces chispa junto a tu batería. 🔋  La última pinza negra no va en la batería descargada: va a un metal sin pintar de tu motor, lejos. Esa pinza siempre suelta una chispa, y la
 - **91.9x** @proyecto_atom (64716 seg.) · 65236 ♥ · 73 s · 2026-10-28 · https://www.instagram.com/reel/DfDiCk1uPve/
   hoja: `videos/referentes/proyecto_atom/18179136970386853_hoja.jpg`
   caption: ¿Por qué los brazos se levantan solos después de empujar una puerta? 🪽 Reto nivel 2  Haz el reto mientras ves el video: métete en el marco de una puerta, empuja hacia fuera con los dos brazos 30 segun
@@ -127,6 +136,9 @@ Actualizado 2026-11-30. Hoja de cuadros = `hoja`.
 - **5.8x** @1action1reaction (204903 seg.) · 10915 ♥ · 160 s · 2026-10-15 · https://www.instagram.com/reel/DehNwDBCuFn/
   hoja: `videos/referentes/1action1reaction/18639364558005129_hoja.jpg`
   caption: ¿Por qué duele más pegarle a una pared que a una almohada?  Mismo puño, misma velocidad… y uno duele muchísimo más. Lo que te duele es la fuerza con que la pared te devuelve el golpe: la tercera ley d
+- **5.2x** @1action1reaction (204717 seg.) · 9619 ♥ · 94 s · 2026-10-23 · https://www.instagram.com/reel/De2eYj8FBpM/
+  hoja: `videos/referentes/1action1reaction/18398499385205821_hoja.jpg`
+  caption: Un ancla de 20 toneladas sujeta 300.000. ¿Cómo? ⚓.  El peso del barco ya lo sostiene el agua: el casco empuja el agua hacia abajo y el agua lo empuja hacia arriba. Al ancla solo le toca aguantar el em
 - **4.8x** @la_ciencia_dice (6324475 seg.) · 226823 ♥ · 64 s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
   hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
   caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,

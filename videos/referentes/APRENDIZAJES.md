@@ -1,4 +1,11 @@
-# Aprendizajes de la competencia (Vera, actualizado 30/11/2026)
+# Aprendizajes de la competencia (Vera, actualizado 4/12/2026)
+
+**4/12: +4 hojas miradas (atom pinzas de batería 94x, atom quinta a 30 km/h 125x, atom calentar el auto otra vez 222x, 1action1reaction ancla 5x). Total 43.** Novedades:
+- **atom ya repitió el molde 6 veces en 3 semanas** (calentar auto dos veces, refrigerante, caja, barba, pinzas, quinta): todos de auto/cuerpo con un objeto en corte y la misma estructura. El tema "calentar el auto" lo hizo dos veces y la 2.ª bajó de 3203x a 222x: **el mismo mito repetido pierde 15 veces de alcance**. Regla: no repetir un tema, ni siquiera con otro ángulo, dentro de 2 semanas.
+- **Pinzas de batería (94x)**: dos autos (rojo y azul) en un garaje de noche con ventana y luna; numera el orden en chapitas (`1 · ROJA AL +`, `4 · ¿DÓNDE VA?`) y deja el paso 4 como pregunta; tilde verde al final. Posta hizo el mismo tema (18x) con otra estética: la ilustración con volumen y paso numerado le ganó 5 veces.
+- **Quinta a 30 (125x)**: manos en el volante, tablero y luego corte del pistón con partículas azules (la explosión) y aceite naranja abajo; la regla final es una oración corta ("quinta apenas arranca"). Paleta violeta/azul noche, subtítulo arriba, palabra clave en blanco.
+- **atom en todos los cierres**: último cuadro con íconos guardar y mandar sobre escena desenfocada, `@cuenta` abajo; en "calentar" suma `SÍ o NO` en globo para comentar.
+- **1action1reaction ancla (5x, 9 mil ♥)**: capítulos `1 El peso lo aguanta el agua / 2 Se clava / 3 La cadena`, barras de "Agarre" y "Tirón" con cifras en toneladas, círculo de lupa. Rinde poco: **tres capítulos con muchas tarjetas de texto y poco giro** no compiten con el corte transversal de atom. Lo que no tiene "creés X" arranca flojo (primer cuadro vacío: mar oscuro sin nada).
 
 **30/11: +7 hojas miradas (atom refrigerante 624x, atom caja automática 261x, atom barba/afeitar 242x, posta radar de tramo, porquetuperro border collie, 1action1reaction avión y puñetazo). Total 39.** Novedades:
 - **atom repite el molde por tercera vez** ("creés X, es Y" + acción de 30 s): refrigerante del auto (624x, 122 mil ♥), pestillo de la P en cuesta (261x), afeitarse no engrosa el pelo (242x, 9,5 M vistas). Siempre: UN objeto cotidiano que se abre en corte transversal con chapitas de una palabra (`SARRO`, `CULATA`, `BAJO EL MÍNIMO`), color que cuenta el estado (azul sano → naranja sucio → verde arreglado), cierre con guardar/mandar sobre el último cuadro desenfocado. Subtítulo arriba, no abajo, con la palabra clave en caja de selección. Es un mito de auto/cuerpo que el espectador ya hace.
@@ -63,6 +70,7 @@ Las cifras de "x" son veces la mediana de likes de esa cuenta: proyecto_atom 777
 
 13. **"Corte transversal con semáforo de color"** (atom refrigerante/caja/barba): un objeto cotidiano en corte, estado en color (azul → naranja → verde), chapita de una palabra por pieza, una acción final concreta ("poné N en la cuesta", "revisá el nivel"). Serie: casa/ciencia. Diferencia con hoy: nosotros explicamos con dibujo plano; ellos muestran por dentro con volumen.
 14. **"Escala doméstica"** (1action1reaction): traducir una cifra a un objeto imaginable (niño de 10 años vs vaca) en tarjetas lado a lado. Serie: ciencia/mate.
+15. **"Orden de pasos con una pieza que se pregunta"** (atom pinzas): 4 pasos en chapitas numeradas, el que todos hacen mal queda como `¿DÓNDE VA?`, final con tilde verde y chispa/alerta roja antes. Gancho: "si hacés X así, pasa Y". Cierre: guardar/mandar. Serie: casa/ciencia. Ojo: no repetir un tema ya hecho (regla del 4/12).
 
 **Autocrítica (30/10, ratificada 5/11 y 30/11):** nos faltan: fondo oscuro, capa de datos en pantalla, fuente con año y lugar en la escena, un reto o una cuenta que se resuelve a la vista, y un cierre que sea una pantalla de "mandáselo". El estilo "cuaderno pop" es otra estética, no es peor, pero hoy no compite en ese estante; probar versión oscura (ver regla en producir-video).
 
