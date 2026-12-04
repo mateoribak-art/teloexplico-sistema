@@ -1,0 +1,8 @@
+2026-12-04 02:06 Arranca la producción (25 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `102-pizza-corte-justo`. Lo rescaté del chequeo rechazado y un subagente aparte repitió el chequeo y lo aprobó (11 afirmaciones verificadas). Generé la voz (41 s, 127/127 palabras) y tsc da OK. Corregí un error visual del objeto 3D (la base de masa se veía de canto) en 2 vueltas de cuadros. Está en estado `render`, y el render nocturno y el control todavía no corrieron.
+- **No produje un segundo video:** la cola ya tiene más de 10 listos.
+- **Siguen apartados:** `038`, `042`, `044`, `051`, `005` y `083-luz-prendida-apagada`. Ninguno está por chequeo rechazado (los logs previos hablan de mp4 faltante y falta de fuente), así que no los rescaté.
+Uso: 25 pasos · 19,913 tokens nuevos · 998,259 de caché · 4,406 escritos · equivale a US$ 0.59 de API
+2026-12-04 02:11 Render de 102-pizza-corte-justo (sin Claude).
+2026-12-04 02:24 102-pizza-corte-justo: listo (render sin Claude)
+2026-12-04 02:24 Termina la producción (ok).

@@ -1,0 +1,13 @@
+2026-12-04 02:24 Arranca la producción (27 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Ese pedido ya estaba cumplido: no hay nada más que hacer en `en-080-bogo-half-off`. `tlx cola` lo muestra en estado `render`. El chequeo salió aprobado, la voz dura 40,3 s, `tsc` pasó, los cuadros están revisados, `meta.json` y el caption con la serie están escritos, y el log está actualizado. `producir.py` lo renderiza.
+
+En cambio, `en-079-fireplace-ashes` sigue apartado. El chequeo lo rechazó dos veces por la cifra de cuatro días de Fairfax, que no se pudo leer en la fuente, y un video no tiene más de un reintento.
+
+**Resumen:**
+- **Listo (en `render`):** `en-080-bogo-half-off`.
+- **Apartado:** `en-079-fireplace-ashes` (chequeo rechazado 2 veces), con instrucciones de rescate en el log.
+- **Incompleto:** ninguno.
+Uso: 2 pasos · 4,190 tokens nuevos · 257,482 de caché · 408 escritos · equivale a US$ 1.86 de API
+2026-12-04 02:33 Render de en-080-bogo-half-off (sin Claude).
+2026-12-04 02:40 en-080-bogo-half-off: listo (render sin Claude)
+2026-12-04 02:40 Termina la producción (ok).

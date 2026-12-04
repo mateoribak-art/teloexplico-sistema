@@ -90,9 +90,9 @@ export const PizzaCorte: React.FC<{ e: EstadoPizzaCorte }> = ({ e }) => {
   const brillo = 0.12 * (1 - 0.7 * e.atenuar);
   const conjunto = (par: number) => {
     const signo = par === 0 ? -1 : 1;
-    const esc = 1 - 0.34 * e.mitades;
+    const esc = 1 - 0.45 * e.mitades;
     return (
-      <group position={[signo * 2.7 * e.mitades, 0, 0]} scale={[esc, esc, esc]}>
+      <group position={[signo * 1.9 * e.mitades, 0, 0]} scale={[esc, esc, esc]}>
         {TROZOS.filter((t) => t.par === par).map((t, idx) => {
           const col = QUESO.clone().lerp(par === 0 ? A : B, e.color);
           const sepX = Math.cos(t.mid) * 0.3 * e.sep;
@@ -110,9 +110,9 @@ export const PizzaCorte: React.FC<{ e: EstadoPizzaCorte }> = ({ e }) => {
   return (
     <group position={[0, 3.2, 0]} scale={[aparece, aparece, aparece]}>
       {/* base de masa */}
-      <mesh position={[0, 0, -0.08]} receiveShadow>
+      <mesh position={[0, 0, -0.08]} rotation={[Math.PI / 2, 0, 0]} receiveShadow>
         <cylinderGeometry args={[R + 0.12, R + 0.12, 0.12, 64]} />
-        <meshStandardMaterial color="#b9772f" roughness={0.8} transparent opacity={s * (1 - 0.8 * e.mitades)} />
+        <meshStandardMaterial color="#b9772f" roughness={0.8} transparent opacity={s * (1 - e.mitades)} />
       </mesh>
       {conjunto(0)}
       {conjunto(1)}

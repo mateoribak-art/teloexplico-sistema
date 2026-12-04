@@ -1,0 +1,27 @@
+{
+  "titulo": "Buy one, get one half off is not half off",
+  "serie": "mate",
+  "pilar": "plata_hogar",
+  "receta": "cuenta simple con la plata de todos los días + regla para guardar",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien que hace bien las cuentas a su amigo que dice que el 'buy one get one' es casi gratis.",
+  "regla_guardable": "Buy one, get one half off, same price: you save 25% on the pair, not 50%.",
+  "interaccion": {
+    "guardar": "Buy one, get one half off (same price) = 25% off the pair. $100 + $100 = $200; you pay $150.",
+    "comentar": "Would you buy the second one if you didn't need it? Yes or no?"
+  },
+  "fuentes": [
+    "Aritmética simple: 100 + 50 = 150; 200 - 150 = 50; 50 / 200 = 25%"
+  ],
+  "frases": [
+    {"texto": "Buy one, get one half off. So it's fifty percent off, right?", "estilo": "Casual, a little teasing."},
+    {"texto": "Not quite. It's twenty-five.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Say a jacket costs a hundred dollars, and you buy two.", "estilo": "Clear, matter of fact."},
+    {"texto": "The first one is a hundred. The second is fifty. You pay a hundred fifty for two jackets that normally cost two hundred.", "estilo": "Explaining, steady."},
+    {"texto": "Fifty dollars off two hundred is twenty-five percent. Each jacket averages seventy-five.", "estilo": "Steady, clear."},
+    {"texto": "Heads up: that's when both cost the same. Stores set their own rules for which item gets the discount, so check the fine print.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Save this for the next sale: half off the second one is a quarter off the pair.", "estilo": "Practical, friendly."},
+    {"texto": "So would you buy the second one if you didn't need it? Yes or no?", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who says buy one, get one is basically free.", "estilo": "Playful, with humor."}
+  ]
+}

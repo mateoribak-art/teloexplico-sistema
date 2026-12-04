@@ -84,6 +84,8 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-044-wet-hair] Does going out with wet hair give you a cold? (adaptado de 032; CDC, Cardiff 2005)
 
 ## Temas de EE. UU. — serie: mate (Everyday math)
+- [usada → en-080-bogo-half-off] Buy one, get one half off = 25% off the pair (aritmética; own)
+- [intentada → en-079-fireplace-ashes (casa), apartado: chequeo rechazado 2 veces por la cifra "4 days" de Fairfax sin leer] Fireplace ashes: metal container with a lid, outside, 10 ft (USFA); wait several days (Fairfax) / 7 days (Tompkins citing USFA)
 - [usada → en-040-powerball-odds] What are the real odds of winning the Powerball? (plata: solo verificado; nada de recomendar jugar)
 - [usada → en-050-stacked-discounts] 20 % off + extra 20 % off = 36 %, not 40 % (Black Friday; aritmética)
 - [usada → en-043-coffee-math] How much does a daily $5 coffee add up to in a year? (cuenta simple, sin consejo financiero)

@@ -1,0 +1,14 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Toda la aritmética es exacta y verificable por cálculo directo. La frase sobre que cada tienda fija sus reglas sobre qué artículo recibe el descuento está respaldada por políticas reales que difieren (Target prorratea el descuento entre los artículos; AHAVA lo aplica al más barato; iHerb/Oracle usan 'equal or lesser value'). El video ya aclara que el 25% vale solo si ambos cuestan lo mismo. Sin afirmaciones falsas ni dudosas.",
+  "afirmaciones": [
+    {"texto": "Primero $100 + segundo $50 = pagás $150 por dos camperas que normalmente cuestan $200", "fuente": "Aritmética: 100 + 50 = 150; 2 x 100 = 200", "estado": "verificada", "matiz_ok": true},
+    {"texto": "$200 - $150 = $50 de descuento", "fuente": "Aritmética directa", "estado": "verificada", "matiz_ok": true},
+    {"texto": "$50 de descuento sobre $200 es 25% (no 50%)", "fuente": "Aritmética: 50 / 200 = 0,25", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Cada campera promedia $75", "fuente": "Aritmética: 150 / 2 = 75", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Mitad de descuento en el segundo = un cuarto de descuento en el par (regla guardable)", "fuente": "Aritmética; vale cuando ambos precios son iguales, lo cual el guion aclara en la frase siguiente", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Stores set their own rules for which item gets the discount, so check the fine print", "fuente": "Target help (https://www.target.com/help/article/000063251): descuento calculado sobre el artículo más barato y prorrateado entre los artículos; AHAVA (https://supportusa.ahava.com/en-US/how-does-a-save50-or-bogo50-promotion-work-397158): al más barato del par; iHerb (https://information.iherb.com/hc/en-us/articles/48792443899924-Buy-One-Get-One-Free-Promotion-Rules-How-It-Works) y Oracle docs: 'equal or lesser value'; eBay (https://pages.ebay.com/specialoffers/codedcoupons_buyerterms.html): reparto ponderado por costo. Cada comercio define sus términos.", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heads up: that's when both cost the same (el 25% aplica con precios iguales)", "fuente": "Aritmética: si el 50% se aplica al artículo más barato, el porcentaje sobre el par baja del 25% cuando los precios difieren (p. ej. $100 y $40: $20/$140 = 14%)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Friend says buy one, get one is basically free (tono humorístico, premisa del amigo, no afirmación del video)", "fuente": "Es una broma/opinión del amigo; el video la contradice con la cuenta", "estado": "verificada", "matiz_ok": true}
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "Por una sola afirmacion: 'Fairfax says wait at least four days before dumping them' es una cifra de seguridad contra incendios y no pude leer la cita textual en una fuente primaria. Los PDF de Fairfax (fireplace_and_ashes_safety_tips.pdf, Can Your Ashes 2012.pdf) bajaron como binario y no se pudieron extraer como texto (WebFetch no los decodifica; Bash/pdftoppm no estaban disponibles). La cifra 'at least four days to cool' aparece solo en el resumen de la busqueda web, que cita ese PDF y lo atribuye a Fairfax, mas una nota de 2004 de Connection Newspapers con otra cifra (72 horas, regla vieja de un vocero). Por eso queda como probable, y la regla no admite 'probable' en cifras. El resto esta verificado: (a) 'several days' de Fairfax leido textual en Reston Now 2019 y Patch (citando al departamento) y en la pagina oficial Fairfax heating-systems-safety solo aparece 'covered metal container outside'; (b) USFA leido en HTML oficial (usfa.fema.gov pictograph43): 'tightly covered metal container' y 'at least 10 feet away from the home and any other buildings'; la tarjeta PDF dice (segun buscador) 'metal container with a lid ... at least 10 feet', ambas redacciones son compatibles con la frase; (c) Tompkins leido textual en su pagina oficial: 'Allow hot ashes to fully extinguish for at least 7 days', 'Source: usfa.fema.gov', publicada 27/01/2025 por Recycling and Materials Management. Nota: la pagina USFA que leí no dice 7 dias, asi que la atribucion correcta es la actual (Tompkins citando a USFA como fuente general). Un FEMA mas viejo decia 3 pies, superado. Para aprobar: confirmar la cita 'at least four days' leyendo el PDF de Fairfax como texto (con pdftotext) o encontrar una pagina HTML de fairfaxcounty.gov que la repita; si no, quitar la cifra de 4 dias y dejar solo 'several days'.",
+  "afirmaciones": [
+    {
+      "texto": "You scoop the ashes out of the fireplace the next morning and toss them in the trash.",
+      "fuente": "Escenario cotidiano, no afirmacion fáctica. Tompkins County (tompkinscountyny.gov, 2025): 'fireplace and stove ashes can cause fires in the trash'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Those ashes can still be hot.",
+      "fuente": "Fairfax County Fire and Rescue: 'ashes can stay hot for several days' (Reston Now 2019, Patch FCFRD news blog, leido textual).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fairfax County Fire and Rescue says ashes can stay hot for several days.",
+      "fuente": "Reston Now 2019/02/06 y Patch (FCFRD News Blog), leidos textual: 'ashes can stay hot for several days'. Atribucion y matiz correctos ('several days', sin cifra).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The U.S. Fire Administration says to put them in a metal container with a lid, outside, at least ten feet from your home.",
+      "fuente": "USFA fireplace_woodstove_safety_card.pdf ('metal container with a lid ... outside at least 10 feet from your home', via buscador; PDF no legible como texto) y pagina HTML USFA usfa.fema.gov/gallery/pictographs/pictograph43.html (leida: 'tightly covered metal container', 'at least 10 feet away from the home and any other buildings'). Contenido y distancia confirmados en HTML oficial.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fairfax says wait at least four days before dumping them.",
+      "fuente": "Fairfax County Fire and Rescue, 'fireplace and ashes safety tips' PDF y 'Can Your Ashes' (fairfaxcounty.gov). Cita 'never dump fireplace ashes until they have had at least four days to cool' vista solo en resumen de busqueda; PDF no legible; no hay pagina HTML con el texto. Nota 2004 de otro medio da 72 horas.",
+      "estado": "probable",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Tompkins County, New York, citing the Fire Administration, says a full seven.",
+      "fuente": "tompkinscountyny.gov, 'Prevent fires in the trash: handle hot ashes safely', Recycling and Materials Management, 27/01/2025, leido textual: 'Allow hot ashes to fully extinguish for at least 7 days' y 'Source: https://www.usfa.fema.gov'. La frase atribuye a Tompkins (no a USFA) la cifra; correcto. Matiz menor: Tompkins dice 'at least 7 days'; 'a full seven' es aceptable.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: the exact wait time varies by department, so check yours.",
+      "fuente": "Respaldado por la variacion real: Fairfax 4 dias (probable), Tompkins 7 dias, Fire Safe CT 'several days', Fairfax 2004 72 horas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: U.S. Fire Administration (fireplace and wood stove safety card); Fairfax County Fire and Rescue; Tompkins County, NY (citing USFA).",
+      "fuente": "Las tres fuentes existen y dicen lo atribuido (USFA HTML y Tompkins leidos; Fairfax 'several days' leido). Reservada la cita de 4 dias de Fairfax.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: metal container with a lid, outside, ten feet from the house, wait days before you toss them.",
+      "fuente": "Mismas fuentes USFA, Tompkins y Fairfax; 'wait days' sin cifra, correcto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

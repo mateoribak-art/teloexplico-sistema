@@ -1,4 +1,3 @@
-// @ts-nocheck  (apartado: falta voz/tiempos.json; al rescatarlo, sacar esta línea y registrar h102/p102 en Root.tsx)
 import React from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio } from "@remotion/media";
@@ -51,7 +50,7 @@ const TODO = { pos: [0, 3.3, 24] as [number, number, number], mira: [0, 3.2, 0] 
 const TOMAS: Toma[] = [
   { f: 0, ...TODO },
   { f: E.punto, ...TODO },
-  { f: E.punto + 24, pos: [0.4, 3.5, 20], mira: [0.4, 3.5, 0], fov: 36 },
+  { f: E.punto + 24, pos: [0.4, 3.5, 22], mira: [0.4, 3.5, 0], fov: 36 },
   { f: E.mitad, ...TODO },
   { f: E.ojo, ...TODO },
   { f: DURACION, pos: [0, 3.3, 22], mira: [0, 3.2, 0], fov: 36 },

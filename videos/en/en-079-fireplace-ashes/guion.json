@@ -1,0 +1,29 @@
+{
+  "titulo": "Fireplace ashes",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de la casa (invierno)",
+  "pilar": "casa",
+  "destinatario": "se lo manda alguien con chimenea a un familiar que vacía las cenizas en el tacho de basura de plástico a la mañana siguiente",
+  "regla_guardable": "Fireplace ashes: metal container with a lid, outside, at least 10 feet from the house, and wait days before throwing them out.",
+  "interaccion": {
+    "guardar": "Fireplace ashes: metal container with a lid, outside, 10 feet from the house, wait days before tossing.",
+    "comentar": "How many days do you wait before you toss your fireplace ashes? Give me a number."
+  },
+  "fuentes": [
+    "U.S. Fire Administration, fireplace and wood stove safety card",
+    "Fairfax County Fire and Rescue, fireplace and ashes safety tips",
+    "Tompkins County (NY), hot ashes safety, citing USFA"
+  ],
+  "frases": [
+    {"texto": "You scoop the ashes out of the fireplace the next morning and toss them in the trash.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "Those ashes can still be hot.", "estilo": "Punchy."},
+    {"texto": "Fairfax County Fire and Rescue says ashes can stay hot for several days.", "estilo": "Informative, clear."},
+    {"texto": "The U.S. Fire Administration says to put them in a metal container with a lid, outside, at least ten feet from your home.", "estilo": "Firm, serious."},
+    {"texto": "Fairfax says wait at least four days before dumping them. Tompkins County, New York, citing the Fire Administration, says a full seven.", "estilo": "Practical, clear."},
+    {"texto": "Heads up: the exact wait time varies by department, so check yours.", "estilo": "Brisk."},
+    {"texto": "Save this for the next cold night.", "estilo": "Friendly."},
+    {"texto": "How many days do you wait before you toss them? Give me a number.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who dumps ashes in a plastic trash can.", "estilo": "Playful and funny."}
+  ]
+}

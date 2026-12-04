@@ -1,60 +1,17 @@
 {
   "veredicto": "aprobado",
-  "motivo": "ARREGLADO por el tecnico (3/12): la frase falsa se reemplazo por 'tiene que ser una pizza redonda, y el punto tiene que estar adentro' (guion frase 7, caption y chip del video), que esta respaldada por las afirmaciones 2 y 8 verificadas. Texto del rechazo anterior: La frase 'vale para la superficie de la pizza, no para el queso ni el borde' (guion, frase 7, y caption, parrafo 'Ojo') es falsa o, como minimo, engañosa. Mabry y Deiermann (American Mathematical Monthly, 2009) demostraron que cuando la pizza se reparte en partes iguales de area, el borde (corteza) tambien se reparte en partes iguales; y Hirschhorn et al. (1999) mostraron que los toppings quedan repartidos por igual si cada uno cubre un disco que contiene el punto de corte (el queso que cubre toda la pizza es el caso mas simple). Por lo tanto negar que valga para el queso y el borde contradice la literatura; el razonamiento 'el teorema es sobre area, entonces no habla del queso ni del borde' es valido solo para decir que el teorema original no lo afirma, no para decir que no vale. Correccion sugerida: 'Ojo: el teorema habla de la superficie (area) de una pizza redonda y el punto de corte tiene que estar dentro; con cortes que no sean de 8 porciones iguales en angulo no se cumple', o directamente afirmar que tambien reparte por igual el borde. El resto de las afirmaciones esta verificado.",
+  "motivo": "Todas las afirmaciones fácticas quedaron verificadas con fuente (Wikipedia/MathWorld/Sillke/arXiv, que remiten a Mathematics Magazine). Alcance correcto: ocho porciones, pizza redonda, punto interior, ángulos iguales. Autores y fechas correctos: Upton planteó el problema en 1967 (Problem 660, Math. Magazine 40(3)); Carter y Wagon, prueba sin palabras, Math. Magazine 67(4), 1994. No hay afirmaciones de salud, seguridad ni plata. Observación menor sin impacto: 'la mitad' se refiere al área de la pizza (no a la cantidad de ingredientes), que es lo que dice el teorema.",
   "afirmaciones": [
-    {
-      "texto": "Hay un corte torcido que reparte justo (cortes por un punto que no es el centro dan mitades de igual area).",
-      "fuente": "Wikipedia, Pizza theorem (https://en.wikipedia.org/wiki/Pizza_theorem); Upton, Mathematics Magazine 40(3), problema 660 (1967); Goldberg, Mathematics Magazine 41(1), 1968",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Elegí un punto dentro de la pizza, aunque no sea el centro.",
-      "fuente": "Wikipedia, Pizza theorem: 'p an interior point of a disk'",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Cuatro cortes rectos por ese punto con el mismo ángulo entre cada uno dan ocho porciones.",
-      "fuente": "Wikipedia, Pizza theorem (n = 8 sectores de igual angulo, n/2 = 4 rectas); MathWorld, Pizza Theorem",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Uno se come las porciones alternadas, el otro las que quedan, y cada uno come exactamente la mitad (del area).",
-      "fuente": "Wikipedia, Pizza theorem: la suma de areas de sectores impares = pares; caso de 8 sectores con dos comensales",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Se llama el teorema de la pizza.",
-      "fuente": "Wikipedia, Pizza theorem; MathWorld, Pizza Theorem",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "El problema lo planteó Upton en 1967 (corregido previamente).",
-      "fuente": "Wikipedia, Pizza theorem: Upton, problema 660, Mathematics Magazine vol. 40 no. 3 (1967)",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Larry Carter y Stan Wagon lo mostraron con una prueba sin palabras en 1994 (Mathematics Magazine) (caption y fuentes del guion).",
-      "fuente": "Carter y Wagon, 'Proof without Words: Fair Allocation of a Pizza', Mathematics Magazine 67(4), p. 267 (1994); Wikipedia, Pizza theorem",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Vale para la superficie de la pizza (area), pizza redonda.",
-      "fuente": "Wikipedia, Pizza theorem: el teorema se enuncia para un disco (area de sectores)",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Tiene que ser una pizza redonda y el punto tiene que estar adentro (reemplaza la frase retirada sobre queso y borde, que era falsa segun Mabry y Deiermann 2009).",
-      "fuente": "Wikipedia, Pizza theorem: disco con punto interior; Mabry y Deiermann, American Mathematical Monthly 116 (2009)",
-      "estado": "verificada",
-      "matiz_ok": true
-    }
+    {"texto": "Cortás la pizza torcida y alguien se queda con menos. Eso creés.", "fuente": "Planteo retórico/opinión, no afirmación fáctica; refutada por el teorema (en.wikipedia.org/wiki/Pizza_theorem)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Hay un corte torcido que reparte justo.", "fuente": "https://en.wikipedia.org/wiki/Pizza_theorem ; https://mathworld.wolfram.com/PizzaTheorem.html", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Elegí un punto dentro de la pizza, aunque no sea el centro.", "fuente": "MathWorld/Wikipedia: cortes desde un punto interior arbitrario", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Cuatro cortes rectos por ese punto, con el mismo ángulo entre cada uno, salen ocho porciones.", "fuente": "Wikipedia; arXiv 2012.10938 / 2102.06649 (cuatro rectas equiespaciadas por un punto interior = 8 sectores de 45°)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Uno se come las porciones alternadas, el otro las que quedan, y cada uno come exactamente la mitad.", "fuente": "MathWorld: las sumas de áreas de sectores alternos son iguales (8, 12, 16...)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Se llama el teorema de la pizza.", "fuente": "https://en.wikipedia.org/wiki/Pizza_theorem ; MathWorld", "estado": "verificada", "matiz_ok": true},
+    {"texto": "El problema lo planteó Upton en 1967.", "fuente": "L. J. Upton, Problem 660, Mathematics Magazine 40(3), mayo 1967 (Wikipedia; Sillke, Univ. Bielefeld). La solución publicada (Goldberg) es de 1968 y la frase no la atribuye a Upton.", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Larry Carter y Stan Wagon lo mostraron con una prueba sin palabras en 1994.", "fuente": "Carter y Wagon, 'Proof without Words: Fair Allocation of a Pizza', Mathematics Magazine 67(4), p. 267, 1994 (Wikipedia)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Tiene que ser una pizza redonda, y el punto tiene que estar adentro.", "fuente": "MathWorld/Wikipedia: disco circular, punto interior", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Regla guardable: 8 porciones, 4 cortes por el mismo punto, 45 grados entre sí, alternadas = mitad y mitad.", "fuente": "Wikipedia; MathWorld; arXiv 2102.06649 (8 sectores, 360/8 = 45 grados)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Fuentes citadas: Mathematics Magazine (Upton, 1967); Carter y Wagon, Mathematics Magazine (1994).", "fuente": "Wikipedia y Sillke (bibliografía) confirman revista, autores y años", "estado": "verificada", "matiz_ok": true}
   ]
 }
