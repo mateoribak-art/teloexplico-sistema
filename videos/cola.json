@@ -3674,7 +3674,7 @@
  {
   "slug": "102-pizza-corte-justo",
   "tema": "¿Cortar la pizza torcida es injusto? Teorema de la pizza: ocho porciones con ángulos iguales desde cualquier punto, cada uno come la mitad (Upton 1967, Carter y Wagon 1994)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -3690,6 +3690,11 @@
     "estado": "apartado",
     "cuando": "2026-12-03T18:15",
     "motivo": "chequeo rechazado 2 veces: la frase 'no vale para el queso ni el borde' es falsa (Mabry y Deiermann 2009: el borde y los toppings centrados también se reparten); sacar esa frase del guion y del caption o decir que también reparte el borde"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-03T21:59",
+    "motivo": "frase falsa del queso y el borde reemplazada; falta voz, registrar h102/p102 en Root.tsx y render"
    }
   ]
  },

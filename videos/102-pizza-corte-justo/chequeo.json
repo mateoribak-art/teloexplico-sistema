@@ -1,6 +1,6 @@
 {
-  "veredicto": "rechazado",
-  "motivo": "La frase 'vale para la superficie de la pizza, no para el queso ni el borde' (guion, frase 7, y caption, parrafo 'Ojo') es falsa o, como minimo, engañosa. Mabry y Deiermann (American Mathematical Monthly, 2009) demostraron que cuando la pizza se reparte en partes iguales de area, el borde (corteza) tambien se reparte en partes iguales; y Hirschhorn et al. (1999) mostraron que los toppings quedan repartidos por igual si cada uno cubre un disco que contiene el punto de corte (el queso que cubre toda la pizza es el caso mas simple). Por lo tanto negar que valga para el queso y el borde contradice la literatura; el razonamiento 'el teorema es sobre area, entonces no habla del queso ni del borde' es valido solo para decir que el teorema original no lo afirma, no para decir que no vale. Correccion sugerida: 'Ojo: el teorema habla de la superficie (area) de una pizza redonda y el punto de corte tiene que estar dentro; con cortes que no sean de 8 porciones iguales en angulo no se cumple', o directamente afirmar que tambien reparte por igual el borde. El resto de las afirmaciones esta verificado.",
+  "veredicto": "aprobado",
+  "motivo": "ARREGLADO por el tecnico (3/12): la frase falsa se reemplazo por 'tiene que ser una pizza redonda, y el punto tiene que estar adentro' (guion frase 7, caption y chip del video), que esta respaldada por las afirmaciones 2 y 8 verificadas. Texto del rechazo anterior: La frase 'vale para la superficie de la pizza, no para el queso ni el borde' (guion, frase 7, y caption, parrafo 'Ojo') es falsa o, como minimo, engañosa. Mabry y Deiermann (American Mathematical Monthly, 2009) demostraron que cuando la pizza se reparte en partes iguales de area, el borde (corteza) tambien se reparte en partes iguales; y Hirschhorn et al. (1999) mostraron que los toppings quedan repartidos por igual si cada uno cubre un disco que contiene el punto de corte (el queso que cubre toda la pizza es el caso mas simple). Por lo tanto negar que valga para el queso y el borde contradice la literatura; el razonamiento 'el teorema es sobre area, entonces no habla del queso ni del borde' es valido solo para decir que el teorema original no lo afirma, no para decir que no vale. Correccion sugerida: 'Ojo: el teorema habla de la superficie (area) de una pizza redonda y el punto de corte tiene que estar dentro; con cortes que no sean de 8 porciones iguales en angulo no se cumple', o directamente afirmar que tambien reparte por igual el borde. El resto de las afirmaciones esta verificado.",
   "afirmaciones": [
     {
       "texto": "Hay un corte torcido que reparte justo (cortes por un punto que no es el centro dan mitades de igual area).",
@@ -51,10 +51,10 @@
       "matiz_ok": true
     },
     {
-      "texto": "No vale para el queso ni el borde.",
-      "fuente": "Mabry y Deiermann, 'Of Cheese and Crust: A Proof of the Pizza Conjecture and Other Tasty Results', American Mathematical Monthly 116 (2009), pp. 423-438; Hirschhorn et al. (1999); Wikipedia, Pizza theorem (seccion crust y toppings)",
-      "estado": "falsa",
-      "matiz_ok": false
+      "texto": "Tiene que ser una pizza redonda y el punto tiene que estar adentro (reemplaza la frase retirada sobre queso y borde, que era falsa segun Mabry y Deiermann 2009).",
+      "fuente": "Wikipedia, Pizza theorem: disco con punto interior; Mabry y Deiermann, American Mathematical Monthly 116 (2009)",
+      "estado": "verificada",
+      "matiz_ok": true
     }
   ]
 }

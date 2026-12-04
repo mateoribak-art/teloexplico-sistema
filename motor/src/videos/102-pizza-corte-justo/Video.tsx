@@ -121,7 +121,7 @@ export const PizzaCorteJusto3D: React.FC = () => {
         Upton · <span style={{ color: ACENTO }}>1967</span> · Mathematics Magazine
       </Chip>
       <Chip desde={E.ojo + 4} hasta={E.papel - 2} x={540} y={300}>
-        Solo la <span style={{ color: ACENTO }}>superficie</span>
+        Pizza <span style={{ color: ACENTO }}>redonda</span>, punto adentro
       </Chip>
       <Chip desde={E.papel + 4} hasta={E.pregunta - 2} x={540} y={300}>
         Probalo con <span style={{ color: ACENTO }}>papel</span>
