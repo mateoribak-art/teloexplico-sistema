@@ -1,0 +1,15 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las cifras y unidades (4 pulgadas, 'new, clear ice only', hielo blanco ~la mitad de fuerte y duplicar, 2 pies / 1 pulgada a pocas yardas) coinciden con la fuente primaria Minnesota DNR (thickness.html). La definicion de hielo blanco (nieve derretida que se vuelve a congelar) figura en DNR ice-formations-conditions. 'No se puede juzgar por la apariencia' figura en DNR ice safety. No hay afirmaciones falsas, dudosas ni solo probables en un tema de seguridad. Observacion menor opcional: DNR dice que no se puede juzgar la FUERZA del hielo por su apariencia; 'looks prove nothing' es un recurso retorico algo mas fuerte pero consistente con eso.",
+  "afirmaciones": [
+    {"texto": "You can't tell how thick the ice is just by looking / Looks prove nothing.", "fuente": "Minnesota DNR, Ice safety (https://www.dnr.state.mn.us/safety/ice/index.html): 'You can't judge the strength of ice just by its appearance.'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Ice is seldom the same thickness across a lake. It can be two feet thick in one spot and one inch thick a few yards away.", "fuente": "Minnesota DNR, General ice thickness guidelines (https://dnr.state.mn.us/safety/ice/thickness.html)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The Minnesota DNR says to stay off ice under four inches.", "fuente": "Minnesota DNR thickness.html: 'Under 4\": Stay off'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Four inches of new, clear ice is the guideline for walking (on foot).", "fuente": "Minnesota DNR thickness.html: '4\": Ice fishing or other activities on foot' (new, clear ice only)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "That's only for new, clear ice.", "fuente": "Minnesota DNR thickness.html: 'new, clear ice only'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "White ice, from snow that melted and refroze, is about half as strong (only about half as strong as new, clear ice).", "fuente": "Minnesota DNR, Ice formations and conditions (https://dnr.state.mn.us/safety/ice/ice-formations-conditions.html) y thickness.html", "estado": "verificada", "matiz_ok": true},
+    {"texto": "So you need double (double the thickness guidelines on white ice).", "fuente": "Minnesota DNR thickness.html: 'Double the above thickness guidelines when traveling on white ice.'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Measure before you step out, and if you're not sure, stay on shore.", "fuente": "Consejo practico coherente con DNR ('Check ice thickness frequently'; 'Your safety is your responsibility'); no es una cifra", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Source: Minnesota Department of Natural Resources, 'General ice thickness guidelines'.", "fuente": "https://dnr.state.mn.us/safety/ice/thickness.html (la pagina existe y contiene todo lo atribuido)", "estado": "verificada", "matiz_ok": true}
+  ]
+}

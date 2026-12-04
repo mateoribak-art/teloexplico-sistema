@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T15:30",
+ "actualizado": "2026-12-04T15:34",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1260,
-   "listos": 26,
-   "dias": 13.0,
+   "listos": 27,
+   "dias": 13.5,
    "proximo": "079-leer-poca-luz",
    "publicados": 77,
    "pausa": false,
@@ -103,19 +103,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-04T08:09",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-04T15:25",
+     "hace": "hace 9 min",
      "detalle": [
-      "Uso: 22 pasos · 19,264 tokens nuevos · 1,231,859 de caché · 6,588 escritos · equivale a US$ 0.97 de API",
-      "2026-12-04 07:50 Arranca la producción (26 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "Quedó listo para render el `104-pileta-peso` y no hubo nada que rescatar. El render lo hace `producir.py` al terminar el turno, así que todavía no pasó a `listo`.",
-      "- **Listo para render:** `104-pileta-peso` (serie casa #20). El tema es el peso de una pileta de lona de 3 m con medio metro de agua: 3.500 L, 3.500 kg, 175 bidones de 20 L. El chequeo aprobó a la primera. La voz dura 47,1 s y 139 palabras,",
-      "- **Apartados sin rescatar:** `005`, `038`, `042`, `044`, `051` y `083-luz`. Ninguno está apartado por chequeo rechazado (faltan mp4, venció la actualidad o falta fuente).",
-      "- **Segundo video:** no lo produje porque ya hay 26 listos en la cola. Ritmo de seguidores anotado en el log: unos +22 por día, y hacen falta unos +95 por día. No lo medí de nuevo en este turno.",
-      "Uso: 22 pasos · 19,264 tokens nuevos · 1,231,859 de caché · 6,588 escritos · equivale a US$ 0.97 de API",
-      "2026-12-04 07:55 Render de 104-pileta-peso (sin Claude).",
-      "2026-12-04 08:09 104-pileta-peso: listo (render sin Claude)",
-      "2026-12-04 08:09 Termina la producción (ok)."
+      "Uso: 19 pasos · 18,055 tokens nuevos · 1,102,160 de caché · 6,557 escritos · equivale a US$ 1.17 de API",
+      "2026-12-04 15:15 Arranca la producción (26 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "Producí 1 video: **105-comida-afuera-dos-horas**, que quedó en estado `render` con las escenas 3D listas. El render y el control los hace `producir.py` al terminar el turno.",
+      "- **Rescates:** ninguno. Los apartados 005, 038, 042, 044, 051 y 083-luz no están por chequeo rechazado.",
+      "- **105 (listo para render):** trata sobre la comida de Navidad que queda afuera (2 horas como máximo, 1 hora si hacen más de 32 °C; USDA FSIS). El primer chequeo lo rechazó por la frase del pan y la gaseosa, que no tenía fuente. La saqué y",
+      "- **Segundo video:** no lo produje porque la cola ya tiene más de 10 listos.",
+      "Uso: 19 pasos · 18,055 tokens nuevos · 1,102,160 de caché · 6,557 escritos · equivale a US$ 1.17 de API",
+      "2026-12-04 15:20 Render de 105-comida-afuera-dos-horas (sin Claude).",
+      "2026-12-04 15:25 105-comida-afuera-dos-horas: listo (render sin Claude)",
+      "2026-12-04 15:25 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -206,17 +206,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-04T12:33",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-04T15:25",
+     "hace": "hace 9 min",
      "detalle": [
-      "097-persianas-verano: aprobado — APROBADO tras aplicar el arreglo sugerido (gancho condicionado en guion y caption). Motivo del rechazo anterior: una sola frase. El gancho '",
       "098-feriados-se-mueven: aprobado — Las 8 afirmaciones fácticas del guion y del caption están verificadas contra el texto de la Ley 27.399 (argentina.gob.ar) y, para 2026, cont",
       "099-dia-mas-largo: aprobado — Todas las cifras coinciden con timeanddate.com y con una segunda fuente independiente (sunrise-sunset.org; Ushuaia además WeatherSpark): Ush",
       "100-ola-de-calor: aprobado — Segunda revision independiente con busqueda web. Todas las cifras quedaron verificadas. Los umbrales de Buenos Aires (32,3 y 22 C) los atrib",
       "101-domingos-con-tu-viejo: aprobado — La cifra central (varón de 60 años: 19,5 años más, datos 2019) está confirmada por el dossier Personas mayores 2026 del INDEC y por tres not",
       "102-pizza-corte-justo: aprobado — Todas las afirmaciones fácticas quedaron verificadas con fuente (Wikipedia/MathWorld/Sillke/arXiv, que remiten a Mathematics Magazine). Alca",
       "103-papel-doblado-luna: aprobado — Ninguna afirmación es falsa y todas las cifras clave se sostienen. Aritmética: 2^42 = 4.398.046.511.104; por 0,1 mm = 4,398e11 mm = 439.805 ",
-      "104-pileta-peso: aprobado — Todas las afirmaciones son verificadas o aritmética comprobada, y la frase ya lleva el matiz que corresponde. Aritmética: V = pi x 1,5^2 x 0"
+      "104-pileta-peso: aprobado — Todas las afirmaciones son verificadas o aritmética comprobada, y la frase ya lleva el matiz que corresponde. Aritmética: V = pi x 1,5^2 x 0",
+      "105-comida-afuera-dos-horas: aprobado — Todas las afirmaciones de salud y cifras (2 horas, 1 hora si pasa de 32 °C/90 °F, zona de peligro 4-60 °C/40-140 °F, descarte de perecederos"
      ],
      "tareas": [],
      "arreglo": null,
@@ -239,8 +239,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-04T12:33",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-04T15:25",
+     "hace": "hace 9 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -262,14 +262,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-04 12:33.",
-     "cuando": "2026-12-04T12:33",
-     "hace": "hace 2 h",
+     "resumen": "Último video terminado: 2026-12-04 15:25.",
+     "cuando": "2026-12-04T15:25",
+     "hace": "hace 9 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6fc522a3e487"
+     "firma": "8af2c5198e0f"
     },
     {
      "id": "control",
@@ -286,14 +286,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "26 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-04T12:33",
-     "hace": "hace 2 h",
+     "resumen": "27 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-04T15:25",
+     "hace": "hace 9 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d5aab413b184"
+     "firma": "5fa73a641933"
     },
     {
      "id": "publicador",
@@ -312,7 +312,7 @@
      "estado": "ok",
      "resumen": "Último: 078-piedra-papel-tijera.",
      "cuando": "2026-12-04T12:34",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "03/12 19:32 077-apellidos-gonzalez publicado: https://www.instagram.com/reel/DggNZVUNW5c/",
       "03/12 19:33 077-apellidos-gonzalez publicado en Facebook: https://www.facebook.com/reel/1002894172411778/",
@@ -349,7 +349,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-04T12:34",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "03/12 12:35 076-calentar-el-auto https://youtube.com/shorts/LLpzPVVOMoI | privacidad: public",
       "03/12 12:35 076-calentar-el-auto paquete para TikTok/YouTube enviado",
@@ -487,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-04T15:30",
+     "cuando": "2026-12-04T15:34",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -527,8 +527,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 28,
-   "dias": 14.0,
+   "listos": 29,
+   "dias": 14.5,
    "proximo": "en-053-first-frost",
    "publicados": 54,
    "pausa": false,
@@ -621,18 +621,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-04T08:21",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-04T15:34",
+     "hace": "recién",
      "detalle": [
-      "Uso: 34 pasos · 46,446 tokens nuevos · 767,460 de caché · 4,967 escritos · equivale a US$ 0.31 de API",
-      "2026-12-04 08:09 Arranca la producción (28 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para renderizar:** `en-079-fireplace-ashes` (cenizas de chimenea, serie casa). Es el rescate del video apartado por chequeo rechazado. Saqué el \"four days\" de Fairfax, que no se pudo verificar, del guion y del caption. El re-chequ",
-      "- **Apartados:** ninguno. No produje un video nuevo adicional, porque el rescate fue el video del turno.",
-      "- **Pendiente:** el render y el control todavía no corrieron. En los cuadros que miré no se ve bien el balde con tapa, solo las cenizas y la casa. Conviene mirarlo cuando salga el render.",
-      "Uso: 34 pasos · 46,446 tokens nuevos · 767,460 de caché · 4,967 escritos · equivale a US$ 0.31 de API",
-      "2026-12-04 08:12 Render de en-079-fireplace-ashes (sin Claude).",
-      "2026-12-04 08:21 en-079-fireplace-ashes: listo (render sin Claude)",
-      "2026-12-04 08:21 Termina la producción (ok)."
+      "Uso: 15 pasos · 10,438 tokens nuevos · 854,221 de caché · 2,500 escritos · equivale a US$ 0.83 de API",
+      "2026-12-04 15:25 Arranca la producción (28 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "Quedó en estado `render` el video **en-081-ice-thickness** (serie clima #14, propio, 3D nuevo con `HieloLago.tsx`). Lo renderiza `producir.py` y lo pasa a `listo`.",
+      "- **Chequeo:** el subagente aprobó a la primera. Las cifras salen del Minnesota DNR: menos de 4 pulgadas, no pisar; 4 pulgadas a pie; el hielo blanco vale la mitad. La voz salió con 152 palabras (45 s), más que las 90–120 que pide el skill.",
+      "- **Rescate:** no había videos apartados por chequeo rechazado en la cola. En-079, que figuraba apartado en el log de hoy, ya lo había rescatado otro turno.",
+      "- **Sin tema de actualidad:** el radar de hoy no encontró ningún boletín fechado.",
+      "Uso: 15 pasos · 10,438 tokens nuevos · 854,221 de caché · 2,500 escritos · equivale a US$ 0.83 de API",
+      "2026-12-04 15:29 Render de en-081-ice-thickness (sin Claude).",
+      "2026-12-04 15:34 en-081-ice-thickness: listo (render sin Claude)",
+      "2026-12-04 15:34 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -654,13 +655,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025/enero 2026 y titulares sin fecha (política, Iran, juicios). Descar",
-     "cuando": "2026-12-03T13:00",
-     "hace": "hace 26 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 4/12) solo devolvió notas de 2025 y principios de 2026; sin boletín fechado de hoy. Sin tema nuevo.",
+     "cuando": "2026-12-04T00:00",
+     "hace": "hace 15 h",
      "detalle": [
-      "01/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, Google Trends US) solo devolvió notas de 2025 y snapshots de Trends sin fecha clara. Descartados: (1) tormenta invernal 1/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, Anthropic IPO, midterms, GTA VI): deportes/negocios/política, GTA ya cubierto; (3) White Christmas / invierno El Niño: ya en cola (en-026), sin fuente del día. Sin tema nuevo.",
       "02/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025 y snapshots de Google Trends sin fecha. Descartados: (1) tormenta invernal 2/12: sin boletín oficial fechado; (2) tendencias (Ballon d'Or, midterms): deportes/política; (3) El Niño/invierno: ya en cola (en-026). Sin tema nuevo.",
-      "03/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025/enero 2026 y titulares sin fecha (política, Iran, juicios). Descartados: (1) tormenta invernal 3/12: sin boletín oficial fechado; (2) tendencias: política/delito; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo."
+      "03/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025/enero 2026 y titulares sin fecha (política, Iran, juicios). Descartados: (1) tormenta invernal 3/12: sin boletín oficial fechado; (2) tendencias: política/delito; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
+      "04/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 4/12) solo devolvió notas de 2025 y principios de 2026; sin boletín fechado de hoy. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -669,7 +670,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6a9eda70c23e"
+     "firma": "4fcfb2e67f28"
     },
     {
      "id": "chequeo",
@@ -687,17 +688,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-04T12:35",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-04T15:34",
+     "hace": "recién",
      "detalle": [
-      "en-073-soda-pop-coke: aprobado — Todas las afirmaciones regionales y la línea pop/soda por el oeste de Nueva York y Pennsylvania coinciden con Wikipedia (Names for soft drin",
       "en-074-poinsettia: aprobado — Segundo chequeo con busqueda web. Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra fuentes primarias (Poison C",
       "en-075-tire-pressure-cold: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (AAA, NHTSA, Consumer Reports). Unidades en F y psi correctas;",
       "en-076-best-by-date: aprobado — Todas las afirmaciones de salud, seguridad y plata quedaron verificadas contra USDA FSIS y FDA; ninguna es falsa o dudosa. Los problemas del",
       "en-077-burn-butter: aprobado — Todas las afirmaciones (salud/seguridad) están verificadas con fuentes de EE. UU. (Cruz Roja Americana, MedlinePlus/NLM, Mayo Clinic) y las ",
       "en-078-charge-overnight: aprobado — Segunda pasada con fuentes primarias (Apple Support 105105 y 108055 leidas via web). Todas las afirmaciones de seguridad (bateria) estan ver",
       "en-079-fireplace-ashes: aprobado — Se quitó la única afirmación dudosa (la cifra de 4 días de Fairfax, que no se pudo leer en fuente primaria) del guion y del caption, tal com",
-      "en-080-bogo-half-off: aprobado — Toda la aritmética es exacta y verificable por cálculo directo. La frase sobre que cada tienda fija sus reglas sobre qué artículo recibe el "
+      "en-080-bogo-half-off: aprobado — Toda la aritmética es exacta y verificable por cálculo directo. La frase sobre que cada tienda fija sus reglas sobre qué artículo recibe el ",
+      "en-081-ice-thickness: aprobado — Todas las cifras y unidades (4 pulgadas, 'new, clear ice only', hielo blanco ~la mitad de fuerte y duplicar, 2 pies / 1 pulgada a pocas yard"
      ],
      "tareas": [],
      "arreglo": null,
@@ -720,8 +721,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-04T12:35",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-04T15:34",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -743,14 +744,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-04 12:35.",
-     "cuando": "2026-12-04T12:35",
-     "hace": "hace 2 h",
+     "resumen": "Último video terminado: 2026-12-04 15:34.",
+     "cuando": "2026-12-04T15:34",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "28d1fe22b78c"
+     "firma": "d82879214754"
     },
     {
      "id": "control",
@@ -767,14 +768,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-04T12:35",
-     "hace": "hace 2 h",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-04T15:34",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6c31ad84468e"
+     "firma": "ec9082e9d854"
     },
     {
      "id": "publicador",
@@ -933,7 +934,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-04T15:30",
+     "cuando": "2026-12-04T15:34",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

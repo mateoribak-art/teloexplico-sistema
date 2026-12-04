@@ -1,0 +1,27 @@
+{
+  "titulo": "La comida de Navidad en la mesa del patio: dos horas, y una sola si hace calor",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "Pasos numerados con barra + A vs B (dos relojes: menos de 32 grados vs más de 32); un solo acento",
+  "pilar": "cocina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda una sobrina a su tío que deja toda la comida de Navidad sobre la mesa del patio hasta la tarde, para decirle que mire la hora",
+  "regla_guardable": "Dos horas afuera de la heladera como máximo; si hacen más de treinta y dos grados, una sola hora.",
+  "pregunta_comentarios": "¿Cuántas horas queda la comida afuera en tu casa en Navidad?",
+  "fuentes": [
+    "USDA FSIS (Servicio de Inocuidad e Inspección de Alimentos): no dejar alimentos perecederos más de 2 horas fuera de refrigeración; 1 hora si la temperatura ambiente supera los 90 °F (32 °C)",
+    "USDA FSIS: zona de peligro entre 40 y 140 °F (4 a 60 °C), donde las bacterias se multiplican rápido"
+  ],
+  "frases": [
+    {"texto": "La comida de Navidad que queda toda la tarde sobre la mesa del patio, ya no se come.", "estilo": "Seco, directo, con media sonrisa."},
+    {"texto": "Se ve igual y huele igual, pero las bacterias que enferman no siempre se notan.", "estilo": "Cercano, claro."},
+    {"texto": "El Departamento de Agricultura de Estados Unidos fija un límite: dos horas fuera de la heladera.", "estilo": "Informativo, ritmo marcado."},
+    {"texto": "Y si hacen más de treinta y dos grados, una sola hora.", "estilo": "Golpe seco, con asombro."},
+    {"texto": "Entre cuatro y sesenta grados, las bacterias se multiplican rápido. Esa es la zona de peligro.", "estilo": "Claro, ritmo marcado."},
+    {"texto": "Pasado ese tiempo, la comida perecedera se tira.", "estilo": "Directo, contundente."},
+    {"texto": "Ojo: esto vale para lo perecedero, como carnes, aves, huevos y sobras cocidas.", "estilo": "Matiz honesto, cercano."},
+    {"texto": "Apenas servís, mirá la hora, y lo que sobra, a la heladera.", "estilo": "Directo, cómplice."},
+    {"texto": "¿Cuántas horas queda la comida afuera en tu casa en Navidad?", "estilo": "Cercano, invitando."},
+    {"texto": "Y mandáselo al tío que deja la mesa afuera toda la tarde.", "estilo": "Cómplice, con humor."}
+  ]
+}

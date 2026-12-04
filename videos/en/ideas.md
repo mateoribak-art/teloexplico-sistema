@@ -63,6 +63,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-002-dst-farmers] Why do we "fall back"? What Daylight Saving Time actually does (cambio de hora: domingo 1/11/2026; NIST/DOT) — actualidad, antes del 1/11
 - [usada → en-016-too-cold-snow] Can it be too cold to snow? (NWS)
 - [usada → en-038-lake-effect-snow] What is lake-effect snow? (NWS) — invierno
+- [usada → en-081-ice-thickness] How thick does lake ice need to be to walk on? (MN DNR: 4 in clear ice; white ice double)
 - [ ] Why do leaves change color in fall? (USDA Forest Service)
 - [usada → en-062-winter-watch-warning] Winter storm watch vs warning vs advisory (NWS Winter Weather Safety)
 - [usada → en-055-salt-ice] Rock salt stops working in deep cold: ~15 °F pavement (UMN LTAP)

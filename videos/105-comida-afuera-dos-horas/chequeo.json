@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud y cifras (2 horas, 1 hora si pasa de 32 °C/90 °F, zona de peligro 4-60 °C/40-140 °F, descarte de perecederos, no se detectan por vista/olfato) coinciden con USDA FSIS y estan verificadas. Ninguna es dudosa ni falsa. El matiz de 'solo perecederos' esta en la frase 7 y en el caption. Nota menor: no se pudo abrir la pagina FSIS (403), se verifico por resultados de busqueda que citan las paginas FSIS y por varias fuentes concordantes.",
+  "afirmaciones": [
+    {
+      "texto": "La comida de Navidad que queda toda la tarde sobre la mesa del patio, ya no se come.",
+      "fuente": "USDA FSIS, Leftovers and Food Safety / How Temperatures Affect Food (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/how-temperatures-affect-food): perecederos fuera mas de 2 horas se descartan",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se ve igual y huele igual, pero las bacterias que enferman no siempre se notan.",
+      "fuente": "USDA FSIS (paginas de seguridad alimentaria y FAQ de spoilage): las bacterias patogenas no se detectan por vista, olfato ni gusto; la comida puede verse y oler bien y ser peligrosa",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El Departamento de Agricultura de Estados Unidos fija un límite: dos horas fuera de la heladera.",
+      "fuente": "USDA FSIS: no dejar perecederos mas de 2 horas sin refrigeracion (https://www.fsis.usda.gov/news-events/news-press-releases/usda-urges-consumers-keep-clear-danger-zone-summer)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y si hacen más de treinta y dos grados, una sola hora.",
+      "fuente": "USDA FSIS: 1 hora si la temperatura ambiente supera 90 °F (32,2 °C), misma pagina que la anterior",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Entre cuatro y sesenta grados, las bacterias se multiplican rápido. Esa es la zona de peligro.",
+      "fuente": "USDA FSIS, How Temperatures Affect Food: zona de peligro 40-140 °F (4-60 °C), las bacterias se duplican en tan poco como 20 minutos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pasado ese tiempo, la comida perecedera se tira.",
+      "fuente": "USDA FSIS, Leftovers and Food Safety / Safe Handling of Take-Out Foods: descartar perecederos tras mas de 2 h (1 h con mas de 90 °F)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: esto vale para lo perecedero, como carnes, aves, huevos y sobras cocidas.",
+      "fuente": "USDA FSIS: ejemplos de perecederos (carne, aves, huevos, cazuelas/sobras cocidas)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Apenas servís, mirá la hora, y lo que sobra, a la heladera.",
+      "fuente": "USDA FSIS: refrigerar sobras dentro de las 2 horas (consejo, no cifra nueva)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Departamento de Agricultura de EE. UU. (USDA): maximo dos horas, una sola si hacen mas de 32 grados; entre 4 y 60 °C zona de peligro; perecedera se tira; vale para carnes, aves, huevos, sobras cocidas; 2 horas / 1 hora con mas de 32 °C",
+      "fuente": "USDA FSIS (mismas paginas citadas arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "titulo": "How thick does ice need to be to walk on",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + error cotidiano de invierno",
+  "pilar": "clima_accion",
+  "destinatario": "se lo manda quien creció patinando en lagos a su amigo que camina sobre el hielo para sacarse una foto",
+  "regla_guardable": "Clear ice: 4 inches minimum to walk on, under 4 stay off. White ice: double it.",
+  "interaccion": {
+    "guardar": "Clear ice: 4 inches minimum to walk on, under 4 stay off. White ice: double it.",
+    "comentar": "Have you ever heard ice crack under you? Yes or no?"
+  },
+  "fuentes": [
+    "Minnesota DNR, General ice thickness guidelines (new, clear ice only): under 4 inches stay off; 4 inches ice fishing or other activities on foot; white ice is only about half as strong, double the guidelines; ice is seldom the same thickness over a single body of water, can be two feet thick in one place and one inch thick a few yards away; your safety is your responsibility"
+  ],
+  "frases": [
+    {"texto": "That frozen lake looks solid, but you can't tell how thick the ice is just by looking.", "estilo": "Dry, direct, with a half smile."},
+    {"texto": "Looks prove nothing.", "estilo": "Punchy."},
+    {"texto": "Ice is seldom the same thickness across a lake. It can be two feet thick in one spot and one inch thick a few yards away.", "estilo": "Informative, clear."},
+    {"texto": "The Minnesota Department of Natural Resources says to stay off ice under four inches, and four inches of new, clear ice is the guideline for walking.", "estilo": "Firm, serious."},
+    {"texto": "Heads up: that's only for new, clear ice. White ice, from snow that melted and refroze, is about half as strong, so you need double.", "estilo": "Brisk."},
+    {"texto": "So measure before you step out, and if you're not sure, stay on shore.", "estilo": "Practical, friendly."},
+    {"texto": "Save this: four inches of clear ice to walk on, and double it for white ice.", "estilo": "Friendly."},
+    {"texto": "Have you ever heard ice crack under you? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who walks out on the ice for a photo.", "estilo": "Playful and funny."}
+  ]
+}

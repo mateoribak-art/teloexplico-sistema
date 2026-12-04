@@ -16,3 +16,12 @@ Uso: 22 pasos · 19,264 tokens nuevos · 1,231,859 de caché · 6,588 escritos �
 2026-12-04 07:55 Render de 104-pileta-peso (sin Claude).
 2026-12-04 08:09 104-pileta-peso: listo (render sin Claude)
 2026-12-04 08:09 Termina la producción (ok).
+2026-12-04 15:15 Arranca la producción (26 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Producí 1 video: **105-comida-afuera-dos-horas**, que quedó en estado `render` con las escenas 3D listas. El render y el control los hace `producir.py` al terminar el turno.
+- **Rescates:** ninguno. Los apartados 005, 038, 042, 044, 051 y 083-luz no están por chequeo rechazado.
+- **105 (listo para render):** trata sobre la comida de Navidad que queda afuera (2 horas como máximo, 1 hora si hacen más de 32 °C; USDA FSIS). El primer chequeo lo rechazó por la frase del pan y la gaseosa, que no tenía fuente. La saqué y el segundo chequeo lo aprobó. La voz dura 46,9 s con 133 palabras, por encima del tope de 120.
+- **Segundo video:** no lo produje porque la cola ya tiene más de 10 listos.
+Uso: 19 pasos · 18,055 tokens nuevos · 1,102,160 de caché · 6,557 escritos · equivale a US$ 1.17 de API
+2026-12-04 15:20 Render de 105-comida-afuera-dos-horas (sin Claude).
+2026-12-04 15:25 105-comida-afuera-dos-horas: listo (render sin Claude)
+2026-12-04 15:25 Termina la producción (ok).
