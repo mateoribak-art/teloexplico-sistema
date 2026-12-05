@@ -19,3 +19,13 @@ Uso: 27 pasos · 22,289 tokens nuevos · 1,367,936 de caché · 5,566 escritos �
 2026-12-05 09:48 Render de en-084-burger-color (sin Claude).
 2026-12-05 09:55 en-084-burger-color: listo (render sin Claude)
 2026-12-05 09:55 Termina la producción (ok).
+2026-12-05 15:34 Arranca la producción (30 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo (en render):** `en-085-pre-rinse-dishes`, un video propio de la serie casa sobre «Scrape, don't rinse» (no enjuagues los platos antes del lavavajillas). El chequeo con el subagente lo aprobó a la primera: Virginia Tech Extension dice que enjuagar puede gastar hasta 20 galones, y ENERGY STAR / Energy.gov indican que alcanza con raspar la comida suelta. La voz dura 32,5 s, `tlx tsc` pasó sin errores y revisé los cuadros en 2 vueltas. Quedó en estado `render` y `producir.py` lo renderiza.
+- **Apartados:** no había ningún video apartado por chequeo rechazado, así que no rescaté nada. No hice la pasada del radar de hoy: las pasadas de los días anteriores no habían dado ningún tema.
+- **Incompletos:** ninguno. Anoté el turno en `produccion.log` y marqué la idea como usada en `ideas.md`. El ritmo de seguidores de la semana no lo medí.
+Uso: 57 pasos · 90,649 tokens nuevos · 2,445,565 de caché · 19,989 escritos · equivale a US$ 0.97 de API
+Permisos negados (1):
+  Bash: {"command": "cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-085-pre-rinse-dishes/chequeo.json <<'EOF'\n{\n  \"veredicto\
+2026-12-05 15:40 Render de en-085-pre-rinse-dishes (sin Claude).
+2026-12-05 15:47 en-085-pre-rinse-dishes: listo (render sin Claude)
+2026-12-05 15:47 Termina la producción (ok).

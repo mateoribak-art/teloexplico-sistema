@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas (rango 0 a 35 °C, auto estacionado, sol directo prolongado, frenado de carga, pantalla que se oscurece, acortamiento permanente de la batería, aviso de temperatura y qué hacer) se verificaron contra la página oficial de Apple Soporte 118431 en esta segunda pasada. Los absolutos del primer intento ('nunca', 'le estás gastando la batería') ya no están: el guion usa 'te puede', 'puede pasarse', 'mucho rato al sol directo'. La atribución a Apple se limita al iPhone y el guion aclara que otras marcas tienen su propio manual; la playa aparece solo como pregunta de interacción, sin atribuirla a Apple. Las frases de seguridad (apagar y llevar a la sombra) coinciden con la instrucción de Apple. Nada probable, dudoso ni falso. Observación menor sin impacto: Apple dice 'periodo prolongado de sol directo' y el guion lo resume como 'mucho rato', equivalente.",
+  "afirmaciones": [
+    {
+      "texto": "Dejar el celular en el auto o al sol te puede gastar la batería (título/frase 2, caption)",
+      "fuente": "Apple Soporte 118431: 'Using an iOS or iPadOS device in very hot conditions can permanently shorten battery life.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Apple dice que el iPhone está diseñado para aire de entre cero y treinta y cinco grados",
+      "fuente": "Apple Soporte 118431: 'designed for use where the ambient temperature is between 0º and 35º C (32º to 95º F)'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Apple avisa que un auto estacionado puede pasarse de ese rango / no lo dejes en un auto estacionado",
+      "fuente": "Apple Soporte 118431: 'Don't leave your device in a car, because temperatures in parked cars can exceed this range.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cuando se calienta de más, la carga se frena y la pantalla se oscurece",
+      "fuente": "Apple Soporte 118431: 'Charging, including wireless charging, slows or stops' y 'The display dims or goes black'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El calor fuerte puede acortar la vida de la batería para siempre",
+      "fuente": "Apple Soporte 118431: 'very hot conditions can permanently shorten battery life'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No mucho rato al sol directo (regla guardable, frase 9 y caption)",
+      "fuente": "Apple Soporte 118431 lista 'Leaving your device in direct sunlight for an extended period of time' entre las condiciones a evitar",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si aparece el aviso de temperatura, apagalo y ponelo a la sombra, en un lugar fresco",
+      "fuente": "Apple Soporte 118431: 'Turn off your device. Move your device to a cooler environment (away from direct sunlight). Allow your device to cool down.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Eso lo dice Apple para sus iPhone; si tenés otra marca, fijate qué rango dice el manual",
+      "fuente": "Apple Soporte 118431 cubre solo iPhone y iPad (la página no dice nada de otras marcas); la frase no extiende la cifra a otras marcas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Atribución general a Apple como fuente (no se atribuye la playa a Apple; la playa es solo la pregunta final)",
+      "fuente": "Apple Soporte 118431 (support.apple.com/118431)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
