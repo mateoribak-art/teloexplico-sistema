@@ -1,0 +1,27 @@
+{
+  "titulo": "Snow in the tailpipe: check it before you drive",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + situación de invierno que el que mira vive (seguridad)",
+  "pilar": "clima_accion",
+  "destinatario": "se lo manda una hija a su papá que deja el auto prendido enterrado en la nieve",
+  "regla_guardable": "After it snows: check the tailpipe is clear before you drive.",
+  "interaccion": {
+    "guardar": "After it snows: check the tailpipe is clear of snow before you drive.",
+    "comentar": "Who clears the snow off the car at your house? One name."
+  },
+  "fuentes": [
+    "CDC: Clear Snow from Tailpipes (cdc.gov/natural-disasters/psa-toolkit/clear-snow-from-tailpipes.html)"
+  ],
+  "frases": [
+    {"texto": "It snowed overnight, and you start the car without checking the tailpipe.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "If snow is packed into it, the exhaust has nowhere to go.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "That exhaust has carbon monoxide: a gas you can't see or smell.", "estilo": "Clear, simple, serious."},
+    {"texto": "The CDC says that with a blocked tailpipe, it can build up quickly inside the vehicle.", "estilo": "Informative, with authority."},
+    {"texto": "Their advice: after a winter storm, check that the tailpipe is clear of snow before you drive.", "estilo": "Informative."},
+    {"texto": "Heads up: the CDC says check it before you hit the road, and before you get in the driver's seat.", "estilo": "Calm, honest."},
+    {"texto": "Save this: after it snows, check the tailpipe before you drive.", "estilo": "Practical, friendly."},
+    {"texto": "Who clears the snow off the car at your house? One name.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who warms up a car buried in snow.", "estilo": "Playful and funny."}
+  ]
+}

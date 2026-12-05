@@ -1,0 +1,14 @@
+2026-12-05 00:07 Arranca la producción (27 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `107-aguinaldo-mitad` (aguinaldo = la mitad de tu mejor sueldo del semestre; 2.ª cuota hasta el 18/12). El chequeo de datos lo aprobó, la voz dura 33,6 s y las escenas 3D pasaron `tsc` y la revisión de cuadros. El render, la portada y el control los hace `producir.py` al terminar el turno. El render no corrió acá, así que el video todavía no está en `listo`.
+- **Apartados:** no rescaté ninguno. Los apartados actuales (005, 038, 042, 044, 051, 083-luz) no están por chequeo rechazado: son faltantes de mp4, actualidad vencida o descarte por falta de fuente.
+- **Segundo video:** no lo produje. Había 27 listos en la cola, más que el mínimo de 10, así que no hacía falta.
+
+Un detalle del chequeo: la página del Ministerio de Capital Humano dio 404, así que el subagente verificó contra la Ley 20.744 (InfoLEG y argentina.gob.ar). Esa fuente figura igual en el caption.
+Uso: 18 pasos · 14,134 tokens nuevos · 984,878 de caché · 6,508 escritos · equivale a US$ 1.06 de API
+2026-12-05 00:13 Render de 107-aguinaldo-mitad (sin Claude).
+2026-12-05 00:18 107-aguinaldo-mitad: listo (render sin Claude)
+2026-12-05 00:18 Termina la producción (ok).
+2026-12-05 00:18 Arranca el carrusel (1 listos, meta 2).
+`serie-ciencia-1`: quedó listo (7 placas, el control dio LISTO; el carrusel sale en la tanda de las 16:00).
+Uso: 20 pasos · 32,093 tokens nuevos · 478,120 de caché · 3,783 escritos · equivale a US$ 0.21 de API
+2026-12-05 00:19 Termina el carrusel (ok; quedan 2 listos).

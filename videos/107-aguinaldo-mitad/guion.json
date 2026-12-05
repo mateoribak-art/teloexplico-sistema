@@ -1,0 +1,24 @@
+{
+  "titulo": "Tu aguinaldo es la mitad de tu mejor sueldo del semestre",
+  "fondo": "oscuro",
+  "receta": "Escala doméstica / A vs B con barras",
+  "pilar": "plata_hogar",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda un empleado a su compañero que cree que el aguinaldo es un sueldo entero y ya lo gastó en su cabeza",
+  "regla_guardable": "Aguinaldo = la mitad de tu mejor sueldo mensual del semestre; la segunda cuota se paga hasta el 18 de diciembre.",
+  "fuentes": [
+    "Ley de Contrato de Trabajo 20.744, artículos 121 a 123",
+    "Ministerio de Capital Humano: Sueldo Anual Complementario"
+  ],
+  "frases": [
+    {"texto": "Tu aguinaldo no es un sueldo extra entero: es la mitad de tu mejor mes.", "estilo": "Seco y contundente, con media sonrisa."},
+    {"texto": "Mirá los seis meses, de julio a diciembre.", "estilo": "Claro, con ritmo ágil."},
+    {"texto": "Se toma el sueldo más alto que cobraste en esos meses.", "estilo": "Didáctico, cercano."},
+    {"texto": "Y se divide por dos. Eso es el aguinaldo, según la Ley de Contrato de Trabajo.", "estilo": "Informativo, con autoridad."},
+    {"texto": "La segunda cuota se paga hasta el dieciocho de diciembre.", "estilo": "Claro y firme."},
+    {"texto": "Ojo: si empezaste a trabajar en el semestre, cobrás la parte proporcional a los meses que trabajaste.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Guardalo: la mitad de tu mejor sueldo, hasta el dieciocho.", "estilo": "Cercano, práctico."},
+    {"texto": "¿Lo gastás todo o ahorrás algo?", "estilo": "Cercano, invitando."},
+    {"texto": "Mandáselo al que ya gastó el aguinaldo antes de cobrarlo.", "estilo": "Cómplice, con humor."}
+  ]
+}

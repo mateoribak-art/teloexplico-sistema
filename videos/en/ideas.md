@@ -65,6 +65,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-016-too-cold-snow] Can it be too cold to snow? (NWS)
 - [usada → en-038-lake-effect-snow] What is lake-effect snow? (NWS) — invierno
 - [usada → en-081-ice-thickness] How thick does lake ice need to be to walk on? (MN DNR: 4 in clear ice; white ice double)
+- [usada → en-083-snow-tailpipe] Snow in the tailpipe: check it before you drive (CDC; own)
 - [ ] Why do leaves change color in fall? (USDA Forest Service)
 - [usada → en-062-winter-watch-warning] Winter storm watch vs warning vs advisory (NWS Winter Weather Safety)
 - [usada → en-055-salt-ice] Rock salt stops working in deep cold: ~15 °F pavement (UMN LTAP)

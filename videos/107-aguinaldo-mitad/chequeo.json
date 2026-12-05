@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones (plata/derechos laborales) quedaron verificadas contra el texto actualizado de la LCT 20.744 (InfoLEG / argentina.gob.ar): art. 122 (texto según Ley 27.073) fija la segunda cuota con vencimiento el 18 de diciembre y el importe en el 50% de la mayor remuneración mensual devengada por todo concepto en los semestres que culminan en junio y diciembre; art. 121 define el SAC como 1/12 de las remuneraciones del año (base de la proporcionalidad); art. 123 da la parte proporcional a la fracción del semestre trabajada cuando se extingue el contrato; Decreto 1078/1984 y notas del Ministerio sobre casas particulares confirman la liquidación proporcional al tiempo trabajado. Nada probable, dudoso ni falso. Aclaraciones: (1) la cita textual 'la mitad de la mayor remuneración mensual devengada en el semestre' está en el art. 122 (y Ley 23.041), no en el 121; la fuente del guion dice 'arts. 121 a 123', que lo cubre. (2) Varias notas periodisticas hablan de una tolerancia de 4 dias habiles (hasta el 24/12/2026); es interpretacion y no esta en la norma, la frase 'hasta el 18' coincide con el texto legal; el 18/12/2026 es viernes. (3) 'mejor sueldo que cobraste' simplifica 'remuneracion devengada por todo concepto' (incluye adicionales habituales, excluye pagos no habituales); es un coloquialismo aceptable, no cambia la cifra ni la regla. (4) No se pudo abrir la pagina exacta del Ministerio de Capital Humano citada como fuente (URL 404); la verificacion se apoyo en la norma primaria alojada en argentina.gob.ar/InfoLEG.",
+  "afirmaciones": [
+    {
+      "texto": "Tu aguinaldo no es un sueldo extra entero: es la mitad de tu mejor mes.",
+      "fuente": "LCT 20.744 art. 122 (InfoLEG: https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm); Ley 23.041 (argentina.gob.ar/normativa)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Mirá los seis meses, de julio a diciembre.",
+      "fuente": "LCT art. 122: semestres que culminan en junio y diciembre (InfoLEG)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se toma el sueldo más alto que cobraste en esos meses.",
+      "fuente": "LCT art. 122: 'mayor remuneración mensual devengada por todo concepto' (InfoLEG); Ley 23.041",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y se divide por dos. Eso es el aguinaldo, según la Ley de Contrato de Trabajo.",
+      "fuente": "LCT art. 122: 'cincuenta por ciento (50%) de la mayor remuneración mensual devengada' (InfoLEG)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La segunda cuota se paga hasta el dieciocho de diciembre.",
+      "fuente": "LCT art. 122 modificado por Ley 27.073: 'segunda con vencimiento el 18 de diciembre de cada año' (InfoLEG; argentina.gob.ar/normativa). En 2026 cae viernes. La tolerancia de 4 dias habiles es interpretacion periodistica, no norma.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: si empezaste a trabajar en el semestre, cobrás la parte proporcional a los meses que trabajaste.",
+      "fuente": "LCT art. 121 (1/12 de las remuneraciones percibidas) y art. 123 (fraccion del semestre trabajada, extincion); Decreto 1078/1984 (liquidacion proporcional al tiempo trabajado); argentina.gob.ar casas particulares",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo: la mitad de tu mejor sueldo, hasta el dieciocho.",
+      "fuente": "LCT art. 122 (InfoLEG)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Se toma el sueldo mensual más alto que cobraste entre julio y diciembre y se divide por dos (Ley de Contrato de Trabajo).",
+      "fuente": "LCT art. 122 (InfoLEG)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: La segunda cuota se paga hasta el 18 de diciembre.",
+      "fuente": "LCT art. 122 modificado por Ley 27.073 (InfoLEG)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: si empezaste a trabajar durante el semestre, cobrás la parte proporcional a los meses trabajados.",
+      "fuente": "LCT arts. 121 y 123; Decreto 1078/1984",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Fuentes: Ley de Contrato de Trabajo 20.744, Ministerio de Capital Humano.",
+      "fuente": "LCT 20.744 verificada en InfoLEG/argentina.gob.ar; pagina puntual del Ministerio no accesible (404), la norma primaria si",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
