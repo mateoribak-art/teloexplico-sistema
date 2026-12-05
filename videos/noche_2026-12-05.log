@@ -35,3 +35,11 @@ Uso: 25 pasos · 22,634 tokens nuevos · 1,389,141 de caché · 8,078 escritos �
 2026-12-05 15:26 Render de 109-celular-al-sol (sin Claude).
 2026-12-05 15:34 109-celular-al-sol: listo (render sin Claude)
 2026-12-05 15:34 Termina la producción (ok).
+2026-12-05 19:30 Arranca la producción (29 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `110-pan-dulce-italia`. Es el pan dulce que viene del panettone de Milán, serie costumbres #15, con la pregunta "¿con frutas o con chips de chocolate?" para comentar. El primer chequeo lo rechazó por dos frases afirmadas de más. Las corregí, el segundo lo aprobó y la voz salió de 39,4 s, 102/102 palabras. `tlx tsc` pasó y revisé una vuelta de cuadros. `producir.py` lo renderiza esta noche, así que todavía no está en `listo`.
+- **Apartados:** no rescaté ninguno. 005, 038, 042, 044, 051 y 083-luz no están apartados por "chequeo rechazado".
+- **Descartado y no producido:** descarté la batería del auto parada por falta de fuente primaria, y no hice un segundo video porque la cola ya tiene 29 listos.
+Uso: 14 pasos · 12,532 tokens nuevos · 1,074,483 de caché · 5,856 escritos · equivale a US$ 1.30 de API
+2026-12-05 19:35 Render de 110-pan-dulce-italia (sin Claude).
+2026-12-05 19:40 110-pan-dulce-italia: listo (render sin Claude)
+2026-12-05 19:40 Termina la producción (ok).

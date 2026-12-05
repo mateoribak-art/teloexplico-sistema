@@ -1,0 +1,19 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone y la descendencia del pan dulce están verificados; la llegada con inmigrantes italianos y la vida útil corta como motivo de la producción local se presentan con 'Según cuentan', que es el matiz correcto para probable; las leyendas (Toni) se dicen como leyendas sin documentar. No hay afirmaciones falsas ni cifras, y no aplican salud, seguridad ni plata. Nota menor: 'regla_guardable' dice 'llegó con la inmigración italiana' sin 'según cuentan', pero es un campo interno y no se muestra en el video ni en el caption.",
+  "afirmaciones": [
+    {"texto": "El pan dulce que cortás en Navidad no nació en Argentina.", "fuente": "Wikipedia (Panettone); Billiken; Río Negro; Cadena 3: en Argentina 'pan dulce' es el nombre local del panettone, de origen milanés", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Viene del panettone, un dulce de Milán, en Italia.", "fuente": "Cronista; Río Negro ('desciende del panettone de Milán'); Alimentarium; las fuentes coinciden en que el panettone procede de Milán", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Según cuentan, llegó con los inmigrantes italianos que se instalaron acá.", "fuente": "Cadena 3; Diario Uno; Bridge to Argentina: panaderías y confiterías de italianos en Buenos Aires y Rosario lo elaboraban. No hay fuente primaria del momento exacto, por eso 'según cuentan'.", "estado": "probable", "matiz_ok": true},
+    {"texto": "Según cuentan, como se conserva poco tiempo era difícil traerlo de Italia, y acá empezaron a hacerlo.", "fuente": "Bridge to Argentina (bridgetoargentina.com/panettone/): por su vida útil corta no se importaba fácilmente de Italia, lo que abrió el mercado a versiones locales. Sin cifra de vida útil en la frase.", "estado": "probable", "matiz_ok": true},
+    {"texto": "Del origen exacto hay leyendas, como la del panadero Toni, pero ninguna está documentada.", "fuente": "Billiken (tres leyendas); Río Negro; Memo; las versiones de Toni (panadero, ayudante de cocina de Ludovico el Moro) son tradición popular sin documentación", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Ojo: algunas notas cuentan otra historia, pero la mayoría apunta a Italia.", "fuente": "Río Negro (menciona también herencia genovesa y madrileña); Billiken; Cronista; Cadena 3", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Acá lo comemos alto, con frutas abrillantadas y pasas de uva.", "fuente": "Río Negro ('alto, cilíndrico, esponjoso y lleno de frutas'); La Nación; Directo al Paladar (receta de pan dulce argentino con frutas abrillantadas y pasas)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "¿Con frutas o con chips de chocolate?", "fuente": "Pregunta, no es afirmación fáctica", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Mandáselo al que le saca las frutas al pan dulce.", "fuente": "Llamado a la acción, no es afirmación fáctica", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: 'viene del panettone, un dulce de Milán'", "fuente": "Igual que la frase 2", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: 'Según cuentan, llegó con los inmigrantes italianos. Y como se conserva poco tiempo era difícil traerlo de Italia, así que acá empezaron a hacerlo.'", "fuente": "Igual que las frases 3 y 4", "estado": "probable", "matiz_ok": true},
+    {"texto": "Caption: 'Hay leyendas sobre el origen, como la del panadero Toni, pero ninguna está documentada.' y 'la mayoría de las fuentes apunta a Italia'", "fuente": "Igual que las frases 5 y 6", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: 'Costumbres argentinas #15'", "fuente": "Numeración interna de la serie, no es afirmación fáctica externa", "estado": "verificada", "matiz_ok": true}
+  ]
+}

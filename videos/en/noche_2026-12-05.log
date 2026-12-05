@@ -29,3 +29,11 @@ Permisos negados (1):
 2026-12-05 15:40 Render de en-085-pre-rinse-dishes (sin Claude).
 2026-12-05 15:47 en-085-pre-rinse-dishes: listo (render sin Claude)
 2026-12-05 15:47 Termina la producción (ok).
+2026-12-05 19:40 Arranca la producción (31 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-086-microwave-tub`, adaptado de `062-pote-microondas` (serie casa #19). Está en estado `render` y lo renderiza `producir.py`. La voz dura 39 s, `tlx tsc` pasó y revisé una hoja de cuadros. El render todavía no corrió.
+- **Chequeo:** el primer chequeo lo rechazó por dos matices sobre cerámica y sobre "you're fine". Los corregí con la redacción de Clemson, y un segundo subagente lo aprobó.
+- **Sin apartados ni incompletos:** no había videos apartados por chequeo rechazado para rescatar. El radar de hoy ya había corrido sin tema nuevo.
+Uso: 12 pasos · 8,274 tokens nuevos · 614,547 de caché · 2,515 escritos · equivale a US$ 0.85 de API
+2026-12-05 19:44 Render de en-086-microwave-tub (sin Claude).
+2026-12-05 19:58 en-086-microwave-tub: listo (render sin Claude)
+2026-12-05 19:58 Termina la producción (ok).

@@ -1,0 +1,21 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas las afirmaciones facticas del guion y del caption estan sostenidas por la fuente, con los matices incluidos (ceramica sin ribete metalico, plastico rotulado, 'can' vs 'may' aceptable). Sin contradicciones.",
+  "fuente_textual": {
+    "url": "https://hgic.clemson.edu/factsheet/microwave-food-safety/",
+    "evitar": "Containers such as margarine tubs, yogurt containers, or whipped topping bowls that are not labeled microwave-safe",
+    "riesgo": "These containers may melt, warp, or allow chemicals to migrate into food when heated.",
+    "seguros": "Glass or glass-ceramic cookware; Microwave-safe plastic containers labeled for microwave use; Ceramic dishes without metallic trim"
+  },
+  "afirmaciones": [
+    {"texto": "You're reheating last night's chili in a margarine tub.", "fuente": "Premisa del gancho, no fáctica", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Clemson Cooperative Extension says margarine tubs and yogurt containers shouldn't go in the microwave unless they're labeled microwave-safe.", "fuente": "Clemson HGIC: lista de envases a evitar 'margarine tubs, yogurt containers... not labeled microwave-safe'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heat can make them warp or melt.", "fuente": "Clemson HGIC: 'may melt, warp'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "And chemicals can end up in your food.", "fuente": "Clemson HGIC: 'allow chemicals to migrate into food when heated'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The rule: heat it in a container that says microwave-safe.", "fuente": "Clemson HGIC: 'Microwave-safe plastic containers labeled for microwave use'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "A tub labeled microwave-safe is okay to use.", "fuente": "Clemson HGIC: la exclusion aplica solo a envases 'not labeled microwave-safe'; plastico rotulado figura como seguro", "estado": "verificada", "matiz_ok": true},
+    {"texto": "If it isn't labeled, switch to a glass bowl or a ceramic dish with no metallic trim.", "fuente": "Clemson HGIC: 'Glass or glass-ceramic cookware'; 'Ceramic dishes without metallic trim'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Save this: no microwave-safe label, no microwave. Use glass, ceramic without metallic trim, or a labeled container.", "fuente": "Clemson HGIC, mismas listas", "estado": "verificada", "matiz_ok": true},
+    {"texto": "What do you reheat leftovers in: glass, plastic, or the tub? One word. / Send this to... / Home myths #19", "fuente": "Pregunta, CTA y numeracion, no fácticos", "estado": "verificada", "matiz_ok": true}
+  ]
+}
