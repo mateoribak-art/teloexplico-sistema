@@ -11,3 +11,11 @@ Permisos negados (1):
 2026-12-05 00:25 Render de en-083-snow-tailpipe (sin Claude).
 2026-12-05 00:33 en-083-snow-tailpipe: listo (render sin Claude)
 2026-12-05 00:33 Termina la producción (ok).
+2026-12-05 09:41 Arranca la producción (30 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-084-burger-color`, propio, serie cocina #19. Es un 3D sobre que el color de la hamburguesa no indica cocción y que se usa termómetro (160 °F carne molida, 165 °F aves, 145 °F cortes enteros más 3 minutos de reposo). `producir.py` lo renderiza. Chequeo aprobado a la primera por un subagente aparte, con la salvedad de que fsis.usda.gov dio 403 y se verificó con fuentes que citan al USDA. Voz de 43,7 s, tsc sin errores, cuadros revisados en 2 vueltas.
+- **Apartados por chequeo rechazado:** ninguno, así que no hubo nada que rescatar.
+- **Incompletos:** ninguno. Quedó anotado en `produccion.log` (que `tlx` no mide el ritmo semanal de seguidores) y la idea marcada como usada en `ideas.md`.
+Uso: 27 pasos · 22,289 tokens nuevos · 1,367,936 de caché · 5,566 escritos · equivale a US$ 0.93 de API
+2026-12-05 09:48 Render de en-084-burger-color (sin Claude).
+2026-12-05 09:55 en-084-burger-color: listo (render sin Claude)
+2026-12-05 09:55 Termina la producción (ok).

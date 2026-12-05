@@ -1,0 +1,90 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Las cifras (34 / 67 / 105 min) coinciden exactamente con America's Test Kitchen (una sola ronda, tres botellas de vino de 75 F a 38 F, salmuera de 1 cuarto de agua, 4 de hielo y 1 taza de sal). La version corregida ya no dice que el freezer sea lo peor: el agua con hielo sin sal (105) tardo mas, y eso esta bien reflejado. El aviso de congelamiento esta respaldado por ATK ('la salmuera puede enfriar rapido o incluso congelar los liquidos'). 'Fue una prueba' es fiel a la fuente. La diferencia lata/botella esta respaldada por SINTEF. No hay afirmaciones falsas, ni dudosas o probables presentadas como hechos, y los temas de salud/seguridad (congelamiento) estan verificados. Observacion menor, no bloqueante: ATK no habla de mover la botella ni da la temperatura de la salmuera; son consejos practicos respaldados por fuentes secundarias (ANU, PopSci, notas de sommeliers) y el guion los da como consejo, no como resultado de ATK.",
+  "afirmaciones": [
+    {
+      "texto": "America's Test Kitchen enfrió botellas de vino de tres formas.",
+      "fuente": "America's Test Kitchen, 'Quick-chilling wine' https://www.americastestkitchen.com/how-tos/5749-quick-chilling-wine (tres botellas de vino blanco a 75 F, freezer / agua con hielo / agua con hielo y sal)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con agua, hielo y sal tardó treinta y cuatro minutos.",
+      "fuente": "America's Test Kitchen (mismo articulo): salmuera con hielo 34 min hasta 38 F",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En el freezer, sesenta y siete.",
+      "fuente": "America's Test Kitchen (mismo articulo): freezer 67 min",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con agua y hielo sin sal, ciento cinco.",
+      "fuente": "America's Test Kitchen (mismo articulo): mitad hielo, mitad agua 105 min. Coherente con que el freezer no sea la peor opcion.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fue una prueba (los tiempos cambian con el tamaño).",
+      "fuente": "ATK describe una sola ronda de prueba, sin repeticiones indicadas; SINTEF https://blog.sintef.com/energy/efficient-way-to-cool-a-drink/ muestra que los tiempos dependen del tamaño (lata 0,33 L vs botella 1,5 L)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Una lata se enfría más rápido (que una botella).",
+      "fuente": "SINTEF: lata 0,33 L ~2 min en agua con hielo y sal; botella 1,5 L ~20-25 min en baño de hielo",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No te olvides la botella adentro, porque se puede congelar.",
+      "fuente": "America's Test Kitchen: la salmuera 'can rapidly chill or even freeze liquids'; el riesgo tambien aparece en literatura de patentes de enfriado de bebidas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La sal deja el baño por debajo de cero grados.",
+      "fuente": "ATK: la sal baja el punto de congelacion y la salmuera queda 'significativamente mas fria que el agua con hielo comun'; ANU https://science.anu.edu.au/engagement/science-lab-experiments-home-school/chill-drinks-faster (descenso del punto de congelacion). ATK no da el numero, pero la frase no cita ninguno.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El agua toca toda la botella.",
+      "fuente": "Sommeliers y notas citadas (agua enfria mas rapido que aire frio por mayor contacto); explicacion fisica estandar de transferencia de calor, y coherente con los tiempos de ATK",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Un balde con hielo, agua y mucha sal (receta / regla guardable).",
+      "fuente": "ATK: 1 cuarto de agua, 4 de hielo, 1 taza de sal de mesa (proporcion alta de sal). Es consejo, no dato.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Movela de vez en cuando.",
+      "fuente": "ANU (agitar como variable), PopSci, notas de sommeliers: mover reemplaza el agua entibiada junto a la botella. ATK no lo prueba. Se presenta como consejo practico.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Título: La forma más rápida de enfriar una bebida no es el freezer: es hielo, agua y sal.",
+      "fuente": "ATK: 34 min con sal vs 67 freezer. Para latas, SINTEF tambien ubica el baño de hielo y sal como lo mas rapido y el freezer ~1 h.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Las bebidas de Nochebuena no se enfrían más rápido en el freezer: hay algo que le gana.'",
+      "fuente": "ATK (34 vs 67 min); SINTEF (freezer ~1 h para lata vs ~2 min en agua salada)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Fuentes: America's Test Kitchen (prueba de enfriado de vino), SINTEF (tabla de enfriado de latas y botellas).'",
+      "fuente": "Ambas fuentes existen y contienen lo atribuido (SINTEF blog 'efficient way to cool a drink' con tabla de lata 0,33 L y botella 1,5 L)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
