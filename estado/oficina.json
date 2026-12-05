@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T18:21",
+ "actualizado": "2026-12-05T18:24",
  "oficinas": [
   {
    "clave": "es",
@@ -170,13 +170,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN te",
-     "cuando": "2026-12-04T18:33",
-     "hace": "hace 23 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto sin fecha de hoy). SIN ",
+     "cuando": "2026-12-05T18:24",
+     "hace": "recién",
      "detalle": [
-      "02/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (resultados de 2025 o sin año). SIN tema nuevo. Descartados: (a) alerta roja/amarilla por tormentas y granizo en Cuyo/San Luis y noroeste (Cronista, sin año verificable; tormenta/granizo ya cubiertos 005/024/018/004); (b) asuetos de diciembre y fechas de cobro ANSES -> trámite/plata, sin \"¿por qué?\"; finde largo ya en cola (080); (c) política y economía (Milei, bolsa) -> no encajan. Sigue la cola normal.",
       "03/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) fin del calor extremo con frente frío del 1-dic y alerta por tormentas/granizo del viernes 5 (c5n/Perfil; no se vive hoy y calor/tormenta/granizo ya cubiertos 019/048/049/005/024/018); (b) reforma laboral, gabinete, DNU de Inteligencia, cumbre en Montevideo -> política, no encaja; (c) ANSES/días no laborables -> trámite, finde largo ya en cola (080). Sigue la cola normal.",
-      "04/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (Perfil 1-dic, no de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) precios navideños, reforma laboral, pobreza INDEC, 2027 -> economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal."
+      "04/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (Perfil 1-dic, no de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) precios navideños, reforma laboral, pobreza INDEC, 2027 -> economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
+      "05/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto sin fecha de hoy). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Boca-Platense, pobreza, presupuesto 2027, aprobación del gobierno -> deportes/economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -191,7 +191,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "77013e6dd580"
+     "firma": "f391058dce3b"
     },
     {
      "id": "chequeo",
@@ -490,7 +490,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-05T18:21",
+     "cuando": "2026-12-05T18:24",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -659,13 +659,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar: la búsqueda (pronóstico de tormenta invernal del fin de semana) volvió a devolver solo archivos del WPC de dic. 2025 y notas de enero ",
-     "cuando": "2026-12-04T18:34",
-     "hace": "hace 23 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 5/12) solo devolvió notas de 2024/2025 sin boletín fechado de hoy. Descartados: (1) tormenta invernal del f",
+     "cuando": "2026-12-05T18:24",
+     "hace": "recién",
      "detalle": [
-      "03/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, tendencias) solo devolvió notas de 2025/enero 2026 y titulares sin fecha (política, Iran, juicios). Descartados: (1) tormenta invernal 3/12: sin boletín oficial fechado; (2) tendencias: política/delito; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "04/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 4/12) solo devolvió notas de 2025 y principios de 2026; sin boletín fechado de hoy. Sin tema nuevo.",
-      "04/12 00:00 Segunda pasada del radar: la búsqueda (pronóstico de tormenta invernal del fin de semana) volvió a devolver solo archivos del WPC de dic. 2025 y notas de enero 2026 (Winter Storm Fern); nada verificable de 2026-12. Descartados: (1) tormenta invernal del fin de semana: sin boletín fechado de hoy; (2) viajes de fiestas de diciembre 2025: viejo; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo."
+      "04/12 00:00 Segunda pasada del radar: la búsqueda (pronóstico de tormenta invernal del fin de semana) volvió a devolver solo archivos del WPC de dic. 2025 y notas de enero 2026 (Winter Storm Fern); nada verificable de 2026-12. Descartados: (1) tormenta invernal del fin de semana: sin boletín fechado de hoy; (2) viajes de fiestas de diciembre 2025: viejo; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
+      "05/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 5/12) solo devolvió notas de 2024/2025 sin boletín fechado de hoy. Descartados: (1) tormenta invernal del fin de semana: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): faltan 8 días, todavía no se vive; mejor para el radar del 11–12/12; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -674,7 +674,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "a96aa577ed0a"
+     "firma": "b85252c4046d"
     },
     {
      "id": "chequeo",
@@ -938,7 +938,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-05T18:21",
+     "cuando": "2026-12-05T18:24",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
