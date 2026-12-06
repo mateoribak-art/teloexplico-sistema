@@ -1,21 +1,26 @@
 {
- "actualizado": "2026-12-06T14:30",
+ "actualizado": "2026-12-06T14:45",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1268,
+   "seguidores": 1272,
    "listos": 30,
    "dias": 15.0,
-   "proximo": "082-microondas-vitaminas",
-   "publicados": 80,
+   "proximo": "083-brindis-copas",
+   "publicados": 81,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "082-microondas-vitaminas",
+     "link": "https://www.instagram.com/reel/DgnLsdph7jb/",
+     "cuando": "2026-12-06T15:32"
+    },
     {
      "slug": "081-dos-litros-agua",
      "link": "https://www.instagram.com/reel/DglW-ANCW95/",
@@ -35,28 +40,9 @@
      "slug": "078-piedra-papel-tijera",
      "link": "https://www.instagram.com/reel/DgiCJpQKcBu/",
      "cuando": "2026-12-04T15:33"
-    },
-    {
-     "slug": "077-apellidos-gonzalez",
-     "link": "https://www.instagram.com/reel/DggNZVUNW5c/",
-     "cuando": "2026-12-03T22:32"
     }
    ],
    "linea": [
-    {
-     "slug": "111-bateria-auto-parado",
-     "tema": "Batería del auto parado en vacaciones: manejalo 20 a 30 minutos de corrido, no solo prenderlo (RAC, Nationwide)",
-     "estado": "produccion",
-     "cuando": "2026-12-06T01:03",
-     "motivo": "rescatado con matiz RAC"
-    },
-    {
-     "slug": "082-microondas-vitaminas",
-     "tema": "¿El microondas le saca los nutrientes a la comida? Harvard Health: de las formas que menos los dañan; hervir pierde más",
-     "estado": "listo",
-     "cuando": "2026-11-27T10:25",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "083-brindis-copas",
      "tema": "¿Por qué se chocan las copas al brindar? Nadie sabe: versiones y costumbres (BBC Mundo)",
@@ -79,11 +65,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "080-finde-largo-diciembre",
-     "tema": "Finde largo de diciembre: sáb 5 a mar 8 (lunes 7 no laborable turístico, martes 8 feriado) y Navidad viernes 25 (Chequeado)",
-     "estado": "publicado",
-     "cuando": "2026-12-05T12:33",
-     "motivo": "https://www.instagram.com/reel/Dgkm9KSxpQy/"
+     "slug": "086-perito-moreno",
+     "tema": "¿El Perito Moreno es un glaciar estable? Era de los pocos; ahora retrocede (Koch et al. 2025, Communications Earth & Environment)",
+     "estado": "listo",
+     "cuando": "2026-11-28T09:34",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "081-dos-litros-agua",
@@ -91,6 +77,13 @@
      "estado": "publicado",
      "cuando": "2026-12-05T19:32",
      "motivo": "https://www.instagram.com/reel/DglW-ANCW95/"
+    },
+    {
+     "slug": "082-microondas-vitaminas",
+     "tema": "¿El microondas le saca los nutrientes a la comida? Harvard Health: de las formas que menos los dañan; hervir pierde más",
+     "estado": "publicado",
+     "cuando": "2026-12-06T12:32",
+     "motivo": "https://www.instagram.com/reel/DgnLsdph7jb/"
     }
    ],
    "empleados": [
@@ -110,23 +103,22 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-06T00:13",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T09:41",
+     "hace": "hace 5 h",
      "detalle": [
-      "Uso: 17 pasos · 19,259 tokens nuevos · 1,497,611 de caché · 10,709 escritos · equivale a US$ 1.88 de API",
-      "2026-12-05 23:47 Arranca la producción (29 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `112-corte-luz-desenchufar` (desenchufar tras un corte de luz, fuente CADIEEL). El segundo chequeo lo aprobó. Falta que `producir.py` lo renderice esta noche y lo pase a `listo`. Revisé los cuadros una vez y están b",
-      "- **Apartado:** `111-bateria-auto-parado`, por chequeo rechazado dos veces. El rescate es decir \"según el RAC difícilmente ayude\" en la frase 5 y en el caption. Ese tema ya se había descartado antes por fuentes débiles, así que no conviene ",
-      "- **Rescates y segundo video:** no había apartados por \"chequeo rechazado\" para rescatar. No hice un segundo video porque la cola ya tiene más de 10 listos. Seguidores: ~+22/día contra ~+95/día necesarios.",
-      "Uso: 17 pasos · 19,259 tokens nuevos · 1,497,611 de caché · 10,709 escritos · equivale a US$ 1.88 de API",
-      "2026-12-05 23:56 Render de 112-corte-luz-desenchufar (sin Claude).",
-      "2026-12-06 00:12 112-corte-luz-desenchufar: listo (render sin Claude)",
-      "2026-12-06 00:12 Termina la producción (ok).",
-      "2026-12-06 00:12 Arranca el carrusel (1 listos, meta 2).",
-      "`serie-argentina-1`: quedó **listo** (7 placas). Es una recopilación de \"Argentina en datos\" con los reels de yerba (028), cataratas (029), Ruta 40 (057) y billetes con animales (066).",
-      "Todos los datos salen de sus `chequeo.json` aprobados. En la primera hoja, \"te los sabés?\" se cortaba en la tapa y \"+5.000 km\" se partía en dos renglones. Los cambié a \"¿Los sabías?\" y \"+5.000\", volví a renderizar y salió LISTO, pero no vol",
-      "Uso: 24 pasos · 30,490 tokens nuevos · 505,782 de caché · 4,557 escritos · equivale a US$ 0.22 de API",
-      "2026-12-06 00:13 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 38 pasos · 68,996 tokens nuevos · 1,383,536 de caché · 9,830 escritos · equivale a US$ 0.51 de API",
+      "2026-12-06 09:23 Arranca la producción (30 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "- **Listo para render:** `111-bateria-auto-parado`. Era un apartado por chequeo rechazado que ya estaba corregido. Su `chequeo.json` figura aprobado y la frase de \"cinco minutos\" ya lleva el matiz \"según el RAC difícilmente ayude\". Hice la ",
+      "- **Sin revisar:** recentré la cámara después de ver el segundo juego de cuadros y no volví a mirarlos. Tampoco corrí la portada.",
+      "- **No hice un segundo video:** hay unos 30 listos en la cola, más de los 10 que pide la regla.",
+      "- **Apartados que siguen así:** 038, 042, 044, 051, 083-luz y 005, ninguno por chequeo rechazado. Quedan para otro turno.",
+      "- **Avisos:**",
+      "  - La voz quedó larga (60 s, sobre el tope de 45 s) y no la regeneré para no gastar cuota de Gemini.",
+      "  - `produccion.log` decía que este tema se había descartado el 4/12 y el 5/12 y que no se retomara, pero después de la corrección el chequeo lo aprobó, así que lo produje igual.",
+      "Uso: 38 pasos · 68,996 tokens nuevos · 1,383,536 de caché · 9,830 escritos · equivale a US$ 0.51 de API",
+      "2026-12-06 09:28 Render de 111-bateria-auto-parado (sin Claude).",
+      "2026-12-06 09:41 111-bateria-auto-parado: listo (render sin Claude)",
+      "2026-12-06 09:41 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -217,8 +209,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-06T00:12",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:32",
+     "hace": "hace 2 h",
      "detalle": [
       "105-comida-afuera-dos-horas: aprobado — Todas las afirmaciones de salud y cifras (2 horas, 1 hora si pasa de 32 °C/90 °F, zona de peligro 4-60 °C/40-140 °F, descarte de perecederos",
       "106-perro-pirotecnia: aprobado — Todas las afirmaciones de seguridad y salud estan verificadas contra las fuentes citadas, las tres atribuciones (RSPCA, PDSA, Humane Society",
@@ -250,8 +242,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-06T00:12",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:32",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -273,14 +265,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-06 00:12.",
-     "cuando": "2026-12-06T00:12",
-     "hace": "hace 14 h",
+     "resumen": "Último video terminado: 2026-12-06 12:32.",
+     "cuando": "2026-12-06T12:32",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ddbea77c7e7e"
+     "firma": "3f5a7960aa02"
     },
     {
      "id": "control",
@@ -298,8 +290,8 @@
      },
      "estado": "ok",
      "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-06T00:12",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:32",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -320,28 +312,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (06/12).",
-     "cuando": "2026-12-05T19:34",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: 082-microondas-vitaminas.",
+     "cuando": "2026-12-06T12:34",
+     "hace": "hace 2 h",
      "detalle": [
-      "05/12 12:33 080-finde-largo-diciembre publicado: https://www.instagram.com/reel/Dgkm9KSxpQy/",
-      "05/12 12:33 080-finde-largo-diciembre publicado en Facebook: https://www.facebook.com/reel/1571485211389166/",
-      "05/12 12:34 080-finde-largo-diciembre en la bandeja de TikTok",
-      "05/12 12:34 080-finde-largo-diciembre https://youtube.com/shorts/92g1mHdtAlU | privacidad: public",
-      "05/12 12:34 080-finde-largo-diciembre paquete para TikTok/YouTube enviado",
       "05/12 19:32 081-dos-litros-agua publicado: https://www.instagram.com/reel/DglW-ANCW95/",
       "05/12 19:33 081-dos-litros-agua publicado en Facebook: https://www.facebook.com/reel/1774325193640539/",
       "05/12 19:33 081-dos-litros-agua en la bandeja de TikTok",
       "05/12 19:33 081-dos-litros-agua https://youtube.com/shorts/gJIO3nlQ_e0 | privacidad: public",
-      "05/12 19:34 081-dos-litros-agua paquete para TikTok/YouTube enviado"
+      "05/12 19:34 081-dos-litros-agua paquete para TikTok/YouTube enviado",
+      "06/12 12:32 082-microondas-vitaminas publicado: https://www.instagram.com/reel/DgnLsdph7jb/",
+      "06/12 12:33 082-microondas-vitaminas publicado en Facebook: https://www.facebook.com/reel/1863697194647291/",
+      "06/12 12:33 082-microondas-vitaminas en la bandeja de TikTok",
+      "06/12 12:34 082-microondas-vitaminas https://youtube.com/shorts/NCDAuHys8fM | privacidad: public",
+      "06/12 12:34 082-microondas-vitaminas paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 082-microondas-vitaminas — ¿El microondas le saca los nutrientes a la comida? Harvard Health: de las formas que menos los dañan; hervir pierde más"
+      "Próximo: 083-brindis-copas — ¿Por qué se chocan las copas al brindar? Nadie sabe: versiones y costumbres (BBC Mundo)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "44e4515c379b"
+     "firma": "05d63d4a3891"
     },
     {
      "id": "redes",
@@ -359,17 +351,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-05T19:34",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-06T12:34",
+     "hace": "hace 2 h",
      "detalle": [
-      "04/12 19:33 079-leer-poca-luz https://youtube.com/shorts/ykS14b1wX1Q | privacidad: public",
-      "04/12 19:33 079-leer-poca-luz paquete para TikTok/YouTube enviado",
-      "05/12 12:34 080-finde-largo-diciembre en la bandeja de TikTok",
       "05/12 12:34 080-finde-largo-diciembre https://youtube.com/shorts/92g1mHdtAlU | privacidad: public",
       "05/12 12:34 080-finde-largo-diciembre paquete para TikTok/YouTube enviado",
       "05/12 19:33 081-dos-litros-agua en la bandeja de TikTok",
       "05/12 19:33 081-dos-litros-agua https://youtube.com/shorts/gJIO3nlQ_e0 | privacidad: public",
-      "05/12 19:34 081-dos-litros-agua paquete para TikTok/YouTube enviado"
+      "05/12 19:34 081-dos-litros-agua paquete para TikTok/YouTube enviado",
+      "06/12 12:33 082-microondas-vitaminas en la bandeja de TikTok",
+      "06/12 12:34 082-microondas-vitaminas https://youtube.com/shorts/NCDAuHys8fM | privacidad: public",
+      "06/12 12:34 082-microondas-vitaminas paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -462,26 +454,26 @@
        "modo": "resumen"
       }
      },
-     "estado": "aviso",
-     "resumen": "Las métricas tienen más de un día.",
-     "cuando": "2026-12-05T04:32",
-     "hace": "hace 33 h",
+     "estado": "ok",
+     "resumen": "06/12: 1272 seguidores",
+     "cuando": "2026-12-06T04:19",
+     "hace": "hace 10 h",
      "detalle": [
-      "01/12: 1240 seguidores",
       "02/12: 1250 seguidores",
       "03/12: 1260 seguidores",
-      "05/12: 1268 seguidores"
+      "05/12: 1268 seguidores",
+      "06/12: 1272 seguidores"
      ],
      "tareas": [
-      "001-heladera: 166.911 vistas · 7671 enviados · 3615 ♥",
-      "026-mediodia-hora-corrida: 160.931 vistas · 507 enviados · 2923 ♥",
-      "059-pibe-chango-guri: 78.198 vistas · 462 enviados · 5223 ♥",
-      "007-bts-13-anios: 30.717 vistas · 622 enviados · 3107 ♥",
-      "006-army-bomb: 8.682 vistas · 55 enviados · 561 ♥"
+      "001-heladera: 167.047 vistas · 7679 enviados · 3623 ♥",
+      "026-mediodia-hora-corrida: 161.030 vistas · 507 enviados · 2925 ♥",
+      "059-pibe-chango-guri: 79.706 vistas · 477 enviados · 5329 ♥",
+      "007-bts-13-anios: 30.727 vistas · 622 enviados · 3108 ♥",
+      "006-army-bomb: 8.691 vistas · 55 enviados · 563 ♥"
      ],
-     "arreglo": "¿Vencido el token de Meta? Relanzá el resumen y mirá si falla.",
+     "arreglo": null,
      "solo": false,
-     "firma": "1f01b26b7eea"
+     "firma": "ec6b47f26237"
     },
     {
      "id": "vigilante",
@@ -496,17 +488,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (06/12).",
-     "cuando": "2026-12-06T14:30",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-06T14:45",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (06/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1617d920c910"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -542,11 +532,16 @@
    "seguidores": 6,
    "listos": 32,
    "dias": 16.0,
-   "proximo": "en-056-smoke-alarm",
-   "publicados": 57,
+   "proximo": "en-057-tip-math",
+   "publicados": 58,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-056-smoke-alarm",
+     "link": "https://www.instagram.com/reel/DgnL9zRvVIH/",
+     "cuando": "2026-12-06T15:34"
+    },
     {
      "slug": "en-055-salt-ice",
      "link": "https://www.instagram.com/reel/DglXO0PTcL_/",
@@ -566,21 +561,9 @@
      "slug": "en-052-cloudy-sunscreen",
      "link": "https://www.instagram.com/reel/DgiCb5zh6Lb/",
      "cuando": "2026-12-04T15:35"
-    },
-    {
-     "slug": "en-051-reheated-rice",
-     "link": "https://www.instagram.com/reel/DggNp65hT6p/",
-     "cuando": "2026-12-03T22:35"
     }
    ],
    "linea": [
-    {
-     "slug": "en-056-smoke-alarm",
-     "tema": "Do smoke alarms expire? Replace every 10 years from the manufacture date (NFPA; own; home safety)",
-     "estado": "listo",
-     "cuando": "2026-11-27T01:31",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-057-tip-math",
      "tema": "How to figure a 20% tip in your head (arithmetic; own; everyday math)",
@@ -603,11 +586,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-054-tree-lights",
-     "tema": "Christmas tree lights: off when leaving/sleeping, water daily (NIST; own; casa)",
-     "estado": "publicado",
-     "cuando": "2026-12-05T12:35",
-     "motivo": "https://www.instagram.com/reel/DgknPMkz-DF/"
+     "slug": "en-060-hot-water-hands",
+     "tema": "Does hot water wash your hands cleaner? (CDC: temperature doesn't matter; 20 seconds with soap)",
+     "estado": "listo",
+     "cuando": "2026-11-28T01:08",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "en-055-salt-ice",
@@ -615,6 +598,13 @@
      "estado": "publicado",
      "cuando": "2026-12-05T19:34",
      "motivo": "https://www.instagram.com/reel/DglXO0PTcL_/"
+    },
+    {
+     "slug": "en-056-smoke-alarm",
+     "tema": "Do smoke alarms expire? Replace every 10 years from the manufacture date (NFPA; own; home safety)",
+     "estado": "publicado",
+     "cuando": "2026-12-06T12:35",
+     "motivo": "https://www.instagram.com/reel/DgnL9zRvVIH/"
     }
    ],
    "empleados": [
@@ -634,21 +624,18 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-06T00:25",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T10:01",
+     "hace": "hace 4 h",
      "detalle": [
-      "Uso: 18 pasos · 14,088 tokens nuevos · 743,824 de caché · 3,286 escritos · equivale a US$ 0.78 de API",
-      "2026-12-06 00:13 Arranca la producción (31 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `en-087-unit-price` (serie mate #9, propio: \"¿La caja más grande siempre conviene?\"). Pasó el chequeo a la primera, la voz duró 44,6 s y `tlx tsc` dio OK. Revisé los cuadros en 2 vueltas. Quedó en estado `render` y ",
-      "- **Apartados:** no había videos apartados por chequeo rechazado, así que no hubo rescates. No dejé ninguno incompleto.",
-      "- **Pendientes y límites:**",
-      "  - No corrí `tlx serie textos`, así que el caption lleva el renglón de la serie escrito a mano (\"Everyday math #9\").",
-      "  - El chequeo no pudo leer el PDF de NIST. \"Many stores print the price per ounce\" se apoya en resúmenes y en una fuente vieja de Extension.org. Está dicho con \"many\" y no es una cifra.",
-      "  - Anoté el log y la idea en `ideas.md`. Radar sin repetir.",
-      "Uso: 18 pasos · 14,088 tokens nuevos · 743,824 de caché · 3,286 escritos · equivale a US$ 0.78 de API",
-      "2026-12-06 00:18 Render de en-087-unit-price (sin Claude).",
-      "2026-12-06 00:25 en-087-unit-price: listo (render sin Claude)",
-      "2026-12-06 00:25 Termina la producción (ok)."
+      "Uso: 21 pasos · 17,629 tokens nuevos · 1,090,678 de caché · 7,153 escritos · equivale a US$ 0.87 de API",
+      "2026-12-06 09:41 Arranca la producción (32 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "- **Listo para render:** `en-088-shower-gallons`. Es \"How many gallons is a ten-minute shower?\" (serie Everyday math #10). El chequeo, hecho por un subagente aparte, lo aprobó a la primera: la EPA da 2.5 galones por minuto para un cabezal e",
+      "- **Apartados:** ninguno por chequeo rechazado, así que no hubo nada que rescatar al empezar.",
+      "- **Incompleto:** nada. No repetí el radar de actualidad en este turno; la última pasada, la del 5/12, no encontró tema.",
+      "Uso: 21 pasos · 17,629 tokens nuevos · 1,090,678 de caché · 7,153 escritos · equivale a US$ 0.87 de API",
+      "2026-12-06 09:45 Render de en-088-shower-gallons (sin Claude).",
+      "2026-12-06 10:01 en-088-shower-gallons: listo (render sin Claude)",
+      "2026-12-06 10:01 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -703,17 +690,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-06T00:25",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:35",
+     "hace": "hace 2 h",
      "detalle": [
-      "en-080-bogo-half-off: aprobado — Toda la aritmética es exacta y verificable por cálculo directo. La frase sobre que cada tienda fija sus reglas sobre qué artículo recibe el ",
       "en-081-ice-thickness: aprobado — Todas las cifras y unidades (4 pulgadas, 'new, clear ice only', hielo blanco ~la mitad de fuerte y duplicar, 2 pies / 1 pulgada a pocas yard",
       "en-082-foggy-windshield: aprobado — Chequeo nuevo con busqueda y lectura de las fuentes (no copiado del video 075). Todas las afirmaciones, incluidas las de seguridad vial (vis",
       "en-083-snow-tailpipe: aprobado — Tema de seguridad: todas las afirmaciones fácticas están verificadas contra la página de la CDC 'Clear Snow from Tailpipes' (https://www.cdc",
       "en-084-burger-color: aprobado — Todas las cifras de seguridad (160 F carne molida, 165 F aves, 145 F cortes enteros + 3 min de reposo) coinciden con USDA FSIS y estan en °F",
       "en-085-pre-rinse-dishes: aprobado — Las cifras y atribuciones centrales coinciden textualmente con Virginia Cooperative Extension (up to 20 gallons; ENERGY STAR dishwashers and",
       "en-086-microwave-tub: aprobado — Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas l",
-      "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi"
+      "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi",
+      "en-088-shower-gallons: aprobado — Todas las afirmaciones de guion y caption coinciden con EPA WaterSense (epa.gov/watersense/showerheads): estándar 2.5 gpm, WaterSense máximo"
      ],
      "tareas": [],
      "arreglo": null,
@@ -736,8 +723,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-06T00:25",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:35",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -759,14 +746,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-06 00:25.",
-     "cuando": "2026-12-06T00:25",
-     "hace": "hace 14 h",
+     "resumen": "Último video terminado: 2026-12-06 12:35.",
+     "cuando": "2026-12-06T12:35",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "4a45d7e431c7"
+     "firma": "10dc43dd17e2"
     },
     {
      "id": "control",
@@ -784,8 +771,8 @@
      },
      "estado": "ok",
      "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-06T00:25",
-     "hace": "hace 14 h",
+     "cuando": "2026-12-06T12:35",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -806,28 +793,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (06/12).",
-     "cuando": "2026-12-05T19:35",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: en-056-smoke-alarm.",
+     "cuando": "2026-12-06T12:36",
+     "hace": "hace 2 h",
      "detalle": [
-      "04/12 19:36 en-053-first-frost en la bandeja de TikTok",
-      "04/12 19:36 en-053-first-frost paquete para TikTok/YouTube enviado",
-      "05/12 12:35 en-054-tree-lights publicado: https://www.instagram.com/reel/DgknPMkz-DF/",
-      "05/12 12:35 en-054-tree-lights publicado en Facebook: https://www.facebook.com/reel/1168183489029167/",
       "05/12 12:36 en-054-tree-lights en la bandeja de TikTok",
       "05/12 12:36 en-054-tree-lights paquete para TikTok/YouTube enviado",
       "05/12 19:34 en-055-salt-ice publicado: https://www.instagram.com/reel/DglXO0PTcL_/",
       "05/12 19:35 en-055-salt-ice publicado en Facebook: https://www.facebook.com/reel/1654623748832933/",
       "05/12 19:35 en-055-salt-ice en la bandeja de TikTok",
-      "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado"
+      "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado",
+      "06/12 12:35 en-056-smoke-alarm publicado: https://www.instagram.com/reel/DgnL9zRvVIH/",
+      "06/12 12:35 en-056-smoke-alarm publicado en Facebook: https://www.facebook.com/reel/1500086418684118/",
+      "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
+      "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-056-smoke-alarm — Do smoke alarms expire? Replace every 10 years from the manufacture date (NFPA; own; home safety)"
+      "Próximo: en-057-tip-math — How to figure a 20% tip in your head (arithmetic; own; everyday math)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "cf59e5d020b5"
+     "firma": "d0aae7c96352"
     },
     {
      "id": "redes",
@@ -845,17 +832,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-05T19:35",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-06T12:36",
+     "hace": "hace 2 h",
      "detalle": [
-      "04/12 12:36 en-052-cloudy-sunscreen en la bandeja de TikTok",
-      "04/12 12:36 en-052-cloudy-sunscreen paquete para TikTok/YouTube enviado",
       "04/12 19:36 en-053-first-frost en la bandeja de TikTok",
       "04/12 19:36 en-053-first-frost paquete para TikTok/YouTube enviado",
       "05/12 12:36 en-054-tree-lights en la bandeja de TikTok",
       "05/12 12:36 en-054-tree-lights paquete para TikTok/YouTube enviado",
       "05/12 19:35 en-055-salt-ice en la bandeja de TikTok",
-      "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado"
+      "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado",
+      "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
+      "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -914,14 +901,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisado por el técnico: Max (Métricas) estaba en aviso porque el resumen diario no corría; relancé el resumen a mano y todavía no terminó.",
-     "cuando": "2026-12-05T04:32",
-     "hace": "hace 33 h",
+     "resumen": "06/12: 6 seguidores",
+     "cuando": "2026-12-06T04:19",
+     "hace": "hace 10 h",
      "detalle": [
-      "01/12: 6 seguidores",
       "02/12: 6 seguidores",
       "03/12: 6 seguidores",
-      "05/12: 6 seguidores"
+      "05/12: 6 seguidores",
+      "06/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -932,7 +919,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5264890a0965"
+     "firma": "512ad4ac0b16"
     },
     {
      "id": "vigilante",
@@ -947,17 +934,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (06/12).",
-     "cuando": "2026-12-06T14:30",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-06T14:45",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (06/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1d1d55282b7c"
+     "firma": "3e900f50565c"
     }
    ]
   }
