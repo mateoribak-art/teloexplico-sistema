@@ -9,3 +9,11 @@ Uso: 18 pasos · 14,088 tokens nuevos · 743,824 de caché · 3,286 escritos · 
 2026-12-06 00:18 Render de en-087-unit-price (sin Claude).
 2026-12-06 00:25 en-087-unit-price: listo (render sin Claude)
 2026-12-06 00:25 Termina la producción (ok).
+2026-12-06 09:41 Arranca la producción (32 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-088-shower-gallons`. Es "How many gallons is a ten-minute shower?" (serie Everyday math #10). El chequeo, hecho por un subagente aparte, lo aprobó a la primera: la EPA da 2.5 galones por minuto para un cabezal estándar y 2.0 como máximo con sello WaterSense. La voz dura 37.8 s, `tsc` pasó sin errores y revisé los cuadros en una vuelta. Lo renderiza `producir.py` al terminar el turno.
+- **Apartados:** ninguno por chequeo rechazado, así que no hubo nada que rescatar al empezar.
+- **Incompleto:** nada. No repetí el radar de actualidad en este turno; la última pasada, la del 5/12, no encontró tema.
+Uso: 21 pasos · 17,629 tokens nuevos · 1,090,678 de caché · 7,153 escritos · equivale a US$ 0.87 de API
+2026-12-06 09:45 Render de en-088-shower-gallons (sin Claude).
+2026-12-06 10:01 en-088-shower-gallons: listo (render sin Claude)
+2026-12-06 10:01 Termina la producción (ok).

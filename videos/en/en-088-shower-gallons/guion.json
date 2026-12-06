@@ -1,0 +1,29 @@
+{
+  "titulo": "How many gallons is a ten-minute shower?",
+  "serie": "mate",
+  "pilar": "plata_hogar",
+  "receta": "escala doméstica: cuenta simple con objetos conocidos (jarras de 5 galones) + regla para guardar",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien a su pareja o compañero de cuarto que se queda en la ducha hasta que se acaba el agua caliente.",
+  "regla_guardable": "Minutes × gallons per minute: 10 × 2.5 = 25 gallons (standard head); WaterSense head: 10 × 2.0 = 20.",
+  "interaccion": {
+    "guardar": "Minutes × gpm. Standard showerhead 2.5 gpm → 10 min = 25 gal; WaterSense max 2.0 gpm → 20 gal; 8 min saves 5 gal.",
+    "comentar": "How long is your shower? Give me a number of minutes."
+  },
+  "fuentes": [
+    "EPA WaterSense, Showerheads: standard showerheads use 2.5 gpm; WaterSense-labeled models use no more than 2.0 gpm (epa.gov/watersense/showerheads)",
+    "Aritmética: 10 x 2.5 = 25; 10 x 2.0 = 20; 8 x 2.5 = 20; 25 / 5 = 5 jarras de 5 galones"
+  ],
+  "frases": [
+    {"texto": "You think a ten-minute shower is no big deal.", "estilo": "Casual, a little teasing."},
+    {"texto": "It's twenty-five gallons.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The EPA says a standard showerhead runs two and a half gallons every minute.", "estilo": "Clear, matter of fact."},
+    {"texto": "Ten minutes of that fills five of those big five-gallon water cooler jugs.", "estilo": "Explaining, steady, a little amazed."},
+    {"texto": "Cut it to eight minutes, and you save five gallons.", "estilo": "Steady, clear."},
+    {"texto": "A WaterSense-labeled showerhead is capped at two gallons a minute. Same ten minutes, twenty gallons.", "estilo": "Explaining, steady."},
+    {"texto": "Heads up: that's a standard showerhead at full flow. Yours may use less.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Save this: minutes times gallons per minute.", "estilo": "Practical, friendly."},
+    {"texto": "So how long is your shower? Give me a number of minutes.", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who stays in until the hot water runs out.", "estilo": "Playful, with humor."}
+  ]
+}

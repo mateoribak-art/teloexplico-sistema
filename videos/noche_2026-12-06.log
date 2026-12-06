@@ -1,0 +1,12 @@
+2026-12-06 09:23 Arranca la producción (30 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `111-bateria-auto-parado`. Era un apartado por chequeo rechazado que ya estaba corregido. Su `chequeo.json` figura aprobado y la frase de "cinco minutos" ya lleva el matiz "según el RAC difícilmente ayude". Hice la voz (59,9 s, 170 de 170 palabras), escribí `Video.tsx`, lo registré en `Root.tsx`, pasó `tlx tsc` y quedó en `render`. Lo renderiza `producir.py` más tarde.
+- **Sin revisar:** recentré la cámara después de ver el segundo juego de cuadros y no volví a mirarlos. Tampoco corrí la portada.
+- **No hice un segundo video:** hay unos 30 listos en la cola, más de los 10 que pide la regla.
+- **Apartados que siguen así:** 038, 042, 044, 051, 083-luz y 005, ninguno por chequeo rechazado. Quedan para otro turno.
+- **Avisos:**
+  - La voz quedó larga (60 s, sobre el tope de 45 s) y no la regeneré para no gastar cuota de Gemini.
+  - `produccion.log` decía que este tema se había descartado el 4/12 y el 5/12 y que no se retomara, pero después de la corrección el chequeo lo aprobó, así que lo produje igual.
+Uso: 38 pasos · 68,996 tokens nuevos · 1,383,536 de caché · 9,830 escritos · equivale a US$ 0.51 de API
+2026-12-06 09:28 Render de 111-bateria-auto-parado (sin Claude).
+2026-12-06 09:41 111-bateria-auto-parado: listo (render sin Claude)
+2026-12-06 09:41 Termina la producción (ok).

@@ -1,0 +1,17 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de guion y caption coinciden con EPA WaterSense (epa.gov/watersense/showerheads): estándar 2.5 gpm, WaterSense máximo 2.0 gpm. Las cuentas son correctas (10x2.5=25, 10x2.0=20, 8x2.5=20, ahorro 5, 25/5=5 jarras de 5 galones), las unidades (galones, gpm) coinciden con la fuente y la frase de advertencia 'Yours may use less' da el matiz correcto. No hay afirmaciones de salud, seguridad ni plata sin verificar, ni dudosas ni falsas. Observación menor: la EPA dice 'standard showerheads use 2.5 gpm' (el tope federal de EPAct 1992 es 2.5 gpm); no publica una duración promedio, por eso el video la plantea como cuenta de 10 minutos y no como dato de promedio.",
+  "afirmaciones": [
+    {"texto": "You think a ten-minute shower is no big deal.", "fuente": "Opinión/provocación, no es afirmación fáctica", "estado": "verificada", "matiz_ok": true},
+    {"texto": "It's twenty-five gallons. (ducha de 10 min; caption: 'About 25 gallons')", "fuente": "Aritmética 10 x 2.5 sobre EPA WaterSense, Showerheads (epa.gov/watersense/showerheads); caption lo presenta como 'About' y el guion aclara luego que es cabezal estándar a caudal máximo", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The EPA says a standard showerhead runs two and a half gallons every minute.", "fuente": "EPA WaterSense, Showerheads: 'standard showerheads use 2.5 gallons of water per minute (gpm)'; tope federal EPAct 1992 de 2.5 gpm", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Ten minutes of that fills five of those big five-gallon water cooler jugs.", "fuente": "Aritmética 25/5 = 5; botellones de agua de 5 galones son el tamaño estándar de dispensers de oficina (p. ej. Greif, McMaster-Carr, Walmart/American Maid)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Cut it to eight minutes, and you save five gallons.", "fuente": "Aritmética: 10x2.5=25 menos 8x2.5=20 = 5 gal (a 2.5 gpm, cuenta basada en EPA WaterSense)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "A WaterSense-labeled showerhead is capped at two gallons a minute. Same ten minutes, twenty gallons.", "fuente": "EPA WaterSense, Showerheads: 'must demonstrate that they use no more than 2.0 gpm'; 10x2.0=20", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heads up: that's a standard showerhead at full flow. Yours may use less.", "fuente": "Matiz propio coherente con EPA (WaterSense 2.0 gpm o menos; el caudal real depende del cabezal y la presión)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Save this: minutes times gallons per minute.", "fuente": "Fórmula de caudal x tiempo (aritmética); unidades gpm coinciden con EPA", "estado": "verificada", "matiz_ok": true},
+    {"texto": "So how long is your shower? Give me a number of minutes. / Send this to the friend who stays in until the hot water runs out.", "fuente": "Llamado a la acción, no es afirmación fáctica", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Cut the shower to eight minutes and you save 5 gallons (8 x 2.5 = 20).", "fuente": "Aritmética sobre EPA 2.5 gpm", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Sources: EPA WaterSense, Showerheads (epa.gov/watersense/showerheads).", "fuente": "URL confirmada, la página existe y contiene las cifras 2.5 y 2.0 gpm", "estado": "verificada", "matiz_ok": true}
+  ]
+}
