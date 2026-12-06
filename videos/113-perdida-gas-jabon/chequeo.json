@@ -1,66 +1,88 @@
 {
   "veredicto": "rechazado",
-  "motivo": "Es un tema de seguridad: solo valen afirmaciones verificadas. El núcleo está verificado en Chubb Argentina (nunca fósforo/llama; agua con detergente sobre unión accesible; burbujas = fuga; llave de paso; reparación por gasista matriculado; ventilar; no accionar nada eléctrico; evacuar). Pero hay un problema de seguridad y de atribución. (1) La guía oficial de Argentina.gob.ar (https://www.argentina.gob.ar/node/139402) dice, ante olor a gas, 'No trates de encontrar el origen de la fuga' y 'no trates de cerrar las válvulas de gas o electrodomésticos'; si el olor es fuerte, salir evacuando a todos. El guion/caption manda cerrar la llave de paso antes de salir (y atribuye a Argentina.gob.ar la frase de salir y llamar, que sí es correcta, pero la pauta de cerrar la llave contradice a esa misma fuente) y además propone una prueba con agua y detergente. Las fuentes no coinciden en cerrar la llave (Chubb y la práctica de la distribuidora sí, el Gobierno no), y el guion lo presenta como paso firme y sin condición ('siempre que puedas hacerlo de forma rápida y segura' es el único condicionante que da Chubb para ventilar). Con olor fuerte no queda claro que cerrar la llave sea lo indicado. (2) En el caption, 'nada de fuego ni de interruptores' se atribuye a Naturgy Argentina: lo de interruptores/aparatos eléctricos y ventilar y llamar a su línea de urgencias está respaldado en material de Naturgy (guía de buenas prácticas / folleto Seguridad), pero no pude leer el 'Manual de Emergencias' citado (PDF redirigido a naturgyban.com.ar y devuelve 404 / no legible), así que 'fuego' y 'llave de paso' atribuidos a Naturgy no quedaron confirmados en texto primario; 'ventilá y cerrá la llave de paso' queda sin fuente institucional única. (3) La prueba con agua y detergente es de Chubb, pero la guía del Gobierno desaconseja buscar el origen; falta aclarar que no se hace con olor fuerte. Corrección sugerida: separar los casos (olor fuerte: salir y llamar, sin buscar el origen ni demorarse; olor leve: ventilar, sin fuego ni electricidad, cortar la llave solo si es seguro y rápido, y la prueba jabonosa solo en unión accesible), y atribuir cada paso a la fuente que lo dice.",
+  "motivo": "Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Argentina.gob.ar 'llamar a la distribuidora o a emergencias desde afuera'. Esa página dice 'Avisá a los servicios de gas o de emergencia y seguí sus instrucciones'; no dice 'desde afuera' ni nombra a la distribuidora. Eso sí está en Chubb ('Llamá desde afuera a la línea de emergencias de tu distribuidora de gas, disponible las 24 horas'). Es deriva de atribución. Además, el campo 'fuentes' del guion repite el mismo error. El resto de las afirmaciones está verificado.",
   "afirmaciones": [
     {
-      "texto": "Sentís olor a gas y buscás la pérdida con un fósforo. Es lo peor que podés hacer.",
-      "fuente": "Chubb Argentina, https://www.chubb.com/ar-es/personas-y-familias/recursos/perdida-de-gas-en-casa.html: 'Lo que nunca debe hacerse es buscar pérdidas con un fósforo, un encendedor o cualquier fuente de llama.' Argentina.gob.ar (node/139402): nunca usar llamas abiertas como fósforos, velas o encendedores.",
+      "texto": "Sentís olor a gas y buscás la pérdida con un fósforo. / Es lo peor que podés hacer.",
+      "fuente": "Chubb Argentina: 'Lo que nunca debe hacerse es buscar pérdidas con un fósforo, un encendedor o cualquier fuente de llama.'",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
       "texto": "Según Chubb Argentina, una pérdida nunca se busca con fósforo, encendedor ni ninguna llama.",
-      "fuente": "Chubb Argentina, misma guía (cita textual). Atribución correcta.",
+      "fuente": "https://www.chubb.com/ar-es/personas-y-familias/recursos/perdida-de-gas-en-casa.html (cita textual arriba)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Primero, nada de fuego ni de interruptores: ventilá y cerrá la llave de paso. (caption: 'nada de fuego ni de interruptores (Naturgy Argentina)')",
-      "fuente": "Chubb Argentina: no accionar nada eléctrico, ventilar 'siempre que puedas hacerlo de forma rápida y segura', cerrar la llave de paso. Naturgy: no accionar interruptores ni aparatos eléctricos y ventilar según su guía/folleto de seguridad (no pude leer el Manual de Emergencias citado; 'fuego' no confirmado en texto de Naturgy). Argentina.gob.ar (node/139402) dice lo contrario sobre las válvulas: 'no trates de cerrar las válvulas de gas o electrodomésticos'.",
-      "estado": "dudosa",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Si el olor es fuerte, salí y llamá a la distribuidora o a emergencias desde afuera.",
-      "fuente": "Argentina.gob.ar, https://www.argentina.gob.ar/node/139402: 'Avisá a los servicios de gas o de emergencia'; si el olor es fuerte, 'salí de la casa evacuando a todos sus ocupantes'. Chubb: evacuar la vivienda. Atribución a Argentina.gob.ar correcta. Pero el orden del guion (primero ventilar y cerrar la llave, después salir) choca con la guía oficial, que con olor fuerte pide salir sin intentar cerrar válvulas.",
-      "estado": "verificada",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Para confirmar una sospecha en una unión que podés ver, se pincela agua con detergente.",
-      "fuente": "Chubb Argentina: 'pincelar agua con detergente sobre la unión' en conexiones accesibles. Argentina.gob.ar dice no tratar de encontrar el origen de la fuga (contexto de olor fuerte); el guion no aclara que la prueba no corresponde con olor fuerte.",
-      "estado": "verificada",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Si se forman burbujas, ahí está la fuga.",
-      "fuente": "Chubb Argentina: 'Si se forman burbujas, ahí está la fuga.'",
+      "texto": "Tampoco prendas ni apagues luces ni aparatos eléctricos.",
+      "fuente": "Chubb: 'No acciones nada eléctrico. Ni llaves de luz, ni timbres, ni artefactos, ni siquiera para apagarlos'. Argentina.gob.ar: 'no prendas ni apagues luces'.",
       "estado": "verificada",
       "matiz_ok": true
+    },
+    {
+      "texto": "Y si el olor es fuerte, no pierdas tiempo buscando de dónde sale.",
+      "fuente": "Argentina.gob.ar (node/139402): 'No trates de encontrar el origen de la fuga'; salir si el olor es fuerte.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Según Argentina punto gob, lo que hay que hacer es salir de la casa con todos y llamar a la distribuidora o a emergencias desde afuera.",
+      "fuente": "Argentina.gob.ar dice 'salí de la casa evacuando a todos sus ocupantes' y 'Avisá a los servicios de gas o de emergencia'. No dice 'desde afuera' ni 'distribuidora'; eso está en Chubb.",
+      "estado": "dudosa (atribución parcialmente incorrecta)",
+      "matiz_ok": false
     },
     {
       "texto": "Y la reparación la hace siempre un gasista matriculado.",
-      "fuente": "Chubb Argentina: 'La reparación siempre la hace un gasista matriculado.'",
+      "fuente": "Chubb: 'La reparación siempre la hace un gasista matriculado.' Argentina.gob.ar no lo menciona, pero la frase no se lo atribuye.",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Ojo: el agua con detergente sirve para confirmar una sospecha, no reemplaza al gasista.",
-      "fuente": "Coherente con Chubb (confirmar en unión accesible; reparación por matriculado). 'No reemplaza al gasista' es una síntesis, no cita textual.",
-      "estado": "probable",
+      "texto": "Guardalo: sin fuego, sin interruptores, salís y llamás desde afuera. / ¿Vos tenés anotado el número...? / Mandáselo...",
+      "fuente": "Resumen de Chubb y Argentina.gob.ar. 'Desde afuera' está en Chubb.",
+      "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Guardalo: sin fuego, ventilás, cerrás la llave, y si el olor es fuerte, salís y llamás.",
-      "fuente": "Resume los pasos anteriores; el paso 'cerrás la llave' con olor fuerte no coincide con Argentina.gob.ar.",
-      "estado": "dudosa",
+      "texto": "Caption: 'Según Chubb Argentina... tampoco se accionan aparatos eléctricos.'",
+      "fuente": "Chubb, cita textual arriba.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'la guía de Argentina.gob.ar dice: no trates de encontrar el origen, salí de la casa con todos y avisá a la distribuidora o a emergencias desde afuera.'",
+      "fuente": "Argentina.gob.ar: 'No trates de encontrar el origen', 'salí de la casa evacuando a todos', 'Avisá a los servicios de gas o de emergencia'. Falta en esa fuente: 'distribuidora' y 'desde afuera'.",
+      "estado": "dudosa (atribución parcialmente incorrecta)",
       "matiz_ok": false
     },
     {
-      "texto": "Atribuciones institucionales (caption): Chubb Argentina (llama/fósforo, agua con detergente, matriculado) correcta; Argentina.gob.ar (salir y llamar desde afuera) correcta; Naturgy Argentina (sin fuego ni interruptores) parcialmente confirmada, Manual de Emergencias no accesible; 'Fuentes: ... Naturgy (manual de emergencias)' sin confirmar el documento exacto.",
-      "fuente": "chubb.com/ar-es; argentina.gob.ar/node/139402; naturgy.com.ar / naturgyban.com.ar (guía de buenas prácticas, folleto Seguridad)",
-      "estado": "probable",
+      "texto": "Guion.fuentes: 'Argentina.gob.ar... avisar a la distribuidora o emergencias... no buscar el origen'",
+      "fuente": "Mismo desvío: Argentina.gob.ar dice 'servicios de gas o de emergencia'.",
+      "estado": "dudosa",
       "matiz_ok": false
+    }
+  ],
+  "sugerencias": [
+    {
+      "donde": "guion.json, frase 6",
+      "version_verificada": "Según Argentina punto gob, si el olor es fuerte hay que salir de la casa con todos y avisar a los servicios de gas o de emergencia."
+    },
+    {
+      "donde": "guion.json, frase 7 (opción, para conservar 'desde afuera' con la fuente correcta)",
+      "version_verificada": "Y según Chubb, la llamada se hace desde afuera, y la reparación la hace siempre un gasista matriculado."
+    },
+    {
+      "donde": "caption.txt, párrafo 2",
+      "version_verificada": "Si el olor es fuerte, la guía de Argentina.gob.ar dice: no trates de encontrar el origen, salí de la casa con todos y avisá a los servicios de gas o de emergencia. Chubb agrega que se llama desde afuera, a la línea de emergencias de la distribuidora."
+    },
+    {
+      "donde": "guion.json, fuentes[1]",
+      "version_verificada": "Argentina.gob.ar, qué hacer ante olor a gas: no usar llamas, no prender ni apagar luces, salir con todos si el olor es fuerte, no buscar el origen, avisar a los servicios de gas o de emergencia"
+    },
+    {
+      "donde": "guion.json, fuentes[0]",
+      "version_verificada": "Chubb Argentina: nunca buscar con fósforo o llama; no accionar nada eléctrico; evacuar; llamar desde afuera a la línea de emergencias de la distribuidora; reparación por gasista matriculado"
     }
   ]
 }

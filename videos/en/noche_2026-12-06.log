@@ -27,3 +27,13 @@ Permisos negados (1):
 2026-12-06 15:29 Render de en-089-flood-turn-around (sin Claude).
 2026-12-06 15:37 en-089-flood-turn-around: listo (render sin Claude)
 2026-12-06 15:37 Termina la producción (ok).
+2026-12-06 19:41 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-090-grease-fire` (fuego de aceite en la sartén: tapa, hornalla apagada, nunca agua). El chequeo aprobó a la primera, con NFPA citada vía el departamento de bomberos de Cambridge. La voz salió 137/137 palabras (39,7 s) y `tsc` da OK. Revisé los cuadros en una vuelta. Quedó en estado `render` para `producir.py`.
+- **Apartados:** no había videos apartados por "chequeo rechazado", así que no hubo nada que rescatar.
+- **Pendiente:** el chequeo de la página de NFPA (nfpa.org) no cargó. Los consejos de NFPA los respaldó la página de Cambridge y Tufts, que los reproducen. La orden de "salir y llamar al 911" la respalda Tufts, no Cambridge.
+Uso: 43 pasos · 78,338 tokens nuevos · 1,691,545 de caché · 13,699 escritos · equivale a US$ 0.84 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-090-grease-fire; cat > chequeo.json <<'EOF'\n{\n  \"veredicto\"
+2026-12-06 19:44 Render de en-090-grease-fire (sin Claude).
+2026-12-06 19:51 en-090-grease-fire: listo (render sin Claude)
+2026-12-06 19:51 Termina la producción (ok).

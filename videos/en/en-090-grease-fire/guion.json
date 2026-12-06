@@ -1,0 +1,28 @@
+{
+  "titulo": "Grease fire: put a lid on it, never water",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + situación que el que mira vive (seguridad)",
+  "pilar": "cocina",
+  "destinatario": "se lo manda alguien a su amigo que fríe con la estufa al máximo y sin tapa a mano",
+  "regla_guardable": "Small grease fire: slide a lid over the pan, turn off the burner, leave it covered until cool. Never water.",
+  "interaccion": {
+    "guardar": "Small grease fire: lid on, burner off, don't move the pan, never water. Spreading? Get out and call 911.",
+    "comentar": "Is there a lid within reach of your stove right now? Yes or no?"
+  },
+  "fuentes": [
+    "NFPA cooking safety tips (as published by Cambridge Fire Department, 2023)"
+  ],
+  "frases": [
+    {"texto": "The oil in your pan just caught fire, and your first instinct is to grab water.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "That's the worst move you can make.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Water sinks under the oil, and the splash can spread burning grease around your kitchen.", "estilo": "Informative, clear."},
+    {"texto": "The National Fire Protection Association says to keep a lid nearby when you cook.", "estilo": "Informative, with authority."},
+    {"texto": "If a small grease fire starts in a pan, slide the lid over it to smother the flames.", "estilo": "Clear, calm."},
+    {"texto": "Then turn off the burner, don't move the pan, and leave the lid on until it's cool.", "estilo": "Clear, practical."},
+    {"texto": "Heads up: if the fire is spreading, don't fight it. Get out and call nine one one.", "estilo": "Calm, honest."},
+    {"texto": "Save this: lid on, burner off, never water.", "estilo": "Practical, friendly."},
+    {"texto": "Is there a lid within reach of your stove right now? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who fries everything on high heat.", "estilo": "Playful and funny."}
+  ]
+}

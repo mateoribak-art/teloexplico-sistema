@@ -1,27 +1,24 @@
 {
-  "titulo": "Olor a gas: nunca se busca la pérdida con fuego; qué hacer primero",
+  "titulo": "Olor a gas: nunca se busca la pérdida con fuego; salí y llamá",
   "fondo": "oscuro",
   "receta": "Orden de pasos con una pieza que se pregunta",
   "pilar": "casa",
   "interaccion": ["guardar", "comentar"],
   "destinatario": "se lo manda una hija a su viejo que busca la pérdida de gas acercando un fósforo",
-  "regla_guardable": "Olor a gas: sin fuego ni interruptores, ventilá, cerrá la llave de paso y, si el olor es fuerte, salí y llamá a la distribuidora o a emergencias desde afuera.",
+  "regla_guardable": "Olor a gas: nada de fuego ni de interruptores; si el olor es fuerte, salí con todos y llamá a la distribuidora o a emergencias desde afuera, sin buscar el origen.",
   "fuentes": [
-    "Chubb Argentina, guía de pérdida de gas en casa: nunca buscar con fósforo o llama; agua con detergente sobre una unión accesible; llave de paso; reparación por gasista matriculado",
-    "Argentina.gob.ar, qué hacer ante olor a gas: avisar a la distribuidora o emergencias, salir si el olor es fuerte",
-    "Naturgy Argentina, manual de emergencias: no accionar interruptores ni generar llamas, ventilar, línea de urgencias"
+    "Chubb Argentina, guía de pérdida de gas en casa: nunca buscar con fósforo o llama; no accionar nada eléctrico; reparación por gasista matriculado",
+    "Argentina.gob.ar, qué hacer ante olor a gas: no usar llamas, avisar a la distribuidora o emergencias, salir si el olor es fuerte, no buscar el origen"
   ],
   "frases": [
     {"texto": "Sentís olor a gas y buscás la pérdida con un fósforo.", "estilo": "Seco y contundente, con media sonrisa."},
     {"texto": "Es lo peor que podés hacer.", "estilo": "Directo, con golpe."},
     {"texto": "Según Chubb Argentina, una pérdida nunca se busca con fósforo, encendedor ni ninguna llama.", "estilo": "Informativo, con autoridad."},
-    {"texto": "Primero, nada de fuego ni de interruptores: ventilá y cerrá la llave de paso.", "estilo": "Firme, ágil."},
-    {"texto": "Si el olor es fuerte, salí y llamá a la distribuidora o a emergencias desde afuera.", "estilo": "Firme, claro."},
-    {"texto": "Para confirmar una sospecha en una unión que podés ver, se pincela agua con detergente.", "estilo": "Didáctico, cercano."},
-    {"texto": "Si se forman burbujas, ahí está la fuga.", "estilo": "Con revelación, claro."},
+    {"texto": "Tampoco prendas ni apagues luces ni aparatos eléctricos.", "estilo": "Firme, ágil."},
+    {"texto": "Y si el olor es fuerte, no pierdas tiempo buscando de dónde sale.", "estilo": "Firme, claro."},
+    {"texto": "Según Argentina punto gob, lo que hay que hacer es salir de la casa con todos y llamar a la distribuidora o a emergencias desde afuera.", "estilo": "Firme, claro."},
     {"texto": "Y la reparación la hace siempre un gasista matriculado.", "estilo": "Firme, cercano."},
-    {"texto": "Ojo: el agua con detergente sirve para confirmar una sospecha, no reemplaza al gasista.", "estilo": "Matiz honesto, calmo."},
-    {"texto": "Guardalo: sin fuego, ventilás, cerrás la llave, y si el olor es fuerte, salís y llamás.", "estilo": "Cercano, práctico."},
+    {"texto": "Guardalo: sin fuego, sin interruptores, salís y llamás desde afuera.", "estilo": "Cercano, práctico."},
     {"texto": "¿Vos tenés anotado el número de la distribuidora de gas?", "estilo": "Cercano, invitando."},
     {"texto": "Mandáselo al que busca la pérdida con un fósforo.", "estilo": "Cómplice, con humor."}
   ]

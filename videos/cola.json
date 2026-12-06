@@ -4037,6 +4037,16 @@
     "estado": "apartado",
     "cuando": "2026-12-06T15:08",
     "motivo": "chequeo rechazado 2 veces: la guía oficial dice no buscar el origen ni cerrar válvulas con olor fuerte"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-06T19:30",
+    "motivo": ""
+   },
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-06T19:31",
+    "motivo": "chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios de gas o de emergencia', Chubb 'llamá desde afuera'"
    }
   ]
  },
@@ -4063,6 +4073,33 @@
    {
     "estado": "listo",
     "cuando": "2026-12-06T15:24",
+    "motivo": "render sin Claude"
+   }
+  ]
+ },
+ {
+  "slug": "115-seis-siete",
+  "tema": "¿Qué significa el 6-7 que dicen los pibes? Canción de Skrilla (dic 2024), clips de LaMelo Ball, palabra del año Dictionary.com 2025: no significa nada",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-06T19:31",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-06T19:31",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-06T19:36",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-06T19:40",
     "motivo": "render sin Claude"
    }
   ]

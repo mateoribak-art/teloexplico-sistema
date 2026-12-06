@@ -22,3 +22,14 @@ Permisos negados (2):
 2026-12-06 15:14 Render de 114-papa-noel-coca-cola (sin Claude).
 2026-12-06 15:24 114-papa-noel-coca-cola: listo (render sin Claude)
 2026-12-06 15:24 Termina la producción (ok).
+2026-12-06 19:30 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+Dejé un video nuevo listo para render y rescaté otro, que sigue apartado. Hay 31 videos listos en la cola, así que no hice un segundo.
+- **115-seis-siete** (¿qué significa el 6-7?): el chequeo lo aprobó y tiene voz y escenas 3D. Quedó en estado `render`, y `producir.py` lo renderiza al terminar el turno. Después de la última edición de cámara corrí `tlx tsc` sin errores, pero no volví a mirar los cuadros. La interacción elegida es `comentar`.
+- **113-perdida-gas-jabon:** quedó **apartado**. Lo rescaté sacando la llave de paso, la prueba con detergente y a Naturgy, pero el chequeo lo rechazó de nuevo. Argentina.gob.ar no dice "desde afuera" ni nombra la distribuidora; eso es de Chubb.
+- **Otros apartados:** el resto (038, 042, 044, 051, 005) no entraron en esta pasada: ninguno figura como "chequeo rechazado" en la cola.
+
+El radar de hoy ya había salido sin tema nuevo. No consulté el ritmo de seguidores de la semana, así que la línea de `produccion.log` lo deja sin anotar.
+Uso: 22 pasos · 15,023 tokens nuevos · 998,548 de caché · 3,674 escritos · equivale a US$ 1.11 de API
+2026-12-06 19:36 Render de 115-seis-siete (sin Claude).
+2026-12-06 19:40 115-seis-siete: listo (render sin Claude)
+2026-12-06 19:40 Termina la producción (ok).
