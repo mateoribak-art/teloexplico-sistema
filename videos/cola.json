@@ -3947,7 +3947,7 @@
  {
   "slug": "111-bateria-auto-parado",
   "tema": "Batería del auto parado en vacaciones: manejalo 20 a 30 minutos de corrido, no solo prenderlo (RAC, Nationwide)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -3963,6 +3963,11 @@
     "estado": "apartado",
     "cuando": "2026-12-05T23:50",
     "motivo": "chequeo rechazado 2 veces: la frase 'prenderlo cinco minutos' (frase 5 y apertura del caption) sin matiz; el RAC solo dice 'isn't likely to help'. Rescate: 'según el RAC difícilmente ayude' en frase 5 y caption"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-06T01:03",
+    "motivo": "rescatado con matiz RAC"
    }
   ]
  },
