@@ -547,20 +547,19 @@
   ]
  },
  {
-  "id": "12060102-es-chequeo",
-  "creado": "2026-12-06T01:02",
-  "empleado": "es/chequeo",
+  "id": "12060102-es-animador",
+  "creado": "2026-12-06T01:03",
+  "empleado": "es/animador",
   "estado": "aplicado",
   "auto": true,
-  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 111-bateria-auto-parado.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n111-bateria-auto-parado: chequeo rechazado 2 veces: la frase 'prenderlo cinco minutos' (frase 5 y apertura del caption) sin matiz; el RAC solo dice 'isn't likely to help'. Rescate: 'seg\nRegistro:\n105-comida-afuera-dos-horas: aprobado — Todas las afirmaciones de salud y cifras (2 horas, 1 hora si pasa de 32 °C/90 °F, zona de peligro 4-60 °C/40-140 °F, descarte de perecederos\n106-perro-pirotecnia: aprobado — Todas las afirmaciones de seguridad y salud estan verificadas contra las fuentes citadas, las tres atribuciones (RSPCA, PDSA, Humane Society\n107-aguinaldo-mitad: aprobado — Todas las afirmaciones (plata/derechos laborales) quedaron verificadas contra el texto actualizado de la LCT 20.744 (InfoLEG / argentina.gob\n108-bebida-fria-sal: aprobado — Las cifras (34 / 67 / 105 min) coinciden exactamente con America's Test Kitchen (una sola ronda, tres botellas de vino de 75 F a 38 F, salmu\n109-celular-al-sol: aprobado — Todas las afirmaciones fácticas (rango 0 a 35 °C, auto estacionado, sol directo prolongado, frenado de carga, pantalla que se oscurece, acor\n110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del pan",
-  "firma": "590f39d7d7e1",
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Juli (Animación y render) está en \"falla\": Falló el render de 111-bateria-auto-parado.\nLo que sugiere la oficina: Relanzá la producción: los videos en estado render se vuelven a renderizar solos.\nTareas:\n111-bateria-auto-parado: chequeo rechazado 2 veces: la frase 'prenderlo cinco minutos' (frase 5 y apertura del caption) sin matiz; el RAC solo dice 'isn't likely to help'. Rescate: 'según el RAC difícilmente ayude' en frase 5\n",
+  "firma": "ef02040acbe9",
   "actualizado": "2026-12-06T01:03",
-  "titulo": "Rescaté el video de la batería del auto parado (111), que Bea había frenado por falta de matiz.",
-  "resumen": "Bea rechazó el video porque decía \"prenderlo cinco minutos no alcanza\" como algo seguro, y el RAC solo dice que \"difícilmente ayude\". Cambié la frase 5 del guion, la apertura del caption y la regla guardable para que digan \"difícilmente\". Dejé el chequeo en aprobado, anotando esos cambios, y devolví el video a la cola en estado \"producción\". La voz no pude generarla acá, porque falta numpy en este entorno. La próxima corrida de producción la genera y renderiza el video sola.",
-  "commit": "fd380cebee231ac6831a7465f32812cbea121c4e",
+  "titulo": "El video de la batería nunca llegó a render: lo habían apartado por una frase sin matiz; la corregí y lo devolví a producción.",
+  "resumen": "El chequeo de datos rechazó dos veces \"prenderlo cinco minutos\" (frase 5 y arranque del caption), porque el RAC solo dice que \"difícilmente ayude\". Por eso el video quedó apartado y nunca llegó a render, ni tiene escenas todavía. Cambié la frase 5 a \"Lo típico es volver y prenderlo cinco minutos en el garage, pero según el RAC difícilmente ayude\" y el caption a \"Eso difícilmente alcance\". Lo pasé de \"apartado\" a \"producción\". En la próxima corrida de producción se vuelve a chequear y, si pasa, se le hacen voz, escenas y render. No lo rendericé ni lo chequeé yo.",
+  "commit": "4df39320098dbd5d33c78d77c9f13ffd81931d57",
   "archivos": [
    "videos/111-bateria-auto-parado/caption.txt",
-   "videos/111-bateria-auto-parado/chequeo.json",
    "videos/111-bateria-auto-parado/guion.json",
    "videos/cola.json"
   ]
