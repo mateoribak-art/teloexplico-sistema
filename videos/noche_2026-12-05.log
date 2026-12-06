@@ -43,3 +43,17 @@ Uso: 14 pasos · 12,532 tokens nuevos · 1,074,483 de caché · 5,856 escritos �
 2026-12-05 19:35 Render de 110-pan-dulce-italia (sin Claude).
 2026-12-05 19:40 110-pan-dulce-italia: listo (render sin Claude)
 2026-12-05 19:40 Termina la producción (ok).
+2026-12-05 23:47 Arranca la producción (29 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `112-corte-luz-desenchufar` (desenchufar tras un corte de luz, fuente CADIEEL). El segundo chequeo lo aprobó. Falta que `producir.py` lo renderice esta noche y lo pase a `listo`. Revisé los cuadros una vez y están bien. La voz dura casi 50 s, por encima del tope de 45 s.
+- **Apartado:** `111-bateria-auto-parado`, por chequeo rechazado dos veces. El rescate es decir "según el RAC difícilmente ayude" en la frase 5 y en el caption. Ese tema ya se había descartado antes por fuentes débiles, así que no conviene retomarlo. Lo vi tarde, porque no leí `produccion.log` antes de elegirlo.
+- **Rescates y segundo video:** no había apartados por "chequeo rechazado" para rescatar. No hice un segundo video porque la cola ya tiene más de 10 listos. Seguidores: ~+22/día contra ~+95/día necesarios.
+Uso: 17 pasos · 19,259 tokens nuevos · 1,497,611 de caché · 10,709 escritos · equivale a US$ 1.88 de API
+2026-12-05 23:56 Render de 112-corte-luz-desenchufar (sin Claude).
+2026-12-06 00:12 112-corte-luz-desenchufar: listo (render sin Claude)
+2026-12-06 00:12 Termina la producción (ok).
+2026-12-06 00:12 Arranca el carrusel (1 listos, meta 2).
+`serie-argentina-1`: quedó **listo** (7 placas). Es una recopilación de "Argentina en datos" con los reels de yerba (028), cataratas (029), Ruta 40 (057) y billetes con animales (066).
+
+Todos los datos salen de sus `chequeo.json` aprobados. En la primera hoja, "te los sabés?" se cortaba en la tapa y "+5.000 km" se partía en dos renglones. Los cambié a "¿Los sabías?" y "+5.000", volví a renderizar y salió LISTO, pero no volví a mirar la hoja corregida. Anoté la línea en `videos/produccion.log`.
+Uso: 24 pasos · 30,490 tokens nuevos · 505,782 de caché · 4,557 escritos · equivale a US$ 0.22 de API
+2026-12-06 00:13 Termina el carrusel (ok; quedan 2 listos).

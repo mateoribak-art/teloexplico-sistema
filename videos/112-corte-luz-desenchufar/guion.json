@@ -1,0 +1,24 @@
+{
+  "titulo": "Se corta la luz: desenchufá los electrodomésticos y esperá unos minutos antes de volver a conectarlos (CADIEEL, enero 2026)",
+  "fondo": "oscuro",
+  "receta": "Pasos numerados con contador",
+  "pilar": "casa",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda una hija a su viejo que deja todo enchufado cuando se corta la luz y lo prende todo apenas vuelve",
+  "regla_guardable": "Se corta la luz: desenchufá los electrodomésticos y esperá unos minutos antes de volver a conectarlos.",
+  "fuentes": [
+    "CADIEEL (Cámara Argentina de Industrias Electrónicas, Electromecánicas y Luminotécnicas), recomendaciones ante cortes y oscilaciones de tensión en el AMBA, nota de mercado.com.ar del 20 de enero de 2026: desenchufar ante variaciones visibles de tensión o cortes, aguardar algunos minutos para reconectar, protectores de tensión"
+  ],
+  "frases": [
+    {"texto": "Se corta la luz en pleno calor y vos dejás todo enchufado.", "estilo": "Seco y contundente, con media sonrisa."},
+    {"texto": "Y cuando vuelve, puede venir con picos de tensión.", "estilo": "Directo, con golpe."},
+    {"texto": "La CADIEEL, la cámara argentina de industrias electrónicas, electromecánicas y luminotécnicas, recomienda desenchufarlos ante un corte o ante variaciones visibles de tensión.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Y después aguardar algunos minutos antes de volver a conectarlos.", "estilo": "Claro, con ritmo ágil."},
+    {"texto": "Así bajás el riesgo de que los agarre un pico de tensión cuando la luz todavía no se estabilizó.", "estilo": "Didáctico, cercano."},
+    {"texto": "También recomiendan protectores de tensión, que cortan el circuito solos si la luz titila.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Ojo: es una recomendación del sector, no una garantía de que no se rompa nada.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Guardalo: se corta la luz, desenchufás, y esperás unos minutos antes de volver a conectar.", "estilo": "Cercano, práctico."},
+    {"texto": "¿Cuántas veces se cortó la luz en tu casa este verano?", "estilo": "Cercano, invitando."},
+    {"texto": "Mandáselo al que prende todo apenas vuelve la luz.", "estilo": "Cómplice, con humor."}
+  ]
+}

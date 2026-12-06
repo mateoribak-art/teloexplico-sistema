@@ -1,0 +1,11 @@
+2026-12-06 00:13 Arranca la producción (31 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-087-unit-price` (serie mate #9, propio: "¿La caja más grande siempre conviene?"). Pasó el chequeo a la primera, la voz duró 44,6 s y `tlx tsc` dio OK. Revisé los cuadros en 2 vueltas. Quedó en estado `render` y lo renderiza `producir.py`.
+- **Apartados:** no había videos apartados por chequeo rechazado, así que no hubo rescates. No dejé ninguno incompleto.
+- **Pendientes y límites:**
+  - No corrí `tlx serie textos`, así que el caption lleva el renglón de la serie escrito a mano ("Everyday math #9").
+  - El chequeo no pudo leer el PDF de NIST. "Many stores print the price per ounce" se apoya en resúmenes y en una fuente vieja de Extension.org. Está dicho con "many" y no es una cifra.
+  - Anoté el log y la idea en `ideas.md`. Radar sin repetir.
+Uso: 18 pasos · 14,088 tokens nuevos · 743,824 de caché · 3,286 escritos · equivale a US$ 0.78 de API
+2026-12-06 00:18 Render de en-087-unit-price (sin Claude).
+2026-12-06 00:25 en-087-unit-price: listo (render sin Claude)
+2026-12-06 00:25 Termina la producción (ok).

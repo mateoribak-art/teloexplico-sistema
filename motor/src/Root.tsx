@@ -74,6 +74,7 @@ import { DURACION as DUR_092, FPS as FPS_092, PavimentoPerro3D, Portada092 } fro
 import { DURACION as DUR_108, FPS as FPS_108, BebidaFriaSal3D, Portada108 } from "./videos/108-bebida-fria-sal/Video";
 import { DURACION as DUR_110, FPS as FPS_110, PanDulceItalia3D, Portada110 } from "./videos/110-pan-dulce-italia/Video";
 import { DURACION as DUR_109, FPS as FPS_109, CelularAlSol3D, Portada109 } from "./videos/109-celular-al-sol/Video";
+import { DURACION as DUR_112, FPS as FPS_112, CorteLuzDesenchufar3D, Portada112 } from "./videos/112-corte-luz-desenchufar/Video";
 import { DURACION as DUR_107,FPS as FPS_107, AguinaldoMitad3D, Portada107 } from "./videos/107-aguinaldo-mitad/Video";
 import { DURACION as DUR_106, FPS as FPS_106, PerroPirotecnia3D, Portada106 } from "./videos/106-perro-pirotecnia/Video";
 import { DURACION as DUR_093, FPS as FPS_093, Quemadura3D, Portada093 } from "./videos/093-quemadura-manteca/Video";
@@ -155,6 +156,7 @@ import { DURACION as DUR_EN083, FPS as FPS_EN083, SnowTailpipeEn083, PortadaEn08
 import { DURACION as DUR_EN084, FPS as FPS_EN084, BurgerColorEn084, PortadaEn084 } from "./videos/en-084-burger-color/Video";
 import { DURACION as DUR_EN085, FPS as FPS_EN085, PreRinseDishesEn085, PortadaEn085 } from "./videos/en-085-pre-rinse-dishes/Video";
 import { DURACION as DUR_EN086, FPS as FPS_EN086, MicrowaveTubEn086, PortadaEn086 } from "./videos/en-086-microwave-tub/Video";
+import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN058,FPS as FPS_EN058, RefreezeEn058, PortadaEn058 } from "./videos/en-058-refreeze-meat/Video";
 import { DURACION as DUR_EN043, FPS as FPS_EN043, CoffeeMathEn043, PortadaEn043 } from "./videos/en-043-coffee-math/Video";
 import { DURACION as DUR_EN050, FPS as FPS_EN050, StackedDiscountsEn050, PortadaEn050 } from "./videos/en-050-stacked-discounts/Video";
@@ -299,6 +301,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p106-perro-pirotecnia" component={Portada106} width={ANCHO} height={ALTO} />
         <Composition id="h108-bebida-fria-sal" component={BebidaFriaSal3D} durationInFrames={DUR_108} fps={FPS_108} width={ANCHO} height={ALTO} />
         <Still id="p108-bebida-fria-sal" component={Portada108} width={ANCHO} height={ALTO} />
+        <Composition id="h112-corte-luz-desenchufar" component={CorteLuzDesenchufar3D} durationInFrames={DUR_112} fps={FPS_112} width={ANCHO} height={ALTO} />
+        <Still id="p112-corte-luz-desenchufar" component={Portada112} width={ANCHO} height={ALTO} />
         <Composition id="h110-pan-dulce-italia" component={PanDulceItalia3D} durationInFrames={DUR_110} fps={FPS_110} width={ANCHO} height={ALTO} />
         <Still id="p110-pan-dulce-italia" component={Portada110} width={ANCHO} height={ALTO} />
         <Composition id="h109-celular-al-sol" component={CelularAlSol3D} durationInFrames={DUR_109} fps={FPS_109} width={ANCHO} height={ALTO} />
@@ -478,6 +482,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-085-pre-rinse-dishes" component={PortadaEn085} width={ANCHO} height={ALTO} />
         <Composition id="hen-086-microwave-tub" component={MicrowaveTubEn086} durationInFrames={DUR_EN086} fps={FPS_EN086} width={ANCHO} height={ALTO} />
         <Still id="pen-086-microwave-tub" component={PortadaEn086} width={ANCHO} height={ALTO} />
+        <Composition id="hen-087-unit-price" component={PrecioUnidadEn087} durationInFrames={DUR_EN087} fps={FPS_EN087} width={ANCHO} height={ALTO} />
+        <Still id="pen-087-unit-price" component={PortadaEn087} width={ANCHO} height={ALTO} />
         <Composition id="hen-070-bridge-ice" component={BridgeIceEn070} durationInFrames={DUR_EN070} fps={FPS_EN070} width={ANCHO} height={ALTO} />
         <Still id="pen-070-bridge-ice" component={PortadaEn070} width={ANCHO} height={ALTO} />
         <Composition id="hen-034-alcohol-cook-off"component={AlcoholEn034} durationInFrames={DUR_EN034} fps={FPS_EN034} width={ANCHO} height={ALTO} />

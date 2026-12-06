@@ -91,6 +91,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-044-wet-hair] Does going out with wet hair give you a cold? (adaptado de 032; CDC, Cardiff 2005)
 
 ## Temas de EE. UU. — serie: mate (Everyday math)
+- [usada → en-087-unit-price] Bigger box isn't always cheaper: price ÷ ounces (aritmética; own)
 - [usada → en-080-bogo-half-off] Buy one, get one half off = 25% off the pair (aritmética; own)
 - [usada → en-079-fireplace-ashes (casa), rescatada sin la cifra "4 days"] Fireplace ashes: metal container with a lid, outside, 10 ft (USFA); wait several days (Fairfax) / 7 days (Tompkins citing USFA)
 - [usada → en-040-powerball-odds] What are the real odds of winning the Powerball? (plata: solo verificado; nada de recomendar jugar)

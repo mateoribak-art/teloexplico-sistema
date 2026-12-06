@@ -1,0 +1,28 @@
+{
+  "titulo": "The bigger box isn't always the better deal",
+  "serie": "mate",
+  "pilar": "plata_hogar",
+  "receta": "cuenta simple con la plata de todos los días + regla para guardar",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien que compara precios a su amigo que siempre compra el tamaño familiar.",
+  "regla_guardable": "Price divided by ounces: the lowest number wins.",
+  "interaccion": {
+    "guardar": "Price ÷ ounces = unit price; lowest wins. Example: $3.00 ÷ 10 oz = 30¢/oz; $5.60 ÷ 16 oz = 35¢/oz.",
+    "comentar": "Do you check the unit price or just grab the big one? One word."
+  },
+  "fuentes": [
+    "Aritmética simple: 3.00 / 10 = 0.30; 5.60 / 16 = 0.35 (ejemplo inventado, dicho como 'say')"
+  ],
+  "frases": [
+    {"texto": "The bigger box is always the better deal. Right?", "estilo": "Casual, a little teasing."},
+    {"texto": "Not always.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Say a ten-ounce box costs three dollars. The sixteen-ounce box next to it costs five sixty.", "estilo": "Clear, matter of fact."},
+    {"texto": "Divide each price by its ounces. The small box is thirty cents an ounce. The big one is thirty-five.", "estilo": "Explaining, steady."},
+    {"texto": "The bigger box costs more per ounce, even though it looks like the bargain.", "estilo": "Steady, clear."},
+    {"texto": "Heads up: sometimes the big one does win. That's exactly why you check instead of guessing.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Many stores print that price per ounce right on the shelf tag. Look for the unit price.", "estilo": "Practical, friendly."},
+    {"texto": "Save this: price divided by ounces, lowest number wins.", "estilo": "Practical, friendly."},
+    {"texto": "So do you check the unit price, or just grab the big one? One word.", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who always buys the family size.", "estilo": "Playful, with humor."}
+  ]
+}

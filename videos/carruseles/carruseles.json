@@ -564,5 +564,27 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-argentina-1",
+  "estado": "listo",
+  "origen": [
+   "028-yerba-por-ano",
+   "029-cataratas-por-segundo",
+   "057-ruta-40-de-punta-a-punta",
+   "066-billetes-animales"
+  ],
+  "historial": [
+   {
+    "estado": "listo",
+    "cuando": "2026-12-06T00:12",
+    "motivo": "control OK"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-06T00:13",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

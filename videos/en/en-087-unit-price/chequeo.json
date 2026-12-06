@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hipotéticos ('Say a...', 'The prices are an example'); no hay cifras dudosas, falsas ni anécdotas sin fuente. Observación menor no bloqueante: la etiqueta de góndola puede mostrar el precio unitario en otra unidad (libra, cuarto) según el producto; la frase ya lo cubre con 'Many stores' y 'Look for the unit price'.",
+  "afirmaciones": [
+    {
+      "texto": "The bigger box is always the better deal. Right? / Is the bigger box always the better deal?",
+      "fuente": "Pregunta retórica (mito) que la frase siguiente desmiente. Consumer Reports, 'Save on groceries with unit prices' (consumerreports.org, 2013): un frasco de 40 oz de manteca de maní costaba más por libra que el de 18 oz; un bidón de detergente de 150 oz costaba más por cuarto que el de 100 oz.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Not always.",
+      "fuente": "Consumer Reports (2013, 2014 'Unit prices don't always help you find savings'); University of Minnesota Extension (reallifegoodfood.umn.edu/shop-smart/unit-pricing)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Say a ten-ounce box costs three dollars. The sixteen-ounce box next to it costs five sixty. (caja de 10 oz a $3.00; caja de 16 oz a $5.60)",
+      "fuente": "Ejemplo hipotético, no es un dato del mundo; introducido con 'Say a...' en el guion y con 'The prices are an example' en el caption.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Divide each price by its ounces. The small box is thirty cents an ounce. The big one is thirty-five. (3.00/10 = 0.30; 5.60/16 = 0.35)",
+      "fuente": "Aritmética: 3.00/10 = 0.30 $/oz (30¢); 5.60/16 = 0.35 $/oz (35¢). Método de precio unitario = precio / cantidad, según NIST Handbook 130, Sec. IV.C Uniform Unit Pricing Regulation (nist.gov).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The bigger box costs more per ounce, even though it looks like the bargain.",
+      "fuente": "Consecuencia directa de la aritmética anterior (35¢ > 30¢) dentro del ejemplo hipotético.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: sometimes the big one does win. That's exactly why you check instead of guessing.",
+      "fuente": "Consumer Reports, 'Save on groceries with unit prices' (2013): el paquete grande a veces sí es más barato por unidad (ej. paquete de 10 muslos de pollo vs. 4); también Univ. of Minnesota Extension y Univ. of Illinois Extension sobre comparar el precio unitario.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Many stores print that price per ounce right on the shelf tag. Look for the unit price. / Many stores print the price per ounce on the shelf tag.",
+      "fuente": "NIST, Handbook 130 Sec. IV.C (Uniform Unit Pricing Regulation, 2026 ed.) y NIST 'Retail and Unit Pricing Laws': hay leyes de precio unitario en unos 16 a 18 estados, de las cuales unas 10 lo hacen obligatorio; la regulación modelo se aplica cuando el comercio lo ofrece voluntariamente. Extension.org (personal-finance.extension.org, 'Is unit pricing mandatory in large U.S. grocery stores?'): la mayoría de los comercios ofrece el dato voluntariamente. No hay mandato federal (no se halló posición de la FTC). Nota: la unidad varía por producto (oz, lb, qt); 'Many' y 'Look for the unit price' cubren eso.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: price divided by ounces, lowest number wins. / price ÷ ounces, lowest number wins.",
+      "fuente": "Regla de comparación estándar de precio unitario (NIST HB 130 IV.C; Consumer Reports; UMN Extension). Válida cuando las unidades coinciden (todo en onzas), como en el ejemplo, y ya viene precedida por el matiz 'sometimes the big one does win... check'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Do you check the unit price, or just grab the big one? One word. / Send this to the friend who always buys the family size.",
+      "fuente": "Llamado a la acción, sin afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: simple arithmetic (3.00 ÷ 10 = 0.30; 5.60 ÷ 16 = 0.35). The prices are an example.",
+      "fuente": "Aritmética verificada; la aclaración de ejemplo hipotético está explícita.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

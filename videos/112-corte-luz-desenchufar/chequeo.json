@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad (desenchufar, esperar unos minutos, protectores de tensión) están verificadas en la fuente primaria (nota de mercado.com.ar del 20/1/2026, CADIEEL) y la espera y los picos al volver la luz están confirmados por Infobae (4/5/2025) e iProfesional. No se da una cifra de minutos que no esté respaldada ('unos minutos', 'algunos minutos'), no hay datos de plata, y la frase presenta la recomendación como del sector y no como garantía. Ninguna afirmación falsa ni dudosa.",
+  "afirmaciones": [
+    {
+      "texto": "Cuando vuelve la luz, puede venir con picos de tensión.",
+      "fuente": "Infobae, 4/5/2025 (al volver la luz el suministro 'no siempre lo hace de manera estable', con fluctuaciones de tensión que pueden dañar componentes); iProfesional (picos de tensión en el instante del reabastecimiento); mercado.com.ar 20/1/2026 (CADIEEL, riesgo por picos al regresar la luz)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La CADIEEL es la cámara argentina de industrias electrónicas, electromecánicas y luminotécnicas.",
+      "fuente": "mercado.com.ar, nota del 20/1/2026 (Cámara Argentina de Industrias Electrónicas, Electromecánicas y Luminotécnicas); editores-srl.com.ar ('Los veinte años de CADIEEL'); argentina.gob.ar (documento de CADIEEL, 2016)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La CADIEEL recomienda desenchufar los electrodomésticos ante un corte o ante variaciones visibles de tensión.",
+      "fuente": "mercado.com.ar, nota del 20/1/2026, recomendaciones de CADIEEL ante cortes y oscilaciones de tensión en el AMBA; replicada por iProfesional",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La CADIEEL recomienda aguardar algunos minutos antes de volver a conectarlos.",
+      "fuente": "mercado.com.ar, nota del 20/1/2026 ('esperar unos minutos'); Infobae 4/5/2025 recomienda 10 a 15 minutos (el guion no fija cifra, solo 'unos minutos', y no se la atribuye a CADIEEL)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Esperar baja el riesgo de que los agarre un pico de tensión cuando la luz todavía no se estabilizó.",
+      "fuente": "mercado.com.ar, nota del 20/1/2026 (la espera permite que el suministro se estabilice y reduce el riesgo por picos); Infobae 4/5/2025 (10 a 15 minutos para que la tensión se estabilice). Dice 'baja el riesgo', no que lo elimine.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "También recomiendan protectores de tensión, que cortan el circuito solos si la luz titila (intermitencias).",
+      "fuente": "mercado.com.ar, nota del 20/1/2026 (instalar protectores de tensión que corten el circuito ante intermitencias, idealmente en cada equipo); iProfesional (protectores enchufables y estabilizadores)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Es una recomendación del sector, no una garantía de que no se rompa nada.",
+      "fuente": "Matiz propio, respaldado por iProfesional (electricista: desenchufar no alcanza siempre si la tensión queda fuera de rango al reconectar) y por la naturaleza de la nota, que es una recomendación de una cámara sectorial, no una norma",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se corta la luz en pleno calor / en tu casa este verano (contexto: cortes de luz en el AMBA en verano).",
+      "fuente": "mercado.com.ar, nota del 20/1/2026 (apagón de más de 800.000 usuarios en CABA y conurbano por falla en la subestación Morón de Edenor, con pico de demanda por calor); la nota de CADIEEL es de verano 2026. Es encuadre, no dato numérico; la pregunta del cierre es una pregunta, no una afirmación.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: CADIEEL, recomendaciones ante cortes y oscilaciones de tensión en el AMBA (nota de mercado.com.ar, 20/1/2026).",
+      "fuente": "https://mercado.com.ar/tecnologia/cadieel-difunde-recomendaciones-para-proteger-electrodomesticos-ante-cortes-y-oscilaciones-de-tension-en-el-amba (fecha 20/1/2026 confirmada)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
