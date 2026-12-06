@@ -17,3 +17,13 @@ Uso: 21 pasos · 17,629 tokens nuevos · 1,090,678 de caché · 7,153 escritos �
 2026-12-06 09:45 Render de en-088-shower-gallons (sin Claude).
 2026-12-06 10:01 en-088-shower-gallons: listo (render sin Claude)
 2026-12-06 10:01 Termina la producción (ok).
+2026-12-06 15:24 Arranca la producción (32 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-089-flood-turn-around` ("Turn Around Don't Drown", serie clima #16, fuente NWS). El chequeo con subagente aprobó a la primera. La voz dura 37,6 s, `tlx tsc` salió sin errores y revisé los cuadros en 2 vueltas. Queda en estado `render` para que lo renderice `producir.py`; todavía no lo rendericé ni corrí el control.
+- **Interacción:** guardar la regla de 6 pulgadas, 12 pulgadas y 2 pies, y comentar con "Have you ever driven through a flooded road? Yes or no?".
+- **Rescates:** no había videos apartados por chequeo rechazado, así que no rescaté ninguno. No quedó nada incompleto.
+Uso: 45 pasos · 76,807 tokens nuevos · 1,732,351 de caché · 14,416 escritos · equivale a US$ 0.75 de API
+Permisos negados (1):
+  Bash: {"command": "cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-089-flood-turn-around/chequeo.json <<'EOF'\n{\n  \"veredicto
+2026-12-06 15:29 Render de en-089-flood-turn-around (sin Claude).
+2026-12-06 15:37 en-089-flood-turn-around: listo (render sin Claude)
+2026-12-06 15:37 Termina la producción (ok).

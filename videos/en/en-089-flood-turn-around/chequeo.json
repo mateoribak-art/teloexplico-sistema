@@ -1,0 +1,15 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown), atribuidas al NWS. 24 inches = 2 feet es correcto. Todas las afirmaciones de seguridad están verificadas; no hay probables, dudosas ni falsas. Nota menor: otras oficinas del NWS dan 12 in para autos chicos y 18-24 in para vehículos grandes, pero la página nacional dice 'most cars' a 12 in, así que la atribución es fiel.",
+  "afirmaciones": [
+    {"texto": "The road ahead is flooded, but the water looks shallow, so you keep driving. (escenario, no afirmación fáctica)", "fuente": "n/a", "estado": "verificada", "matiz_ok": true},
+    {"texto": "You can't tell how deep it is from the driver's seat.", "fuente": "NWS (varias oficinas, p. ej. weather.gov/ffc/flood_awareness_tadd): no se puede juzgar la profundidad a ojo", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The National Weather Service says it takes just twelve inches of rushing water to carry away most cars.", "fuente": "weather.gov/safety/flood-turn-around-dont-drown: 'It takes just 12 inches of rushing water to carry away most cars'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Two feet of rushing water can carry away SUVs and trucks.", "fuente": "weather.gov/safety/flood-turn-around-dont-drown: 'just 2 feet of rushing water can carry away SUVs and trucks'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "And just six inches of fast-moving water can knock an adult off their feet.", "fuente": "weather.gov/safety/flood-turn-around-dont-drown: '6 inches of fast-moving flood water can knock over an adult'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heads up: the road may have collapsed under that water, so never drive around a barricade.", "fuente": "weather.gov/safety/flood-turn-around-dont-drown: 'The road may have collapsed under that water' / 'Never drive around the barriers blocking a flooded road'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Save this: six, twelve, twenty-four inches. Turn around, don't drown.", "fuente": "Ídem; 24 in = 2 ft (conversión correcta); lema oficial del NWS", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: '6 inches knocks you down. 12 inches carries away a car. 2 feet carries away an SUV.' (resumen para guardar)", "fuente": "Ídem. Simplificado pero coherente; el cuerpo del caption conserva 'adult', 'most cars' y 'SUVs and trucks'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Sources: National Weather Service, 'Turn Around Don't Drown'.", "fuente": "weather.gov/safety/flood-turn-around-dont-drown (existe y contiene todo lo atribuido)", "estado": "verificada", "matiz_ok": true}
+  ]
+}

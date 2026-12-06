@@ -72,6 +72,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-081-ice-thickness] How thick does lake ice need to be to walk on? (MN DNR: 4 in clear ice; white ice double)
 - [usada → en-083-snow-tailpipe] Snow in the tailpipe: check it before you drive (CDC; own)
 - [ ] Why do leaves change color in fall? (USDA Forest Service)
+- [usada → en-089-flood-turn-around] Flooded road: 6 in knocks you down, 12 in carries a car, 2 ft an SUV; turn around don't drown (NWS)
 - [usada → en-062-winter-watch-warning] Winter storm watch vs warning vs advisory (NWS Winter Weather Safety)
 - [usada → en-055-salt-ice] Rock salt stops working in deep cold: ~15 °F pavement (UMN LTAP)
 - [usada → en-039-polar-vortex] What's a "polar vortex"? (NWS) — invierno

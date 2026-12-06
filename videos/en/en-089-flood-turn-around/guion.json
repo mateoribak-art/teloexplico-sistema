@@ -1,0 +1,27 @@
+{
+  "titulo": "Flooded road: turn around, don't drown",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + situación que el que mira vive (seguridad)",
+  "pilar": "clima_accion",
+  "destinatario": "se lo manda alguien a su amigo que maneja por la calle inundada 'porque se ve poca agua'",
+  "regla_guardable": "Six inches knocks you down. Twelve inches carries away a car. Two feet carries away an SUV. Turn around, don't drown.",
+  "interaccion": {
+    "guardar": "6 inches: knocks an adult down. 12 inches: carries away most cars. 2 feet: SUVs and trucks. Turn around, don't drown.",
+    "comentar": "Have you ever driven through a flooded road? Yes or no?"
+  },
+  "fuentes": [
+    "NWS: Turn Around Don't Drown (weather.gov/safety/flood-turn-around-dont-drown)"
+  ],
+  "frases": [
+    {"texto": "The road ahead is flooded, but the water looks shallow, so you keep driving.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "You can't tell how deep it is from the driver's seat.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The National Weather Service says it takes just twelve inches of rushing water to carry away most cars.", "estilo": "Informative, with authority."},
+    {"texto": "Two feet of rushing water can carry away SUVs and trucks.", "estilo": "Clear, serious."},
+    {"texto": "And just six inches of fast-moving water can knock an adult off their feet.", "estilo": "Clear, serious."},
+    {"texto": "Heads up: the road may have collapsed under that water, so never drive around a barricade.", "estilo": "Calm, honest."},
+    {"texto": "Save this: six, twelve, twenty-four inches. Turn around, don't drown.", "estilo": "Practical, friendly."},
+    {"texto": "Have you ever driven through a flooded road? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who says it's only a little water.", "estilo": "Playful and funny."}
+  ]
+}
