@@ -10,3 +10,14 @@ Permisos negados (2):
 2026-12-07 11:19 Render de en-092-water-heater (sin Claude).
 2026-12-07 11:22 en-092-water-heater: listo (render sin Claude)
 2026-12-07 11:22 Termina la producción (ok).
+2026-12-07 20:11 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Resumen:
+- **Listo para render:** `en-093-tire-tread` (propio, serie ciencia, prueba del penny y del quarter para el desgaste de las cubiertas). Quedó en estado `render`, y `producir.py` lo renderiza después. El chequeo lo aprobó en el segundo intento. El primero lo rechazó por una atribución errónea a NHTSA, el año de la cita y el criterio de la moneda. No rendericé yo ni corrí `tlx control`; eso queda para `producir.py`.
+- **Apartados:** no había videos apartados por rechazo para rescatar, y ninguno quedó apartado ni incompleto. Descarté la adaptación de `020-pava-se-corta` sin anotar el motivo en `ideas.md`: las pavas eléctricas son poco comunes en EE. UU.
+- **Pendiente:** revisé los cuadros dos veces (la segunda con la moneda más lejos y el anillo corregido). Después solo bajé la entrada de la moneda y corrí `tsc`; no volví a mirar los cuadros. La nota de seguidores en `produccion.log` dice que el ritmo semanal no se midió, así que ese punto del objetivo quedó sin hacer.
+Uso: 60 pasos · 106,151 tokens nuevos · 2,181,003 de caché · 24,606 escritos · equivale a US$ 1.36 de API
+Permisos negados (1):
+  Bash: {"command": "cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-093-tire-tread/chequeo.json <<'EOF'\n{\n  \"veredicto\": \"r
+2026-12-07 20:20 Render de en-093-tire-tread (sin Claude).
+2026-12-07 20:31 en-093-tire-tread: listo (render sin Claude)
+2026-12-07 20:31 Termina la producción (ok).

@@ -106,6 +106,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-021-other-line] Why the line next to you always seems faster (math of queues)
 
 ## Temas de EE. UU. — serie: ciencia (Everyday science)
+- [usada → en-093-tire-tread] Penny/quarter tire tread test: 2/32 and 4/32 in (NHTSA 1996, AAA, Discount Tire; own)
 - [intentada → en-063-fridge-temp (cocina), apartado: solo atribución de fuentes; rescatar] Fridge 40 F / freezer 0 F with an appliance thermometer (USDA FSIS, FDA)
 - [usada → en-025-dog-hot-car] Dog in the car for a minute with the window cracked (Pediatrics 2005, pillar pets)
 - [usada → en-045-car-warmup] Do you need to warm up your car in winter? (fueleconomy.gov: ~30 s)

@@ -166,6 +166,7 @@ import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaE
 import { DURACION as DUR_EN090, FPS as FPS_EN090, GreaseFireEn090, PortadaEn090 } from "./videos/en-090-grease-fire/Video";
 import { DURACION as DUR_EN091, FPS as FPS_EN091, HoneyBabiesEn091, PortadaEn091 } from "./videos/en-091-honey-babies/Video";
 import { DURACION as DUR_EN092, FPS as FPS_EN092, WaterHeaterEn092, PortadaEn092 } from "./videos/en-092-water-heater/Video";
+import { DURACION as DUR_EN093, FPS as FPS_EN093, TireTreadEn093, PortadaEn093 } from "./videos/en-093-tire-tread/Video";
 import { DURACION as DUR_EN058,FPS as FPS_EN058, RefreezeEn058, PortadaEn058 } from "./videos/en-058-refreeze-meat/Video";
 import { DURACION as DUR_EN043, FPS as FPS_EN043, CoffeeMathEn043, PortadaEn043 } from "./videos/en-043-coffee-math/Video";
 import { DURACION as DUR_EN050, FPS as FPS_EN050, StackedDiscountsEn050, PortadaEn050 } from "./videos/en-050-stacked-discounts/Video";
@@ -511,6 +512,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-091-honey-babies" component={PortadaEn091} width={ANCHO} height={ALTO} />
         <Composition id="hen-092-water-heater" component={WaterHeaterEn092} durationInFrames={DUR_EN092} fps={FPS_EN092} width={ANCHO} height={ALTO} />
         <Still id="pen-092-water-heater" component={PortadaEn092} width={ANCHO} height={ALTO} />
+        <Composition id="hen-093-tire-tread" component={TireTreadEn093} durationInFrames={DUR_EN093} fps={FPS_EN093} width={ANCHO} height={ALTO} />
+        <Still id="pen-093-tire-tread" component={PortadaEn093} width={ANCHO} height={ALTO} />
         <Composition id="hen-070-bridge-ice" component={BridgeIceEn070} durationInFrames={DUR_EN070} fps={FPS_EN070} width={ANCHO} height={ALTO} />
         <Still id="pen-070-bridge-ice" component={PortadaEn070} width={ANCHO} height={ALTO} />
         <Composition id="hen-034-alcohol-cook-off"component={AlcoholEn034} durationInFrames={DUR_EN034} fps={FPS_EN034} width={ANCHO} height={ALTO} />

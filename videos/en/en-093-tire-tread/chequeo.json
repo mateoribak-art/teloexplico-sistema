@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991, 30/01/1996, denegatoria de la peticion de Herzlich Consulting) dice textualmente que 2/32 se basa en early studies que mostraron que los neumaticos 'essentially lose their traction capabilities at about 1/16 inch'; el texto del guion usa esa misma formula, sin 'rapidly', 'many experts' ni 'all of his head'. Unidades 2/32 y 4/32 in correctas (2/32 = 1/16 in). Orientacion correcta: la cabeza hacia abajo (Discount Tire dice 'upside down'; AAA 'top of head facing down'). AAA: si se ve por encima de la cabeza de Lincoln, menos de 2/32; si se ve por encima de la cabeza de Washington, 'time to start shopping'. Observacion menor, no bloqueante: AAA dice 'menos de 2/32'; el guion dice '2/32 o menos', aceptable porque la moneda mide en el limite. El campo interno regla_guardable dice 'whole head showing' para el penny, distinto de 'top of head' de las frases y el caption; no se narra, pero conviene alinearlo.",
+  "afirmaciones": [
+    {
+      "texto": "You could be driving on nearly bald tires and not know it.",
+      "fuente": "Formulada como posibilidad ('could'); consistente con AAA (cluballiance.aaa.com / aaa.com/autorepair: el desgaste no siempre se nota a simple vista, por eso las pruebas de moneda)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Stick a penny in a tread groove, Lincoln's head down.",
+      "fuente": "Discount Tire https://www.discounttire.com/learn/tire-tread-depth ('Lincoln's head upside down'); AAA https://www.aaa.com/autorepair/articles/when-to-replace-tires-check-your-tread",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "If you can see the top of his head, your tread is at two thirty-seconds of an inch or less.",
+      "fuente": "AAA: 'if you can see above the top of Lincoln's head, your tires have less than 2/32 of tread'; Discount Tire/Tire Review: a 2/32 o menos. Unidad 2/32 in = 1/16 in. Implicancia ver la cabeza => 2/32 o menos correcta (la diferencia entre 'menos de' y 'o menos' es solo el limite exacto).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "NHTSA's wear indicators are set at two thirty-seconds, based on early studies showing tires essentially lose their traction around that depth.",
+      "fuente": "NHTSA, Federal Register Vol. 61 No. 20, 30/01/1996, p. 2991 (61 FR 2991): 'The 2/32 inch figure specified in Standards 109 and 119 ... is based on early studies that showed that tire treads essentially lose their traction capabilities at about 1/16 inch.' https://www.govinfo.gov/content/pkg/FR-1996-01-30/html/96-1654.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Try a quarter too, Washington's head down. If you can see the top of his head, you're at four thirty-seconds or less, and AAA says start shopping.",
+      "fuente": "AAA https://www.aaa.com/autorepair/articles/when-to-replace-tires-check-your-tread: 'If you can see above the top of Washington's head, it is time to start shopping for new tires'; si no se ve, 'at least 4/32'. Atribucion a AAA y 'start shopping' confirmados textualmente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: check a few grooves, because tires wear unevenly.",
+      "fuente": "Discount Tire https://www.discounttire.com/learn/tire-tread-depth: 'Because tires can wear unevenly, we recommend checking your tread depth in multiple spots'; 'the lowest reading is the most accurate'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: penny, top of head showing, replace now. Quarter, top of head showing, replace soon.",
+      "fuente": "AAA https://www.aaa.com/autorepair/articles/Tread-Tells-When-To-Shop-For-New-Tires: 2/32 o menos = reemplazo inmediato; 4/32 a 5/32 = reemplazar pronto / empezar a comprar.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Can you see the top of his head? Yes or no.",
+      "fuente": "Pregunta de interaccion, sin afirmacion factica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Send this to the friend still driving on the original tires.",
+      "fuente": "Llamado a la accion humoristico, sin afirmacion factica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "CAPTION: Sources: NHTSA (Federal Register, 1996), AAA, Discount Tire.",
+      "fuente": "Las tres fuentes existen y respaldan lo que se les atribuye (NHTSA 61 FR 2991, 1996; AAA aaa.com/autorepair; Discount Tire discounttire.com/learn/tire-tread-depth).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

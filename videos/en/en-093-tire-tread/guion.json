@@ -1,0 +1,29 @@
+{
+  "titulo": "You could be driving on nearly bald tires: the penny test",
+  "serie": "ciencia",
+  "fondo": "oscuro",
+  "receta": "error cotidiano que el que mira comete + prueba que se hace en 10 segundos + regla para guardar con número + pregunta de sí o no",
+  "pilar": "ciencia / auto",
+  "destinatario": "se lo manda alguien a su amigo que sigue manejando con las cubiertas originales del auto usado, para decirle que haga la prueba del penny",
+  "regla_guardable": "Penny in the groove, Lincoln's head down: top of head showing = 2/32 in or less, replace. Quarter, Washington's head down: top of head showing = 4/32 in or less, replace soon.",
+  "interaccion": {
+    "guardar": "Penny: top of head showing = replace. Quarter: top of head showing = replace soon.",
+    "comentar": "Can you see the top of his head? Yes or no."
+  },
+  "fuentes": [
+    "NHTSA, 61 FR 2991, Jan 30, 1996 (denial of petition to raise wear indicators to 3/32): 2/32 based on early studies showing treads essentially lose traction capabilities at about 1/16 inch",
+    "AAA: when to replace tires, check your tread (penny test, 2/32 inch; quarter test, start shopping at 4/32)",
+    "Discount Tire: how to check tire tread depth (penny and quarter test, check several grooves)"
+  ],
+  "frases": [
+    {"texto": "You could be driving on nearly bald tires and not know it.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "Stick a penny in a tread groove, Lincoln's head down.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "If you can see the top of his head, your tread is at two thirty-seconds of an inch or less.", "estilo": "Informative, clear."},
+    {"texto": "NHTSA's wear indicators are set at two thirty-seconds, based on early studies showing tires essentially lose their traction around that depth.", "estilo": "Serious but calm, with authority."},
+    {"texto": "Try a quarter too, Washington's head down. If you can see the top of his head, you're at four thirty-seconds or less, and AAA says start shopping.", "estilo": "Practical, friendly."},
+    {"texto": "Heads up: check a few grooves, because tires wear unevenly.", "estilo": "Calm, honest."},
+    {"texto": "Save this: penny, top of head showing, replace now. Quarter, top of head showing, replace soon.", "estilo": "Practical, friendly."},
+    {"texto": "Can you see the top of his head? Yes or no.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend still driving on the original tires.", "estilo": "Playful and funny."}
+  ]
+}
