@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el Gobierno de la Ciudad' / 'la Ciudad', y esa atribución es verificable palabra por palabra en la nota oficial 'El Obelisco cumple 87 años' (buenosaires.gob.ar/gcaba_historico/noticias/el-obelisco-cumple-87-anos: 'Construido en un tiempo récord de 31 días'), repetida en la nota oficial de los 90 años (turismo.buenosaires.gob.ar) y en la página de turismo de la Ciudad. El desacuerdo real existe (la página 'Historia del Obelisco' del mismo gobierno y otro comunicado municipal hablan de dos meses / 60 días; Wikipedia y Perfil también) y la versión lo reconoce en el Ojo ('algunas fuentes cuentan más tiempo de obra'), asi que la cifra se presenta como atribuida con el desacuerdo a la vista, no como dato seco: eso resuelve el motivo del rechazo anterior. Observación para tener presente (no bloquea): la misma nota de los 87 años dice que la obra comenzó el 20 de marzo de 1936 y se inauguró el 23 de mayo, lo que da unos 64 días; es decir que los 31 días probablemente miden otra cosa (por ejemplo el levantamiento de la estructura) y la fuente se contradice a sí misma. Por eso conviene mantener siempre la atribución y no cambiar nunca a 'se hizo en 31 días' sin 'según la Ciudad'. Opcional, mejora de robustez: que el Ojo diga 'otras páginas de la propia Ciudad hablan de dos meses'. Todas las demás afirmaciones (Prebisch, 23 de mayo de 1936, IV centenario, 1536 Pedro de Mendoza, 1580, noventa años) están verificadas. No hay afirmaciones de salud, seguridad ni plata, ni falsas.",
+  "afirmaciones": [
+    {
+      "texto": "Según el Gobierno de la Ciudad, treinta y un días (de obra del Obelisco; también título, regla guardable, frase 7 y caption)",
+      "fuente": "Gobierno de la Ciudad de Buenos Aires, nota 'El Obelisco cumple 87 años' (buenosaires.gob.ar/gcaba_historico/noticias/el-obelisco-cumple-87-anos): 'Construido en un tiempo récord de 31 días'; también turismo.buenosaires.gob.ar (nota de los 90 años). Contradicen: buenosaires.gob.ar/plaza-de-la-republica/historia-del-obelisco y otro comunicado (dos meses / 60 días); la propia nota de los 87 años fija inicio de obra el 20 de marzo de 1936.",
+      "estado": "verificada como atribución; la duración real es disputada (la cifra no se afirma como hecho propio)",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La Ciudad lo llama tiempo récord",
+      "fuente": "Gobierno de la Ciudad, nota 'El Obelisco cumple 87 años': 'tiempo récord de 31 días'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: algunas fuentes cuentan más tiempo de obra",
+      "fuente": "buenosaires.gob.ar 'Historia del Obelisco' (dos meses), comunicado municipal (60 días), Perfil (60 días), obra iniciada el 20/3/1936 e inaugurada el 23/5/1936",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fue en mil novecientos treinta y seis (se construyó/inauguró)",
+      "fuente": "Gobierno de la Ciudad (notas de 84, 87 y 90 años); Wikipedia",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "por los cuatrocientos años de la primera fundación de Buenos Aires",
+      "fuente": "Gobierno de la Ciudad, nota de los 87 años ('con motivo del cuarto centenario', primera fundación de Pedro de Mendoza); nota de los 90 años",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Lo diseñó el arquitecto Alberto Prebisch",
+      "fuente": "Gobierno de la Ciudad, nota de los 87 años ('el arquitecto argentino Alberto Prebisch'); Wikipedia; Billiken",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "se inauguró el veintitrés de mayo",
+      "fuente": "Gobierno de la Ciudad, nota de los 87 años ('inaugurada el 23 de mayo'); Wikipedia",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y hoy tiene noventa años",
+      "fuente": "Aritmética 1936 a 2026 (hoy es diciembre de 2026, ya pasó el 23 de mayo); nota de la Ciudad 'El Obelisco cumple 90 años' (turismo.buenosaires.gob.ar)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "esa fundación de mil quinientos treinta y seis fue la primera, la de Pedro de Mendoza",
+      "fuente": "Gobierno de la Ciudad (11 de junio, fundación de Buenos Aires; turismo.buenosaires.gob.ar Historia de Buenos Aires); Britannica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La definitiva es de mil quinientos ochenta",
+      "fuente": "Gobierno de la Ciudad (11 de junio de 1580, Juan de Garay); Britannica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Argentina: 'nada se termina a tiempo' / '¿Cuántas veces fuiste al Obelisco a festejar?' / 'Pasás por el Obelisco y nunca te preguntaste...' (gancho, humor, preguntas)",
+      "fuente": "No son afirmaciones fácticas (opinión atribuida a un tercero hipotético, preguntas retóricas)",
+      "estado": "no aplica",
+      "matiz_ok": true
+    }
+  ]
+}

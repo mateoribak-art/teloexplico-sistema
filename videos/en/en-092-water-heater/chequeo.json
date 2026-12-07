@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud, seguridad y dinero estan respaldadas por fuentes de EE. UU. y las unidades (F) son correctas. Ya no hay cifra de porcentaje (se quito el 3-5% por 10F). El DOE dice que 120F alcanza para la mayoria de los hogares y que el ahorro viene de reducir perdidas en espera (standby); el consejo del termometro se atribuye a 'utility guides' (no al DOE) y coincide con PNNL/BASC, Minnesota Energy Resources e Idaho Power. Limitacion: la pagina vigente de energy.gov devolvio 404 al abrirla directamente; el texto se confirmo por el resumen de busqueda de esa pagina y por copias archivadas (UNT web archive 2016, hoja DOE 2004), no por lectura literal de la pagina viva. El PDF de la CPSC no era legible por herramienta; se confirmo por resultados de busqueda de CPSC (1979/1992) y la guia PNNL (cita a EPA con 120F).",
+  "afirmaciones": [
+    {
+      "texto": "Your water heater is set to a number you've never checked. And that number matters twice.",
+      "fuente": "Enmarcado retorico, sin dato duro; los dos motivos (energia/dinero y seguridad) estan respaldados abajo.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The Department of Energy says one hundred twenty degrees is enough for most homes. (caption: 120°F is enough for most households)",
+      "fuente": "U.S. DOE Energy Saver, Savings Project: Lower Water Heating Temperature (energy.gov; copia archivada https://webarchive.library.unt.edu/web/20161227061151/https://energy.gov/energysaver/projects/savings-project-lower-water-heating-temperature): 'most households only require 120F'. Tambien PNNL/BASC cita EPA recomendando 120F.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Lowering it also cuts the energy wasted keeping that water hot, so it saves money too.",
+      "fuente": "DOE Savings Project: el ahorro proviene de reducir las perdidas de calor en espera (standby heat loss) del tanque hacia el ambiente. Sin porcentaje ni monto, solo direccion del efecto; formulacion cualitativa correcta.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And hotter water scalds faster, especially kids and older adults. (caption: the hotter the water, the faster it can scald, especially children and older adults)",
+      "fuente": "U.S. CPSC, Tap Water Scalds (https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf) y comunicados CPSC: la mayoria de las lesiones por escaldadura con agua de grifo involucra a ninos pequenos y adultos mayores; tiempo de quemadura baja al subir la temperatura (aprox. minutos a 120F vs. segundos a 140F). Sin cifras en el texto.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: some dishwashers need hotter water, so check your manual first. (caption: ... before you turn it down)",
+      "fuente": "DOE Savings Project: un lavavajillas sin calentador booster puede necesitar 130-140F; hoja DOE 2004 (webharvest.gov eewtrhtr) igual. 'Some' y 'check your manual' son el matiz correcto.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: utility guides say test it with a thermometer at the tap closest to the heater. (caption: Utility guides say to test it with a thermometer at the tap closest to the heater.)",
+      "fuente": "PNNL/BASC https://basc.pnnl.gov/diy-guides/check-water-heater-temperature (canilla mas cercana al calentador, solo agua caliente ~3 min, termometro, recomienda 120F); Minnesota Energy Resources e Idaho Power (verificados en chequeo previo). Correctamente atribuido a guias de servicios/organismos, no al DOE; es un procedimiento, no una cifra.",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources line in caption: U.S. DOE (Energy Saver), U.S. CPSC (Tap Water Scalds), PNNL (check water heater temperature).",
+      "fuente": "Las tres instituciones existen y respaldan lo atribuido: DOE (120F, standby, lavavajillas), CPSC (escaldadura), PNNL (termometro/canilla).",
+      "estado": "verified",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Do you know what yours is set to? A number, or no idea. / Send this to the person who has never touched the water heater. / Home myths #20",
+      "fuente": "Pregunta, llamado a la accion y etiqueta de serie; no son afirmaciones facticas.",
+      "estado": "verified",
+      "matiz_ok": true
+    }
+  ]
+}

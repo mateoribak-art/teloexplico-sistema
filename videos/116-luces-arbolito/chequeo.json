@@ -1,0 +1,66 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "Las cifras de plata (10 dólares / 27 centavos, doce horas por día, cuarenta días) y el 'hasta 90 %' solo se pudieron confirmar de segunda mano: la búsqueda web devolvió la página de la Alliance to Save Energy (https://www.ase.org/node/5113, comunicado del 3 de diciembre de 2012) y resumió su contenido, pero WebFetch dio 404 en ase.org/node/5113 y en las variantes probadas (ase.org/blog/..., ase.org/news/...), web.archive.org está bloqueado, y energy.gov/node/371437 también dio 404. Kiplinger no cargó el cuerpo del artículo. No pude abrir la página original para leer los números y la atribución con mis propios ojos, y la regla exige 'verificada' en cifras de plata. Además, según el resumen de búsqueda, el cuadro de costos de la Alliance está 'basado en información del Departamento de Energía de EE. UU.' (DOE); las frases dicen 'La Alliance ... calcula' y 'Su ejemplo', lo que atribuye el cálculo a la Alliance sin mencionar al DOE (posible deriva de atribución, menor). Para aprobar: abrir el comunicado original (o la fuente DOE) y confirmar los números; ajustar la atribución a 'según la Alliance to Save Energy, con datos del Departamento de Energía de EE. UU.' si el texto lo confirma.",
+  "afirmaciones": [
+    {
+      "texto": "La Alliance to Save Energy es una organización de eficiencia energética de Estados Unidos.",
+      "fuente": "ase.org (resultado de búsqueda: Alliance to Save Energy, Sparkle & Savings, https://www.ase.org/node/5113)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Las led (navideñas) usan hasta noventa por ciento menos energía que las incandescentes.",
+      "fuente": "Alliance to Save Energy, comunicado 3/12/2012, https://www.ase.org/node/5113 (confirmado solo por resumen de búsqueda: 'as much as 90% less energy'; página original no pude abrirla, 404). Cita datos del DOE.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Atribución: 'La Alliance ... calcula' y 'Su ejemplo' (el cálculo es de la Alliance).",
+      "fuente": "Resumen de búsqueda indica que el cuadro está basado en información del Departamento de Energía de EE. UU.; no verificado en la página original.",
+      "estado": "probable",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Ejemplo: luces prendidas doce horas por día durante cuarenta días.",
+      "fuente": "Alliance to Save Energy 2012 (vía resumen de búsqueda); coincide con Kiplinger/Sun Journal (DOE: 12 h/día, 40 días), cuerpos no leídos.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Las incandescentes de bulbo grande (C-9), unos diez dólares.",
+      "fuente": "Alliance to Save Energy 2012: C-9 incandescente 10,00 USD (solo vía resumen de búsqueda; no confirmado en la página original)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Las led equivalentes, veintisiete centavos.",
+      "fuente": "Alliance to Save Energy 2012: LED C-9 0,27 USD (solo vía resumen de búsqueda; no confirmado en la página original)",
+      "estado": "probable",
+      "matiz_ok": false
+    },
+    {
+      "texto": "Son precios de Estados Unidos y de una tarifa vieja; lo que vale es la proporción.",
+      "fuente": "Comunicado de 2012 (fecha confirmada por búsqueda); matiz propio coherente con la antigüedad de los datos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo: led, hasta noventa por ciento menos (regla guardable / caption).",
+      "fuente": "Misma que el 90 % (Alliance to Save Energy 2012)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: Alliance to Save Energy (2012) (caption).",
+      "fuente": "https://www.ase.org/node/5113, comunicado del 3/12/2012",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Dejás las luces del arbolito prendidas toda la noche. ¿Te suben la factura? Depende de cuáles tengas. (gancho / planteo, no afirmación fáctica con cifra)",
+      "fuente": "No aplica (premisa retórica); coherente con el tema",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

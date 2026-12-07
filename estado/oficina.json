@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T10:51",
+ "actualizado": "2026-12-07T11:23",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1275,
-   "listos": 31,
-   "dias": 15.5,
+   "listos": 32,
+   "dias": 16.0,
    "proximo": "084-florero-dengue",
    "publicados": 82,
    "pausa": false,
@@ -79,6 +79,13 @@
      "motivo": "chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios "
     },
     {
+     "slug": "116-luces-arbolito",
+     "tema": "Luces del arbolito: LED gastan hasta 90 % menos que las incandescentes (DOE)",
+     "estado": "apartado",
+     "cuando": "2026-12-07T11:03",
+     "motivo": "chequeo rechazado 2 veces: cifras de plata (10,00 vs 0,27 USD, 90 %) solo en resumen de búsqueda, sin abrir la fuente primaria"
+    },
+    {
      "slug": "082-microondas-vitaminas",
      "tema": "¿El microondas le saca los nutrientes a la comida? Harvard Health: de las formas que menos los dañan; hervir pierde más",
      "estado": "publicado",
@@ -110,21 +117,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-06T23:56",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-07T11:13",
+     "hace": "hace 10 min",
      "detalle": [
-      "Uso: 9 pasos · 31,567 tokens nuevos · 225,992 de caché · 1,347 escritos · equivale a US$ 0.16 de API",
-      "2026-12-06 23:55 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "No produje ningún video nuevo en esta corrida, porque hoy ya salió uno y la cola tiene de sobra.",
-      "- **Listo:** `115-seis-siete` se produjo antes hoy (chequeo aprobado, escenas 3D hechas). Ya figura como `listo` en la cola, que tiene más de 20 videos listos.",
-      "- **Apartado:** `113-perdida-gas-jabon` es el único rescate posible por \"chequeo rechazado\". Ya tuvo su único intento hoy y volvió a fallar, así que sigue apartado. Los demás apartados (`038`, `042`, `044`, `051`, `083-luz`) no son por cheq",
-      "- **Incompleto:** nada. Dejé una línea en `videos/produccion.log` con este motivo.",
-      "Uso: 9 pasos · 31,567 tokens nuevos · 225,992 de caché · 1,347 escritos · equivale a US$ 0.16 de API",
-      "2026-12-06 23:55 Termina la producción (ok).",
-      "2026-12-06 23:55 Arranca el carrusel (1 listos, meta 2).",
-      "`serie-casa-2`: quedó **listo**. Es una recopilación de Mitos de casa con 4 reels publicados que no estaban en otro carrusel (060, 062, 075 y 076), en 8 placas. Todos los datos salen de sus chequeos aprobados. En la `hoja.png` no vi texto p",
-      "Uso: 26 pasos · 35,898 tokens nuevos · 510,539 de caché · 4,946 escritos · equivale a US$ 0.24 de API",
-      "2026-12-06 23:56 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 26 pasos · 18,674 tokens nuevos · 2,384,566 de caché · 6,129 escritos · equivale a US$ 2.14 de API",
+      "2026-12-07 11:00 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "Quedó 1 video listo para render y 1 apartado. No hubo nada que rescatar y no produje un segundo video porque hay más de 10 en la cola (31).",
+      "- **Listo para render:** `117-obelisco-31-dias` (según el Gobierno de la Ciudad, el Obelisco se hizo en treinta y un días). El chequeo lo rechazó la primera vez por la cifra sin atribución y lo aprobó la segunda. Voz de 45 s, `tsc` sin erro",
+      "- **Apartado:** `116-luces-arbolito`, porque el chequeo lo rechazó dos veces. Las cifras de plata (hasta 90 % menos, 10 dólares contra 27 centavos) no se pudieron confirmar abriendo la fuente. No se generó voz.",
+      "- **Rescates:** ninguno. El único apartado por chequeo rechazado, el `113-perdida-gas-jabon`, ya había tenido su único intento. Seguidores: ritmo estimado de unos 22 por día contra unos 95 por día necesarios; no lo medí de nuevo.",
+      "Uso: 26 pasos · 18,674 tokens nuevos · 2,384,566 de caché · 6,129 escritos · equivale a US$ 2.14 de API",
+      "2026-12-07 11:09 Render de 117-obelisco-31-dias (sin Claude).",
+      "2026-12-07 11:13 117-obelisco-31-dias: listo (render sin Claude)",
+      "2026-12-07 11:13 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -213,26 +218,27 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Revisado por el técnico: Bea frenó con razón el video del gas con jabón; lo dejé apartado y no cambié nada",
-     "cuando": "2026-12-06T19:40",
-     "hace": "hace 15 h",
+     "estado": "aviso",
+     "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
+     "cuando": "2026-12-07T11:13",
+     "hace": "hace 10 min",
      "detalle": [
-      "108-bebida-fria-sal: aprobado — Las cifras (34 / 67 / 105 min) coinciden exactamente con America's Test Kitchen (una sola ronda, tres botellas de vino de 75 F a 38 F, salmu",
-      "109-celular-al-sol: aprobado — Todas las afirmaciones fácticas (rango 0 a 35 °C, auto estacionado, sol directo prolongado, frenado de carga, pantalla que se oscurece, acor",
       "110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone",
       "111-bateria-auto-parado: aprobado — Segunda ronda corregida: frase 5 ahora dice 'Lo típico es volver y prenderlo cinco minutos en el garage, y según el RAC eso difícilmente ayu",
       "112-corte-luz-desenchufar: aprobado — Todas las afirmaciones de seguridad (desenchufar, esperar unos minutos, protectores de tensión) están verificadas en la fuente primaria (not",
       "113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg",
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
-      "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d"
+      "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d",
+      "116-luces-arbolito: rechazado — Las cifras de plata (10 dólares / 27 centavos, doce horas por día, cuarenta días) y el 'hasta 90 %' solo se pudieron confirmar de segunda ma",
+      "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el"
      ],
      "tareas": [
-      "113-perdida-gas-jabon: chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios "
+      "113-perdida-gas-jabon: chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios ",
+      "116-luces-arbolito: chequeo rechazado 2 veces: cifras de plata (10,00 vs 0,27 USD, 90 %) solo en resumen de búsqueda, sin abrir la fuente primaria"
      ],
-     "arreglo": null,
+     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
      "solo": false,
-     "firma": "7e326dafbd3e"
+     "firma": "ae9fed757238"
     },
     {
      "id": "voz",
@@ -250,8 +256,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-06T19:40",
-     "hace": "hace 15 h",
+     "cuando": "2026-12-07T11:13",
+     "hace": "hace 10 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -273,14 +279,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-06 19:40.",
-     "cuando": "2026-12-06T19:40",
-     "hace": "hace 15 h",
+     "resumen": "Último video terminado: 2026-12-07 11:13.",
+     "cuando": "2026-12-07T11:13",
+     "hace": "hace 10 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cbecff7fff76"
+     "firma": "c720affd7eb8"
     },
     {
      "id": "control",
@@ -297,14 +303,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "31 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-06T19:40",
-     "hace": "hace 15 h",
+     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-07T11:13",
+     "hace": "hace 10 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2f0aaa9928af"
+     "firma": "e9e75f6786a2"
     },
     {
      "id": "publicador",
@@ -392,7 +398,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-06T23:56",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
       "2026-12-06 00:12 serie-argentina-1: listo control OK",
@@ -465,7 +471,7 @@
      "estado": "ok",
      "resumen": "07/12: 1275 seguidores",
      "cuando": "2026-12-07T04:53",
-     "hace": "hace 5 h",
+     "hace": "hace 6 h",
      "detalle": [
       "03/12: 1260 seguidores",
       "05/12: 1268 seguidores",
@@ -498,10 +504,11 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: ",
-     "cuando": "2026-12-07T10:51",
+     "cuando": "2026-12-07T11:23",
      "hace": "recién",
      "detalle": [
-      "⚠️ Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: "
+      "⚠️ Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: ",
+      "⚠️ Video apartado: 116-luces-arbolito — chequeo rechazado 2 veces: cifras de plata (10,00 vs 0,27 USD, 90 %) solo en resumen de búsqueda, sin abrir la fuente pr"
      ],
      "tareas": [],
      "arreglo": null,
@@ -540,8 +547,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 34,
-   "dias": 17.0,
+   "listos": 35,
+   "dias": 17.5,
    "proximo": "en-058-refreeze-meat",
    "publicados": 59,
    "pausa": false,
@@ -634,19 +641,22 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-07T00:06",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-07T11:22",
+     "hace": "hace 1 min",
      "detalle": [
-      "Uso: 18 pasos · 13,961 tokens nuevos · 1,015,542 de caché · 2,967 escritos · equivale a US$ 0.91 de API",
-      "2026-12-06 23:56 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `en-091-honey-babies`, un video propio de la serie Body myths #11 sobre miel y bebés menores de un año. El chequeo del subagente lo aprobó a la primera. La voz salió con 120 de 120 palabras y 41 s, `tsc` pasó, y lo ",
-      "- **Apartados:** no había videos apartados por chequeo rechazado ni videos en `produccion`, así que no hubo nada que rescatar.",
-      "- **Pendiente:** el render, el control y el paso a `listo` los hace `producir.py`. La interacción pedida es guardar y comentar: \"no honey before the first birthday\" y \"Did anyone ever tell you honey was fine for a baby? Yes or no?\". El log ",
-      "El chequeo no pudo abrir las páginas de la Universidad de California (CDPH) ni la de AAP/HealthyChildren sobre miel. Esos puntos los confirmó con resultados de búsqueda y con las páginas del CDC, que sí abrieron. El caption cita al CDC y a ",
-      "Uso: 18 pasos · 13,961 tokens nuevos · 1,015,542 de caché · 2,967 escritos · equivale a US$ 0.91 de API",
-      "2026-12-07 00:01 Render de en-091-honey-babies (sin Claude).",
-      "2026-12-07 00:06 en-091-honey-babies: listo (render sin Claude)",
-      "2026-12-07 00:06 Termina la producción (ok)."
+      "Uso: 49 pasos · 92,520 tokens nuevos · 1,962,751 de caché · 19,606 escritos · equivale a US$ 1.17 de API",
+      "2026-12-07 11:13 Arranca la producción (34 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "Resumen:",
+      "- **Listo para render:** `en-092-water-heater` (propio, serie casa, calentador de agua a 120 °F, 35 s). Quedó en estado `render`, y `producir.py` lo renderiza y lo pasa a `listo`. No lo rendericé yo.",
+      "- **Chequeo:** el primer chequeo lo rechazó porque la cifra «3–5 % por 10 °F» no tenía fuente vigente y el consejo del termómetro estaba atribuido al DOE. Reescribí con lo verificado (ahorro sin cifra, termómetro atribuido a guías de compañ",
+      "- **Apartados e incompletos:** no había videos apartados por rechazo para rescatar y ninguno quedó apartado ni incompleto. Revisé los cuadros una vez, sin ver el render final de la última corrección de cámara. `tsc` pasa.",
+      "Uso: 49 pasos · 92,520 tokens nuevos · 1,962,751 de caché · 19,606 escritos · equivale a US$ 1.17 de API",
+      "Permisos negados (2):",
+      "  Bash: {\"command\": \"cd /tmp; which pdftotext && pdftotext /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/157a0414-c8",
+      "  Bash: {\"command\": \"cd /tmp && python3 -I -c \\\"print(1)\\\"; ls /home/runner/.claude/projects/*/*/tool-results/ 2>/dev/null | head; which pdftotext\"}",
+      "2026-12-07 11:19 Render de en-092-water-heater (sin Claude).",
+      "2026-12-07 11:22 en-092-water-heater: listo (render sin Claude)",
+      "2026-12-07 11:22 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -701,17 +711,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-07T00:06",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-07T11:22",
+     "hace": "hace 1 min",
      "detalle": [
-      "en-084-burger-color: aprobado — Todas las cifras de seguridad (160 F carne molida, 165 F aves, 145 F cortes enteros + 3 min de reposo) coinciden con USDA FSIS y estan en °F",
       "en-085-pre-rinse-dishes: aprobado — Las cifras y atribuciones centrales coinciden textualmente con Virginia Cooperative Extension (up to 20 gallons; ENERGY STAR dishwashers and",
       "en-086-microwave-tub: aprobado — Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas l",
       "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi",
       "en-088-shower-gallons: aprobado — Todas las afirmaciones de guion y caption coinciden con EPA WaterSense (epa.gov/watersense/showerheads): estándar 2.5 gpm, WaterSense máximo",
       "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
-      "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras"
+      "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras",
+      "en-092-water-heater: aprobado — Todas las afirmaciones de salud, seguridad y dinero estan respaldadas por fuentes de EE. UU. y las unidades (F) son correctas. Ya no hay cif"
      ],
      "tareas": [],
      "arreglo": null,
@@ -734,8 +744,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-07T00:06",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-07T11:22",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -757,14 +767,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-07 00:06.",
-     "cuando": "2026-12-07T00:06",
-     "hace": "hace 10 h",
+     "resumen": "Último video terminado: 2026-12-07 11:22.",
+     "cuando": "2026-12-07T11:22",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "b5fc70991c97"
+     "firma": "600e3dfb00f2"
     },
     {
      "id": "control",
@@ -781,14 +791,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-07T00:06",
-     "hace": "hace 10 h",
+     "resumen": "35 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-07T11:22",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "61ddd8680e9e"
+     "firma": "0c423a804675"
     },
     {
      "id": "publicador",
@@ -914,7 +924,7 @@
      "estado": "ok",
      "resumen": "07/12: 6 seguidores",
      "cuando": "2026-12-07T04:54",
-     "hace": "hace 5 h",
+     "hace": "hace 6 h",
      "detalle": [
       "03/12: 6 seguidores",
       "05/12: 6 seguidores",
@@ -947,7 +957,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-07T10:51",
+     "cuando": "2026-12-07T11:23",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

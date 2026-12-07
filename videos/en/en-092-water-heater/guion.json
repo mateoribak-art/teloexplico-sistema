@@ -1,0 +1,29 @@
+{
+  "titulo": "Your water heater is set to a number you've never checked: 120 degrees",
+  "serie": "casa",
+  "fondo": "oscuro",
+  "receta": "error cotidiano que el que mira comete + regla para guardar con número + pregunta de una palabra",
+  "pilar": "casa",
+  "destinatario": "se lo manda alguien a su papá o a su casero que nunca tocó el calentador de agua, para decirle que lo revise",
+  "regla_guardable": "Water heater at 120 F: enough for most homes, safer for kids, saves energy. Check it with a thermometer at the tap closest to the heater.",
+  "interaccion": {
+    "guardar": "Water heater: 120 F. Check it at the tap with a thermometer.",
+    "comentar": "Do you know what your water heater is set to? A number, or no idea."
+  },
+  "fuentes": [
+    "U.S. Department of Energy, Energy Saver: Savings Project, Lower Water Heating Temperature (120 F is enough for most households; lowering the temperature cuts standby energy loss; dishwasher manual caveat)",
+    "U.S. Consumer Product Safety Commission: Tap Water Scalds (hotter water scalds faster, children and older adults most at risk)",
+    "Pacific Northwest National Laboratory (BASC): check water heater temperature at the tap with a thermometer"
+  ],
+  "frases": [
+    {"texto": "Your water heater is set to a number you've never checked.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "And that number matters twice.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The Department of Energy says one hundred twenty degrees is enough for most homes.", "estilo": "Informative, with authority."},
+    {"texto": "Lowering it also cuts the energy wasted keeping that water hot, so it saves money too.", "estilo": "Clear, simple."},
+    {"texto": "And hotter water scalds faster, especially kids and older adults.", "estilo": "Serious but calm."},
+    {"texto": "Heads up: some dishwashers need hotter water, so check your manual first.", "estilo": "Calm, honest."},
+    {"texto": "Save this: utility guides say test it with a thermometer at the tap closest to the heater.", "estilo": "Practical, friendly."},
+    {"texto": "Do you know what yours is set to? A number, or no idea.", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the person who has never touched the water heater.", "estilo": "Playful and funny."}
+  ]
+}

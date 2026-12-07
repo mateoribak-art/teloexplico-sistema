@@ -1,0 +1,12 @@
+2026-12-07 11:13 Arranca la producción (34 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Resumen:
+- **Listo para render:** `en-092-water-heater` (propio, serie casa, calentador de agua a 120 °F, 35 s). Quedó en estado `render`, y `producir.py` lo renderiza y lo pasa a `listo`. No lo rendericé yo.
+- **Chequeo:** el primer chequeo lo rechazó porque la cifra «3–5 % por 10 °F» no tenía fuente vigente y el consejo del termómetro estaba atribuido al DOE. Reescribí con lo verificado (ahorro sin cifra, termómetro atribuido a guías de compañías eléctricas) y el segundo chequeo lo aprobó. Dos límites del chequeo: la página actual del DOE y el PDF de la CPSC no se pudieron abrir. Se confirmaron con resúmenes de búsqueda y copias archivadas.
+- **Apartados e incompletos:** no había videos apartados por rechazo para rescatar y ninguno quedó apartado ni incompleto. Revisé los cuadros una vez, sin ver el render final de la última corrección de cámara. `tsc` pasa.
+Uso: 49 pasos · 92,520 tokens nuevos · 1,962,751 de caché · 19,606 escritos · equivale a US$ 1.17 de API
+Permisos negados (2):
+  Bash: {"command": "cd /tmp; which pdftotext && pdftotext /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/157a0414-c8
+  Bash: {"command": "cd /tmp && python3 -I -c \"print(1)\"; ls /home/runner/.claude/projects/*/*/tool-results/ 2>/dev/null | head; which pdftotext"}
+2026-12-07 11:19 Render de en-092-water-heater (sin Claude).
+2026-12-07 11:22 en-092-water-heater: listo (render sin Claude)
+2026-12-07 11:22 Termina la producción (ok).
