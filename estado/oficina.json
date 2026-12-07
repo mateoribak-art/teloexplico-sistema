@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T11:23",
+ "actualizado": "2026-12-07T12:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1275,
-   "listos": 32,
-   "dias": 16.0,
-   "proximo": "084-florero-dengue",
-   "publicados": 82,
+   "listos": 31,
+   "dias": 15.5,
+   "proximo": "085-fideos-pared",
+   "publicados": 83,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "084-florero-dengue",
+     "link": "https://www.instagram.com/reel/Dgpwf4wtvBR/",
+     "cuando": "2026-12-07T15:32"
+    },
     {
      "slug": "083-brindis-copas",
      "link": "https://www.instagram.com/reel/Dgn7w_mh0kd/",
@@ -35,21 +40,9 @@
      "slug": "080-finde-largo-diciembre",
      "link": "https://www.instagram.com/reel/Dgkm9KSxpQy/",
      "cuando": "2026-12-05T15:33"
-    },
-    {
-     "slug": "079-leer-poca-luz",
-     "link": "https://www.instagram.com/reel/DgiyNsQz6TH/",
-     "cuando": "2026-12-04T22:32"
     }
    ],
    "linea": [
-    {
-     "slug": "084-florero-dengue",
-     "tema": "Cambiar el agua del florero no alcanza: los huevos del mosquito del dengue quedan pegados a la pared; cepillar y renovar cada tres días (Ministerio de Salud, Salud PBA)",
-     "estado": "listo",
-     "cuando": "2026-11-27T21:00",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "085-fideos-pared",
      "tema": "¿Tirar un fideo contra la pared sirve para saber si está listo? No: se pega igual (Serious Eats, Barilla)",
@@ -72,6 +65,13 @@
      "motivo": "render sin Claude"
     },
     {
+     "slug": "088-colectivo-invento",
+     "tema": "¿El colectivo es un invento argentino? Primer viaje porteño el 24/9/1928, armado por taxistas; la idea de taxi compartido ya existía afuera",
+     "estado": "listo",
+     "cuando": "2026-11-28T19:28",
+     "motivo": "render sin Claude"
+    },
+    {
      "slug": "113-perdida-gas-jabon",
      "tema": "Pérdida de gas: se busca con agua y jabón, nunca con fósforo (Chubb, Naturgy)",
      "estado": "apartado",
@@ -86,18 +86,18 @@
      "motivo": "chequeo rechazado 2 veces: cifras de plata (10,00 vs 0,27 USD, 90 %) solo en resumen de búsqueda, sin abrir la fuente primaria"
     },
     {
-     "slug": "082-microondas-vitaminas",
-     "tema": "¿El microondas le saca los nutrientes a la comida? Harvard Health: de las formas que menos los dañan; hervir pierde más",
-     "estado": "publicado",
-     "cuando": "2026-12-06T12:32",
-     "motivo": "https://www.instagram.com/reel/DgnLsdph7jb/"
-    },
-    {
      "slug": "083-brindis-copas",
      "tema": "¿Por qué se chocan las copas al brindar? Nadie sabe: versiones y costumbres (BBC Mundo)",
      "estado": "publicado",
      "cuando": "2026-12-06T19:32",
      "motivo": "https://www.instagram.com/reel/Dgn7w_mh0kd/"
+    },
+    {
+     "slug": "084-florero-dengue",
+     "tema": "Cambiar el agua del florero no alcanza: los huevos del mosquito del dengue quedan pegados a la pared; cepillar y renovar cada tres días (Ministerio de Salud, Salud PBA)",
+     "estado": "publicado",
+     "cuando": "2026-12-07T12:32",
+     "motivo": "https://www.instagram.com/reel/Dgpwf4wtvBR/"
     }
    ],
    "empleados": [
@@ -118,7 +118,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-07T11:13",
-     "hace": "hace 10 min",
+     "hace": "hace 1 h",
      "detalle": [
       "Uso: 26 pasos · 18,674 tokens nuevos · 2,384,566 de caché · 6,129 escritos · equivale a US$ 2.14 de API",
       "2026-12-07 11:00 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -183,7 +183,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN t",
      "cuando": "2026-12-06T18:26",
-     "hace": "hace 16 h",
+     "hace": "hace 18 h",
      "detalle": [
       "04/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (Perfil 1-dic, no de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) precios navideños, reforma laboral, pobreza INDEC, 2027 -> economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "05/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto sin fecha de hoy). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Boca-Platense, pobreza, presupuesto 2027, aprobación del gobierno -> deportes/economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
@@ -220,8 +220,8 @@
      },
      "estado": "aviso",
      "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
-     "cuando": "2026-12-07T11:13",
-     "hace": "hace 10 min",
+     "cuando": "2026-12-07T12:32",
+     "hace": "hace 3 min",
      "detalle": [
       "110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone",
       "111-bateria-auto-parado: aprobado — Segunda ronda corregida: frase 5 ahora dice 'Lo típico es volver y prenderlo cinco minutos en el garage, y según el RAC eso difícilmente ayu",
@@ -256,8 +256,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-07T11:13",
-     "hace": "hace 10 min",
+     "cuando": "2026-12-07T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -279,14 +279,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-07 11:13.",
-     "cuando": "2026-12-07T11:13",
-     "hace": "hace 10 min",
+     "resumen": "Último video terminado: 2026-12-07 12:32.",
+     "cuando": "2026-12-07T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c720affd7eb8"
+     "firma": "d48d904a934d"
     },
     {
      "id": "control",
@@ -303,14 +303,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-07T11:13",
-     "hace": "hace 10 min",
+     "resumen": "31 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-07T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "e9e75f6786a2"
+     "firma": "2f0aaa9928af"
     },
     {
      "id": "publicador",
@@ -327,27 +327,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 083-brindis-copas.",
-     "cuando": "2026-12-06T19:33",
-     "hace": "hace 15 h",
+     "resumen": "Último: 084-florero-dengue.",
+     "cuando": "2026-12-07T12:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "06/12 12:32 082-microondas-vitaminas publicado: https://www.instagram.com/reel/DgnLsdph7jb/",
-      "06/12 12:33 082-microondas-vitaminas publicado en Facebook: https://www.facebook.com/reel/1863697194647291/",
-      "06/12 12:33 082-microondas-vitaminas en la bandeja de TikTok",
-      "06/12 12:34 082-microondas-vitaminas https://youtube.com/shorts/NCDAuHys8fM | privacidad: public",
-      "06/12 12:34 082-microondas-vitaminas paquete para TikTok/YouTube enviado",
       "06/12 19:32 083-brindis-copas publicado: https://www.instagram.com/reel/Dgn7w_mh0kd/",
       "06/12 19:33 083-brindis-copas publicado en Facebook: https://www.facebook.com/reel/1417259933816251/",
       "06/12 19:33 083-brindis-copas en la bandeja de TikTok",
       "06/12 19:33 083-brindis-copas https://youtube.com/shorts/u3JzQJQb0cE | privacidad: public",
-      "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado"
+      "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado",
+      "07/12 12:32 084-florero-dengue publicado: https://www.instagram.com/reel/Dgpwf4wtvBR/",
+      "07/12 12:33 084-florero-dengue publicado en Facebook: https://www.facebook.com/reel/1189583867075810/",
+      "07/12 12:33 084-florero-dengue en la bandeja de TikTok",
+      "07/12 12:33 084-florero-dengue https://youtube.com/shorts/_o5LhkhBBnE | privacidad: public",
+      "07/12 12:33 084-florero-dengue paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 084-florero-dengue — Cambiar el agua del florero no alcanza: los huevos del mosquito del dengue quedan pegados a la pared; cepillar y renovar cada tres días (Ministerio de Salud, Salud PBA)"
+      "Próximo: 085-fideos-pared — ¿Tirar un fideo contra la pared sirve para saber si está listo? No: se pega igual (Serious Eats, Barilla)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "dd8b5395c176"
+     "firma": "2f15ab49dcf0"
     },
     {
      "id": "redes",
@@ -365,17 +365,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-06T19:33",
-     "hace": "hace 15 h",
+     "cuando": "2026-12-07T12:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "05/12 19:33 081-dos-litros-agua https://youtube.com/shorts/gJIO3nlQ_e0 | privacidad: public",
-      "05/12 19:34 081-dos-litros-agua paquete para TikTok/YouTube enviado",
-      "06/12 12:33 082-microondas-vitaminas en la bandeja de TikTok",
       "06/12 12:34 082-microondas-vitaminas https://youtube.com/shorts/NCDAuHys8fM | privacidad: public",
       "06/12 12:34 082-microondas-vitaminas paquete para TikTok/YouTube enviado",
       "06/12 19:33 083-brindis-copas en la bandeja de TikTok",
       "06/12 19:33 083-brindis-copas https://youtube.com/shorts/u3JzQJQb0cE | privacidad: public",
-      "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado"
+      "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado",
+      "07/12 12:33 084-florero-dengue en la bandeja de TikTok",
+      "07/12 12:33 084-florero-dengue https://youtube.com/shorts/_o5LhkhBBnE | privacidad: public",
+      "07/12 12:33 084-florero-dengue paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -398,7 +398,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-06T23:56",
-     "hace": "hace 11 h",
+     "hace": "hace 12 h",
      "detalle": [
       "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
       "2026-12-06 00:12 serie-argentina-1: listo control OK",
@@ -471,7 +471,7 @@
      "estado": "ok",
      "resumen": "07/12: 1275 seguidores",
      "cuando": "2026-12-07T04:53",
-     "hace": "hace 6 h",
+     "hace": "hace 7 h",
      "detalle": [
       "03/12: 1260 seguidores",
       "05/12: 1268 seguidores",
@@ -504,7 +504,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: ",
-     "cuando": "2026-12-07T11:23",
+     "cuando": "2026-12-07T12:35",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: ",
@@ -547,13 +547,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 35,
-   "dias": 17.5,
-   "proximo": "en-058-refreeze-meat",
-   "publicados": 59,
+   "listos": 34,
+   "dias": 17.0,
+   "proximo": "en-059-generator-garage",
+   "publicados": 60,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-058-refreeze-meat",
+     "link": "https://www.instagram.com/reel/DgpwvmyOsgU/",
+     "cuando": "2026-12-07T15:34"
+    },
     {
      "slug": "en-057-tip-math",
      "link": "https://www.instagram.com/reel/Dgn7_-4TDeD/",
@@ -573,21 +578,9 @@
      "slug": "en-054-tree-lights",
      "link": "https://www.instagram.com/reel/DgknPMkz-DF/",
      "cuando": "2026-12-05T15:35"
-    },
-    {
-     "slug": "en-053-first-frost",
-     "link": "https://www.instagram.com/reel/DgiydSnBSE9/",
-     "cuando": "2026-12-04T22:35"
     }
    ],
    "linea": [
-    {
-     "slug": "en-058-refreeze-meat",
-     "tema": "Can you refreeze thawed meat? (USDA FSIS; own; kitchen)",
-     "estado": "listo",
-     "cuando": "2026-11-27T16:50",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-059-generator-garage",
      "tema": "Generator in the garage with the door open? CPSC: outside only, 20 feet away (own; home safety)",
@@ -610,11 +603,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-056-smoke-alarm",
-     "tema": "Do smoke alarms expire? Replace every 10 years from the manufacture date (NFPA; own; home safety)",
-     "estado": "publicado",
-     "cuando": "2026-12-06T12:35",
-     "motivo": "https://www.instagram.com/reel/DgnL9zRvVIH/"
+     "slug": "en-062-winter-watch-warning",
+     "tema": "Winter storm watch vs warning vs advisory (NWS; own; clima)",
+     "estado": "listo",
+     "cuando": "2026-11-28T15:13",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "en-057-tip-math",
@@ -622,6 +615,13 @@
      "estado": "publicado",
      "cuando": "2026-12-06T19:34",
      "motivo": "https://www.instagram.com/reel/Dgn7_-4TDeD/"
+    },
+    {
+     "slug": "en-058-refreeze-meat",
+     "tema": "Can you refreeze thawed meat? (USDA FSIS; own; kitchen)",
+     "estado": "publicado",
+     "cuando": "2026-12-07T12:34",
+     "motivo": "https://www.instagram.com/reel/DgpwvmyOsgU/"
     }
    ],
    "empleados": [
@@ -642,7 +642,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-07T11:22",
-     "hace": "hace 1 min",
+     "hace": "hace 1 h",
      "detalle": [
       "Uso: 49 pasos · 92,520 tokens nuevos · 1,962,751 de caché · 19,606 escritos · equivale a US$ 1.17 de API",
       "2026-12-07 11:13 Arranca la producción (34 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
@@ -680,7 +680,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal, noticias de la semana) solo devolvió páginas del NWS sin fecha y notas de dic. 2025/ene. 2026. Descartados",
      "cuando": "2026-12-06T18:26",
-     "hace": "hace 16 h",
+     "hace": "hace 18 h",
      "detalle": [
       "04/12 00:00 Segunda pasada del radar: la búsqueda (pronóstico de tormenta invernal del fin de semana) volvió a devolver solo archivos del WPC de dic. 2025 y notas de enero 2026 (Winter Storm Fern); nada verificable de 2026-12. Descartados: (1) tormenta invernal del fin de semana: sin boletín fechado de hoy; (2) viajes de fiestas de diciembre 2025: viejo; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "05/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 5/12) solo devolvió notas de 2024/2025 sin boletín fechado de hoy. Descartados: (1) tormenta invernal del fin de semana: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): faltan 8 días, todavía no se vive; mejor para el radar del 11–12/12; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
@@ -711,7 +711,7 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-07T11:22",
+     "cuando": "2026-12-07T12:34",
      "hace": "hace 1 min",
      "detalle": [
       "en-085-pre-rinse-dishes: aprobado — Las cifras y atribuciones centrales coinciden textualmente con Virginia Cooperative Extension (up to 20 gallons; ENERGY STAR dishwashers and",
@@ -744,7 +744,7 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-07T11:22",
+     "cuando": "2026-12-07T12:34",
      "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
@@ -767,14 +767,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-07 11:22.",
-     "cuando": "2026-12-07T11:22",
+     "resumen": "Último video terminado: 2026-12-07 12:34.",
+     "cuando": "2026-12-07T12:34",
      "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "600e3dfb00f2"
+     "firma": "49d9fa45032f"
     },
     {
      "id": "control",
@@ -791,14 +791,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "35 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-07T11:22",
+     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-07T12:34",
      "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0c423a804675"
+     "firma": "61ddd8680e9e"
     },
     {
      "id": "publicador",
@@ -815,27 +815,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-057-tip-math.",
-     "cuando": "2026-12-06T19:35",
-     "hace": "hace 15 h",
+     "resumen": "Último: en-058-refreeze-meat.",
+     "cuando": "2026-12-07T12:35",
+     "hace": "recién",
      "detalle": [
-      "05/12 19:35 en-055-salt-ice en la bandeja de TikTok",
-      "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado",
-      "06/12 12:35 en-056-smoke-alarm publicado: https://www.instagram.com/reel/DgnL9zRvVIH/",
-      "06/12 12:35 en-056-smoke-alarm publicado en Facebook: https://www.facebook.com/reel/1500086418684118/",
       "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
       "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado",
       "06/12 19:34 en-057-tip-math publicado: https://www.instagram.com/reel/Dgn7_-4TDeD/",
       "06/12 19:35 en-057-tip-math publicado en Facebook: https://www.facebook.com/reel/1023326560439925/",
       "06/12 19:35 en-057-tip-math en la bandeja de TikTok",
-      "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado"
+      "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado",
+      "07/12 12:34 en-058-refreeze-meat publicado: https://www.instagram.com/reel/DgpwvmyOsgU/",
+      "07/12 12:35 en-058-refreeze-meat publicado en Facebook: https://www.facebook.com/reel/1160285233585703/",
+      "07/12 12:35 en-058-refreeze-meat en la bandeja de TikTok",
+      "07/12 12:35 en-058-refreeze-meat paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-058-refreeze-meat — Can you refreeze thawed meat? (USDA FSIS; own; kitchen)"
+      "Próximo: en-059-generator-garage — Generator in the garage with the door open? CPSC: outside only, 20 feet away (own; home safety)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "e1e7b25281e8"
+     "firma": "1e9cd212a87a"
     },
     {
      "id": "redes",
@@ -853,17 +853,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-06T19:35",
-     "hace": "hace 15 h",
+     "cuando": "2026-12-07T12:35",
+     "hace": "recién",
      "detalle": [
-      "05/12 12:36 en-054-tree-lights en la bandeja de TikTok",
-      "05/12 12:36 en-054-tree-lights paquete para TikTok/YouTube enviado",
       "05/12 19:35 en-055-salt-ice en la bandeja de TikTok",
       "05/12 19:35 en-055-salt-ice paquete para TikTok/YouTube enviado",
       "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
       "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado",
       "06/12 19:35 en-057-tip-math en la bandeja de TikTok",
-      "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado"
+      "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado",
+      "07/12 12:35 en-058-refreeze-meat en la bandeja de TikTok",
+      "07/12 12:35 en-058-refreeze-meat paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -924,7 +924,7 @@
      "estado": "ok",
      "resumen": "07/12: 6 seguidores",
      "cuando": "2026-12-07T04:54",
-     "hace": "hace 6 h",
+     "hace": "hace 7 h",
      "detalle": [
       "03/12: 6 seguidores",
       "05/12: 6 seguidores",
@@ -957,7 +957,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-07T11:23",
+     "cuando": "2026-12-07T12:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
