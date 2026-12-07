@@ -1,0 +1,29 @@
+{
+  "titulo": "Honey for babies: not before age one",
+  "serie": "cuerpo",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + situación que el que mira vive (seguridad)",
+  "pilar": "salud_simple",
+  "destinatario": "se lo manda alguien a su amiga que acaba de tener un bebé y tiene una abuela que insiste con 'una cucharadita de miel'",
+  "regla_guardable": "No honey before the first birthday: not in food, not in water, not on a pacifier.",
+  "interaccion": {
+    "guardar": "No honey before the first birthday: not in food, not in water, not on a pacifier.",
+    "comentar": "Did anyone ever tell you honey was fine for a baby? Yes or no?"
+  },
+  "fuentes": [
+    "CDC and American Academy of Pediatrics guidance (as cited by Michigan State University Extension and University of Florida IFAS Extension)",
+    "California Department of Public Health, Infant Botulism Treatment and Prevention Program"
+  ],
+  "frases": [
+    {"texto": "Your baby is nine months old, and someone just offered them a taste of honey.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "Don't.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Honey can carry tiny spores of a bacteria called Clostridium botulinum.", "estilo": "Informative, clear."},
+    {"texto": "In a baby, those spores can grow and make a toxin. That's called infant botulism.", "estilo": "Informative, calm."},
+    {"texto": "The CDC and the American Academy of Pediatrics say no honey for babies under twelve months.", "estilo": "Informative, with authority."},
+    {"texto": "That includes honey in food, in water, or on a pacifier.", "estilo": "Clear, practical."},
+    {"texto": "Heads up: it's rare, and honey isn't behind most cases. But it's one source parents can avoid.", "estilo": "Calm, honest."},
+    {"texto": "Save this: no honey before the first birthday.", "estilo": "Practical, friendly."},
+    {"texto": "Did anyone ever tell you honey was fine for a baby? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the new parent whose mom keeps offering a spoonful.", "estilo": "Playful and funny."}
+  ]
+}

@@ -591,5 +591,27 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-casa-2",
+  "estado": "listo",
+  "origen": [
+   "060-celular-carga-noche",
+   "062-pote-microondas",
+   "075-parabrisas-empanado",
+   "076-calentar-el-auto"
+  ],
+  "historial": [
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-06T23:55",
+    "motivo": "texto demasiado largo (91 > 90): \"Mandáselo a ese que calienta el guiso en…\""
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-06T23:56",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

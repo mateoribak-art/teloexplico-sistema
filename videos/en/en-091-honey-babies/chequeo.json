@@ -1,0 +1,17 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras coinciden: 12 meses, 'food, water, or pacifier' (CDC dice ademas formula) y 'most cases not caused by honey' (CDPH). No hay afirmaciones probables, dudosas ni falsas. Nota menor: la linea Sources del caption cita MSU/UF Extension para la guia CDC/AAP; la guia primaria del CDC y de AAP tambien se confirmo directo.",
+  "afirmaciones": [
+    {"texto": "Your baby is nine months old, and someone just offered them a taste of honey.", "fuente": "Escenario hipotetico, no es afirmacion factica; 9 meses cae dentro de 'under 12 months'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Don't.", "fuente": "CDC https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html: 'Do not give your child honey before 12 months.'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Honey can carry tiny spores of a bacteria called Clostridium botulinum.", "fuente": "CDC https://www.cdc.gov/botulism/prevention/index.html: 'Honey can contain the bacteria that cause botulism.'; CDPH Infant Botulism Treatment and Prevention Program; UF IFAS AA142", "estado": "verificada", "matiz_ok": true},
+    {"texto": "In a baby, those spores can grow and make a toxin. That's called infant botulism.", "fuente": "CDPH IBTPP (cdph.ca.gov/Programs/cls/idld/ibtpp); HealthyChildren.org Botulism; UF IFAS AA142 (las esporas germinan y producen toxina en el intestino del lactante). Usa 'can', correcto.", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The CDC and the American Academy of Pediatrics say no honey for babies under twelve months.", "fuente": "CDC ('Do not give your child honey before 12 months'); AAP HealthyChildren.org (no honey to a baby younger than 12 months); UF IFAS y MSU Extension citan a ambos", "estado": "verificada", "matiz_ok": true},
+    {"texto": "That includes honey in food, in water, or on a pacifier.", "fuente": "CDC: 'Do not add honey to your baby's food, water, infant formula, or pacifier.' y alerta de Texas por honey pacifiers", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heads up: it's rare, and honey isn't behind most cases.", "fuente": "CDPH: most cases of infant botulism today are not caused by exposure to honey; CDC: 'most infant botulism cannot be prevented'; CDC MMWR 2003: fuente desconocida en la mayoria. Rara: vigilancia CDC ~160-180 casos/ano en EE. UU. (181 en 2021).", "estado": "verificada", "matiz_ok": true},
+    {"texto": "But it's one source parents can avoid.", "fuente": "CDPH: honey es la unica fuente evitable; CDC la senala como la fuente dietaria", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Save this: no honey before the first birthday.", "fuente": "CDC / AAP / CDPH (under 12 months = antes del primer cumpleanos)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption, linea Sources (CDC y AAP via MSU y UF IFAS Extension, CDPH)", "fuente": "https://www.canr.msu.edu/news/babies_and_honey_dont_go_together ; https://ask.ifas.ufl.edu/publication/AA142 ; CDPH IBTPP. Existen y reproducen la guia.", "estado": "verificada", "matiz_ok": true}
+  ],
+  "version_verificada": "Sin cambios necesarios. Sugerencia opcional: citar tambien directamente cdc.gov y healthychildren.org en Sources del caption."
+}

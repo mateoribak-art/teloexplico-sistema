@@ -37,3 +37,13 @@ Permisos negados (1):
 2026-12-06 19:44 Render de en-090-grease-fire (sin Claude).
 2026-12-06 19:51 en-090-grease-fire: listo (render sin Claude)
 2026-12-06 19:51 Termina la producción (ok).
+2026-12-06 23:56 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-091-honey-babies`, un video propio de la serie Body myths #11 sobre miel y bebés menores de un año. El chequeo del subagente lo aprobó a la primera. La voz salió con 120 de 120 palabras y 41 s, `tsc` pasó, y lo dejé en estado `render` para que lo renderice `producir.py`.
+- **Apartados:** no había videos apartados por chequeo rechazado ni videos en `produccion`, así que no hubo nada que rescatar.
+- **Pendiente:** el render, el control y el paso a `listo` los hace `producir.py`. La interacción pedida es guardar y comentar: "no honey before the first birthday" y "Did anyone ever tell you honey was fine for a baby? Yes or no?". El log (`videos/en/produccion.log`) e `ideas.md` quedaron actualizados.
+
+El chequeo no pudo abrir las páginas de la Universidad de California (CDPH) ni la de AAP/HealthyChildren sobre miel. Esos puntos los confirmó con resultados de búsqueda y con las páginas del CDC, que sí abrieron. El caption cita al CDC y a la AAP a través de las extensiones de Michigan State y Florida.
+Uso: 18 pasos · 13,961 tokens nuevos · 1,015,542 de caché · 2,967 escritos · equivale a US$ 0.91 de API
+2026-12-07 00:01 Render de en-091-honey-babies (sin Claude).
+2026-12-07 00:06 en-091-honey-babies: listo (render sin Claude)
+2026-12-07 00:06 Termina la producción (ok).

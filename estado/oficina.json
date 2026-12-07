@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:41",
+ "actualizado": "2026-12-07T00:06",
  "oficinas": [
   {
    "clave": "es",
@@ -110,20 +110,21 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-06T19:40",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-06T23:56",
+     "hace": "hace 10 min",
      "detalle": [
-      "Uso: 22 pasos · 15,023 tokens nuevos · 998,548 de caché · 3,674 escritos · equivale a US$ 1.11 de API",
-      "2026-12-06 19:30 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "Dejé un video nuevo listo para render y rescaté otro, que sigue apartado. Hay 31 videos listos en la cola, así que no hice un segundo.",
-      "- **115-seis-siete** (¿qué significa el 6-7?): el chequeo lo aprobó y tiene voz y escenas 3D. Quedó en estado `render`, y `producir.py` lo renderiza al terminar el turno. Después de la última edición de cámara corrí `tlx tsc` sin errores, p",
-      "- **113-perdida-gas-jabon:** quedó **apartado**. Lo rescaté sacando la llave de paso, la prueba con detergente y a Naturgy, pero el chequeo lo rechazó de nuevo. Argentina.gob.ar no dice \"desde afuera\" ni nombra la distribuidora; eso es de C",
-      "- **Otros apartados:** el resto (038, 042, 044, 051, 005) no entraron en esta pasada: ninguno figura como \"chequeo rechazado\" en la cola.",
-      "El radar de hoy ya había salido sin tema nuevo. No consulté el ritmo de seguidores de la semana, así que la línea de `produccion.log` lo deja sin anotar.",
-      "Uso: 22 pasos · 15,023 tokens nuevos · 998,548 de caché · 3,674 escritos · equivale a US$ 1.11 de API",
-      "2026-12-06 19:36 Render de 115-seis-siete (sin Claude).",
-      "2026-12-06 19:40 115-seis-siete: listo (render sin Claude)",
-      "2026-12-06 19:40 Termina la producción (ok)."
+      "Uso: 9 pasos · 31,567 tokens nuevos · 225,992 de caché · 1,347 escritos · equivale a US$ 0.16 de API",
+      "2026-12-06 23:55 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "No produje ningún video nuevo en esta corrida, porque hoy ya salió uno y la cola tiene de sobra.",
+      "- **Listo:** `115-seis-siete` se produjo antes hoy (chequeo aprobado, escenas 3D hechas). Ya figura como `listo` en la cola, que tiene más de 20 videos listos.",
+      "- **Apartado:** `113-perdida-gas-jabon` es el único rescate posible por \"chequeo rechazado\". Ya tuvo su único intento hoy y volvió a fallar, así que sigue apartado. Los demás apartados (`038`, `042`, `044`, `051`, `083-luz`) no son por cheq",
+      "- **Incompleto:** nada. Dejé una línea en `videos/produccion.log` con este motivo.",
+      "Uso: 9 pasos · 31,567 tokens nuevos · 225,992 de caché · 1,347 escritos · equivale a US$ 0.16 de API",
+      "2026-12-06 23:55 Termina la producción (ok).",
+      "2026-12-06 23:55 Arranca el carrusel (1 listos, meta 2).",
+      "`serie-casa-2`: quedó **listo**. Es una recopilación de Mitos de casa con 4 reels publicados que no estaban en otro carrusel (060, 062, 075 y 076), en 8 placas. Todos los datos salen de sus chequeos aprobados. En la `hoja.png` no vi texto p",
+      "Uso: 26 pasos · 35,898 tokens nuevos · 510,539 de caché · 4,946 escritos · equivale a US$ 0.24 de API",
+      "2026-12-06 23:56 Termina el carrusel (ok; quedan 2 listos)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -389,23 +390,24 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "1 listo(s) para las 16:00.",
-     "cuando": "2026-12-06T21:48",
-     "hace": "hace 1 h",
+     "resumen": "2 listo(s) para las 16:00.",
+     "cuando": "2026-12-06T23:56",
+     "hace": "hace 10 min",
      "detalle": [
-      "2026-12-05 00:19 serie-ciencia-1: listo control OK",
-      "2026-12-05 00:19 serie-ciencia-1: listo control OK",
       "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
       "2026-12-06 00:12 serie-argentina-1: listo control OK",
       "2026-12-06 00:13 serie-argentina-1: listo control OK",
-      "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/"
+      "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/",
+      "2026-12-06 23:55 serie-casa-2: apartado texto demasiado largo (91 > 90): \"Mandáselo a ese que calienta el guiso en…\"",
+      "2026-12-06 23:56 serie-casa-2: listo control OK"
      ],
      "tareas": [
-      "serie-argentina-1"
+      "serie-argentina-1",
+      "serie-casa-2"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "10b66f0c49b3"
+     "firma": "6791e873e9cc"
     },
     {
      "id": "comentarios",
@@ -496,7 +498,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: ",
-     "cuando": "2026-12-06T23:41",
+     "cuando": "2026-12-07T00:06",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 113-perdida-gas-jabon — chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: "
@@ -538,8 +540,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 33,
-   "dias": 16.5,
+   "listos": 34,
+   "dias": 17.0,
    "proximo": "en-058-refreeze-meat",
    "publicados": 59,
    "pausa": false,
@@ -632,20 +634,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-06T19:51",
-     "hace": "hace 3 h",
+     "cuando": "2026-12-07T00:06",
+     "hace": "recién",
      "detalle": [
-      "Uso: 43 pasos · 78,338 tokens nuevos · 1,691,545 de caché · 13,699 escritos · equivale a US$ 0.84 de API",
-      "2026-12-06 19:41 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "- **Listo para render:** `en-090-grease-fire` (fuego de aceite en la sartén: tapa, hornalla apagada, nunca agua). El chequeo aprobó a la primera, con NFPA citada vía el departamento de bomberos de Cambridge. La voz salió 137/137 palabras (3",
-      "- **Apartados:** no había videos apartados por \"chequeo rechazado\", así que no hubo nada que rescatar.",
-      "- **Pendiente:** el chequeo de la página de NFPA (nfpa.org) no cargó. Los consejos de NFPA los respaldó la página de Cambridge y Tufts, que los reproducen. La orden de \"salir y llamar al 911\" la respalda Tufts, no Cambridge.",
-      "Uso: 43 pasos · 78,338 tokens nuevos · 1,691,545 de caché · 13,699 escritos · equivale a US$ 0.84 de API",
-      "Permisos negados (1):",
-      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-090-grease-fire; cat > chequeo.json <<'EOF'\\n{\\n  \\\"veredicto\\\"",
-      "2026-12-06 19:44 Render de en-090-grease-fire (sin Claude).",
-      "2026-12-06 19:51 en-090-grease-fire: listo (render sin Claude)",
-      "2026-12-06 19:51 Termina la producción (ok)."
+      "Uso: 18 pasos · 13,961 tokens nuevos · 1,015,542 de caché · 2,967 escritos · equivale a US$ 0.91 de API",
+      "2026-12-06 23:56 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "- **Listo para render:** `en-091-honey-babies`, un video propio de la serie Body myths #11 sobre miel y bebés menores de un año. El chequeo del subagente lo aprobó a la primera. La voz salió con 120 de 120 palabras y 41 s, `tsc` pasó, y lo ",
+      "- **Apartados:** no había videos apartados por chequeo rechazado ni videos en `produccion`, así que no hubo nada que rescatar.",
+      "- **Pendiente:** el render, el control y el paso a `listo` los hace `producir.py`. La interacción pedida es guardar y comentar: \"no honey before the first birthday\" y \"Did anyone ever tell you honey was fine for a baby? Yes or no?\". El log ",
+      "El chequeo no pudo abrir las páginas de la Universidad de California (CDPH) ni la de AAP/HealthyChildren sobre miel. Esos puntos los confirmó con resultados de búsqueda y con las páginas del CDC, que sí abrieron. El caption cita al CDC y a ",
+      "Uso: 18 pasos · 13,961 tokens nuevos · 1,015,542 de caché · 2,967 escritos · equivale a US$ 0.91 de API",
+      "2026-12-07 00:01 Render de en-091-honey-babies (sin Claude).",
+      "2026-12-07 00:06 en-091-honey-babies: listo (render sin Claude)",
+      "2026-12-07 00:06 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -700,17 +701,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-06T19:51",
-     "hace": "hace 3 h",
+     "cuando": "2026-12-07T00:06",
+     "hace": "recién",
      "detalle": [
-      "en-083-snow-tailpipe: aprobado — Tema de seguridad: todas las afirmaciones fácticas están verificadas contra la página de la CDC 'Clear Snow from Tailpipes' (https://www.cdc",
       "en-084-burger-color: aprobado — Todas las cifras de seguridad (160 F carne molida, 165 F aves, 145 F cortes enteros + 3 min de reposo) coinciden con USDA FSIS y estan en °F",
       "en-085-pre-rinse-dishes: aprobado — Las cifras y atribuciones centrales coinciden textualmente con Virginia Cooperative Extension (up to 20 gallons; ENERGY STAR dishwashers and",
       "en-086-microwave-tub: aprobado — Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas l",
       "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi",
       "en-088-shower-gallons: aprobado — Todas las afirmaciones de guion y caption coinciden con EPA WaterSense (epa.gov/watersense/showerheads): estándar 2.5 gpm, WaterSense máximo",
       "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
-      "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material "
+      "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
+      "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras"
      ],
      "tareas": [],
      "arreglo": null,
@@ -733,8 +734,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-06T19:51",
-     "hace": "hace 3 h",
+     "cuando": "2026-12-07T00:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -756,14 +757,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-06 19:51.",
-     "cuando": "2026-12-06T19:51",
-     "hace": "hace 3 h",
+     "resumen": "Último video terminado: 2026-12-07 00:06.",
+     "cuando": "2026-12-07T00:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d34ce94f3a1b"
+     "firma": "b5fc70991c97"
     },
     {
      "id": "control",
@@ -780,14 +781,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "33 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-06T19:51",
-     "hace": "hace 3 h",
+     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-07T00:06",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1b71b3987cb0"
+     "firma": "61ddd8680e9e"
     },
     {
      "id": "publicador",
@@ -946,7 +947,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-06T23:41",
+     "cuando": "2026-12-07T00:06",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

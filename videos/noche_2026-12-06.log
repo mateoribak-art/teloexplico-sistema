@@ -33,3 +33,15 @@ Uso: 22 pasos · 15,023 tokens nuevos · 998,548 de caché · 3,674 escritos · 
 2026-12-06 19:36 Render de 115-seis-siete (sin Claude).
 2026-12-06 19:40 115-seis-siete: listo (render sin Claude)
 2026-12-06 19:40 Termina la producción (ok).
+2026-12-06 23:55 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+No produje ningún video nuevo en esta corrida, porque hoy ya salió uno y la cola tiene de sobra.
+
+- **Listo:** `115-seis-siete` se produjo antes hoy (chequeo aprobado, escenas 3D hechas). Ya figura como `listo` en la cola, que tiene más de 20 videos listos.
+- **Apartado:** `113-perdida-gas-jabon` es el único rescate posible por "chequeo rechazado". Ya tuvo su único intento hoy y volvió a fallar, así que sigue apartado. Los demás apartados (`038`, `042`, `044`, `051`, `083-luz`) no son por chequeo rechazado.
+- **Incompleto:** nada. Dejé una línea en `videos/produccion.log` con este motivo.
+Uso: 9 pasos · 31,567 tokens nuevos · 225,992 de caché · 1,347 escritos · equivale a US$ 0.16 de API
+2026-12-06 23:55 Termina la producción (ok).
+2026-12-06 23:55 Arranca el carrusel (1 listos, meta 2).
+`serie-casa-2`: quedó **listo**. Es una recopilación de Mitos de casa con 4 reels publicados que no estaban en otro carrusel (060, 062, 075 y 076), en 8 placas. Todos los datos salen de sus chequeos aprobados. En la `hoja.png` no vi texto pisado ni cortado. Registré la corrida en `videos/produccion.log`.
+Uso: 26 pasos · 35,898 tokens nuevos · 510,539 de caché · 4,946 escritos · equivale a US$ 0.24 de API
+2026-12-06 23:56 Termina el carrusel (ok; quedan 2 listos).

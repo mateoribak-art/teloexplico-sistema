@@ -163,6 +163,7 @@ import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn08
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
 import { DURACION as DUR_EN090, FPS as FPS_EN090, GreaseFireEn090, PortadaEn090 } from "./videos/en-090-grease-fire/Video";
+import { DURACION as DUR_EN091, FPS as FPS_EN091, HoneyBabiesEn091, PortadaEn091 } from "./videos/en-091-honey-babies/Video";
 import { DURACION as DUR_EN058,FPS as FPS_EN058, RefreezeEn058, PortadaEn058 } from "./videos/en-058-refreeze-meat/Video";
 import { DURACION as DUR_EN043, FPS as FPS_EN043, CoffeeMathEn043, PortadaEn043 } from "./videos/en-043-coffee-math/Video";
 import { DURACION as DUR_EN050, FPS as FPS_EN050, StackedDiscountsEn050, PortadaEn050 } from "./videos/en-050-stacked-discounts/Video";
@@ -502,6 +503,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-089-flood-turn-around" component={PortadaEn089} width={ANCHO} height={ALTO} />
         <Composition id="hen-090-grease-fire" component={GreaseFireEn090} durationInFrames={DUR_EN090} fps={FPS_EN090} width={ANCHO} height={ALTO} />
         <Still id="pen-090-grease-fire" component={PortadaEn090} width={ANCHO} height={ALTO} />
+        <Composition id="hen-091-honey-babies" component={HoneyBabiesEn091} durationInFrames={DUR_EN091} fps={FPS_EN091} width={ANCHO} height={ALTO} />
+        <Still id="pen-091-honey-babies" component={PortadaEn091} width={ANCHO} height={ALTO} />
         <Composition id="hen-070-bridge-ice" component={BridgeIceEn070} durationInFrames={DUR_EN070} fps={FPS_EN070} width={ANCHO} height={ALTO} />
         <Still id="pen-070-bridge-ice" component={PortadaEn070} width={ANCHO} height={ALTO} />
         <Composition id="hen-034-alcohol-cook-off"component={AlcoholEn034} durationInFrames={DUR_EN034} fps={FPS_EN034} width={ANCHO} height={ALTO} />
