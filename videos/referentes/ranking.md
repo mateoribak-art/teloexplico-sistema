@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -16,6 +16,9 @@ Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
 - **548.7x** @proyecto_atom (122888 seg.) · 105078 ♥ · 71 s · 2026-11-20 · https://www.instagram.com/reel/Df8baHyCkNo/
   hoja: `videos/referentes/proyecto_atom/17900040912412354_hoja.jpg`
   caption: ¿Por qué salen las ojeras? 👀 Si tienes ojeras, dormir más no te las va a quitar.  La piel debajo de tu ojo es de las más finas de tu cuerpo y deja ver tus venas. Dormir poco las empeora, pero no las c
+- **434.9x** @proyecto_atom (145851 seg.) · 34790 ♥ · 48 s · 2026-12-06 · https://www.instagram.com/reel/DgnZTWdp-Rj/
+  hoja: `videos/referentes/proyecto_atom/18359125585281982_hoja.jpg`
+  caption: ¿Aprietas las tuercas de tu llanta en círculo? La estás dejando torcida 🔧 La primera que aprietas a fondo jala la llanta hacia su lado, las demás la cierran chueca y después te tiembla el volante. Se 
 - **317.3x** @nandomovie (5987 seg.) · 191979 ♥ · ? s · 2026-10-20 · https://www.instagram.com/reel/DesvHlRxa_K/
   hoja: `videos/referentes/nandomovie/18125032832483751_hoja.jpg`
   caption: Frenar en el radar de tramo no te salva de la multa (y la culpa es de un cronómetro)  Frenar justo debajo del radar de tramo no te libra de la multa, aunque pases a 119.  El radar de tramo no mide a q
@@ -79,6 +82,9 @@ Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
 - **39.3x** @1bit1pixel (321890 seg.) · 549783 ♥ · 139 s · 2026-10-19 · https://www.instagram.com/reel/DeqMa_3koAK/
   hoja: `videos/referentes/1bit1pixel/18106876733576882_hoja.jpg`
   caption: Tu vida entera cabe en una sola pantalla: una vida larga de 80 años son unas 4 000 semanas, y se pueden dibujar todas en una hoja.  Puesto así, el tiempo cambia de forma. Las filas no se sienten igual
+- **37.5x** @proyecto_atom (145851 seg.) · 3003 ♥ · 45 s · 2026-12-05 · https://www.instagram.com/reel/Dgk0us2tSf5/
+  hoja: `videos/referentes/proyecto_atom/17918813766489085_hoja.jpg`
+  caption: Si no prendes el aire de tu auto en invierno, estás matando tu compresor 🥶 El gas del aire viaja con aceite. Meses apagado y los sellos se secan, se agrietan, el gas se escapa y en verano el compresor
 - **34.9x** @1bit1pixel (321890 seg.) · 488396 ♥ · 127 s · 2026-10-11 · https://www.instagram.com/reel/DeXWWdyCZI1/
   hoja: `videos/referentes/1bit1pixel/17910814704545061_hoja.jpg`
   caption: ¿Cuánto ahorras de verdad yendo a 120?  Ir a 120 en vez de a 100, en un viaje de 50 km, te ahorra 5 minutos. Y eso a tope todo el camino.  El tiempo que tardas es la distancia partida por la velocidad
@@ -88,6 +94,9 @@ Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
 - **29.5x** @1action1reaction (203835 seg.) · 153761 ♥ · 109 s · 2026-10-09 · https://www.instagram.com/reel/DeSoxopFBwk/
   hoja: `videos/referentes/1action1reaction/18627269167021240_hoja.jpg`
   caption: Este cachalote baja a 2.000 metros… y la presión no lo aplasta 🐋.  A 2.000 metros el agua aprieta con unas 200 atmósferas: unos 200 kilos sobre cada centímetro cuadrado. Casi ningún submarino de guerr
+- **26.0x** @ense_de_ciencia (1785589 seg.) · 6774 ♥ · 31 s · 2026-12-07 · https://www.instagram.com/reel/DgoR0r1x1z-/
+  hoja: `videos/referentes/ense_de_ciencia/18440835514197993_hoja.jpg`
+  caption: Pintan de verde un riachuelo para descubrir por dónde viaja el agua bajo tierra y adónde llega.
 - **22.8x** @1action1reaction (205274 seg.) · 46029 ♥ · 155 s · 2026-10-13 · https://www.instagram.com/reel/Deb65d2gvhH/
   hoja: `videos/referentes/1action1reaction/18218738416346218_hoja.jpg`
   caption: Un mosquito choca con tu parabrisas: ¿quién recibe más fuerza?  Casi todo el mundo responde "el mosquito"… y se equivoca. Por la tercera ley de Newton, si el mosquito empuja el cristal, el cristal emp
@@ -151,3 +160,6 @@ Actualizado 2026-12-04. Hoja de cuadros = `hoja`.
 - **2.2x** @spott.ar (1871 seg.) · 143 ♥ · 69 s · 2026-10-22 · https://www.instagram.com/reel/DeziIRTogAI/
   hoja: `videos/referentes/spott.ar/18217921330361742_hoja.jpg`
   caption: Casi nadie entiende el sentido del parquimetro, por qué pagar por dejar el auto en la calle? 🚗  A día de hoy el problema sigue siendo el mismo, donde estacionar 🤔  📎 Link de Spott en la Bio
+- **1.5x** @ense_de_ciencia (1785589 seg.) · 391 ♥ · 30 s · 2026-12-07 · https://www.instagram.com/reel/DgpYjBuxUYn/
+  hoja: `videos/referentes/ense_de_ciencia/18056337737819049_hoja.jpg`
+  caption: En China, casi el 40% de los camioneros viajan con lomitos a bordo. 🐶🇨🇳
