@@ -4031,7 +4031,7 @@
  {
   "slug": "113-perdida-gas-jabon",
   "tema": "Pérdida de gas: se busca con agua y jabón, nunca con fósforo (Chubb, Naturgy)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -4057,6 +4057,11 @@
     "estado": "apartado",
     "cuando": "2026-12-06T19:31",
     "motivo": "chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios de gas o de emergencia', Chubb 'llamá desde afuera'"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-08T01:30",
+    "motivo": "guion corregido en la atribucion de Argentina.gob.ar y Chubb; falta rehacer chequeo, voz y escenas"
    }
   ]
  },
@@ -4117,7 +4122,7 @@
  {
   "slug": "116-luces-arbolito",
   "tema": "Luces del arbolito: LED gastan hasta 90 % menos que las incandescentes (DOE)",
-  "estado": "apartado",
+  "estado": "produccion",
   "historial": [
    {
     "estado": "idea",
@@ -4143,6 +4148,11 @@
     "estado": "apartado",
     "cuando": "2026-12-07T20:11",
     "motivo": "chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tres"
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-08T01:30",
+    "motivo": "guion corregido a 70 por ciento, diez a tres; falta rehacer chequeo, voz y render"
    }
   ]
  },

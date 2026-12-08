@@ -13,7 +13,7 @@ import { C } from "../../kit/marca";
 import { LucesArbol, estadoPortadaLucesArbol, type EstadoLucesArbol } from "../../kit3d/objetos/LucesArbol";
 
 // Mundo: dos arbolitos con luces (las de siempre vs led) y una barra de costo al lado de cada uno.
-// Fuente: Departamento de Energía de EE. UU. (led, alrededor de 75 % menos: cuatro contra una).
+// Fuente: Departamento de Energía de EE. UU. (led, 70 % menos: diez contra tres).
 
 const tiempos = tiemposJson as Tiempos;
 export const FPS = 30;
@@ -71,9 +71,9 @@ const estado = (frame: number): EstadoLucesArbol => ({
   foco: k(frame, [[E.incand, -1], [E.led - 2, -1], [E.led + 6, 1], [E.ojo, 0]]),
 });
 
-const DESTACAR = ["luces", "factura", "led", "setenta y cinco por ciento menos", "cuatro", "una","Ojo:", "Guardalo", "mandáselo"];
+const DESTACAR = ["luces", "factura", "led", "setenta por ciento menos", "diez", "tres","Ojo:", "Guardalo", "mandáselo"];
 const CIFRAS: [string, string][] = [
-  ["setenta y cinco por ciento", "75 %"],
+  ["setenta por ciento", "70 %"],
 ];
 
 const efectos: Efecto[] = [
@@ -110,22 +110,22 @@ export const LucesArbolito3D: React.FC = () => {
         <span style={{ color: ACENTO }}>Depende</span> de cuáles
       </Chip>
       <Chip desde={E.doe + 4} hasta={E.ejemplo - 2} x={540} y={300}>
-        Dep. de Energía de EE. UU. · <span style={{ color: ACENTO }}>alrededor de 75 % menos</span>
+        Dep. de Energía de EE. UU. · <span style={{ color: ACENTO }}>70 % menos</span>
       </Chip>
       <Chip desde={E.ejemplo + 4} hasta={E.incand - 2} x={540} y={300}>
-        Cuatro contra <span style={{ color: ACENTO }}>una</span>
+        Diez contra <span style={{ color: ACENTO }}>tres</span>
       </Chip>
       <Chip desde={E.incand + 4} hasta={E.led - 2} x={540} y={300}>
-        De siempre · <span style={{ color: "#ff7a1a" }}>4</span>
+        De siempre · <span style={{ color: "#ff7a1a" }}>10</span>
       </Chip>
       <Chip desde={E.led + 4} hasta={E.ojo - 2} x={540} y={300}>
-        Led · <span style={{ color: "#3ddc84" }}>1</span>
+        Led · <span style={{ color: "#3ddc84" }}>3</span>
       </Chip>
       <Chip desde={E.ojo + 4} hasta={E.guardalo - 2} x={540} y={300}>
-        Es un promedio · <span style={{ color: ACENTO }}>cuántas y cuántas horas</span>
+        Depende de ·<span style={{ color: ACENTO }}>cuántas y cuántas horas</span>
       </Chip>
       <Chip desde={E.guardalo + 4} hasta={E.pregunta - 2} x={540} y={300}>
-        Led: <span style={{ color: ACENTO }}>alrededor de 75 % menos</span>
+        Led: <span style={{ color: ACENTO }}>70 % menos</span>
       </Chip>
       <Chip desde={E.pregunta + 4} hasta={E.cta - 2} x={540} y={300}>
         ¿Led o <span style={{ color: ACENTO }}>de siempre</span>?

@@ -1,24 +1,24 @@
 {
-  "titulo": "¿Las luces del arbolito te suben la luz? Depende: las led usan alrededor de 75 % menos",
+  "titulo": "¿Las luces del arbolito te suben la luz? Depende: las led usan 70 % menos",
   "fondo": "oscuro",
-  "receta": "A vs B con barras (dos tiras de luces, cuatro a uno)",
+  "receta": "A vs B con barras (dos tiras de luces, diez a tres)",
   "pilar": "plata_hogar",
   "interaccion": ["guardar", "comentar"],
   "destinatario": "se lo manda una hija a su viejo que deja el arbolito con las luces de siempre prendidas toda la noche, para decirle que las cambie por led",
-  "regla_guardable": "Luces led: alrededor de setenta y cinco por ciento menos energía que las incandescentes de siempre (Departamento de Energía de EE. UU.).",
+  "regla_guardable": "Luces led: setenta por ciento menos energía que las incandescentes convencionales (Departamento de Energía de EE. UU.).",
   "fuentes": [
-    "Departamento de Energía de Estados Unidos (energy.gov, Holiday Lighting): las luces navideñas led usan alrededor de 75 % menos energía que las incandescentes"
+    "Departamento de Energía de Estados Unidos (energy.gov, 'How Do Holiday Lights Work?'): las luces led consumen 70 % menos energía que las tiras incandescentes convencionales"
   ],
   "frases": [
     {"texto": "Dejás las luces del arbolito prendidas toda la noche.", "estilo": "Seco y contundente, con media sonrisa."},
     {"texto": "¿Te suben la factura de la luz?", "estilo": "Directo, con golpe."},
     {"texto": "Depende de cuáles tengas.", "estilo": "Cómplice, con humor."},
-    {"texto": "El Departamento de Energía de Estados Unidos dice que las luces led navideñas usan alrededor de setenta y cinco por ciento menos energía que las incandescentes de siempre.", "estilo": "Informativo, con autoridad."},
-    {"texto": "Hacé la cuenta: por cada cuatro de energía que gasta una tira de las de siempre, una led gasta una.", "estilo": "Informativo, ágil."},
-    {"texto": "Las de siempre, cuatro.", "estilo": "Con sorpresa, claro."},
-    {"texto": "Las led, una.", "estilo": "Con golpe, claro."},
-    {"texto": "Ojo: es un promedio. Lo que te llega en la factura depende de cuántas luces tengas y cuántas horas las dejes prendidas.", "estilo": "Matiz honesto, calmo."},
-    {"texto": "Guardalo: led, alrededor de setenta y cinco por ciento menos.", "estilo": "Cercano, práctico."},
+    {"texto": "El Departamento de Energía de Estados Unidos dice que las luces led navideñas consumen setenta por ciento menos energía que las incandescentes convencionales.", "estilo": "Informativo, con autoridad."},
+    {"texto": "Hacé la cuenta: por cada diez de energía que gasta una tira de las de siempre, una led gasta tres.", "estilo": "Informativo, ágil."},
+    {"texto": "Las de siempre, diez.", "estilo": "Con sorpresa, claro."},
+    {"texto": "Las led, tres.", "estilo": "Con golpe, claro."},
+    {"texto": "Ojo: lo que te llega en la factura depende de cuántas luces tengas y cuántas horas las dejes prendidas.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Guardalo: led, setenta por ciento menos.", "estilo": "Cercano, práctico."},
     {"texto": "¿Tu arbolito tiene led o de las de siempre?", "estilo": "Cercano, invitando."},
     {"texto": "Mandáselo al que deja el arbolito prendido toda la noche.", "estilo": "Cómplice, con humor."}
   ]
