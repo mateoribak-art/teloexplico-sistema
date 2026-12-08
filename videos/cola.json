@@ -4031,7 +4031,7 @@
  {
   "slug": "113-perdida-gas-jabon",
   "tema": "Pérdida de gas: se busca con agua y jabón, nunca con fósforo (Chubb, Naturgy)",
-  "estado": "produccion",
+  "estado": "apartado",
   "historial": [
    {
     "estado": "idea",
@@ -4062,6 +4062,11 @@
     "estado": "produccion",
     "cuando": "2026-12-08T01:30",
     "motivo": "guion corregido en la atribucion de Argentina.gob.ar y Chubb; falta rehacer chequeo, voz y escenas"
+   },
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-08T04:19",
+    "motivo": "chequeo rechazado, rescate ya intentado"
    }
   ]
  },
@@ -4122,7 +4127,7 @@
  {
   "slug": "116-luces-arbolito",
   "tema": "Luces del arbolito: LED gastan hasta 90 % menos que las incandescentes (DOE)",
-  "estado": "produccion",
+  "estado": "apartado",
   "historial": [
    {
     "estado": "idea",
@@ -4153,6 +4158,11 @@
     "estado": "produccion",
     "cuando": "2026-12-08T01:30",
     "motivo": "guion corregido a 70 por ciento, diez a tres; falta rehacer chequeo, voz y render"
+   },
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-08T04:19",
+    "motivo": "chequeo rechazado, rescate ya intentado"
    }
   ]
  },
@@ -4206,6 +4216,33 @@
    {
     "estado": "listo",
     "cuando": "2026-12-08T01:57",
+    "motivo": "render sin Claude"
+   }
+  ]
+ },
+ {
+  "slug": "119-perro-siete-anios",
+  "tema": "¿Un año de perro son siete humanos? No: AVMA, 15 el primero, 9 el segundo, 5 cada año",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-08T04:20",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-08T04:20",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-08T04:24",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-08T04:30",
     "motivo": "render sin Claude"
    }
   ]

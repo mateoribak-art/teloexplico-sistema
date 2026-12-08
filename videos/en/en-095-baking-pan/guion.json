@@ -1,0 +1,29 @@
+{
+  "titulo": "Your recipe says 9x13 and you only own an 8x8 pan",
+  "serie": "mate",
+  "pilar": "casa",
+  "receta": "cuenta simple de la vida diaria + regla para guardar",
+  "fondo": "oscuro",
+  "destinatario": "Se lo manda alguien que hornea a su amigo que hace brownies en cualquier molde que esté limpio.",
+  "regla_guardable": "Multiply the sides to get square inches, then pick a pan with a similar area.",
+  "interaccion": {
+    "guardar": "8x8 = 64 sq in; 9x13 = 117 sq in; two 8x8 = 128 sq in. Multiply the sides, match the area.",
+    "comentar": "What size pan do you actually own? Eight, nine, or thirteen?"
+  },
+  "fuentes": [
+    "Aritmética simple: 8x8=64, 9x13=117, 2x64=128, 117/64=1.83",
+    "Guías de sustitución de moldes (King Arthur Baking, a confirmar por el chequeo)"
+  ],
+  "frases": [
+    {"texto": "The recipe says nine by thirteen. All you own is an eight-inch square pan.", "estilo": "Casual, a little teasing."},
+    {"texto": "Just pour it in, right? Not so fast.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Multiply the sides. Eight times eight is sixty-four square inches. Nine times thirteen is one hundred seventeen.", "estilo": "Clear, matter of fact."},
+    {"texto": "The big pan has almost twice the floor space. So the same batter in the small pan is almost twice as deep.", "estilo": "Explaining, steady."},
+    {"texto": "A deeper batter usually takes longer to bake through, and it can spill over the edge.", "estilo": "Steady, clear."},
+    {"texto": "Heads up: two eight-inch squares add up to one twenty-eight, which is a close match. Split the batter between them.", "estilo": "Warm, honest, with the caveat."},
+    {"texto": "Either way, check the middle with a toothpick instead of trusting the timer.", "estilo": "Practical, friendly."},
+    {"texto": "Save this: multiply the sides, then match the square inches.", "estilo": "Practical, friendly."},
+    {"texto": "So what size pan do you actually own? Eight, nine, or thirteen?", "estilo": "Casual, inviting."},
+    {"texto": "Send this to the friend who bakes brownies in whatever pan is clean.", "estilo": "Playful, with humor."}
+  ]
+}

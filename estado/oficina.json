@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-08T03:30",
+ "actualizado": "2026-12-08T08:41",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1278,
-   "listos": 30,
-   "dias": 15.0,
+   "seguidores": 1279,
+   "listos": 32,
+   "dias": 16.0,
    "proximo": "086-perito-moreno",
    "publicados": 84,
    "pausa": false,
@@ -75,15 +75,15 @@
      "slug": "113-perdida-gas-jabon",
      "tema": "Pérdida de gas: se busca con agua y jabón, nunca con fósforo (Chubb, Naturgy)",
      "estado": "apartado",
-     "cuando": "2026-12-06T19:31",
-     "motivo": "chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios "
+     "cuando": "2026-12-08T04:19",
+     "motivo": "chequeo rechazado, rescate ya intentado"
     },
     {
      "slug": "116-luces-arbolito",
      "tema": "Luces del arbolito: LED gastan hasta 90 % menos que las incandescentes (DOE)",
      "estado": "apartado",
-     "cuando": "2026-12-07T20:11",
-     "motivo": "chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tres"
+     "cuando": "2026-12-08T04:19",
+     "motivo": "chequeo rechazado, rescate ya intentado"
     },
     {
      "slug": "084-florero-dengue",
@@ -117,16 +117,18 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-07T20:11",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-08T04:30",
+     "hace": "hace 4 h",
      "detalle": [
-      "Uso: 4 pasos · 2,414 tokens nuevos · 199,929 de caché · 1,119 escritos · equivale a US$ 0.58 de API",
-      "2026-12-07 20:09 Arranca la producción (30 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "- **Listo:** no produje ningún video nuevo en esta corrida. El `117-obelisco-31-dias` ya se había producido hoy y hay más de 10 videos listos en la cola.",
-      "- **Apartado:** `116-luces-arbolito`. Intenté el rescate y el chequeo lo rechazó otra vez: energy.gov dice 70 %, no el 75 % que puse. Con 70 % la cuenta sería diez contra tres, no cuatro contra uno. Es el único intento, así que sigue aparta",
-      "- **Incompleto:** el guion, el caption, `Video.tsx` y `LucesArbol.tsx` del 116 quedaron con 75 % y cuatro a uno. Si alguien lo retoma, hay que pasarlos a 70 %. No hay voz ni render. El resto de los apartados no es por chequeo rechazado.",
-      "Uso: 4 pasos · 2,414 tokens nuevos · 199,929 de caché · 1,119 escritos · equivale a US$ 0.58 de API",
-      "2026-12-07 20:11 Termina la producción (ok)."
+      "Uso: 29 pasos · 22,639 tokens nuevos · 1,501,700 de caché · 9,196 escritos · equivale a US$ 1.19 de API",
+      "2026-12-08 04:19 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
+      "- **Listo para render:** `119-perro-siete-anios` (\"¿Un año de perro son siete humanos?\", guía AVMA para un perro mediano: 15, 9 y 5). El chequeo lo aprobó a la primera. La voz salió de 42,4 s, con las 114 palabras del guion oídas. El tsc pa",
+      "- **Apartados, sin rescate:** `113-perro-segundo-intento` no existe. Los que quedaron apartados son `113-perdida-gas-jabon` y `116-luces-arbolito`: ya habían gastado su único rescate y el chequeo los rechazó. Estaban en `produccion` y los p",
+      "- **Segundo video no producido:** ya hay unos 30 listos en la cola, así que no hacía falta otro. Una limitación: el PDF del póster de la AVMA devolvió 404, y la atribución se confirmó por UC Davis y AKC.",
+      "Uso: 29 pasos · 22,639 tokens nuevos · 1,501,700 de caché · 9,196 escritos · equivale a US$ 1.19 de API",
+      "2026-12-08 04:24 Render de 119-perro-siete-anios (sin Claude).",
+      "2026-12-08 04:30 119-perro-siete-anios: listo (render sin Claude)",
+      "2026-12-08 04:30 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -150,7 +152,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-07T21:03",
-     "hace": "hace 6 h",
+     "hace": "hace 11 h",
      "detalle": [
       "04/12 04:15 Termina Vera (ok).",
       "07/12 21:02 Arranca Vera (referentes).",
@@ -178,13 +180,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN t",
-     "cuando": "2026-12-06T18:26",
-     "hace": "hace 33 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navi",
+     "cuando": "2026-12-08T00:06",
+     "hace": "hace 8 h",
      "detalle": [
-      "04/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (Perfil 1-dic, no de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) precios navideños, reforma laboral, pobreza INDEC, 2027 -> economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "05/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto sin fecha de hoy). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Boca-Platense, pobreza, presupuesto 2027, aprobación del gobierno -> deportes/economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
-      "06/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del finde largo (c5n/Meteored, sin fecha precisa de hoy; ya cubiertos 005/024/018/004); (b) tendencias de política/economía -> no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal."
+      "06/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del finde largo (c5n/Meteored, sin fecha precisa de hoy; ya cubiertos 005/024/018/004); (b) tendencias de política/economía -> no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
+      "08/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navideñas, Forbes 5-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) compras navideñas/aguinaldo/confianza del consumidor -> plata, sin \"¿por qué?\" ni dato oficial de hoy (aguinaldo ya en cola 107); (c) feriado 8-dic -> finde largo ya en cola (080). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -199,7 +201,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "f4226c746cbe"
+     "firma": "bcbb70d61af6"
     },
     {
      "id": "chequeo",
@@ -217,21 +219,21 @@
      },
      "estado": "aviso",
      "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
-     "cuando": "2026-12-07T19:33",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-08T04:30",
+     "hace": "hace 4 h",
      "detalle": [
-      "110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone",
-      "111-bateria-auto-parado: aprobado — Segunda ronda corregida: frase 5 ahora dice 'Lo típico es volver y prenderlo cinco minutos en el garage, y según el RAC eso difícilmente ayu",
       "112-corte-luz-desenchufar: aprobado — Todas las afirmaciones de seguridad (desenchufar, esperar unos minutos, protectores de tensión) están verificadas en la fuente primaria (not",
       "113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg",
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
       "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d",
       "116-luces-arbolito: rechazado — La cifra de ahorro es plata del hogar y no quedó confirmada en la fuente primaria con la atribución exacta. La página energy.gov/energysaver",
-      "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el"
+      "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el",
+      "118-lunfardo-laburo: aprobado — Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunf",
+      "119-perro-siete-anios: aprobado — Todas las afirmaciones quedan verificadas. La regla 15/9/5 para un perro mediano figura como guía AVMA en la página de salud de UC Davis Sch"
      ],
      "tareas": [
-      "113-perdida-gas-jabon: chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios ",
-      "116-luces-arbolito: chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tres"
+      "113-perdida-gas-jabon: chequeo rechazado, rescate ya intentado",
+      "116-luces-arbolito: chequeo rechazado, rescate ya intentado"
      ],
      "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
      "solo": false,
@@ -253,8 +255,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-07T19:33",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-08T04:30",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -276,14 +278,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-07 19:33.",
-     "cuando": "2026-12-07T19:33",
-     "hace": "hace 7 h",
+     "resumen": "Último video terminado: 2026-12-08 04:30.",
+     "cuando": "2026-12-08T04:30",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c2ea6c09c455"
+     "firma": "69c8497586d9"
     },
     {
      "id": "control",
@@ -300,14 +302,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-07T19:33",
-     "hace": "hace 7 h",
+     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-08T04:30",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2b3ad6304fcf"
+     "firma": "e9e75f6786a2"
     },
     {
      "id": "publicador",
@@ -326,7 +328,7 @@
      "estado": "ok",
      "resumen": "Último: 085-fideos-pared.",
      "cuando": "2026-12-07T19:34",
-     "hace": "hace 7 h",
+     "hace": "hace 13 h",
      "detalle": [
       "07/12 12:32 084-florero-dengue publicado: https://www.instagram.com/reel/Dgpwf4wtvBR/",
       "07/12 12:33 084-florero-dengue publicado en Facebook: https://www.facebook.com/reel/1189583867075810/",
@@ -363,7 +365,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-07T19:34",
-     "hace": "hace 7 h",
+     "hace": "hace 13 h",
      "detalle": [
       "06/12 19:33 083-brindis-copas https://youtube.com/shorts/u3JzQJQb0cE | privacidad: public",
       "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado",
@@ -395,7 +397,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-06T23:56",
-     "hace": "hace 27 h",
+     "hace": "hace 32 h",
      "detalle": [
       "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
       "2026-12-06 00:12 serie-argentina-1: listo control OK",
@@ -466,25 +468,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "07/12: 1278 seguidores",
-     "cuando": "2026-12-07T16:45",
-     "hace": "hace 10 h",
+     "resumen": "08/12: 1279 seguidores",
+     "cuando": "2026-12-08T07:50",
+     "hace": "hace 51 min",
      "detalle": [
-      "03/12: 1260 seguidores",
       "05/12: 1268 seguidores",
       "06/12: 1272 seguidores",
-      "07/12: 1278 seguidores"
+      "07/12: 1275 seguidores",
+      "08/12: 1279 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.267 vistas · 7692 enviados · 3625 ♥",
-      "026-mediodia-hora-corrida: 161.129 vistas · 507 enviados · 2928 ♥",
-      "059-pibe-chango-guri: 81.544 vistas · 484 enviados · 5482 ♥",
-      "007-bts-13-anios: 30.747 vistas · 623 enviados · 3109 ♥",
-      "006-army-bomb: 8.692 vistas · 55 enviados · 563 ♥"
+      "001-heladera: 167.309 vistas · 7694 enviados · 3625 ♥",
+      "026-mediodia-hora-corrida: 161.175 vistas · 507 enviados · 2929 ♥",
+      "059-pibe-chango-guri: 82.517 vistas · 493 enviados · 5551 ♥",
+      "007-bts-13-anios: 30.762 vistas · 623 enviados · 3109 ♥",
+      "006-army-bomb: 8.693 vistas · 55 enviados · 563 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "d9d88d6ab80a"
+     "firma": "df9e4377b8f4"
     },
     {
      "id": "vigilante",
@@ -500,16 +502,17 @@
       }
      },
      "estado": "aviso",
-     "resumen": "Video apartado: 116-luces-arbolito — chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tre",
-     "cuando": "2026-12-08T03:30",
+     "resumen": "Video apartado: 113-perdida-gas-jabon — chequeo rechazado, rescate ya intentado",
+     "cuando": "2026-12-08T08:41",
      "hace": "recién",
      "detalle": [
-      "⚠️ Video apartado: 116-luces-arbolito — chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tre"
+      "⚠️ Video apartado: 113-perdida-gas-jabon — chequeo rechazado, rescate ya intentado",
+      "⚠️ Video apartado: 116-luces-arbolito — chequeo rechazado, rescate ya intentado"
      ],
      "tareas": [],
      "arreglo": null,
      "solo": true,
-     "firma": "70d3fd795f7c"
+     "firma": "f976ad67dc8a"
     },
     {
      "id": "planb",
@@ -543,8 +546,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 34,
-   "dias": 17.0,
+   "listos": 36,
+   "dias": 18.0,
    "proximo": "en-060-hot-water-hands",
    "publicados": 61,
    "pausa": false,
@@ -637,21 +640,22 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-07T20:31",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-08T04:43",
+     "hace": "hace 3 h",
      "detalle": [
-      "Uso: 60 pasos · 106,151 tokens nuevos · 2,181,003 de caché · 24,606 escritos · equivale a US$ 1.36 de API",
-      "2026-12-07 20:11 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "Resumen:",
-      "- **Listo para render:** `en-093-tire-tread` (propio, serie ciencia, prueba del penny y del quarter para el desgaste de las cubiertas). Quedó en estado `render`, y `producir.py` lo renderiza después. El chequeo lo aprobó en el segundo inten",
-      "- **Apartados:** no había videos apartados por rechazo para rescatar, y ninguno quedó apartado ni incompleto. Descarté la adaptación de `020-pava-se-corta` sin anotar el motivo en `ideas.md`: las pavas eléctricas son poco comunes en EE. UU.",
-      "- **Pendiente:** revisé los cuadros dos veces (la segunda con la moneda más lejos y el anillo corregido). Después solo bajé la entrada de la moneda y corrí `tsc`; no volví a mirar los cuadros. La nota de seguidores en `produccion.log` dice ",
-      "Uso: 60 pasos · 106,151 tokens nuevos · 2,181,003 de caché · 24,606 escritos · equivale a US$ 1.36 de API",
+      "Uso: 49 pasos · 80,728 tokens nuevos · 1,734,103 de caché · 17,549 escritos · equivale a US$ 0.84 de API",
+      "2026-12-08 04:30 Arranca la producción (35 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
+      "Quedó un video de @letmeexplain.us: `en-095-baking-pan` (serie mate #11, propio, 3D), en estado `render`. `producir.py` lo renderiza y lo pasa a `listo`. Lo dejo así porque la regla del skill es no renderizar los videos 3D.",
+      "- **Chequeo y voz:** el chequeo de datos lo aprobó a la primera. La voz salió con 49,2 s y 145 palabras del guion contra 147 oídas. `tlx tsc` dio OK.",
+      "- **Cuadros:** los revisé en 2 vueltas (moldes más chicos y cámara más lejos). El plano del desborde en el molde chico lo vi solo de pasada, así que conviene mirar ese tramo en el render.",
+      "- **Rescate y radar:** no había videos apartados por chequeo rechazado, así que no hubo nada que rescatar. El radar de hoy ya se había hecho y no encontró tema.",
+      "- **Apartados o incompletos:** ninguno.",
+      "Uso: 49 pasos · 80,728 tokens nuevos · 1,734,103 de caché · 17,549 escritos · equivale a US$ 0.84 de API",
       "Permisos negados (1):",
-      "  Bash: {\"command\": \"cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-093-tire-tread/chequeo.json <<'EOF'\\n{\\n  \\\"veredicto\\\": \\\"r",
-      "2026-12-07 20:20 Render de en-093-tire-tread (sin Claude).",
-      "2026-12-07 20:31 en-093-tire-tread: listo (render sin Claude)",
-      "2026-12-07 20:31 Termina la producción (ok)."
+      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-095-baking-pan; cat > chequeo.json <<'EOF'\\n{\\n  \\\"veredicto\\\":",
+      "2026-12-08 04:35 Render de en-095-baking-pan (sin Claude).",
+      "2026-12-08 04:43 en-095-baking-pan: listo (render sin Claude)",
+      "2026-12-08 04:43 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -673,13 +677,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema ",
-     "cuando": "2026-12-07T00:00",
-     "hace": "hace 27 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1)",
+     "cuando": "2026-12-08T00:07",
+     "hace": "hace 8 h",
      "detalle": [
-      "05/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 5/12) solo devolvió notas de 2024/2025 sin boletín fechado de hoy. Descartados: (1) tormenta invernal del fin de semana: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): faltan 8 días, todavía no se vive; mejor para el radar del 11–12/12; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "06/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, noticias de la semana) solo devolvió páginas del NWS sin fecha y notas de dic. 2025/ene. 2026. Descartados: (1) tormenta invernal del fin de semana: sin boletín fechado de hoy; (2) titulares del día (sarampión, Nvidia, aranceles, Corte Suprema, redistritación): salud sin ángulo de guardar/comentar, negocios, política; (3) Geminidas (13–14/12): faltan 7 días. Sin tema nuevo.",
-      "07/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema nuevo. Se produce propio: en-093-tire-tread (penny test)."
+      "07/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema nuevo. Se produce propio: en-093-tire-tread (penny test).",
+      "08/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped 2026 / Audio Twin: es tendencia pero sin ángulo de guardar/comentar explicable con ciencia (producto/entretenimiento); (3) dire wolves de Colossal, Zendaya/Holland, Nvidia hearing: ciencia ya vieja y discutida / chisme / política-negocios. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -688,7 +692,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "695550bc4230"
+     "firma": "4ab43d476fdc"
     },
     {
      "id": "chequeo",
@@ -706,17 +710,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-07T20:31",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-08T04:43",
+     "hace": "hace 3 h",
      "detalle": [
-      "en-086-microwave-tub: aprobado — Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas l",
-      "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi",
       "en-088-shower-gallons: aprobado — Todas las afirmaciones de guion y caption coinciden con EPA WaterSense (epa.gov/watersense/showerheads): estándar 2.5 gpm, WaterSense máximo",
       "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
       "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras",
       "en-092-water-heater: aprobado — Todas las afirmaciones de salud, seguridad y dinero estan respaldadas por fuentes de EE. UU. y las unidades (F) son correctas. Ya no hay cif",
-      "en-093-tire-tread: aprobado — Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991"
+      "en-093-tire-tread: aprobado — Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991",
+      "en-094-dog-paws-salt: aprobado — Verificado de forma independiente contra el artículo de la ASPCA (https://www.aspca.org/news/it-safe-use-de-icers-around-your-dog, 22 ene 20",
+      "en-095-baking-pan: aprobado — Todas las cifras son aritmética verificable (8x8=64, 9x13=117, 2x64=128, 117/64=1.83 'casi el doble'). Las afirmaciones de proceso (batido m"
      ],
      "tareas": [],
      "arreglo": null,
@@ -739,8 +743,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-07T20:31",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-08T04:43",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -762,14 +766,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-07 20:31.",
-     "cuando": "2026-12-07T20:31",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-08 04:43.",
+     "cuando": "2026-12-08T04:43",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ac52932c35e3"
+     "firma": "f3b987ecaa63"
     },
     {
      "id": "control",
@@ -786,14 +790,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-07T20:31",
-     "hace": "hace 6 h",
+     "resumen": "36 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-08T04:43",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "61ddd8680e9e"
+     "firma": "1325e3ecc216"
     },
     {
      "id": "publicador",
@@ -812,7 +816,7 @@
      "estado": "ok",
      "resumen": "Último: en-059-generator-garage.",
      "cuando": "2026-12-07T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 13 h",
      "detalle": [
       "06/12 19:35 en-057-tip-math en la bandeja de TikTok",
       "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado",
@@ -849,7 +853,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-07T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 13 h",
      "detalle": [
       "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
       "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado",
@@ -884,7 +888,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-01T04:54",
-     "hace": "hace 6 días",
+     "hace": "hace 7 días",
      "detalle": [
       "24/11 22:33 Termina la respuesta de comentarios (ok).",
       "26/11 22:08 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -917,14 +921,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "07/12: 6 seguidores",
-     "cuando": "2026-12-07T16:46",
-     "hace": "hace 10 h",
+     "resumen": "08/12: 6 seguidores",
+     "cuando": "2026-12-08T07:51",
+     "hace": "hace 50 min",
      "detalle": [
-      "03/12: 6 seguidores",
       "05/12: 6 seguidores",
       "06/12: 6 seguidores",
-      "07/12: 6 seguidores"
+      "07/12: 6 seguidores",
+      "08/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -935,7 +939,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "602d3a11e7cb"
+     "firma": "790683fd5f61"
     },
     {
      "id": "vigilante",
@@ -952,7 +956,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-08T03:30",
+     "cuando": "2026-12-08T08:41",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -964,22 +968,6 @@
   }
  ],
  "arreglos": [
-  {
-   "id": "11202335-es-control",
-   "creado": "2026-11-20T23:35",
-   "empleado": "es/control",
-   "estado": "aplicado",
-   "auto": true,
-   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n049-primer-calor-aclimatacion: tema de actualidad vencido (más de 48 h)\n050-martes-13-no-viernes: tema de actualidad vencido (más de 48 h)\n051-leonidas-grano-arena: tema de actualidad vencido (más de 48 h)\n",
-   "firma": "a42a94baf0b2",
-   "actualizado": "2026-11-20T23:35",
-   "titulo": "Se apartaron 3 videos por vencimiento de las 48 h; recuperé 2 y dejé 1 apartado.",
-   "resumen": "La cola aparta sola los videos marcados \"de actualidad\" que pasan 48 h sin salir, y eso fue lo que pasó con los tres. Dos de ellos, el del primer calor (049) y el del martes 13 (050), tratan temas que no vencen, así que les saqué la marca de actualidad y los pasé a \"listo\". Van a salir en la cola normal. El de las Leónidas (051) quedó apartado, porque la lluvia de estrellas ya pasó y hoy no tiene sentido publicarlo. No cambié código ni reglas, porque el sistema funcionó como está diseñado.",
-   "commit": "53ebee5af8c4b54a94ef9afa4dd0f3900cc54c05",
-   "archivos": [
-    "videos/cola.json"
-   ]
-  },
   {
    "id": "11212225-es-chequeo",
    "creado": "2026-11-21T22:26",
@@ -1218,6 +1206,28 @@
    "actualizado": "2026-12-06T16:24",
    "titulo": "Bea frenó con razón el video del gas con jabón; lo dejé apartado y no cambié nada",
    "resumen": "Bea rechazó el video 113 dos veces porque la guía oficial de Argentina.gob.ar dice que ante olor a gas no hay que buscar el origen ni cerrar válvulas. El guion mandaba hacer las dos cosas. Es un tema de seguridad con fuentes que se contradicen, así que no lo rehice ni lo forcé. Sigue apartado y no se publica solo. La cola tiene otros 12 videos listos (de 083 a 114, sin el 113), así que no falta contenido."
+  },
+  {
+   "id": "12080129-es-chequeo",
+   "creado": "2026-12-08T01:29",
+   "empleado": "es/chequeo",
+   "estado": "aplicado",
+   "auto": true,
+   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 2 video(s): 116-luces-arbolito.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n113-perdida-gas-jabon: chequeo rechazado tras rescate: 'desde afuera' y 'distribuidora' atribuidos a Argentina.gob.ar, son de Chubb; sugerido: Argentina.gob.ar 'avisá a los servicios \n116-luces-arbolito: chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tres\nRegistro:\n110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone\n111-bateria-auto-parado: aprobado — Segunda ronda corregida: frase 5 ahora dice 'Lo típico es volver y prenderlo cinco minutos en el garage, y según el RAC eso difícilmente ayu\n112-corte-luz-desenchufar: aprobado — Todas las afirmaciones de seguridad (desenchufar, esperar unos minutos, protectores de tensión) están verificadas en la fuente primaria (not\n113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg\n114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re\n115-seis-siete: aproba",
+   "firma": "ae9fed757238",
+   "actualizado": "2026-12-08T01:30",
+   "titulo": "Corregí los dos videos frenados por Bea (113 y 116) y los devolví a producción.",
+   "resumen": "En el 116, el guion decía que las luces led gastan 75 % menos y \"cuatro a uno\". La fuente (energy.gov) dice 70 %, o sea diez a tres. Cambié el guion, el caption, la escena y las barras del dibujo. En el 113, el guion le atribuía a Argentina.gob.ar frases que son de Chubb (\"desde afuera\" y \"distribuidora\"). Lo reatribuí bien en el guion y en el caption. Ambos quedaron en estado \"produccion\". Todavía falta el chequeo de datos, que no puedo escribir yo, y también la voz y el render. En el 113 además hay que armar la escena. La próxima corrida de producción los retoma. Si el chequeo los aprueba, siguen hasta quedar listos.",
+   "commit": "28b9f99899ccd2c5f5cec2ce3e6c13468eb7642c",
+   "archivos": [
+    "motor/src/kit3d/objetos/LucesArbol.tsx",
+    "motor/src/videos/116-luces-arbolito/Video.tsx",
+    "videos/113-perdida-gas-jabon/caption.txt",
+    "videos/113-perdida-gas-jabon/guion.json",
+    "videos/116-luces-arbolito/caption.txt",
+    "videos/116-luces-arbolito/guion.json",
+    "videos/cola.json"
+   ]
   }
  ]
 }

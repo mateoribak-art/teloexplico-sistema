@@ -80,6 +80,7 @@ import { DURACION as DUR_114, FPS as FPS_114, PapaNoelCocaCola3D, Portada114 } f
 import { DURACION as DUR_115, FPS as FPS_115, SeisSiete3D, Portada115 } from "./videos/115-seis-siete/Video";
 import { DURACION as DUR_117, FPS as FPS_117, Obelisco3D, Portada117 } from "./videos/117-obelisco-31-dias/Video";
 import { DURACION as DUR_118, FPS as FPS_118, Lunfardo3D, Portada118 } from "./videos/118-lunfardo-laburo/Video";
+import { DURACION as DUR_119, FPS as FPS_119, PerroEdad3D, Portada119 } from "./videos/119-perro-siete-anios/Video";
 import { DURACION as DUR_107,FPS as FPS_107, AguinaldoMitad3D, Portada107 } from "./videos/107-aguinaldo-mitad/Video";
 import { DURACION as DUR_106, FPS as FPS_106, PerroPirotecnia3D, Portada106 } from "./videos/106-perro-pirotecnia/Video";
 import { DURACION as DUR_093, FPS as FPS_093, Quemadura3D, Portada093 } from "./videos/093-quemadura-manteca/Video";
@@ -161,6 +162,7 @@ import { DURACION as DUR_EN083, FPS as FPS_EN083, SnowTailpipeEn083, PortadaEn08
 import { DURACION as DUR_EN084, FPS as FPS_EN084, BurgerColorEn084, PortadaEn084 } from "./videos/en-084-burger-color/Video";
 import { DURACION as DUR_EN085, FPS as FPS_EN085, PreRinseDishesEn085, PortadaEn085 } from "./videos/en-085-pre-rinse-dishes/Video";
 import { DURACION as DUR_EN086, FPS as FPS_EN086, MicrowaveTubEn086, PortadaEn086 } from "./videos/en-086-microwave-tub/Video";
+import { DURACION as DUR_EN095, FPS as FPS_EN095, MoldesEn095, PortadaEn095 } from "./videos/en-095-baking-pan/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -325,6 +327,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p117-obelisco-31-dias" component={Portada117} width={ANCHO} height={ALTO} />
         <Composition id="h118-lunfardo-laburo" component={Lunfardo3D} durationInFrames={DUR_118} fps={FPS_118} width={ANCHO} height={ALTO} />
         <Still id="p118-lunfardo-laburo" component={Portada118} width={ANCHO} height={ALTO} />
+        <Composition id="h119-perro-siete-anios" component={PerroEdad3D} durationInFrames={DUR_119} fps={FPS_119} width={ANCHO} height={ALTO} />
+        <Still id="p119-perro-siete-anios" component={Portada119} width={ANCHO} height={ALTO} />
         <Composition id="h110-pan-dulce-italia" component={PanDulceItalia3D} durationInFrames={DUR_110} fps={FPS_110} width={ANCHO} height={ALTO} />
         <Still id="p110-pan-dulce-italia" component={Portada110} width={ANCHO} height={ALTO} />
         <Composition id="h109-celular-al-sol" component={CelularAlSol3D} durationInFrames={DUR_109} fps={FPS_109} width={ANCHO} height={ALTO} />
@@ -506,6 +510,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-086-microwave-tub" component={PortadaEn086} width={ANCHO} height={ALTO} />
         <Composition id="hen-087-unit-price" component={PrecioUnidadEn087} durationInFrames={DUR_EN087} fps={FPS_EN087} width={ANCHO} height={ALTO} />
         <Still id="pen-087-unit-price" component={PortadaEn087} width={ANCHO} height={ALTO} />
+        <Composition id="hen-095-baking-pan" component={MoldesEn095} durationInFrames={DUR_EN095} fps={FPS_EN095} width={ANCHO} height={ALTO} />
+        <Still id="pen-095-baking-pan" component={PortadaEn095} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />
