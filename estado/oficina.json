@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:03",
+ "actualizado": "2026-12-08T00:07",
  "oficinas": [
   {
    "clave": "es",
@@ -118,7 +118,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-07T20:11",
-     "hace": "hace 52 min",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 4 pasos · 2,414 tokens nuevos · 199,929 de caché · 1,119 escritos · equivale a US$ 0.58 de API",
       "2026-12-07 20:09 Arranca la producción (30 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -150,7 +150,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-07T21:03",
-     "hace": "recién",
+     "hace": "hace 3 h",
      "detalle": [
       "04/12 04:15 Termina Vera (ok).",
       "07/12 21:02 Arranca Vera (referentes).",
@@ -178,13 +178,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN t",
-     "cuando": "2026-12-06T18:26",
-     "hace": "hace 26 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navi",
+     "cuando": "2026-12-08T00:06",
+     "hace": "hace 1 min",
      "detalle": [
-      "04/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (Perfil 1-dic, no de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) precios navideños, reforma laboral, pobreza INDEC, 2027 -> economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "05/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto sin fecha de hoy). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Boca-Platense, pobreza, presupuesto 2027, aprobación del gobierno -> deportes/economía/política, no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
-      "06/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del finde largo (c5n/Meteored, sin fecha precisa de hoy; ya cubiertos 005/024/018/004); (b) tendencias de política/economía -> no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal."
+      "06/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del finde largo (c5n/Meteored, sin fecha precisa de hoy; ya cubiertos 005/024/018/004); (b) tendencias de política/economía -> no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
+      "08/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navideñas, Forbes 5-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) compras navideñas/aguinaldo/confianza del consumidor -> plata, sin \"¿por qué?\" ni dato oficial de hoy (aguinaldo ya en cola 107); (c) feriado 8-dic -> finde largo ya en cola (080). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -199,7 +199,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "f4226c746cbe"
+     "firma": "bcbb70d61af6"
     },
     {
      "id": "chequeo",
@@ -218,7 +218,7 @@
      "estado": "aviso",
      "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
      "cuando": "2026-12-07T19:33",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "110-pan-dulce-italia: aprobado — Segunda revisión con búsqueda web. Las correcciones de la ronda anterior están aplicadas en guion y caption. El origen milanés del panettone",
       "111-bateria-auto-parado: aprobado — Segunda ronda corregida: frase 5 ahora dice 'Lo típico es volver y prenderlo cinco minutos en el garage, y según el RAC eso difícilmente ayu",
@@ -254,7 +254,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-12-07T19:33",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -278,7 +278,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-07 19:33.",
      "cuando": "2026-12-07T19:33",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -302,7 +302,7 @@
      "estado": "ok",
      "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-07T19:33",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -326,7 +326,7 @@
      "estado": "ok",
      "resumen": "Último: 085-fideos-pared.",
      "cuando": "2026-12-07T19:34",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "07/12 12:32 084-florero-dengue publicado: https://www.instagram.com/reel/Dgpwf4wtvBR/",
       "07/12 12:33 084-florero-dengue publicado en Facebook: https://www.facebook.com/reel/1189583867075810/",
@@ -363,7 +363,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-07T19:34",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "06/12 19:33 083-brindis-copas https://youtube.com/shorts/u3JzQJQb0cE | privacidad: public",
       "06/12 19:33 083-brindis-copas paquete para TikTok/YouTube enviado",
@@ -395,7 +395,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-06T23:56",
-     "hace": "hace 21 h",
+     "hace": "hace 24 h",
      "detalle": [
       "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
       "2026-12-06 00:12 serie-argentina-1: listo control OK",
@@ -468,7 +468,7 @@
      "estado": "ok",
      "resumen": "07/12: 1275 seguidores",
      "cuando": "2026-12-07T04:53",
-     "hace": "hace 16 h",
+     "hace": "hace 19 h",
      "detalle": [
       "03/12: 1260 seguidores",
       "05/12: 1268 seguidores",
@@ -501,7 +501,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 116-luces-arbolito — chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tre",
-     "cuando": "2026-12-07T21:03",
+     "cuando": "2026-12-08T00:07",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 116-luces-arbolito — chequeo rechazado en el rescate: la fuente abierta (energy.gov) dice 70 %, no 75 %; rehacer con 70 % y cuenta diez a tre"
@@ -638,7 +638,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-07T20:31",
-     "hace": "hace 32 min",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 60 pasos · 106,151 tokens nuevos · 2,181,003 de caché · 24,606 escritos · equivale a US$ 1.36 de API",
       "2026-12-07 20:11 Arranca la producción (33 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
@@ -673,13 +673,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema ",
-     "cuando": "2026-12-07T00:00",
-     "hace": "hace 21 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1)",
+     "cuando": "2026-12-08T00:07",
+     "hace": "recién",
      "detalle": [
-      "05/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 5/12) solo devolvió notas de 2024/2025 sin boletín fechado de hoy. Descartados: (1) tormenta invernal del fin de semana: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): faltan 8 días, todavía no se vive; mejor para el radar del 11–12/12; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "06/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal, noticias de la semana) solo devolvió páginas del NWS sin fecha y notas de dic. 2025/ene. 2026. Descartados: (1) tormenta invernal del fin de semana: sin boletín fechado de hoy; (2) titulares del día (sarampión, Nvidia, aranceles, Corte Suprema, redistritación): salud sin ángulo de guardar/comentar, negocios, política; (3) Geminidas (13–14/12): faltan 7 días. Sin tema nuevo.",
-      "07/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema nuevo. Se produce propio: en-093-tire-tread (penny test)."
+      "07/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema nuevo. Se produce propio: en-093-tire-tread (penny test).",
+      "08/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped 2026 / Audio Twin: es tendencia pero sin ángulo de guardar/comentar explicable con ciencia (producto/entretenimiento); (3) dire wolves de Colossal, Zendaya/Holland, Nvidia hearing: ciencia ya vieja y discutida / chisme / política-negocios. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -688,7 +688,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "695550bc4230"
+     "firma": "4ab43d476fdc"
     },
     {
      "id": "chequeo",
@@ -707,7 +707,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-07T20:31",
-     "hace": "hace 32 min",
+     "hace": "hace 3 h",
      "detalle": [
       "en-086-microwave-tub: aprobado — Segunda revision independiente contra la pagina de Clemson Cooperative Extension HGIC (Microwave Food Safety), leida en esta pasada. Todas l",
       "en-087-unit-price: aprobado — Todas las afirmaciones son aritmética verificable o hechos generales de consumo con fuente de EE. UU.; los precios están presentados como hi",
@@ -740,7 +740,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-07T20:31",
-     "hace": "hace 32 min",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -764,7 +764,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-07 20:31.",
      "cuando": "2026-12-07T20:31",
-     "hace": "hace 32 min",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -788,7 +788,7 @@
      "estado": "ok",
      "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-07T20:31",
-     "hace": "hace 32 min",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -812,7 +812,7 @@
      "estado": "ok",
      "resumen": "Último: en-059-generator-garage.",
      "cuando": "2026-12-07T19:36",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "06/12 19:35 en-057-tip-math en la bandeja de TikTok",
       "06/12 19:35 en-057-tip-math paquete para TikTok/YouTube enviado",
@@ -849,7 +849,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-07T19:36",
-     "hace": "hace 1 h",
+     "hace": "hace 4 h",
      "detalle": [
       "06/12 12:36 en-056-smoke-alarm en la bandeja de TikTok",
       "06/12 12:36 en-056-smoke-alarm paquete para TikTok/YouTube enviado",
@@ -919,7 +919,7 @@
      "estado": "ok",
      "resumen": "07/12: 6 seguidores",
      "cuando": "2026-12-07T04:54",
-     "hace": "hace 16 h",
+     "hace": "hace 19 h",
      "detalle": [
       "03/12: 6 seguidores",
       "05/12: 6 seguidores",
@@ -952,7 +952,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-07T21:03",
+     "cuando": "2026-12-08T00:07",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
