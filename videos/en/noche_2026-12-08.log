@@ -18,3 +18,15 @@ Permisos negados (1):
 2026-12-08 04:35 Render de en-095-baking-pan (sin Claude).
 2026-12-08 04:43 en-095-baking-pan: listo (render sin Claude)
 2026-12-08 04:43 Termina la producción (ok).
+2026-12-08 12:02 Arranca la producción (36 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Resumen:
+- **Listo para render:** `en-096-moldy-cheese` (queso con moho: al duro se le cortan 1 pulgada y al blando o rallado se lo tira; fuente USDA FSIS). Quedó en estado `render` y lo renderiza `producir.py`. Chequeo aprobado en el 2.º intento, porque el 1.º rechazó el pan, "alérgicos, tirá todo" y "everything else, toss", que saqué. Voz de 43 s, `tsc` limpio, cuadros revisados.
+- **Rescates:** no había videos apartados por "chequeo rechazado", así que no rescaté ninguno.
+- **Pendiente:** el chequeo no pudo leer el texto primario de USDA, porque fsis.usda.gov dio 403. Se apoyó en LSU, Clemson, Ohio State y UC, que citan a USDA. El render y el control de `producir.py` todavía no corrieron.
+Uso: 52 pasos · 87,479 tokens nuevos · 2,171,863 de caché · 18,880 escritos · equivale a US$ 1.27 de API
+Permisos negados (2):
+  Bash: {"command": "mkdir -p /tmp/pdfw && cp /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/c4f4a44e-a425-498b-90ba-
+  Bash: {"command": "mkdir -p /tmp/pdfx && cp /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/c4f4a44e-a425-498b-90ba-
+2026-12-08 12:10 Render de en-096-moldy-cheese (sin Claude).
+2026-12-08 12:16 en-096-moldy-cheese: listo (render sin Claude)
+2026-12-08 12:16 Termina la producción (ok).

@@ -1,0 +1,28 @@
+{
+  "titulo": "Moldy cheese: cut it off only if it's hard",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "regla para guardar + situación que el que mira vive (seguridad)",
+  "pilar": "cocina",
+  "destinatario": "se lo manda alguien a su amigo que corta el moho del queso rallado y se lo come igual",
+  "regla_guardable": "Hard cheese with mold: cut at least one inch around and below it. Soft, shredded, crumbled or sliced cheese: throw it out.",
+  "interaccion": {
+    "guardar": "Hard cheese: cut 1 inch around and below the mold. Soft, shredded, crumbled or sliced cheese: toss it.",
+    "comentar": "Do you cut the mold off and eat it anyway? Yes or no?"
+  },
+  "fuentes": [
+    "USDA FSIS, Molds on Food: Are They Dangerous? (via Clemson HGIC, Handling of Cheese)"
+  ],
+  "frases": [
+    {"texto": "There's green mold on your cheese, and you're about to cut it off and eat the rest.", "estilo": "Dry, direct, to the camera."},
+    {"texto": "Sometimes that works. Sometimes it doesn't.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "The U.S.D.A. says hard cheese is dense, so mold roots can't penetrate far into it.", "estilo": "Informative, clear."},
+    {"texto": "Cut off at least one inch around and below the spot, and keep the knife out of the mold.", "estilo": "Clear, practical."},
+    {"texto": "But soft cheese, and shredded, crumbled, or sliced cheese? Throw it out.", "estilo": "Firm, clear."},
+    {"texto": "The mold can be growing below the surface, where you can't see it.", "estilo": "Informative, clear."},
+    {"texto": "Heads up: some molds can cause allergic reactions and breathing problems, so don't sniff moldy food.", "estilo": "Calm, honest."},
+    {"texto": "Save this: hard cheese, cut one inch. Soft or shredded cheese, toss.", "estilo": "Practical, friendly."},
+    {"texto": "Do you cut the mold off and eat it anyway? Yes or no?", "estilo": "Curious, friendly."},
+    {"texto": "Send this to the friend who picks the mold off the cheese.", "estilo": "Playful and funny."}
+  ]
+}

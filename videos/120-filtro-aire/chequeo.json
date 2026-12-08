@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segundo chequeo independiente con las dos paginas de ENERGY STAR abiertas. Todas las afirmaciones de plata/energia y de recomendacion de mantenimiento estan verificadas y atribuidas con exactitud a ENERGY STAR; el matiz sobre sistemas centrales/bombas de calor y el split esta presente. Ninguna afirmacion falsa, dudosa ni probable. Observacion menor: la pagina de verano dice que un filtro sucio 'slow down air flow and make the system work harder... wasting energy'; la lista de mantenimiento dice 'once a month' para 'central air conditioner, furnace, and/or heat pump'.",
+  "afirmaciones": [
+    {
+      "texto": "ENERGY STAR es el programa de eficiencia energetica de Estados Unidos (guion/caption; fuentes: respaldado por el gobierno, EPA y DOE)",
+      "fuente": "https://www.energystar.gov/about (government-backed symbol for energy efficiency, administered by EPA); https://www.energy.gov/cmei/buildings/energy-star y https://www.energystar.gov/about/how-energy-star-works (programa conjunto EPA/DOE; en 2026 el liderazgo esta en transicion a DOE)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Un filtro sucio frena el paso del aire.",
+      "fuente": "energystar.gov/products/heating_cooling/keep_your_cool_and_save_your_money_summer: 'A dirty air filter will slow down air flow and make the system work harder to keep you cool—wasting energy.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con menos aire pasando, el equipo trabaja más y desperdicia energía.",
+      "fuente": "Misma pagina de ENERGY STAR (make the system work harder ... wasting energy); la lista de mantenimiento agrega 'A dirty filter can increase energy costs'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "ENERGY STAR recomienda revisar los filtros todos los meses.",
+      "fuente": "energystar.gov (verano): 'Make sure you check your system's air filters every month.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "ENERGY STAR recomienda revisar el filtro una vez por mes (regla guardable / Guardalo).",
+      "fuente": "energystar.gov/saveathome/heating-cooling/maintenance-checklist: 'Inspect, clean, or change air filters ... once a month' en 'central air conditioner, furnace, and/or heat pump'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "ENERGY STAR habla de sistemas de aire central y bombas de calor.",
+      "fuente": "Lista de mantenimiento de ENERGY STAR (central air conditioner, furnace, and/or heat pump); la pagina de verano ubica el consejo bajo el sistema de refrigeracion, tras la vineta de bomba de calor y aire central",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo sacarlo.",
+      "fuente": "Consejo practico, no afirmacion fáctica sobre ENERGY STAR; consistente con la recomendacion de consultar al fabricante/contratista (la lista dice 'Your contractor can show you how to do this'). Sin fuente primaria necesaria: no atribuye nada a ENERGY STAR",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: ENERGY STAR (EPA/DOE), 'Keep Your Cool and Save Your Money this Summer' y lista de mantenimiento (caption).",
+      "fuente": "Titulos y paginas confirmados en energystar.gov; EPA/DOE confirmado en energy.gov y energystar.gov/about/how-energy-star-works",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Vas a prender el aire este verano sin mirarle el filtro / es algo que conviene mirar / preguntas y llamados a compartir",
+      "fuente": "Gancho retorico y preguntas; sin afirmacion fáctica verificable. 'Conviene mirar' respaldado por las paginas de ENERGY STAR",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
