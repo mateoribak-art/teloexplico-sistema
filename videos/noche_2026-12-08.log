@@ -6,3 +6,11 @@ Uso: 23 pasos · 18,996 tokens nuevos · 1,435,280 de caché · 7,713 escritos �
 2026-12-08 01:47 Render de 118-lunfardo-laburo (sin Claude).
 2026-12-08 01:57 118-lunfardo-laburo: listo (render sin Claude)
 2026-12-08 01:57 Termina la producción (ok).
+2026-12-08 04:19 Arranca la producción (31 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `119-perro-siete-anios` ("¿Un año de perro son siete humanos?", guía AVMA para un perro mediano: 15, 9 y 5). El chequeo lo aprobó a la primera. La voz salió de 42,4 s, con las 114 palabras del guion oídas. El tsc pasó sin errores y hice 2 vueltas de cuadros. Falta el render, que hace `producir.py`.
+- **Apartados, sin rescate:** `113-perro-segundo-intento` no existe. Los que quedaron apartados son `113-perdida-gas-jabon` y `116-luces-arbolito`: ya habían gastado su único rescate y el chequeo los rechazó. Estaban en `produccion` y los pasé a `apartado`. El resto de los apartados (038, 042, 044, 051, 083) no es por chequeo rechazado.
+- **Segundo video no producido:** ya hay unos 30 listos en la cola, así que no hacía falta otro. Una limitación: el PDF del póster de la AVMA devolvió 404, y la atribución se confirmó por UC Davis y AKC.
+Uso: 29 pasos · 22,639 tokens nuevos · 1,501,700 de caché · 9,196 escritos · equivale a US$ 1.19 de API
+2026-12-08 04:24 Render de 119-perro-siete-anios (sin Claude).
+2026-12-08 04:30 119-perro-siete-anios: listo (render sin Claude)
+2026-12-08 04:30 Termina la producción (ok).

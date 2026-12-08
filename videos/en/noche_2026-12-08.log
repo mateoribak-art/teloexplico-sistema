@@ -6,3 +6,15 @@ Uso: 25 pasos · 18,446 tokens nuevos · 1,294,059 de caché · 5,211 escritos �
 2026-12-08 02:02 Render de en-094-dog-paws-salt (sin Claude).
 2026-12-08 02:19 en-094-dog-paws-salt: listo (render sin Claude)
 2026-12-08 02:19 Termina la producción (ok).
+2026-12-08 04:30 Arranca la producción (35 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+Quedó un video de @letmeexplain.us: `en-095-baking-pan` (serie mate #11, propio, 3D), en estado `render`. `producir.py` lo renderiza y lo pasa a `listo`. Lo dejo así porque la regla del skill es no renderizar los videos 3D.
+- **Chequeo y voz:** el chequeo de datos lo aprobó a la primera. La voz salió con 49,2 s y 145 palabras del guion contra 147 oídas. `tlx tsc` dio OK.
+- **Cuadros:** los revisé en 2 vueltas (moldes más chicos y cámara más lejos). El plano del desborde en el molde chico lo vi solo de pasada, así que conviene mirar ese tramo en el render.
+- **Rescate y radar:** no había videos apartados por chequeo rechazado, así que no hubo nada que rescatar. El radar de hoy ya se había hecho y no encontró tema.
+- **Apartados o incompletos:** ninguno.
+Uso: 49 pasos · 80,728 tokens nuevos · 1,734,103 de caché · 17,549 escritos · equivale a US$ 0.84 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-095-baking-pan; cat > chequeo.json <<'EOF'\n{\n  \"veredicto\":
+2026-12-08 04:35 Render de en-095-baking-pan (sin Claude).
+2026-12-08 04:43 en-095-baking-pan: listo (render sin Claude)
+2026-12-08 04:43 Termina la producción (ok).

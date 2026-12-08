@@ -105,6 +105,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 - [usada → en-043-coffee-math] How much does a daily $5 coffee add up to in a year? (cuenta simple, sin consejo financiero)
 - [usada → en-057-tip-math] Figure a 20% tip in your head: slide the decimal, double it (aritmética; own)
 - [usada → en-021-other-line] Why the line next to you always seems faster (math of queues)
+- [usada → en-095-baking-pan] Recipe says 9x13 and you own an 8x8: multiply the sides, match the square inches (King Arthur, Almanac; own)
 
 ## Temas de EE. UU. — serie: ciencia (Everyday science)
 - [usada → en-093-tire-tread] Penny/quarter tire tread test: 2/32 and 4/32 in (NHTSA 1996, AAA, Discount Tire; own)
