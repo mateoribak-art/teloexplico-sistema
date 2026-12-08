@@ -11,6 +11,21 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 
 export const FONDO = { centro: "#1b2a4a", borde: "#05070d" };
 
+/** 8/12 (auditoría de referentes): el mismo azul noche en todos los videos hacía que se vieran iguales en el feed.
+ *  Cada pilar tiene su tono; todos son oscuros (el objeto y el texto blanco siguen resaltando).
+ *  `medio` es el anillo intermedio del degradé. Sin `tono` queda el azul de siempre. */
+export const TONOS = {
+  noche: { centro: "#1b2a4a", medio: "#0d1528", borde: "#05070d" },
+  cocina: { centro: "#4a2a1b", medio: "#28140d", borde: "#0d0705" }, // terracota
+  casa: { centro: "#16403f", medio: "#0b2524", borde: "#040c0c" }, // verde agua
+  salud: { centro: "#1c4232", medio: "#0e241b", borde: "#050d09" }, // verde
+  argentina: { centro: "#1d3f63", medio: "#0f2238", borde: "#050b13" }, // celeste profundo
+  auto: { centro: "#3a1d24", medio: "#1f0e13", borde: "#0b0507" }, // bordó
+  plata: { centro: "#3d3714", medio: "#211d0a", borde: "#0b0a04" }, // dorado oscuro
+  mascotas: { centro: "#2e2147", medio: "#181026", borde: "#08050d" }, // violeta
+} as const;
+export type Tono = keyof typeof TONOS;
+
 const Entorno: React.FC = () => {
   const { gl, scene } = useThree();
   useLayoutEffect(() => {
@@ -64,11 +79,12 @@ const Polvo: React.FC<{ cantidad?: number }> = ({ cantidad = 26 }) => {
 };
 
 /** `fondo={false}`: solo el objeto sobre transparente (portadas). */
-export const Estudio: React.FC<{ children: React.ReactNode; fov?: number; fondo?: boolean }> = ({ children, fov = 28, fondo = true }) => {
+export const Estudio: React.FC<{ children: React.ReactNode; fov?: number; fondo?: boolean; tono?: Tono }> = ({ children, fov = 28, fondo = true, tono = "noche" }) => {
   const { width, height } = useVideoConfig();
+  const T = TONOS[tono];
   return (
     <AbsoluteFill
-      style={fondo ? { background: `radial-gradient(ellipse 85% 60% at 50% 42%, ${FONDO.centro} 0%, #0d1528 55%, ${FONDO.borde} 100%)` } : undefined}
+      style={fondo ? { background: `radial-gradient(ellipse 85% 60% at 50% 42%, ${T.centro} 0%, ${T.medio} 55%, ${T.borde} 100%)` } : undefined}
     >
       {fondo && <Polvo />}
       <ThreeCanvas

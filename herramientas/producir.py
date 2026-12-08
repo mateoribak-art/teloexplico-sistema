@@ -3,7 +3,7 @@
 Uso: python -I producir.py produccion | radar | comentarios | hay-trabajo <modo>
 
 - produccion: si hay menos de META videos listos, Claude produce hasta 2 con el skill producir-video.
-  Si sobran, en el turno de la mañana corre solo el radar de actualidad.
+  Si sobran, el turno de la mañana produce 1 igual (sale al mediodía siguiente, ver cola.proximo_listo).
 - radar: el skill radar-actualidad (produce en el momento si encuentra un tema del día).
 - comentarios: si hay comentarios nuevos, Claude los responde (skill responder-comentarios).
 - hay-trabajo <modo>: imprime "si" o "no" sin gastar nada (la nube lo usa para no instalar el motor al divino botón).
@@ -114,6 +114,25 @@ def pedido_pendiente():
     return bool(seccion and re.search(r'^- \[ \]', seccion.group(0), re.M))
 
 
+def ritmo_seguidores():
+    """8/12: el ritmo REAL (los turnos copiaban "~22/día" de objetivo.json sin medir: el real era 6)."""
+    try:
+        seg = json.load(open(os.path.join(V, 'metricas.json'), encoding='utf-8'))['cuenta']
+        obj = json.load(open(os.path.join(V, 'objetivo.json'), encoding='utf-8'))
+        dias = sorted(seg)
+        hoy, antes = dias[-1], next((d for d in reversed(dias) if (datetime.date.fromisoformat(dias[-1]) - datetime.date.fromisoformat(d)).days >= 7), dias[0])
+        n_dias = max(1, (datetime.date.fromisoformat(hoy) - datetime.date.fromisoformat(antes)).days)
+        real = (seg[hoy]['seguidores'] - seg[antes]['seguidores']) / n_dias
+        faltan_dias = max(1, (datetime.date.fromisoformat(obj['fecha']) - datetime.date.fromisoformat(hoy)).days)
+        hace_falta = (obj['meta_seguidores'] - seg[hoy]['seguidores']) / faltan_dias
+        return ("\n\n" f"SEGUIDORES MEDIDOS HOY (no los recalcules ni copies otro número): {seg[hoy]['seguidores']} al {hoy}; "
+                f"ritmo real de los últimos {n_dias} días: {real:+.1f} por día; hace falta {hace_falta:+.1f} por día para "
+                f"{obj['meta_seguidores']} el {obj['fecha']}. {'VAMOS ATRÁS: usá un formato que ya trajo seguidores.' if real < hace_falta else 'Vamos bien.'} "
+                f"Anotá estos números tal cual en produccion.log.")
+    except Exception as e:  # nunca frena la producción
+        return '\n\n' f'(No se pudo medir el ritmo de seguidores: {str(e)[:80]})'
+
+
 def comentarios_nuevos():
     r = subprocess.run([PY, '-I', 'comentarios.py', 'contar'], cwd=H, capture_output=True, text=True, encoding='utf-8', errors='replace')
     return int(r.stdout.strip()) if r.stdout.strip().isdigit() else -1
@@ -222,15 +241,11 @@ def produccion():
         if not manana():
             escribir(log, f'Hay {n} videos listos (meta {META}): no hace falta producir ahora.')
             return producir_carrusel(log)
-        # sobran videos comunes, pero el tema del momento no espera: solo se corre el radar
-        escribir(log, f'Hay {n} videos listos: no hace falta producir hoy. Corre solo el radar de actualidad.')
-        ok = claude(RADAR, log, 90, MODELO_RADAR)
-        escribir(log, f'Termina el radar ({"ok" if ok else "con problemas"}).')
-        producir_carrusel(log)
-        return aviso_noche()
-    escribir(log, f'Arranca la producción ({n} listos en la cola, meta {META}' + ('; hay un pedido de Mateo sin hacer' if n >= META else '') + ').')
+        # 8/12 (Mateo "activá todo"): aunque sobren, la mañana produce 1 con las reglas nuevas; el publicador saca
+        # el más nuevo al mediodía (cola.proximo_listo(mas_nuevo)), así que sale al día siguiente y la cola baja 1 por día
+    escribir(log, f'Arranca la producción ({n} listos en la cola, meta {META}' + ('; hay un pedido de Mateo sin hacer' if pedido else '; turno de la mañana: 1 video nuevo' if n >= META else '') + ').')
     renderizar_pendientes(log)  # quedó alguno de un turno anterior
-    ok = claude(PEDIDO, log, 110)
+    ok = claude(PEDIDO + ritmo_seguidores(), log, 110)
     renderizar_pendientes(log)
     if not ok:
         plan_b(log)

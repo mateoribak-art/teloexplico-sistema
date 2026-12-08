@@ -84,20 +84,28 @@ def es_3d(slug):
     return os.path.exists(tsx) and 'kit3d' in open(tsx, encoding='utf-8').read()
 
 
-def proximo_listo(preferir_3d=None):
-    """Primero los temas del momento (todavía vigentes); después el listo más viejo.
-    Mezcla de Mateo (27/10, hasta que todo sea 3D): `preferir_3d` True/False elige primero los listos de ese tipo;
-    si no hay de ese tipo, sale el otro (mejor un 2D que un turno vacío)."""
+def proximo_listo(mas_nuevo=False):
+    """Orden (8/12, Mateo "activá todo"): 1) temas del momento vigentes; 2) videos con fecha propia (`vence`)
+    que vencen en 5 días o menos, el más urgente primero; 3) `mas_nuevo` True (turno del mediodía): el último
+    que quedó listo, para que lo aprendido salga al día siguiente; False (noche): el más viejo, que vacía la cola.
+    Ya todo es 3D: la mezcla 3D/2D del 27/10 quedó sin efecto."""
     listos = [v for v in cargar() if v['estado'] == 'listo']
     for v in listos:
         if vencido(v):
-            cambiar_estado(v['slug'], 'apartado', f'tema de actualidad vencido (más de {VIGENCIA_ACTUALIDAD_H} h)')
+            cambiar_estado(v['slug'], 'apartado', 'se pasó su fecha' if v.get('vence') else f'tema de actualidad vencido (más de {VIGENCIA_ACTUALIDAD_H} h)')
     listos = [v for v in cargar() if v['estado'] == 'listo']
-    if preferir_3d is not None:
-        del_tipo = [v for v in listos if es_3d(v['slug']) == preferir_3d]
-        listos = del_tipo or listos
-    v = next((v for v in listos if v.get('prioridad') == 'actualidad'), None) or (listos[0] if listos else None)
-    return primero_de_su_serie(v, listos)
+    if not listos:
+        return None
+    v = next((v for v in listos if v.get('prioridad') == 'actualidad'), None)
+    if v:
+        return primero_de_su_serie(v, listos)
+    pronto = datetime.datetime.now() + datetime.timedelta(days=5)
+    con_fecha = sorted((v for v in listos if v.get('vence') and datetime.datetime.fromisoformat(v['vence']) <= pronto), key=lambda v: v['vence'])
+    if con_fecha:
+        return con_fecha[0]
+    if mas_nuevo:
+        return max(listos, key=lambda v: v['historial'][-1]['cuando'])  # sin orden de serie: si no, vuelve a salir el viejo
+    return primero_de_su_serie(listos[0], listos)
 
 
 def primero_de_su_serie(v, listos):

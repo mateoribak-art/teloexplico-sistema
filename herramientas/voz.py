@@ -18,6 +18,7 @@ import cuenta  # noqa: E402
 KEY = os.path.join(RAIZ, 'secretos', 'gemini_key.txt')
 MODELO = 'gemini-3.8-flash-tts'
 PAUSA_MAX = 0.5
+TOPE_PALABRAS = 110  # 8/12: unos 40 s de voz; más largo se frena antes de pedir la voz (--sin-tope para saltearlo)
 
 
 def ff(*args):
@@ -190,6 +191,14 @@ def main(slug):
     publico = os.path.join(RAIZ, 'motor', 'public', slug)
     os.makedirs(publico, exist_ok=True)
     frases = json.load(open(os.path.join(carpeta, 'guion.json'), encoding='utf-8'))['frases']
+
+    # 8/12, tope duro: la gente mira ~13 s y los guiones venían de 130 a 160 palabras (45 a 52 s).
+    # Se frena ANTES de gastar un pedido de Gemini (son 10 por día entre las dos cuentas).
+    palabras = sum(len(f['texto'].split()) for f in frases)
+    if palabras > TOPE_PALABRAS and '--sin-tope' not in sys.argv:
+        print(f'GUION LARGO: {palabras} palabras (tope {TOPE_PALABRAS}, unos 40 s). Recortá frases de guion.json '
+              f'(una idea, un dato) y volvé a correr voz.py. No se generó voz.')
+        sys.exit(3)
 
     crudo = os.path.join(carpeta, 'voz_cruda.wav')
     if not os.path.exists(crudo) or '--regenerar' in sys.argv:

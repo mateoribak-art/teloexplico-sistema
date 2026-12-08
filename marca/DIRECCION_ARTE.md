@@ -55,6 +55,12 @@ Nivel a alcanzar: `referencias/competencia_*.png` (@posta.explica, solo como var
 - **Pasos numerados** (`Paso`: "1 · el calor sube", "2 · arriba hace frío"…) en las escenas del mecanismo: dan sensación de progreso (lo hace @1action1reaction, ver AUDITORIA_REFERENCIAS.md).
 - **Sonido en cada cambio**: whoosh al mover la cámara, tic al empezar a contar, ding al llegar al número, sello en los sellos.
 
+## Piezas nuevas del 8/12 (auditoría de la competencia, kit3d)
+- `Gancho3D` (kit3d/textos.tsx): titular enorme desde el cuadro 0 con la afirmación con costo; `*palabra*` en rojo gigante. Sin chips arriba mientras está.
+- `Fuente3D`: la fuente escrita, chiquita, abajo a la izquierda. En la voz no se nombran instituciones.
+- `<Estudio tono="cocina|casa|salud|argentina|auto|plata|mascotas|noche">`: cada pilar con su color de fondo (oscuros todos).
+- `Cierre3D` con `mandar` + `guardar` + `comentar`: las tres acciones con su ícono.
+- Encuadre: sujeto centrado y grande en el tercio del medio, nunca cortado por el borde; algo cambia cada 1,5 a 3 s, con su efecto de sonido.
 ## Biblioteca de objetos (motor/src/kit/biblioteca.tsx) — usar SIEMPRE antes que dibujar
 Lámina: `referencias/biblioteca.png`. `Nube` (con `tormenta`), `Sol`, `Heladera` (`abierta` 0→1, `contenido`), `Olla` (`tapa`, `liquido`),
 `Sarten` (con comida adentro), `Bife` (`coccion`, `marcas`), `Persona` (`gesto`, `pelo`, `remera`, `mira`, `senala`), `Anafe` (`fuego`),

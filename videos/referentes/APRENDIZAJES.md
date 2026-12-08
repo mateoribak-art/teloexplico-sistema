@@ -80,6 +80,13 @@ Las cifras de "x" son veces la mediana de likes de esa cuenta: proyecto_atom 777
 
 **Autocrítica (30/10, ratificada 5/11 y 30/11):** nos faltan: fondo oscuro, capa de datos en pantalla, fuente con año y lugar en la escena, un reto o una cuenta que se resuelve a la vista, y un cierre que sea una pantalla de "mandáselo". El estilo "cuaderno pop" es otra estética, no es peor, pero hoy no compite en ese estante; probar versión oscura (ver regla en producir-video).
 
+## Auditoría del 8/12 (Claude con vidIQ, pedido de Mateo)
+- **proyecto_atom hizo nuestros mismos temas** y explotó: calentar el auto 16,2 M (nuestro 076: 1.182 de alcance), afeitarse y la barba 4,2 M (nuestro 074: 1.185), poner solo la P en bajada 4,1 M, cargar nafta después del clic 2,9 M. El pilar **auto** es el que más rompe en la competencia de habla hispana.
+- Lo que hacen distinto (visto cuadro por cuadro): gancho con **costo** en 2.ª persona y en titular grande desde el cuadro 0 ("Calentar tu auto 5 minutos lo DAÑA"); la respuesta recién en la mitad (seg. 36 de 63), no en la frase 2; **fuentes solo escritas** (posta.explica: "DGT, 5/7/2022" abajo a la izquierda), nunca dichas; algo cambia cada 1,5 a 3 s con efecto de sonido; cortes al "por dentro" (rayos X del mecanismo); cierre con guardar + mandar + comentar "sí o no".
+- Duran 60 a 67 s y retienen igual: el largo no los mata porque el gancho es fuerte. Nosotros, con 13 s vistos de promedio, todavía no: tope de 110 palabras hasta que la retención suba.
+- Argentina, últimos 30 días: frases y dichos explicados en animación (@lohabiasoido "no hay tu tía" 161 mil, 5x), naturaleza argentina (@centro_nativo palo borracho 228 mil, 21x), datos de la vida cotidiana con número fuerte (@elmundo_2.0 alcoholemia 60 mil, 28x).
+- EE. UU., últimos 30 días: "YOUR DAD'S HEALTH ADVICE: MYTH OR FACT" 166 mil, "why MAN FLU" 358 mil, "why time flies" 155 mil (104x), "things EVERY adult should know" 183 mil. Serie con nombre + algo sobre VOS o alguien que conocés.
+- Las reglas que salen de esto están en los skills (producir-video y producir-video-en, "REGLAS DEL 8/12").
 ## Prohibido copiar
 Los temas exactos (embotellamiento fantasma, radar de tramo, mojarse corriendo, reto del marco de la puerta), frases, personajes ni el look reconocible de una cuenta. Si ya lo hicieron, otro ángulo.
 

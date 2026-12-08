@@ -7,7 +7,7 @@ Uso: python -I turno_local.py produccion | publicar
 - publicar: publicador.py para español y para inglés (cada uno con su cola y sus turnos 12:30 y 19:30).
 Reemplaza a producir_noche.ps1, que no renderizaba los 3D ni trabajaba para @letmeexplain.us.
 """
-import ctypes, datetime, os, subprocess, sys
+import ctypes, datetime, os, subprocess, sys, tempfile
 
 H = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(H)
@@ -22,9 +22,14 @@ def escribir(msg):
 
 def correr(args, cuenta, minutos):
     env = dict(os.environ, TLX_CUENTA=cuenta)
+    # 8/12: salida a un archivo y no a una tubería. git push deja vivo el gestor de credenciales con la tubería
+    # abierta y subprocess esperaba hasta el corte de 15 min aunque sincronizar.py ya hubiera terminado.
     try:
-        r = subprocess.run([PY, '-I'] + args, cwd=H, env=env, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=minutos * 60)
-        escribir(f'[{cuenta}] {" ".join(args)} -> código {r.returncode} {(r.stdout + r.stderr).strip()[-300:]}')
+        with tempfile.TemporaryFile() as salida:
+            r = subprocess.run([PY, '-I'] + args, cwd=H, env=env, stdout=salida, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, timeout=minutos * 60)
+            salida.seek(0)
+            texto = salida.read().decode('utf-8', errors='replace')
+        escribir(f'[{cuenta}] {" ".join(args)} -> código {r.returncode} {texto.strip()[-300:]}')
     except subprocess.TimeoutExpired:
         escribir(f'[{cuenta}] {" ".join(args)} -> cortado a los {minutos} min')
 

@@ -186,10 +186,25 @@ const Avion: React.FC<{ tam: number }> = ({ tam }) => (
   </svg>
 );
 
+/** Marcador de "guardar" de Instagram. */
+const Marcador: React.FC<{ tam: number }> = ({ tam }) => (
+  <svg width={tam} height={tam} viewBox="0 0 24 24" fill="none" stroke={ACENTO} strokeWidth={2.2} strokeLinejoin="round">
+    <path d="M6 3h12v18l-6-5-6 5z" />
+  </svg>
+);
+
+/** Globito de "comentar". */
+const Globo: React.FC<{ tam: number }> = ({ tam }) => (
+  <svg width={tam} height={tam} viewBox="0 0 24 24" fill="none" stroke={ACENTO} strokeWidth={2.2} strokeLinejoin="round">
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5A8.5 8.5 0 1 1 21 11.5z" />
+  </svg>
+);
+
 /** Cierre: invita a seguir la serie (mismo texto que el cierre 2D del kit, 26/10), corto para no romper el loop.
  *  `mandar` (27/10, referentes): repite en pantalla el "Mandáselo al que…" del guion, con un toque al avioncito de compartir. */
 export const DUR_CIERRE_3D = 42;
-export const Cierre3D: React.FC<{ desde: number; mandar?: string }> = ({ desde, mandar }) => {
+// 8/12: `guardar` y `comentar` (opcionales) suman las otras dos acciones debajo, con su ícono (proyecto_atom cierra con las tres).
+export const Cierre3D: React.FC<{ desde: number; mandar?: string; guardar?: string; comentar?: string }> = ({ desde, mandar, guardar, comentar }) => {
   const frame = useCurrentFrame();
   const cap = useCapitulo();
   const cuenta = useCuenta();
@@ -220,6 +235,18 @@ export const Cierre3D: React.FC<{ desde: number; mandar?: string }> = ({ desde, 
           <div style={{ maxWidth: 900, textAlign: "center", fontFamily: display, fontWeight: 800, fontSize: 62, lineHeight: 1.12, letterSpacing: -1, color: "#fff", textShadow: "0 4px 18px rgba(0,0,0,0.65)" }}>
             <span style={{ color: ACENTO }}>{primera}</span> {resto.join(" ")}
           </div>
+          {[guardar && { icono: <Marcador tam={40} />, texto: guardar }, comentar && { icono: <Globo tam={40} />, texto: comentar }]
+            .filter(Boolean)
+            .map((fila, i) => {
+              const f = fila as { icono: React.ReactNode; texto: string };
+              const e = interpolate(frame, [desde + 10 + i * 6, desde + 18 + i * 6], [0, 1], clamp);
+              return (
+                <div key={i} style={{ opacity: e, transform: `translateY(${(1 - e) * 14}px)`, display: "flex", alignItems: "center", gap: 18, maxWidth: 860, fontFamily: display, fontWeight: 700, fontSize: 40, color: "rgba(255,255,255,0.92)" }}>
+                  {f.icono}
+                  <span>{f.texto}</span>
+                </div>
+              );
+            })}
           <div style={{ fontFamily: mono, fontSize: 30, letterSpacing: 1, color: "rgba(255,255,255,0.75)" }}>
             {cap ? seguirPara(cuenta, cap.n + 1) : `${cuenta.usuario} · ${cuenta.lema}`}
           </div>
@@ -259,5 +286,67 @@ export const Cierre3D: React.FC<{ desde: number; mandar?: string }> = ({ desde, 
         )}
       </div>
     </AbsoluteFill>
+  );
+};
+
+/** 8/12 (auditoría de referentes: proyecto_atom 16 M, posta.explica 1,4 M). Titular GRANDE del gancho desde el cuadro 0:
+ *  la afirmación con costo ("Calentar el auto 5 minutos lo DAÑA"), no la pregunta neutra ni la respuesta.
+ *  `lineas`: 1 a 3 renglones cortos; la palabra entre *asteriscos* va enorme y en `color` (rojo por defecto).
+ *  Entra de golpe (sin fundido, así el primer cuadro ya lo muestra) y sale con un corte hacia arriba en `hasta`. */
+export const ROJO = "#FF4D4D";
+export const Gancho3D: React.FC<{ lineas: string[]; hasta: number; color?: string; y?: number }> = ({ lineas, hasta, color = ROJO, y = 250 }) => {
+  const frame = useCurrentFrame();
+  if (frame >= hasta + 8) return null;
+  const golpe = interpolate(frame, [0, 4, 8], [1.12, 0.97, 1], clamp);
+  const salida = interpolate(frame, [hasta, hasta + 8], [0, 1], clamp);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div
+        style={{
+          position: "absolute",
+          top: y,
+          left: 60,
+          right: 60,
+          textAlign: "center",
+          fontFamily: display,
+          fontWeight: 900,
+          lineHeight: 1.02,
+          letterSpacing: -2,
+          color: "#fff",
+          opacity: 1 - salida,
+          transform: `translateY(${-60 * salida}px) scale(${golpe})`,
+          textShadow: "0 6px 24px rgba(0,0,0,0.7), 0 2px 4px rgba(0,0,0,0.8)",
+        }}
+      >
+        {lineas.map((l, i) => {
+          const partes = l.split(/(\*[^*]+\*)/);
+          const grande = partes.some((p) => p.startsWith("*"));
+          return (
+            <div key={i} style={{ fontSize: grande ? 150 : 92 }}>
+              {partes.map((p, j) =>
+                p.startsWith("*") ? (
+                  <span key={j} style={{ color, textShadow: `0 0 40px ${color}66, 0 6px 24px rgba(0,0,0,0.7)` }}>{p.slice(1, -1)}</span>
+                ) : (
+                  <span key={j}>{p}</span>
+                ),
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** 8/12: la fuente va ESCRITA y chiquita abajo a la izquierda, nunca dicha (posta.explica: "DGT, 5/7/2022").
+ *  En la voz, nombrar instituciones largas era justo el tramo (seg. 6 a 15) donde la gente se iba. */
+export const Fuente3D: React.FC<{ desde: number; hasta: number; texto: string }> = ({ desde, hasta, texto }) => {
+  const frame = useCurrentFrame();
+  const v = interpolate(frame, [desde, desde + 6, hasta - 6, hasta], [0, 1, 1, 0], clamp);
+  if (v <= 0) return null;
+  return (
+    <div style={{ position: "absolute", left: 80, bottom: 150, opacity: 0.8 * v, fontFamily: mono, fontSize: 27, letterSpacing: 0.5, color: "rgba(255,255,255,0.85)" }}>
+      Fuente: {texto}
+    </div>
   );
 };

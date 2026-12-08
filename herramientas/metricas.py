@@ -50,8 +50,11 @@ def insights(media_id, metricas=METRICAS):
 
 def duracion(slug):
     video = os.path.join(V, slug, f'{slug}.mp4')
-    if not os.path.exists(video):
-        return None
+    if not os.path.exists(video):  # 8/12: el mp4 se borra al publicar; la voz marca el largo del video
+        try:
+            return json.load(open(os.path.join(RAIZ, 'motor', 'public', slug, 'tiempos.json'), encoding='utf-8'))['duracion']
+        except (OSError, KeyError, ValueError):
+            return None
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video],
                        capture_output=True, text=True)
     return float(r.stdout.strip() or 0) or None
@@ -65,6 +68,8 @@ def actualizar():
     publicados = json.load(open(os.path.join(V, 'publicados.json'), encoding='utf-8')) if os.path.exists(os.path.join(V, 'publicados.json')) else []
     for p in publicados:
         r = base['reels'].setdefault(p['media_id'], {'slug': p['slug'], 'publicado': p['publicado'], 'duracion': duracion(p['slug'])})
+        if not r.get('duracion'):
+            r['duracion'] = duracion(p['slug'])
         m = insights(p['media_id'])
         if m:
             m['cuando'] = datetime.datetime.now().isoformat(timespec='minutes')
