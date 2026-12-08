@@ -1,0 +1,8 @@
+2026-12-08 01:57 Arranca la producción (34 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `en-094-dog-paws-salt` (sal en las veredas y las patas del perro, fuente ASPCA enero 2026). Quedó en estado `render` y lo renderiza `producir.py`.
+- **Chequeo:** el primero lo rechazó por frases sin matiz ("en cada paseo", el lamido como certeza, "takes a minute") y por hashtags de mito. Corregí con la versión verificada y el segundo chequeo lo aprobó. Voz de 47 s y `tlx tsc` sin errores. En los cuadros, la pata se leía mal al principio y la inclinué.
+- **Apartados o incompletos:** ninguno. No había videos apartados por chequeo rechazado para rescatar. La línea del turno está en `videos/en/produccion.log` y la idea quedó marcada como usada en `ideas.md`.
+Uso: 25 pasos · 18,446 tokens nuevos · 1,294,059 de caché · 5,211 escritos · equivale a US$ 1.07 de API
+2026-12-08 02:02 Render de en-094-dog-paws-salt (sin Claude).
+2026-12-08 02:19 en-094-dog-paws-salt: listo (render sin Claude)
+2026-12-08 02:19 Termina la producción (ok).

@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunfardo, chamuyo) ya llevan el matiz 'según la versión más aceptada' / 'según los diccionarios'; no hay falsas ni dudosas, y no hay cifras dudosas. Cada fuente listada respalda algo. Nota menor: Meo Zilio sostiene que el étimo puede ser el italiano meridional 'laburare' (sigue siendo italiano, no contradice la frase).",
+  "afirmaciones": [
+    {
+      "texto": "Laburo no es de origen español. Viene del italiano.",
+      "fuente": "Billiken (billiken.lat, laburar proviene del italiano); Wikipedia: Lunfardo (laburar < lavorare); Culturagenial; Meo Zilio, Italianismos generales (posible italiano meridional laburare)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Viene de lavorare, que en italiano es trabajar.",
+      "fuente": "Billiken; Wikipedia: Lunfardo (lavorare/lavoro); Lifeder",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El lunfardo nació en el Río de la Plata, sobre todo en Buenos Aires y Montevideo, en la segunda mitad del siglo diecinueve.",
+      "fuente": "Wikipedia: Lunfardo (Río de la Plata, Buenos Aires y Montevideo; segunda mitad del siglo XIX); Billiken (lunfardo rioplatense); Canal26/Redalyc coinciden en fines del XIX",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Hasta la palabra lunfardo, según la versión más aceptada, viene de lombardo, de Lombardía, en el norte de Italia.",
+      "fuente": "Amaro Villanueva (Universidad n.º 52, 1962) citado en Univ. de Parma (lunfardo_cocoliche); Lifeder: lunfardo; Wikipedia: Lunfardo (hay hipótesis alternativa occitana minoritaria)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y chamuyo, según los diccionarios, viene del caló, la lengua de los gitanos de España.",
+      "fuente": "DLE (RAE): chamullar, 'Del caló chamullar'; chamuyar: 'Decir chamuyos' (Arg. y Ur.)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: el origen de muchas palabras del lunfardo es discutido. Laburo es de las más claras.",
+      "fuente": "Wikipedia: Lunfardo; Redalyc/Dialnet (etimologías discutidas, p. ej. el propio lunfardo); fuentes de laburo coinciden",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo: laburo es del italiano y chamuyo, según los diccionarios, del caló.",
+      "fuente": "Billiken; DLE (RAE)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: lista de fuentes 'Wikipedia (Lunfardo), Billiken, Lifeder, Diccionario de la lengua española (RAE)'",
+      "fuente": "Wikipedia respalda región, época y lavorare; Billiken respalda laburo < lavorare; Lifeder respalda laburo/lunfardo < lombardo; DLE respalda caló. Todas respaldan algo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

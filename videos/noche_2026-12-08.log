@@ -1,0 +1,8 @@
+2026-12-08 01:40 Arranca la producción (30 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).
+- **Listo para render:** `118-lunfardo-laburo` quedó en estado `render`. El render nocturno lo hace `producir.py`, no lo corrí yo. El chequeo lo aprobó en el segundo intento, `tlx tsc` salió limpio y la voz dura 50,2 s con 129 palabras (más larga que el tope de 120). El primer chequeo lo rechazó por decir que el lunfardo nació solo en Buenos Aires, cuando fue en el Río de la Plata, y por afirmar sin matiz que "chamuyo" viene del caló. Las dos cosas están corregidas en el guion y el caption.
+- **Sin rescates:** el 113 y el 116 ya tuvieron su único intento, así que quedan como estaban. Descarté mi primera idea (limpiar filtros del split) porque no pude abrir la fuente primaria del DOE y es un tema de plata.
+- **No hice un segundo video:** en la cola hay unos 30 listos, y el tope para producir otro es menos de 10.
+Uso: 23 pasos · 18,996 tokens nuevos · 1,435,280 de caché · 7,713 escritos · equivale a US$ 1.32 de API
+2026-12-08 01:47 Render de 118-lunfardo-laburo (sin Claude).
+2026-12-08 01:57 118-lunfardo-laburo: listo (render sin Claude)
+2026-12-08 01:57 Termina la producción (ok).
