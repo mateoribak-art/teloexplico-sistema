@@ -4262,7 +4262,7 @@
  {
   "slug": "120-filtro-aire",
   "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
-  "estado": "apartado",
+  "estado": "render",
   "historial": [
    {
     "estado": "idea",
@@ -4283,6 +4283,11 @@
     "estado": "apartado",
     "cuando": "2026-12-08T12:02",
     "motivo": "render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo sacarlo. cada cuanto limpiar el filtro y cómo sacarlo. Guardalo. E\nPROBLEMAS:\n- la voz no coincide con el guion (92%)"
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-08T19:29",
+    "motivo": "reintento auto: apartado por render/control; se renderiza y controla de nuevo"
    }
   ]
  }
