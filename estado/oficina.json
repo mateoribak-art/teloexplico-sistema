@@ -6,16 +6,21 @@
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1279,
-   "listos": 30,
-   "dias": 15.0,
+   "seguidores": 1282,
+   "listos": 29,
+   "dias": 14.5,
    "proximo": "087-siesta-nasa",
-   "publicados": 86,
+   "publicados": 87,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "118-lunfardo-laburo",
+     "link": "https://www.instagram.com/reel/Dgu6F3vKPax/",
+     "cuando": "2026-12-09T15:32"
+    },
     {
      "slug": "086-perito-moreno",
      "link": "https://www.instagram.com/reel/DgtFXHdB5Y2/",
@@ -35,11 +40,6 @@
      "slug": "084-florero-dengue",
      "link": "https://www.instagram.com/reel/Dgpwf4wtvBR/",
      "cuando": "2026-12-07T15:32"
-    },
-    {
-     "slug": "083-brindis-copas",
-     "link": "https://www.instagram.com/reel/Dgn7w_mh0kd/",
-     "cuando": "2026-12-06T22:32"
     }
    ],
    "linea": [
@@ -93,11 +93,11 @@
      "motivo": "chequeo rechazado, rescate ya intentado"
     },
     {
-     "slug": "086-perito-moreno",
-     "tema": "¿El Perito Moreno es un glaciar estable? Era de los pocos; ahora retrocede (Koch et al. 2025, Communications Earth & Environment)",
+     "slug": "118-lunfardo-laburo",
+     "tema": "¿De dónde viene 'laburo'? Del italiano; lunfardo nació en Buenos Aires (siglo XIX), chamuyo del caló",
      "estado": "publicado",
-     "cuando": "2026-12-08T19:32",
-     "motivo": "https://www.instagram.com/reel/DgtFXHdB5Y2/"
+     "cuando": "2026-12-09T12:32",
+     "motivo": "https://www.instagram.com/reel/Dgu6F3vKPax/"
     },
     {
      "slug": "119-perro-siete-anios",
@@ -227,8 +227,8 @@
      },
      "estado": "aviso",
      "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
-     "cuando": "2026-12-08T19:32",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:32",
+     "hace": "hace 1 h",
      "detalle": [
       "113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg",
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
@@ -263,8 +263,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-08T19:32",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -287,8 +287,8 @@
      },
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-08T19:32",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [
       "120-filtro-aire"
@@ -312,14 +312,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-08T19:32",
-     "hace": "hace 18 h",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-09T12:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2b3ad6304fcf"
+     "firma": "cd6c20730cd5"
     },
     {
      "id": "publicador",
@@ -335,28 +335,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (09/12).",
-     "cuando": "2026-12-08T19:34",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: 118-lunfardo-laburo.",
+     "cuando": "2026-12-09T12:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "08/12 12:32 119-perro-siete-anios publicado: https://www.instagram.com/reel/DgsVTYthFlK/",
-      "08/12 12:33 119-perro-siete-anios publicado en Facebook: https://www.facebook.com/reel/1723874782491857/",
-      "08/12 12:33 119-perro-siete-anios en la bandeja de TikTok",
-      "08/12 12:33 119-perro-siete-anios https://youtube.com/shorts/myWXqijbaLM | privacidad: public",
-      "08/12 12:34 119-perro-siete-anios paquete para TikTok/YouTube enviado",
       "08/12 19:32 086-perito-moreno publicado: https://www.instagram.com/reel/DgtFXHdB5Y2/",
       "08/12 19:33 086-perito-moreno publicado en Facebook: https://www.facebook.com/reel/1696284401934427/",
       "08/12 19:33 086-perito-moreno en la bandeja de TikTok",
       "08/12 19:34 086-perito-moreno https://youtube.com/shorts/yoqMABUyVoI | privacidad: public",
-      "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado"
+      "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado",
+      "09/12 12:32 118-lunfardo-laburo publicado: https://www.instagram.com/reel/Dgu6F3vKPax/",
+      "09/12 12:33 118-lunfardo-laburo publicado en Facebook: https://www.facebook.com/reel/29286749187683892/",
+      "09/12 12:34 118-lunfardo-laburo en la bandeja de TikTok",
+      "09/12 12:34 118-lunfardo-laburo https://youtube.com/shorts/0DNocG3tay4 | privacidad: public",
+      "09/12 12:34 118-lunfardo-laburo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 087-siesta-nasa — ¿La siesta perfecta son 26 minutos según la NASA? Sale de pilotos en vuelo (Rosekind 1995); regla: unos 20 min, no más de 30"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "b56ce1bea8fe"
+     "firma": "1ac3c118c774"
     },
     {
      "id": "redes",
@@ -374,17 +374,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-08T19:34",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "07/12 19:34 085-fideos-pared https://youtube.com/shorts/cq5dKKoFxAs | privacidad: public",
-      "07/12 19:34 085-fideos-pared paquete para TikTok/YouTube enviado",
-      "08/12 12:33 119-perro-siete-anios en la bandeja de TikTok",
       "08/12 12:33 119-perro-siete-anios https://youtube.com/shorts/myWXqijbaLM | privacidad: public",
       "08/12 12:34 119-perro-siete-anios paquete para TikTok/YouTube enviado",
       "08/12 19:33 086-perito-moreno en la bandeja de TikTok",
       "08/12 19:34 086-perito-moreno https://youtube.com/shorts/yoqMABUyVoI | privacidad: public",
-      "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado"
+      "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado",
+      "09/12 12:34 118-lunfardo-laburo en la bandeja de TikTok",
+      "09/12 12:34 118-lunfardo-laburo https://youtube.com/shorts/0DNocG3tay4 | privacidad: public",
+      "09/12 12:34 118-lunfardo-laburo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -477,26 +477,26 @@
        "modo": "resumen"
       }
      },
-     "estado": "aviso",
-     "resumen": "Las métricas tienen más de un día.",
-     "cuando": "2026-12-08T07:50",
-     "hace": "hace 30 h",
+     "estado": "ok",
+     "resumen": "09/12: 1282 seguidores",
+     "cuando": "2026-12-09T08:07",
+     "hace": "hace 6 h",
      "detalle": [
-      "05/12: 1268 seguidores",
       "06/12: 1272 seguidores",
       "07/12: 1275 seguidores",
-      "08/12: 1279 seguidores"
+      "08/12: 1279 seguidores",
+      "09/12: 1282 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.309 vistas · 7694 enviados · 3625 ♥",
-      "026-mediodia-hora-corrida: 161.175 vistas · 507 enviados · 2929 ♥",
-      "059-pibe-chango-guri: 82.517 vistas · 493 enviados · 5551 ♥",
-      "007-bts-13-anios: 30.762 vistas · 623 enviados · 3109 ♥",
-      "006-army-bomb: 8.693 vistas · 55 enviados · 563 ♥"
+      "001-heladera: 167.383 vistas · 7701 enviados · 3628 ♥",
+      "026-mediodia-hora-corrida: 161.277 vistas · 507 enviados · 2934 ♥",
+      "059-pibe-chango-guri: 83.638 vistas · 498 enviados · 5624 ♥",
+      "007-bts-13-anios: 30.773 vistas · 623 enviados · 3116 ♥",
+      "006-army-bomb: 8.706 vistas · 55 enviados · 568 ♥"
      ],
-     "arreglo": "¿Vencido el token de Meta? Relanzá el resumen y mirá si falla.",
+     "arreglo": null,
      "solo": false,
-     "firma": "1f01b26b7eea"
+     "firma": "4b343122b4ee"
     },
     {
      "id": "vigilante",
@@ -511,18 +511,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (09/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-09T14:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (09/12).",
-      "⚠️ Hubo avisos que no se pudieron mandar (¿sin internet?)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "9da3555375eb"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -556,13 +553,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 35,
-   "dias": 17.5,
+   "listos": 34,
+   "dias": 17.0,
    "proximo": "en-061-cold-phone",
-   "publicados": 63,
+   "publicados": 64,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-095-baking-pan",
+     "link": "https://www.instagram.com/reel/Dgu6XGohEcm/",
+     "cuando": "2026-12-09T15:35"
+    },
     {
      "slug": "en-060-hot-water-hands",
      "link": "https://www.instagram.com/reel/DgtFs9fRRqW/",
@@ -582,11 +584,6 @@
      "slug": "en-058-refreeze-meat",
      "link": "https://www.instagram.com/reel/DgpwvmyOsgU/",
      "cuando": "2026-12-07T15:34"
-    },
-    {
-     "slug": "en-057-tip-math",
-     "link": "https://www.instagram.com/reel/Dgn7_-4TDeD/",
-     "cuando": "2026-12-06T22:34"
     }
    ],
    "linea": [
@@ -619,11 +616,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-060-hot-water-hands",
-     "tema": "Does hot water wash your hands cleaner? (CDC: temperature doesn't matter; 20 seconds with soap)",
+     "slug": "en-095-baking-pan",
+     "tema": "Recipe calls for a 9x13 pan and you only have 8x8? Area math (own; everyday math)",
      "estado": "publicado",
-     "cuando": "2026-12-08T19:36",
-     "motivo": "https://www.instagram.com/reel/DgtFs9fRRqW/"
+     "cuando": "2026-12-09T12:35",
+     "motivo": "https://www.instagram.com/reel/Dgu6XGohEcm/"
     },
     {
      "slug": "en-096-moldy-cheese",
@@ -720,8 +717,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-08T19:36",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:35",
+     "hace": "hace 1 h",
      "detalle": [
       "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
@@ -753,8 +750,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-08T19:36",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -776,14 +773,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-08 19:36.",
-     "cuando": "2026-12-08T19:36",
-     "hace": "hace 18 h",
+     "resumen": "Último video terminado: 2026-12-09 12:35.",
+     "cuando": "2026-12-09T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "a051ee4bb06d"
+     "firma": "190348dbe35f"
     },
     {
      "id": "control",
@@ -800,14 +797,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "35 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-08T19:36",
-     "hace": "hace 18 h",
+     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-09T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0c423a804675"
+     "firma": "61ddd8680e9e"
     },
     {
      "id": "publicador",
@@ -823,28 +820,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (09/12).",
-     "cuando": "2026-12-08T19:37",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: en-095-baking-pan.",
+     "cuando": "2026-12-09T12:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "07/12 19:36 en-059-generator-garage en la bandeja de TikTok",
-      "07/12 19:36 en-059-generator-garage paquete para TikTok/YouTube enviado",
-      "08/12 12:34 en-096-moldy-cheese publicado: https://www.instagram.com/reel/DgsVjt8hEAv/",
-      "08/12 12:35 en-096-moldy-cheese publicado en Facebook: https://www.facebook.com/reel/2205108047078511/",
       "08/12 12:35 en-096-moldy-cheese en la bandeja de TikTok",
       "08/12 12:35 en-096-moldy-cheese paquete para TikTok/YouTube enviado",
       "08/12 19:36 en-060-hot-water-hands publicado: https://www.instagram.com/reel/DgtFs9fRRqW/",
       "08/12 19:36 en-060-hot-water-hands publicado en Facebook: https://www.facebook.com/reel/5074768389417181/",
       "08/12 19:36 en-060-hot-water-hands en la bandeja de TikTok",
-      "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado"
+      "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado",
+      "09/12 12:35 en-095-baking-pan publicado: https://www.instagram.com/reel/Dgu6XGohEcm/",
+      "09/12 12:36 en-095-baking-pan publicado en Facebook: https://www.facebook.com/reel/2280997125813686/",
+      "09/12 12:36 en-095-baking-pan en la bandeja de TikTok",
+      "09/12 12:36 en-095-baking-pan paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-061-cold-phone — Why does your phone die in the cold? (Apple: 32-95 F; own; ciencia)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "2dea681f9a77"
+     "firma": "895592f51531"
     },
     {
      "id": "redes",
@@ -862,17 +859,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-08T19:37",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-09T12:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "07/12 12:35 en-058-refreeze-meat en la bandeja de TikTok",
-      "07/12 12:35 en-058-refreeze-meat paquete para TikTok/YouTube enviado",
       "07/12 19:36 en-059-generator-garage en la bandeja de TikTok",
       "07/12 19:36 en-059-generator-garage paquete para TikTok/YouTube enviado",
       "08/12 12:35 en-096-moldy-cheese en la bandeja de TikTok",
       "08/12 12:35 en-096-moldy-cheese paquete para TikTok/YouTube enviado",
       "08/12 19:36 en-060-hot-water-hands en la bandeja de TikTok",
-      "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado"
+      "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado",
+      "09/12 12:36 en-095-baking-pan en la bandeja de TikTok",
+      "09/12 12:36 en-095-baking-pan paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -931,14 +928,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisado por el técnico: Max (Métricas) estaba en aviso porque el resumen diario no corría; relancé el resumen a mano y todavía no terminó.",
-     "cuando": "2026-12-08T07:51",
-     "hace": "hace 30 h",
+     "resumen": "09/12: 6 seguidores",
+     "cuando": "2026-12-09T08:09",
+     "hace": "hace 6 h",
      "detalle": [
-      "05/12: 6 seguidores",
       "06/12: 6 seguidores",
       "07/12: 6 seguidores",
-      "08/12: 6 seguidores"
+      "08/12: 6 seguidores",
+      "09/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -949,7 +946,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5264890a0965"
+     "firma": "7d65a032d3c5"
     },
     {
      "id": "vigilante",
@@ -964,17 +961,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (09/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-09T14:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (09/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "60a117535ef5"
+     "firma": "3e900f50565c"
     }
    ]
   }
