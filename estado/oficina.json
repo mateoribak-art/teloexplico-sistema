@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T03:31",
+ "actualizado": "2026-12-10T04:04",
  "oficinas": [
   {
    "clave": "es",
@@ -125,7 +125,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-08T12:02",
-     "hace": "hace 39 h",
+     "hace": "hace 40 h",
      "detalle": [
       "Uso: 1 pasos · 350 tokens nuevos · 126,829 de caché · 219 escritos · equivale a US$ 1.29 de API",
       "2026-12-08 11:47 Arranca la producción (32 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
@@ -188,13 +188,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar (segunda pasada). Una búsqueda web (alertas SMN dic 2026): lo más reciente verificable es del 1-dic (alerta naranja por tormentas, informe trimes",
-     "cuando": "2026-12-08T21:14",
-     "hace": "hace 30 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores",
+     "cuando": "2026-12-10T01:24",
+     "hace": "hace 2 h",
      "detalle": [
-      "06/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (mezcla de 2024/2025 y notas del finde largo sin día claro). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del finde largo (c5n/Meteored, sin fecha precisa de hoy; ya cubiertos 005/024/018/004); (b) tendencias de política/economía -> no encajan; (c) finde largo de diciembre -> ya en cola (080). Sigue la cola normal.",
       "08/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navideñas, Forbes 5-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) compras navideñas/aguinaldo/confianza del consumidor -> plata, sin \"¿por qué?\" ni dato oficial de hoy (aguinaldo ya en cola 107); (c) feriado 8-dic -> finde largo ya en cola (080). Sigue la cola normal.",
-      "08/12 00:00 | Revisión radar (segunda pasada). Una búsqueda web (alertas SMN dic 2026): lo más reciente verificable es del 1-dic (alerta naranja por tormentas, informe trimestral SMN del 27-nov); lo demás mezcla 2025 o no se puede confirmar. SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del 1-dic (más de 3 días; ya cubiertos 005/024/018/004); (b) informe trimestral SMN verano 2026-27 (tema de fondo, ya está 016); (c) alerta del 14-dic (futuro, sin fuente confirmada). Sigue la cola normal."
+      "08/12 00:00 | Revisión radar (segunda pasada). Una búsqueda web (alertas SMN dic 2026): lo más reciente verificable es del 1-dic (alerta naranja por tormentas, informe trimestral SMN del 27-nov); lo demás mezcla 2025 o no se puede confirmar. SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del 1-dic (más de 3 días; ya cubiertos 005/024/018/004); (b) informe trimestral SMN verano 2026-27 (tema de fondo, ya está 016); (c) alerta del 14-dic (futuro, sin fuente confirmada). Sigue la cola normal.",
+      "10/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Gemínidas, pico 13-14 dic -> todavía no se vive hoy, desde el hemisferio sur se ven pocas y el ángulo \"polvo/roca\" ya está en 051 (Leónidas); reevaluar el 12-13 si hay cielo despejado y fuente fechada; (c) política/economía -> no encajan. Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -209,7 +209,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6c3ed5c6ca86"
+     "firma": "4248b7814b9f"
     },
     {
      "id": "chequeo",
@@ -228,7 +228,7 @@
      "estado": "aviso",
      "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
      "cuando": "2026-12-09T19:33",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg",
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
@@ -264,7 +264,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-12-09T19:33",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -288,7 +288,7 @@
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
      "cuando": "2026-12-09T19:33",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [
       "120-filtro-aire"
@@ -314,7 +314,7 @@
      "estado": "ok",
      "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-09T19:33",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -338,7 +338,7 @@
      "estado": "ok",
      "resumen": "Último: 087-siesta-nasa.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "09/12 12:32 118-lunfardo-laburo publicado: https://www.instagram.com/reel/Dgu6F3vKPax/",
       "09/12 12:33 118-lunfardo-laburo publicado en Facebook: https://www.facebook.com/reel/29286749187683892/",
@@ -375,7 +375,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "08/12 19:34 086-perito-moreno https://youtube.com/shorts/yoqMABUyVoI | privacidad: public",
       "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado",
@@ -513,7 +513,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T03:31",
+     "cuando": "2026-12-10T04:04",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -684,13 +684,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar: la búsqueda (NWS winter storm warning 8/12/2026) solo devolvió boletines de dic. 2025 y notas de ene. 2026; ningún boletín de 2026. De",
-     "cuando": "2026-12-08T21:14",
-     "hace": "hace 30 h",
+     "resumen": "Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta inve",
+     "cuando": "2026-12-10T01:24",
+     "hace": "hace 2 h",
      "detalle": [
-      "07/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal semana del 7/12) solo devolvió archivos del WPC de dic. 2025 y notas viejas; sin boletín fechado. Sin tema nuevo. Se produce propio: en-093-tire-tread (penny test).",
       "08/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped 2026 / Audio Twin: es tendencia pero sin ángulo de guardar/comentar explicable con ciencia (producto/entretenimiento); (3) dire wolves de Colossal, Zendaya/Holland, Nvidia hearing: ciencia ya vieja y discutida / chisme / política-negocios. Sin tema nuevo.",
-      "08/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 8/12/2026) solo devolvió boletines de dic. 2025 y notas de ene. 2026; ningún boletín de 2026. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped: producto/entretenimiento; (3) Geminidas (13–14/12): faltan 5 días, mejor para el radar del 11–12/12. Sin tema nuevo."
+      "08/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 8/12/2026) solo devolvió boletines de dic. 2025 y notas de ene. 2026; ningún boletín de 2026. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped: producto/entretenimiento; (3) Geminidas (13–14/12): faltan 5 días, mejor para el radar del 11–12/12. Sin tema nuevo.",
+      "10/12 00:00 Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico noche 13–14/12, activas desde ya): el mejor candidato, pero las fuentes se contradicen sobre la luna (EarthSky/Space.com vs Farmers' Almanac), todavía no hay confirmación de NASA/AMS, el ángulo de guardar es flojo (consejos de observación) y faltan 3 días; reevaluar el 11–12/12 con fuente oficial; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -699,7 +699,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "62eb723688f3"
+     "firma": "13c9d2a6c713"
     },
     {
      "id": "chequeo",
@@ -718,7 +718,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-09T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
@@ -751,7 +751,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-09T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -775,7 +775,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-09 19:35.",
      "cuando": "2026-12-09T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -799,7 +799,7 @@
      "estado": "ok",
      "resumen": "33 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-09T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -823,7 +823,7 @@
      "estado": "ok",
      "resumen": "Último: en-061-cold-phone.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "08/12 19:36 en-060-hot-water-hands en la bandeja de TikTok",
       "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado",
@@ -860,7 +860,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "08/12 12:35 en-096-moldy-cheese en la bandeja de TikTok",
       "08/12 12:35 en-096-moldy-cheese paquete para TikTok/YouTube enviado",
@@ -963,7 +963,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T03:31",
+     "cuando": "2026-12-10T04:04",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
