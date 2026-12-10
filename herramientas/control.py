@@ -45,7 +45,11 @@ def voz_coincide(slug, video):
             return palabras
         sueltas = set(UNIDADES_EN) | set(MULT_EN) | {'hundred', 'dollar', 'dollars', 'cent', 'cents', 'percent', 'and'}
         return [w for w in palabras if not re.search(r'\d', w) and re.sub(r'[^a-z]', '', w.lower()) not in sueltas]
-    esperado = ''.join(norm(w) for f in guion['frases'] for w in sin_numeros(a_cifras(f['texto'], idioma=idioma).split()))
+    # "ENERGY STAR" dicho en un guion en castellano: whisper lo escribe como suena ("enerchi estar"), 6 veces en 120-filtro-aire
+    # (91-92 % con la voz bien, 8 y 10/12): la marca no se compara
+    def sin_marca(t):
+        return re.sub(r'ENERGY STAR', '', t) if idioma == 'es' else t
+    esperado = ''.join(norm(w) for f in guion['frases'] for w in sin_numeros(a_cifras(sin_marca(f['texto']), idioma=idioma).split()))
     tmp = os.path.join(tempfile.gettempdir(), f'control_{slug}.wav')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-ac', '1', '-ar', '16000', tmp], check=True)
     w = wave.open(tmp)
