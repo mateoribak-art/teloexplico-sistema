@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-10T11:22",
+ "actualizado": "2026-12-10T11:49",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1282,
+   "seguidores": 1287,
    "listos": 29,
    "dias": 14.5,
    "proximo": "088-colectivo-invento",
@@ -46,9 +46,9 @@
     {
      "slug": "120-filtro-aire",
      "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
-     "estado": "produccion",
-     "cuando": "2026-12-10T11:22",
-     "motivo": "guion ajustado: menos repeticiones de ENERGY STAR para que la voz coincida; rehacer voz, render y control"
+     "estado": "render",
+     "cuando": "2026-12-10T11:20",
+     "motivo": "control de voz: la marca ENERGY STAR ya no se compara"
     },
     {
      "slug": "088-colectivo-invento",
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-10T07:32",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 14 pasos · 24,213 tokens nuevos · 1,392,983 de caché · 2,515 escritos · equivale a US$ 1.51 de API",
       "2026-12-10 06:58 Arranca la producción (28 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -129,7 +129,9 @@
       "2026-12-10 07:32 121-pochoclo-pororo: listo (render sin Claude)",
       "2026-12-10 07:32 Termina la producción (ok)."
      ],
-     "tareas": [],
+     "tareas": [
+      "120-filtro-aire — Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)"
+     ],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -181,7 +183,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores",
      "cuando": "2026-12-10T01:24",
-     "hace": "hace 9 h",
+     "hace": "hace 10 h",
      "detalle": [
       "08/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navideñas, Forbes 5-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) compras navideñas/aguinaldo/confianza del consumidor -> plata, sin \"¿por qué?\" ni dato oficial de hoy (aguinaldo ya en cola 107); (c) feriado 8-dic -> finde largo ya en cola (080). Sigue la cola normal.",
       "08/12 00:00 | Revisión radar (segunda pasada). Una búsqueda web (alertas SMN dic 2026): lo más reciente verificable es del 1-dic (alerta naranja por tormentas, informe trimestral SMN del 27-nov); lo demás mezcla 2025 o no se puede confirmar. SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del 1-dic (más de 3 días; ya cubiertos 005/024/018/004); (b) informe trimestral SMN verano 2026-27 (tema de fondo, ya está 016); (c) alerta del 14-dic (futuro, sin fuente confirmada). Sigue la cola normal.",
@@ -219,7 +221,7 @@
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
      "cuando": "2026-12-10T07:32",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
       "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d",
@@ -252,7 +254,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-12-10T07:32",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -273,15 +275,17 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-10 07:32.",
+     "estado": "trabajando",
+     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
      "cuando": "2026-12-10T07:32",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
-     "tareas": [],
+     "tareas": [
+      "120-filtro-aire"
+     ],
      "arreglo": null,
      "solo": false,
-     "firma": "04e2083429c6"
+     "firma": "26b16992f9f3"
     },
     {
      "id": "control",
@@ -300,7 +304,7 @@
      "estado": "ok",
      "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-10T07:32",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -324,7 +328,7 @@
      "estado": "ok",
      "resumen": "Último: 087-siesta-nasa.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "09/12 12:32 118-lunfardo-laburo publicado: https://www.instagram.com/reel/Dgu6F3vKPax/",
       "09/12 12:33 118-lunfardo-laburo publicado en Facebook: https://www.facebook.com/reel/29286749187683892/",
@@ -361,7 +365,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "08/12 19:34 086-perito-moreno https://youtube.com/shorts/yoqMABUyVoI | privacidad: public",
       "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado",
@@ -464,25 +468,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "09/12: 1282 seguidores",
-     "cuando": "2026-12-09T08:07",
-     "hace": "hace 27 h",
+     "resumen": "10/12: 1287 seguidores",
+     "cuando": "2026-12-10T11:19",
+     "hace": "hace 30 min",
      "detalle": [
-      "06/12: 1272 seguidores",
       "07/12: 1275 seguidores",
       "08/12: 1279 seguidores",
-      "09/12: 1282 seguidores"
+      "09/12: 1282 seguidores",
+      "10/12: 1287 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.383 vistas · 7701 enviados · 3628 ♥",
-      "026-mediodia-hora-corrida: 161.277 vistas · 507 enviados · 2934 ♥",
-      "059-pibe-chango-guri: 83.638 vistas · 498 enviados · 5624 ♥",
-      "007-bts-13-anios: 30.773 vistas · 623 enviados · 3116 ♥",
-      "006-army-bomb: 8.706 vistas · 55 enviados · 568 ♥"
+      "001-heladera: 167.439 vistas · 7708 enviados · 3629 ♥",
+      "026-mediodia-hora-corrida: 161.346 vistas · 508 enviados · 2935 ♥",
+      "059-pibe-chango-guri: 84.645 vistas · 504 enviados · 5684 ♥",
+      "007-bts-13-anios: 30.784 vistas · 623 enviados · 3117 ♥",
+      "006-army-bomb: 8.714 vistas · 55 enviados · 570 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "4b343122b4ee"
+     "firma": "b76501cdf354"
     },
     {
      "id": "vigilante",
@@ -499,7 +503,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T11:22",
+     "cuando": "2026-12-10T11:49",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -634,7 +638,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-10T07:45",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 29 pasos · 22,803 tokens nuevos · 1,799,514 de caché · 5,752 escritos · equivale a US$ 1.69 de API",
       "2026-12-10 07:32 Arranca la producción (33 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -670,7 +674,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta inve",
      "cuando": "2026-12-10T01:24",
-     "hace": "hace 9 h",
+     "hace": "hace 10 h",
      "detalle": [
       "08/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped 2026 / Audio Twin: es tendencia pero sin ángulo de guardar/comentar explicable con ciencia (producto/entretenimiento); (3) dire wolves de Colossal, Zendaya/Holland, Nvidia hearing: ciencia ya vieja y discutida / chisme / política-negocios. Sin tema nuevo.",
       "08/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 8/12/2026) solo devolvió boletines de dic. 2025 y notas de ene. 2026; ningún boletín de 2026. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped: producto/entretenimiento; (3) Geminidas (13–14/12): faltan 5 días, mejor para el radar del 11–12/12. Sin tema nuevo.",
@@ -702,7 +706,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-10T07:45",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
       "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras",
@@ -735,7 +739,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-10T07:45",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -759,7 +763,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-10 07:45.",
      "cuando": "2026-12-10T07:45",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -783,7 +787,7 @@
      "estado": "ok",
      "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-10T07:45",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -807,7 +811,7 @@
      "estado": "ok",
      "resumen": "Último: en-061-cold-phone.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "08/12 19:36 en-060-hot-water-hands en la bandeja de TikTok",
       "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado",
@@ -844,7 +848,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "08/12 12:35 en-096-moldy-cheese en la bandeja de TikTok",
       "08/12 12:35 en-096-moldy-cheese paquete para TikTok/YouTube enviado",
@@ -912,14 +916,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "09/12: 6 seguidores",
-     "cuando": "2026-12-09T08:09",
-     "hace": "hace 27 h",
+     "resumen": "10/12: 6 seguidores",
+     "cuando": "2026-12-10T11:20",
+     "hace": "hace 29 min",
      "detalle": [
-      "06/12: 6 seguidores",
       "07/12: 6 seguidores",
       "08/12: 6 seguidores",
-      "09/12: 6 seguidores"
+      "09/12: 6 seguidores",
+      "10/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -930,7 +934,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "7d65a032d3c5"
+     "firma": "55113e123117"
     },
     {
      "id": "vigilante",
@@ -947,7 +951,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T11:22",
+     "cuando": "2026-12-10T11:49",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
