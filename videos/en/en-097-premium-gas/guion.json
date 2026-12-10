@@ -1,0 +1,28 @@
+{
+  "titulo": "Your dad was wrong about premium gas",
+  "serie": "papa",
+  "fondo": "oscuro",
+  "receta": "afirmacion con costo en 2da persona + creencia del papa + regla guardable + pregunta de una palabra",
+  "pilar": "auto / plata",
+  "destinatario": "se lo manda alguien que le paga premium a su auto de regular a su papa (o a un amigo) que siempre aprieta el boton premium",
+  "interaccion": {
+    "guardar": "Manual or fuel door says 'required' = buy premium. 'Recommended' or nothing = regular is fine.",
+    "comentar": "Regular or premium at your house? One word."
+  },
+  "fuentes": [
+    "AAA, Premium Fuel research, Sept 2016: 16.5 million drivers used premium at least once in a year when their car only needs regular; more than $2.1 billion a year",
+    "fueleconomy.gov: octane measures resistance to knocking",
+    "Consumer Reports: if premium is only recommended, regular is safe for everyday driving"
+  ],
+  "frases": [
+    {"texto": "Your dad was wrong about premium gas, and it's costing you.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "He swore the pricey stuff protects any engine.", "estilo": "Playful, mimicking dad."},
+    {"texto": "Premium just has a higher octane rating, which helps an engine resist knocking.", "estilo": "Clear, simple."},
+    {"texto": "If your engine doesn't need that, you gain almost nothing.", "estilo": "Informative, confident."},
+    {"texto": "AAA found no benefit from premium in cars built for regular, and estimates drivers waste about two point one billion dollars a year.", "estilo": "Informative, confident."},
+    {"texto": "Heads up: if your manual says premium is required, pay for it.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: required means premium. Otherwise, regular is fine for everyday driving.", "estilo": "Clear, steady, helpful."},
+    {"texto": "So, regular or premium at your house? One word.", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the dad who always hits the premium button.", "estilo": "Playful and funny."}
+  ]
+}

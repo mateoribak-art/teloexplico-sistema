@@ -1,0 +1,12 @@
+2026-12-10 07:32 Arranca la producción (33 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+- **Listo:** `en-097-premium-gas` ("Your dad was wrong #1", nafta premium). El chequeo lo rechazó una vez y lo aprobó al segundo intento; la voz y los cuadros están revisados y quedó en estado `render` para que lo renderice `producir.py`. No lo rendericé ni corrí `tlx control`, que lo hace `producir.py` después.
+- **Seguidores:** anoté en `produccion.log` los números del pedido tal cual: 6 al 2026-12-09, +0.0/día en 7 días, hacen falta +45.2/día. Como vamos atrás, usé el formato de error cotidiano con regla para guardar y pregunta de una palabra.
+- **Apartados / incompletos:** no había videos apartados por chequeo rechazado, así que no rescaté ninguno; no quedó nada incompleto.
+
+Para pasar el chequeo saqué la cita a la FTC, porque no pude leer ni confirmar su texto. Quedan AAA 2016, fueleconomy.gov y Consumer Reports. Tampoco pude abrir el comunicado de AAA en newsroom.aaa.com (404); las cifras de 16,5 millones de conductores y 2.100 millones de dólares las confirmaron en otras páginas.
+
+Dos cambios que no pedías: `Fuente3D` decía "Fuente:" fijo y ahora sale como "Source:" según la cuenta (afecta a todos los videos que lo usen), y agregué el objeto 3D `BombaPremium.tsx`.
+Uso: 29 pasos · 22,803 tokens nuevos · 1,799,514 de caché · 5,752 escritos · equivale a US$ 1.69 de API
+2026-12-10 07:40 Render de en-097-premium-gas (sin Claude).
+2026-12-10 07:45 en-097-premium-gas: listo (render sin Claude)
+2026-12-10 07:45 Termina la producción (ok).

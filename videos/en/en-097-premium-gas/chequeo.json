@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revisión con lectura directa de fuentes. Se confirmó: (a) AAA (mirror oficial AAA South Jersey del comunicado de set. 2016 + CBS): '16.5 million U.S. drivers having used premium fuel despite the vehicle manufacturer's recommendation in the last 12 months', 'more than $2.1 billion in the last year', pruebas en vehículos V-8/V-6/I4 'designed to operate on regular-grade fuel' con 'no significant increases in any tested category', y John Nielsen: 'premium gasoline is higher octane, not higher quality'. (b) fueleconomy.gov/feg/octane.shtml: octanaje = resistencia al knocking; si el fabricante REQUIERE premium, usarlo; si solo lo RECOMIENDA, la decisión es del conductor y el costo suele superar el ahorro; en autos de regular, poco o ningún beneficio en uso normal. (c) Consumer Reports (Jake Fisher, vía resúmenes porque el sitio es de pago): 'recommended' != 'required'; con 'recommended' es seguro usar 87 en el uso diario; con 'required' usar premium. Correcciones de la ronda anterior verificadas: FTC eliminada; la frase de AAA se limita a 'cars built for regular'; la caption dice 'at least once in a year' y 'a year'; la regla guardable incluye 'for everyday driving'. Ninguna afirmación falsa; las de plata, seguridad y salud están verificadas. Notas menores no bloqueantes: 'gain nothing' (frase 4) es levemente más fuerte que fueleconomy.gov ('little to no benefit', leve mejora posible en remolque/calor extremo) pero queda acotada a motores que no lo necesitan y respaldada por AAA en la frase siguiente; 'it's costing you' (frase 1) aplica a quien paga premium sin necesitarlo, que es el destinatario declarado y se acota en las frases 4 y 6. El texto del comunicado en newsroom.aaa.com dio 404/redirección y el PDF no fue legible; las citas se leyeron en el mirror oficial de AAA y en CBS.",
+  "afirmaciones": [
+    {
+      "texto": "Your dad was wrong about premium gas, and it's costing you.",
+      "fuente": "AAA Newsroom, 'U.S. Drivers Waste $2.1 Billion Annually on Premium Gasoline' (set. 2016), mirror southjersey.aaa.com; premium cuesta ~50 centavos más por galón en promedio. Aplica a quien carga premium en un auto que no lo pide (destinatario del video).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "He swore the pricey stuff protects any engine.",
+      "fuente": "Recurso narrativo: creencia atribuida al papá, presentada como tal ('He swore'), no como hecho. La realidad se contrasta con AAA y fueleconomy.gov.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Premium just has a higher octane rating, which helps an engine resist knocking.",
+      "fuente": "fueleconomy.gov/feg/octane.shtml (octanaje mide la resistencia al knocking); AAA, John Nielsen: 'premium gasoline is higher octane, not higher quality' (2016).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "If your engine doesn't need that, you gain nothing.",
+      "fuente": "AAA 2016 (pruebas en autos de regular: 'no significant increases in any tested category'); fueleconomy.gov: 'little to no benefit' en la mayoría de los vehículos. Leve mejora posible solo en uso severo (remolque, calor); 'nothing' es un poco absoluto pero respaldado por AAA en la frase siguiente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "AAA found no benefit from premium in cars built for regular, and estimates drivers waste about two point one billion dollars a year.",
+      "fuente": "AAA Newsroom, set. 2016 (mirror southjersey.aaa.com; CBS News): pruebas de laboratorio con 87 vs 93 octanos en autos V8/V6/I4 diseñados para regular, sin aumentos significativos en potencia, consumo ni emisiones; 'more than $2.1 billion in the last year' (estimación por encuesta). 'about' es correcto para 'more than 2.1'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: if your manual says premium is required, pay for it.",
+      "fuente": "fueleconomy.gov/feg/octane.shtml (usar menos octanos que el requerido puede dañar el motor); Consumer Reports (Jake Fisher): con 'required' hay riesgo de desgaste y de perder garantía.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: required means premium. Otherwise, regular is fine for everyday driving.",
+      "fuente": "Consumer Reports (Jake Fisher): con 'recommended' es seguro usar 87 para el uso diario; fueleconomy.gov: en 'recommended' la decisión es del conductor y el costo suele superar el ahorro; sin indicación, regular es el estándar.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So, regular or premium at your house? One word. / Send this to the dad who always hits the premium button.",
+      "fuente": "No son afirmaciones fácticas (pregunta y llamado a compartir).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) AAA tested cars built to run on regular and found no benefit from premium. Its 2016 research estimated that 16.5 million drivers used premium at least once in a year when their car only needs regular, wasting more than $2.1 billion a year.",
+      "fuente": "AAA Newsroom, set. 2016 (mirror southjersey.aaa.com, CBS News 'Americans burn billions on unneeded premium gas'): '16.5 million ... in the last 12 months', 'more than $2.1 billion in the last year'; autos diseñados para regular. Son estimaciones por encuesta y la caption las presenta como 'estimated'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Heads up: if your manual says premium is required, pay for it. / 'required' = premium. 'Recommended' or nothing = regular is fine for everyday driving.",
+      "fuente": "Consumer Reports (Jake Fisher); fueleconomy.gov/feg/octane.shtml.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Sources: AAA Premium Fuel research (2016); fueleconomy.gov; Consumer Reports.",
+      "fuente": "Las tres existen y respaldan lo citado: newsroom.aaa.com (set. 2016), fueleconomy.gov/feg/octane.shtml, consumerreports.org ('Why you might not actually need premium gas', de pago, leído vía resúmenes).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

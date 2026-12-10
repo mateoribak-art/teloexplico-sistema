@@ -4277,7 +4277,7 @@
  {
   "slug": "120-filtro-aire",
   "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
-  "estado": "render",
+  "estado": "apartado",
   "historial": [
    {
     "estado": "idea",
@@ -4303,6 +4303,38 @@
     "estado": "render",
     "cuando": "2026-12-08T19:29",
     "motivo": "reintento auto: apartado por render/control; se renderiza y controla de nuevo"
+   },
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-10T07:05",
+    "motivo": "render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo sacarlo. cada cuanto limpiar el filtro y cómo sacarlo. Guardalo. E\nPROBLEMAS:\n- la voz no coincide con el guion (92%)"
+   }
+  ]
+ },
+ {
+  "slug": "121-pochoclo-pororo",
+  "tema": "¿Pochoclo, pororó o pururú? Cómo se le dice a las palomitas según la zona (Agrofy 2018, Wikipedia)",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-10T07:06",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-10T07:06",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-10T07:11",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-10T07:32",
+    "motivo": "render sin Claude"
    }
   ]
  }

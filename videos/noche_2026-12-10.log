@@ -1,0 +1,17 @@
+2026-12-10 06:58 Arranca la producción (28 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+2026-12-10 06:58 Render de 120-filtro-aire (sin Claude).
+2026-12-10 07:05 120-filtro-aire: apartado (render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo s)
+Quedó listo para render 1 video, `121-pochoclo-pororo` (debate "pochoclo, pororó o pururú", mapa en 3D, voz de 34,8 s con 87 palabras). El render y el control los hace `producir.py` al cierre. El chequeo de datos lo rechazó al primer intento por la etimología "pop y choclo", dicha como hecho. Con "se cree que" lo aprobó el segundo.
+
+Tomé el formato de debate argentino por el ritmo medido: +4.6 por día, y hacen falta +169.0 por día. Interacción elegida: `comentar`, con `guardar` como apoyo. Anoté todo en `produccion.log`, incluidos esos números de seguidores. No produje un segundo video porque hay unos 28 listos en la cola.
+
+No rescaté ninguno de los apartados:
+- **113 y 116:** ya usaron su único rescate.
+- **120:** quedó apartado por el control de voz, no por el chequeo.
+- **038, 042, 044, 051 y 083-luz:** no son por chequeo rechazado.
+
+Antes de este tema descarté "bajar en punto muerto" porque no encontré fuente primaria.
+Uso: 14 pasos · 24,213 tokens nuevos · 1,392,983 de caché · 2,515 escritos · equivale a US$ 1.51 de API
+2026-12-10 07:11 Render de 121-pochoclo-pororo (sin Claude).
+2026-12-10 07:32 121-pochoclo-pororo: listo (render sin Claude)
+2026-12-10 07:32 Termina la producción (ok).

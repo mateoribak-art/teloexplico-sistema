@@ -17,7 +17,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [ ] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
 - [ ] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
 - [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
-- [ ] (serie: papa) "Premium gas is better for any car": FTC/AAA (AAA 2016 study).
+- [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.
 - [ ] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
 - [ ] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.

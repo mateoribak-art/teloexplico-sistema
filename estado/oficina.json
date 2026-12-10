@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T04:04",
+ "actualizado": "2026-12-10T07:45",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1282,
-   "listos": 28,
-   "dias": 14.0,
+   "listos": 29,
+   "dias": 14.5,
    "proximo": "088-colectivo-invento",
    "publicados": 88,
    "pausa": false,
@@ -44,13 +44,6 @@
    ],
    "linea": [
     {
-     "slug": "120-filtro-aire",
-     "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
-     "estado": "render",
-     "cuando": "2026-12-08T19:29",
-     "motivo": "reintento auto: apartado por render/control; se renderiza y controla de nuevo"
-    },
-    {
      "slug": "088-colectivo-invento",
      "tema": "¿El colectivo es un invento argentino? Primer viaje porteño el 24/9/1928, armado por taxistas; la idea de taxi compartido ya existía afuera",
      "estado": "listo",
@@ -79,18 +72,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "113-perdida-gas-jabon",
-     "tema": "Pérdida de gas: se busca con agua y jabón, nunca con fósforo (Chubb, Naturgy)",
+     "slug": "120-filtro-aire",
+     "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
      "estado": "apartado",
-     "cuando": "2026-12-08T04:19",
-     "motivo": "chequeo rechazado, rescate ya intentado"
-    },
-    {
-     "slug": "116-luces-arbolito",
-     "tema": "Luces del arbolito: LED gastan hasta 90 % menos que las incandescentes (DOE)",
-     "estado": "apartado",
-     "cuando": "2026-12-08T04:19",
-     "motivo": "chequeo rechazado, rescate ya intentado"
+     "cuando": "2026-12-10T07:05",
+     "motivo": "render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manua"
     },
     {
      "slug": "118-lunfardo-laburo",
@@ -124,21 +110,26 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-08T12:02",
-     "hace": "hace 40 h",
+     "cuando": "2026-12-10T07:32",
+     "hace": "hace 13 min",
      "detalle": [
-      "Uso: 1 pasos · 350 tokens nuevos · 126,829 de caché · 219 escritos · equivale a US$ 1.29 de API",
-      "2026-12-08 11:47 Arranca la producción (32 listos en la cola, meta 10; hay un pedido de Mateo sin hacer).",
-      "Ya está hecho: ese aviso es el recordatorio de espera que había programado, y el trabajo se completó antes de que sonara.",
-      "`120-filtro-aire` está en estado `render` con el chequeo aprobado, la voz generada (40 s), `Video.tsx` y `Root.tsx` registrados, `tsc` sin errores, dos vueltas de cuadros, `meta.json` y la línea en `videos/produccion.log`. No queda nada pen",
-      "Uso: 1 pasos · 350 tokens nuevos · 126,829 de caché · 219 escritos · equivale a US$ 1.29 de API",
-      "2026-12-08 11:54 Render de 120-filtro-aire (sin Claude).",
-      "2026-12-08 12:02 120-filtro-aire: apartado (render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y có",
-      "2026-12-08 12:02 Termina la producción (ok)."
+      "Uso: 14 pasos · 24,213 tokens nuevos · 1,392,983 de caché · 2,515 escritos · equivale a US$ 1.51 de API",
+      "2026-12-10 06:58 Arranca la producción (28 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
+      "2026-12-10 06:58 Render de 120-filtro-aire (sin Claude).",
+      "2026-12-10 07:05 120-filtro-aire: apartado (render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y có",
+      "Quedó listo para render 1 video, `121-pochoclo-pororo` (debate \"pochoclo, pororó o pururú\", mapa en 3D, voz de 34,8 s con 87 palabras). El render y el control los hace `producir.py` al cierre. El chequeo de datos lo rechazó al primer intent",
+      "Tomé el formato de debate argentino por el ritmo medido: +4.6 por día, y hacen falta +169.0 por día. Interacción elegida: `comentar`, con `guardar` como apoyo. Anoté todo en `produccion.log`, incluidos esos números de seguidores. No produje",
+      "No rescaté ninguno de los apartados:",
+      "- **113 y 116:** ya usaron su único rescate.",
+      "- **120:** quedó apartado por el control de voz, no por el chequeo.",
+      "- **038, 042, 044, 051 y 083-luz:** no son por chequeo rechazado.",
+      "Antes de este tema descarté \"bajar en punto muerto\" porque no encontré fuente primaria.",
+      "Uso: 14 pasos · 24,213 tokens nuevos · 1,392,983 de caché · 2,515 escritos · equivale a US$ 1.51 de API",
+      "2026-12-10 07:11 Render de 121-pochoclo-pororo (sin Claude).",
+      "2026-12-10 07:32 121-pochoclo-pororo: listo (render sin Claude)",
+      "2026-12-10 07:32 Termina la producción (ok)."
      ],
-     "tareas": [
-      "120-filtro-aire — Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -190,7 +181,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores",
      "cuando": "2026-12-10T01:24",
-     "hace": "hace 2 h",
+     "hace": "hace 6 h",
      "detalle": [
       "08/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; tendencias solo economía y compras navideñas, Forbes 5-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) compras navideñas/aguinaldo/confianza del consumidor -> plata, sin \"¿por qué?\" ni dato oficial de hoy (aguinaldo ya en cola 107); (c) feriado 8-dic -> finde largo ya en cola (080). Sigue la cola normal.",
       "08/12 00:00 | Revisión radar (segunda pasada). Una búsqueda web (alertas SMN dic 2026): lo más reciente verificable es del 1-dic (alerta naranja por tormentas, informe trimestral SMN del 27-nov); lo demás mezcla 2025 o no se puede confirmar. SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo del 1-dic (más de 3 días; ya cubiertos 005/024/018/004); (b) informe trimestral SMN verano 2026-27 (tema de fondo, ya está 016); (c) alerta del 14-dic (futuro, sin fuente confirmada). Sigue la cola normal.",
@@ -225,27 +216,24 @@
        "cuenta": "es"
       }
      },
-     "estado": "aviso",
-     "resumen": "Frenó 2 video(s): 116-luces-arbolito.",
-     "cuando": "2026-12-09T19:33",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Aprobó 7 de los últimos 8 guiones.",
+     "cuando": "2026-12-10T07:32",
+     "hace": "hace 13 min",
      "detalle": [
-      "113-perdida-gas-jabon: rechazado — Tema de seguridad: todo debe estar verificado y bien atribuido. La frase 6 del guion y la oración equivalente del caption le atribuyen a Arg",
       "114-papa-noel-coca-cola: aprobado — Las afirmaciones centrales quedan verificadas. La atribucion a The Coca-Cola Company coincide con su pagina oficial: 'Santa appeared in a re",
       "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d",
       "116-luces-arbolito: rechazado — La cifra de ahorro es plata del hogar y no quedó confirmada en la fuente primaria con la atribución exacta. La página energy.gov/energysaver",
       "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el",
       "118-lunfardo-laburo: aprobado — Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunf",
       "119-perro-siete-anios: aprobado — Todas las afirmaciones quedan verificadas. La regla 15/9/5 para un perro mediano figura como guía AVMA en la página de salud de UC Davis Sch",
-      "120-filtro-aire: aprobado — Segundo chequeo independiente con las dos paginas de ENERGY STAR abiertas. Todas las afirmaciones de plata/energia y de recomendacion de man"
+      "120-filtro-aire: aprobado — Segundo chequeo independiente con las dos paginas de ENERGY STAR abiertas. Todas las afirmaciones de plata/energia y de recomendacion de man",
+      "121-pochoclo-pororo: aprobado — No hay cifras, salud, seguridad ni plata. Los nombres regionales coinciden entre Agrofy News (2018, leído en la nota original) y Wikipedia e"
      ],
-     "tareas": [
-      "113-perdida-gas-jabon: chequeo rechazado, rescate ya intentado",
-      "116-luces-arbolito: chequeo rechazado, rescate ya intentado"
-     ],
-     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "ae9fed757238"
+     "firma": "a95dff729c70"
     },
     {
      "id": "voz",
@@ -261,15 +249,17 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-09T19:33",
-     "hace": "hace 8 h",
+     "estado": "aviso",
+     "resumen": "La voz no coincidió con el guion en 120-filtro-aire.",
+     "cuando": "2026-12-10T07:32",
+     "hace": "hace 13 min",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manua"
+     ],
+     "arreglo": "Suele ser un falso rechazo del control (91–92 %). Si lo querés publicar igual, pasalo a listo.",
      "solo": false,
-     "firma": "a5b2bb296a5b"
+     "firma": "c3995438cdc4"
     },
     {
      "id": "animador",
@@ -285,17 +275,17 @@
        "cuenta": "es"
       }
      },
-     "estado": "trabajando",
-     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-09T19:33",
-     "hace": "hace 8 h",
+     "estado": "falla",
+     "resumen": "Falló el render de 120-filtro-aire.",
+     "cuando": "2026-12-10T07:32",
+     "hace": "hace 13 min",
      "detalle": [],
      "tareas": [
-      "120-filtro-aire"
+      "120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo s"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la producción: los videos en estado render se vuelven a renderizar solos.",
      "solo": false,
-     "firma": "26b16992f9f3"
+     "firma": "ab88f6aff25c"
     },
     {
      "id": "control",
@@ -312,14 +302,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-09T19:33",
-     "hace": "hace 8 h",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-10T07:32",
+     "hace": "hace 13 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6490a2013f13"
+     "firma": "cd6c20730cd5"
     },
     {
      "id": "publicador",
@@ -338,7 +328,7 @@
      "estado": "ok",
      "resumen": "Último: 087-siesta-nasa.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "09/12 12:32 118-lunfardo-laburo publicado: https://www.instagram.com/reel/Dgu6F3vKPax/",
       "09/12 12:33 118-lunfardo-laburo publicado en Facebook: https://www.facebook.com/reel/29286749187683892/",
@@ -375,7 +365,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:34",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "08/12 19:34 086-perito-moreno https://youtube.com/shorts/yoqMABUyVoI | privacidad: public",
       "08/12 19:34 086-perito-moreno paquete para TikTok/YouTube enviado",
@@ -480,7 +470,7 @@
      "estado": "ok",
      "resumen": "09/12: 1282 seguidores",
      "cuando": "2026-12-09T08:07",
-     "hace": "hace 19 h",
+     "hace": "hace 23 h",
      "detalle": [
       "06/12: 1272 seguidores",
       "07/12: 1275 seguidores",
@@ -511,15 +501,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T04:04",
+     "estado": "aviso",
+     "resumen": "Video apartado: 120-filtro-aire — render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas d",
+     "cuando": "2026-12-10T07:45",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "⚠️ Video apartado: 120-filtro-aire — render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas d"
+     ],
      "tareas": [],
      "arreglo": null,
-     "solo": false,
-     "firma": "cf3a22f5d39c"
+     "solo": true,
+     "firma": "678e2065dded"
     },
     {
      "id": "planb",
@@ -553,8 +545,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 33,
-   "dias": 16.5,
+   "listos": 34,
+   "dias": 17.0,
    "proximo": "en-062-winter-watch-warning",
    "publicados": 65,
    "pausa": false,
@@ -647,22 +639,20 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-08T12:16",
-     "hace": "hace 39 h",
+     "cuando": "2026-12-10T07:45",
+     "hace": "recién",
      "detalle": [
-      "Uso: 52 pasos · 87,479 tokens nuevos · 2,171,863 de caché · 18,880 escritos · equivale a US$ 1.27 de API",
-      "2026-12-08 12:02 Arranca la producción (36 listos en la cola, meta 6; hay un pedido de Mateo sin hacer).",
-      "Resumen:",
-      "- **Listo para render:** `en-096-moldy-cheese` (queso con moho: al duro se le cortan 1 pulgada y al blando o rallado se lo tira; fuente USDA FSIS). Quedó en estado `render` y lo renderiza `producir.py`. Chequeo aprobado en el 2.º intento, p",
-      "- **Rescates:** no había videos apartados por \"chequeo rechazado\", así que no rescaté ninguno.",
-      "- **Pendiente:** el chequeo no pudo leer el texto primario de USDA, porque fsis.usda.gov dio 403. Se apoyó en LSU, Clemson, Ohio State y UC, que citan a USDA. El render y el control de `producir.py` todavía no corrieron.",
-      "Uso: 52 pasos · 87,479 tokens nuevos · 2,171,863 de caché · 18,880 escritos · equivale a US$ 1.27 de API",
-      "Permisos negados (2):",
-      "  Bash: {\"command\": \"mkdir -p /tmp/pdfw && cp /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/c4f4a44e-a425-498b-90ba-",
-      "  Bash: {\"command\": \"mkdir -p /tmp/pdfx && cp /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/c4f4a44e-a425-498b-90ba-",
-      "2026-12-08 12:10 Render de en-096-moldy-cheese (sin Claude).",
-      "2026-12-08 12:16 en-096-moldy-cheese: listo (render sin Claude)",
-      "2026-12-08 12:16 Termina la producción (ok)."
+      "Uso: 29 pasos · 22,803 tokens nuevos · 1,799,514 de caché · 5,752 escritos · equivale a US$ 1.69 de API",
+      "2026-12-10 07:32 Arranca la producción (33 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
+      "- **Listo:** `en-097-premium-gas` (\"Your dad was wrong #1\", nafta premium). El chequeo lo rechazó una vez y lo aprobó al segundo intento; la voz y los cuadros están revisados y quedó en estado `render` para que lo renderice `producir.py`. N",
+      "- **Seguidores:** anoté en `produccion.log` los números del pedido tal cual: 6 al 2026-12-09, +0.0/día en 7 días, hacen falta +45.2/día. Como vamos atrás, usé el formato de error cotidiano con regla para guardar y pregunta de una palabra.",
+      "- **Apartados / incompletos:** no había videos apartados por chequeo rechazado, así que no rescaté ninguno; no quedó nada incompleto.",
+      "Para pasar el chequeo saqué la cita a la FTC, porque no pude leer ni confirmar su texto. Quedan AAA 2016, fueleconomy.gov y Consumer Reports. Tampoco pude abrir el comunicado de AAA en newsroom.aaa.com (404); las cifras de 16,5 millones de ",
+      "Dos cambios que no pedías: `Fuente3D` decía \"Fuente:\" fijo y ahora sale como \"Source:\" según la cuenta (afecta a todos los videos que lo usen), y agregué el objeto 3D `BombaPremium.tsx`.",
+      "Uso: 29 pasos · 22,803 tokens nuevos · 1,799,514 de caché · 5,752 escritos · equivale a US$ 1.69 de API",
+      "2026-12-10 07:40 Render de en-097-premium-gas (sin Claude).",
+      "2026-12-10 07:45 en-097-premium-gas: listo (render sin Claude)",
+      "2026-12-10 07:45 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -686,7 +676,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta inve",
      "cuando": "2026-12-10T01:24",
-     "hace": "hace 2 h",
+     "hace": "hace 6 h",
      "detalle": [
       "08/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 8/12) solo devolvió notas de 2025/ene. 2026 sin boletín fechado; tendencias hasta el 5/12. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped 2026 / Audio Twin: es tendencia pero sin ángulo de guardar/comentar explicable con ciencia (producto/entretenimiento); (3) dire wolves de Colossal, Zendaya/Holland, Nvidia hearing: ciencia ya vieja y discutida / chisme / política-negocios. Sin tema nuevo.",
       "08/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 8/12/2026) solo devolvió boletines de dic. 2025 y notas de ene. 2026; ningún boletín de 2026. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Spotify Wrapped: producto/entretenimiento; (3) Geminidas (13–14/12): faltan 5 días, mejor para el radar del 11–12/12. Sin tema nuevo.",
@@ -717,17 +707,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-09T19:35",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-10T07:45",
+     "hace": "recién",
      "detalle": [
-      "en-089-flood-turn-around: aprobado — Todas las cifras (6 in, 12 in, 2 ft) coinciden textualmente con la página primaria del NWS (weather.gov/safety/flood-turn-around-dont-drown)",
       "en-090-grease-fire: aprobado — Todas las afirmaciones de seguridad estan verificadas con fuente (NFPA via Cambridge Fire Department 2023, Tufts Public Safety con material ",
       "en-091-honey-babies: aprobado — Todas las afirmaciones de salud/seguridad estan verificadas contra fuentes primarias de EE. UU. (CDC, CDPH, AAP/HealthyChildren). Las cifras",
       "en-092-water-heater: aprobado — Todas las afirmaciones de salud, seguridad y dinero estan respaldadas por fuentes de EE. UU. y las unidades (F) son correctas. Ya no hay cif",
       "en-093-tire-tread: aprobado — Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991",
       "en-094-dog-paws-salt: aprobado — Verificado de forma independiente contra el artículo de la ASPCA (https://www.aspca.org/news/it-safe-use-de-icers-around-your-dog, 22 ene 20",
       "en-095-baking-pan: aprobado — Todas las cifras son aritmética verificable (8x8=64, 9x13=117, 2x64=128, 117/64=1.83 'casi el doble'). Las afirmaciones de proceso (batido m",
-      "en-096-moldy-cheese: aprobado — Todas las afirmaciones de salud/seguridad quedan verificadas con fuentes universitarias de EE. UU. que citan o reproducen USDA FSIS 'Molds o"
+      "en-096-moldy-cheese: aprobado — Todas las afirmaciones de salud/seguridad quedan verificadas con fuentes universitarias de EE. UU. que citan o reproducen USDA FSIS 'Molds o",
+      "en-097-premium-gas: aprobado — Segunda revisión con lectura directa de fuentes. Se confirmó: (a) AAA (mirror oficial AAA South Jersey del comunicado de set. 2016 + CBS): '"
      ],
      "tareas": [],
      "arreglo": null,
@@ -750,8 +740,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-09T19:35",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-10T07:45",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -773,14 +763,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-09 19:35.",
-     "cuando": "2026-12-09T19:35",
-     "hace": "hace 8 h",
+     "resumen": "Último video terminado: 2026-12-10 07:45.",
+     "cuando": "2026-12-10T07:45",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1ba1ae54865e"
+     "firma": "844b0bcc6ff1"
     },
     {
      "id": "control",
@@ -797,14 +787,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "33 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-09T19:35",
-     "hace": "hace 8 h",
+     "resumen": "34 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-10T07:45",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1b71b3987cb0"
+     "firma": "61ddd8680e9e"
     },
     {
      "id": "publicador",
@@ -823,7 +813,7 @@
      "estado": "ok",
      "resumen": "Último: en-061-cold-phone.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "08/12 19:36 en-060-hot-water-hands en la bandeja de TikTok",
       "08/12 19:37 en-060-hot-water-hands paquete para TikTok/YouTube enviado",
@@ -860,7 +850,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-09T19:36",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "08/12 12:35 en-096-moldy-cheese en la bandeja de TikTok",
       "08/12 12:35 en-096-moldy-cheese paquete para TikTok/YouTube enviado",
@@ -895,7 +885,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-01T04:54",
-     "hace": "hace 8 días",
+     "hace": "hace 9 días",
      "detalle": [
       "24/11 22:33 Termina la respuesta de comentarios (ok).",
       "26/11 22:08 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -930,7 +920,7 @@
      "estado": "ok",
      "resumen": "09/12: 6 seguidores",
      "cuando": "2026-12-09T08:09",
-     "hace": "hace 19 h",
+     "hace": "hace 23 h",
      "detalle": [
       "06/12: 6 seguidores",
       "07/12: 6 seguidores",
@@ -963,7 +953,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-10T04:04",
+     "cuando": "2026-12-10T07:45",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

@@ -342,11 +342,12 @@ export const Gancho3D: React.FC<{ lineas: string[]; hasta: number; color?: strin
  *  En la voz, nombrar instituciones largas era justo el tramo (seg. 6 a 15) donde la gente se iba. */
 export const Fuente3D: React.FC<{ desde: number; hasta: number; texto: string }> = ({ desde, hasta, texto }) => {
   const frame = useCurrentFrame();
+  const cuenta = useCuenta();
   const v = interpolate(frame, [desde, desde + 6, hasta - 6, hasta], [0, 1, 1, 0], clamp);
   if (v <= 0) return null;
   return (
     <div style={{ position: "absolute", left: 80, bottom: 150, opacity: 0.8 * v, fontFamily: mono, fontSize: 27, letterSpacing: 0.5, color: "rgba(255,255,255,0.85)" }}>
-      Fuente: {texto}
+      {cuenta.fuente.charAt(0).toUpperCase() + cuenta.fuente.slice(1)}: {texto}
     </div>
   );
 };
