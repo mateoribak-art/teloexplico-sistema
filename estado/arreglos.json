@@ -565,19 +565,19 @@
   ]
  },
  {
-  "id": "12101120-es-voz",
-  "creado": "2026-12-10T11:20",
-  "empleado": "es/voz",
+  "id": "12101120-es-animador",
+  "creado": "2026-12-10T11:21",
+  "empleado": "es/animador",
   "estado": "aplicado",
   "auto": true,
-  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Nacho (Locutor) está en \"aviso\": La voz no coincidió con el guion en 120-filtro-aire.\nLo que sugiere la oficina: Suele ser un falso rechazo del control (91–92 %). Si lo querés publicar igual, pasalo a listo.\nTareas:\n120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manua\n",
-  "firma": "c3995438cdc4",
-  "actualizado": "2026-12-10T11:20",
-  "titulo": "El control rechazaba bien dicho el \"ENERGY STAR\" del video del filtro; ajusté el control y lo mandé a render de nuevo.",
-  "resumen": "La voz del video 120-filtro-aire estaba bien. El control la rechazaba dos veces (8 y 10/12) porque el guion dice \"ENERGY STAR\" seis veces y el transcriptor lo escribe como suena en castellano, así que la coincidencia quedaba en 91–92 %. Supongo que ésa es la causa por el patrón del rechazo, pero no pude ver la transcripción para confirmarlo. Cambié `herramientas/control.py` para que no compare esa marca en los guiones en castellano. Pasé el video de \"apartado\" a \"render\". No pude probar el cambio acá: falta `numpy` en este entorno, así que no corrí voz, render ni control. Si el próximo render nocturno lo aprueba, queda \"listo\". Si lo vuelve a apartar, la causa es otra.",
-  "commit": "c3bc2d19c87f60732baca606f6c79decd4ec69a6",
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Juli (Animación y render) está en \"falla\": Falló el render de 120-filtro-aire.\nLo que sugiere la oficina: Relanzá la producción: los videos en estado render se vuelven a renderizar solos.\nTareas:\n120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo s\n",
+  "firma": "ab88f6aff25c",
+  "actualizado": "2026-12-10T11:22",
+  "titulo": "El control rechazaba la voz de 120-filtro-aire; ajusté el guion y lo devolví a producción",
+  "resumen": "El render de 120-filtro-aire sí andaba. Lo que fallaba era el control: la voz salía al 92 % de parecido con el guion, justo en el límite. Se repitió en los dos intentos, así que reintentar no lo iba a arreglar. El guion nombraba \"ENERGY STAR\" cuatro veces, y el reconocedor de voz lo transcribía distinto cada vez. Dejé la mención en las dos frases donde hace falta (la fuente y el matiz) y saqué las otras dos. Pasé el video a \"produccion\". La corrida de la nube va a rehacer voz, render y control. Acá no pude hacerlo porque falta el motor de video, así que no confirmé que ahora pase el control. Como no pude ver la transcripción exacta, la causa en \"ENERGY STAR\" es una hipótesis, no un hecho.",
+  "commit": "90e36ad5413d29ee22334e451dd97ffba65c415f",
   "archivos": [
-   "herramientas/control.py",
+   "videos/120-filtro-aire/guion.json",
    "videos/cola.json"
   ]
  }
