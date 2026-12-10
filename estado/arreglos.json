@@ -1,23 +1,5 @@
 [
  {
-  "id": "10302331-en-chequeo",
-  "creado": "2026-10-30T23:31",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-30T23:31"
- },
- {
-  "id": "10310227-en-chequeo",
-  "creado": "2026-10-31T02:27",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-31T02:27"
- },
- {
   "id": "10310312-en-chequeo",
   "creado": "2026-10-31T03:13",
   "estado": "fallo",
@@ -572,5 +554,25 @@
    "videos/116-luces-arbolito/guion.json",
    "videos/cola.json"
   ]
+ },
+ {
+  "id": "12101120-es-voz",
+  "creado": "2026-12-10T11:20",
+  "empleado": "es/voz",
+  "firma": "c3995438cdc4",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Nacho (Locutor) está en \"aviso\": La voz no coincidió con el guion en 120-filtro-aire.\nLo que sugiere la oficina: Suele ser un falso rechazo del control (91–92 %). Si lo querés publicar igual, pasalo a listo.\nTareas:\n120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manua\n",
+  "actualizado": "2026-12-10T11:20"
+ },
+ {
+  "id": "12101120-es-animador",
+  "creado": "2026-12-10T11:20",
+  "empleado": "es/animador",
+  "firma": "ab88f6aff25c",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Juli (Animación y render) está en \"falla\": Falló el render de 120-filtro-aire.\nLo que sugiere la oficina: Relanzá la producción: los videos en estado render se vuelven a renderizar solos.\nTareas:\n120-filtro-aire: render/control: ienda revisar los filtros todos los meses. Ojo, ENERGY STAR habla de sistemas de aire central y bombas de calor. En tu split, fijate en el manual cada cuánto limpiar el filtro y cómo s\n",
+  "actualizado": "2026-12-10T11:20"
  }
 ]
