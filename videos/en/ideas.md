@@ -14,7 +14,7 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 ## 12/8: "Your dad was wrong" series + US regional debates (competitor audit) — go BEFORE every other section
 Nothing here is verified yet: research and fact-check as always. Series key `papa` for "Your dad was wrong". Hook with a cost + `Gancho3D` headline.
 - [ ] (serie: papa) "Coasting in neutral saves gas": with fuel injection, engine braking cuts fuel. Source: automaker or DOE/EPA.
-- [ ] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
+- [usada → en-099-tv-close] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
 - [ ] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
 - [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).

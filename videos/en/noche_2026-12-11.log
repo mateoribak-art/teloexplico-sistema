@@ -1,0 +1,12 @@
+2026-12-11 08:31 Arranca la producción (32 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2026-12-11 08:31 Render de en-098-geminids (sin Claude).
+2026-12-11 08:37 en-098-geminids: listo (render sin Claude)
+- **Listo para render:** `en-099-tv-close` ("Your dad was wrong" #2, sentarse cerca de la tele). El chequeo lo aprobó a la primera, con fuentes AAO y NEI. La voz dura 35.7 s (106 palabras) y `tsc` pasó. Está en estado `render`, así que `producir.py` lo renderiza, saca la portada y corre el control. Todavía no está en `listo`.
+- **Apartados:** ninguno para rescatar. Descarté la idea de cerrar rejillas de ventilación porque no encontré fuente primaria legible y es tema de plata.
+- **Incompleto:** nada. Dejé en `produccion.log` los seguidores medidos tal cual (6 al 2026-12-10, +0.0/día, hace falta +47.3/día) y la `interaccion` elegida (guardar + comentar). No rendericé el video entero, solo revisé cuadros sueltos en 2 vueltas.
+Uso: 56 pasos · 91,897 tokens nuevos · 2,081,203 de caché · 18,175 escritos · equivale a US$ 1.00 de API
+Permisos negados (1):
+  Bash: {"command": "cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-099-tv-close/chequeo.json <<'EOF'\n{\n  \"veredicto\": \"apr
+2026-12-11 08:43 Render de en-099-tv-close (sin Claude).
+2026-12-11 08:48 en-099-tv-close: listo (render sin Claude)
+2026-12-11 08:48 Termina la producción (ok).

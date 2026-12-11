@@ -1,0 +1,14 @@
+2026-12-11 08:11 Arranca la producción (27 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+2026-12-11 08:11 Render de 120-filtro-aire (sin Claude).
+2026-12-11 08:19 120-filtro-aire: listo (render sin Claude)
+Produje 1 video y quedó en render. No hice un segundo, porque hay unos 30 listos en la cola.
+
+- **Listo para render:** `122-birome-apellidos`. Es el debate argentino «¿birome o lapicera?», con el origen de la palabra: Biró + Me de Meyne (Wikipedia, ASME, Billiken). El chequeo lo rechazó en el primer intento (las manchas y la tinta de secado rápido no tenían respaldo) y lo aprobó en el segundo. La voz dura 36,5 s (93 palabras) y `tsc` pasa sin errores. No corrí el render ni el control: de eso se encarga `producir.py`. Anoté en `produccion.log` los seguidores medidos tal cual vinieron.
+- **Apartados:** no rescaté ninguno. `113` y `116` ya habían gastado su único rescate. El resto de los apartados son viejos o no se rechazaron por el chequeo.
+- **Incompletos:** ninguno.
+Uso: 59 pasos · 121,071 tokens nuevos · 2,672,276 de caché · 20,203 escritos · equivale a US$ 1.27 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/122-birome-apellidos; cat > chequeo.json <<'EOF'\n{\n  \"veredicto\":
+2026-12-11 08:27 Render de 122-birome-apellidos (sin Claude).
+2026-12-11 08:31 122-birome-apellidos: listo (render sin Claude)
+2026-12-11 08:31 Termina la producción (ok).

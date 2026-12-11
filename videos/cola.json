@@ -4282,7 +4282,7 @@
  {
   "slug": "120-filtro-aire",
   "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
-  "estado": "render",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -4318,6 +4318,11 @@
     "estado": "render",
     "cuando": "2026-12-10T11:20",
     "motivo": "control de voz: la marca ENERGY STAR ya no se compara"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-11T08:19",
+    "motivo": "render sin Claude"
    }
   ]
  },
@@ -4350,6 +4355,33 @@
     "estado": "publicado",
     "cuando": "2026-12-10T12:32",
     "motivo": "https://www.instagram.com/reel/Dgxe5Wauj4s/"
+   }
+  ]
+ },
+ {
+  "slug": "122-birome-apellidos",
+  "tema": "¿De dónde viene la palabra birome? Biró + Meyne, el húngaro de Buenos Aires (Wikipedia, ASME, Billiken)",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-11T08:20",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-11T08:20",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-11T08:27",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-11T08:31",
+    "motivo": "render sin Claude"
    }
   ]
  }

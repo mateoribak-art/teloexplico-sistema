@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud estan respaldadas por la AAO y el NEI y la atribucion a cada institucion es exacta. Matiz menor no bloqueante: la pagina Common Eye and Vision Myths de la AAO dice 'eye strain or a headache'; 'at most some eyestrain' es aceptable (el dolor de cabeza es sintoma de fatiga visual), pero si se quiere ser literal se puede decir 'eyestrain or a headache'. Tambien, la AAO dice que los ninos enfocan de cerca 'better' que los adultos, no 'far better'; el intensificador es leve. El enlace AAO 'Ask an Ophthalmologist' devolvio 403 al abrirlo directo; su contenido se confirmo por el resumen de busqueda y por la pagina Common Eye and Vision Myths (que si se leyo via resultados). 'May be nearsighted' esta redactado como posibilidad, igual que la fuente.",
+  "afirmaciones": [
+    {
+      "texto": "Your dad was wrong: sitting close to the TV won't ruin your eyes. (guion y caption)",
+      "fuente": "AAO, Common Eye and Vision Myths (aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts): 'it will not damage vision in children or adults'. NEI Healthy Vision booklet: 'no scientific evidence ... bad for your eyes'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "He yelled move back every night, and you're probably yelling it now.",
+      "fuente": "Humor / experiencia comun; no es afirmacion factual verificable (ya lleva 'probably').",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Kids can focus up close far better than adults, so they just drift toward the screen.",
+      "fuente": "AAO Common Eye and Vision Myths: 'Children can focus at close distance without eyestrain better than adults.' AAO Ask an Ophthalmologist: por eso suelen sentarse cerca de la tele y el habito suele disminuir al crecer. Nota: 'better', no 'far better'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Eye doctors say it doesn't damage their eyes.",
+      "fuente": "American Academy of Ophthalmology (entidad profesional de oftalmologos): 'will not damage your eyes'. La atribucion a 'eye doctors' es valida.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "At most, it can cause some eyestrain. (guion y caption)",
+      "fuente": "AAO Ask an Ophthalmologist: 'may cause eyestrain'; Myths page: 'eye strain or ... a headache'. Indiana University: la fatiga es temporal.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A kid who always sits close and squints may be nearsighted, so book an eye exam.",
+      "fuente": "AAO Common Eye and Vision Myths: 'Habitually sitting close to the television may signal that the person is nearsighted and ... needs glasses.' AAO EyeWiki Myopia: ninos con miopia moderada/alta se sientan mas cerca. 'May' coincide con la fuente; recomendar examen es consejo prudente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: sitting close is not damage. Squinting is a reason to get checked.",
+      "fuente": "Mismas fuentes AAO (sin dano; cercania habitual como posible senal de miopia).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The American Academy of Ophthalmology says sitting close to the TV does not damage your eyes. (caption)",
+      "fuente": "AAO, Can Sitting Too Close to the TV Damage Your Eyes? (aao.org/eye-health/ask-ophthalmologist-q/can-close-tv-viewing-damage-eyes) y Common Eye and Vision Myths.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The National Eye Institute also says there's no scientific evidence that sitting too close is bad for your eyes. (caption)",
+      "fuente": "NEI (NIH), Healthy Vision booklet: 'Myth: Sitting too close to the TV is bad for your eyes. Fact: There is no scientific evidence indicating that sitting too close to the TV is bad for your eyes.' (nei.nih.gov/sites/default/files/2019-06/NEI_Healthy-Vision_booklet_WEB_508 (1).pdf). Repetido en el calendario NEI 'See All You Can See'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources line: AAO (Ask an Ophthalmologist; Common Eye and Vision Myths); NEI (NIH). (caption y fuentes del guion)",
+      "fuente": "Las tres fuentes citadas existen y dicen lo atribuido.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
