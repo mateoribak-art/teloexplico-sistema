@@ -208,3 +208,16 @@ Descartados:
 Decisión: sin tema de actualidad hoy. Conviene volver a mirar las Geminidas el 11 o 12/12 con una fuente oficial.
 Uso: 12 pasos · 30,998 tokens nuevos · 204,915 de caché · 2,820 escritos · equivale a US$ 0.20 de API
 2026-12-10 01:24 Termina el radar (ok).
+2026-12-11 03:44 Arranca el radar.
+Produje el video de actualidad `en-098-geminids` (las Gemínidas, con pico la noche del domingo 13 al lunes 14 de diciembre). Quedó en estado `render`, listo para que lo renderice `producir.py`. Todavía no está renderizado ni pasó por el control (`tlx control`), así que no está en `listo`.
+
+- **Fuente:** el pico, las unas 50 por hora, el mejor momento (cerca de las 3 a.m.), la luna que se pone cerca de las 9 p.m. y la regla de 30 minutos sin pantallas salen de la nota de NASA "Watch the Skies" del 8/12/2026. El subagente de chequeo aprobó el guion a la primera. Dos frases menores quedaron como "probable": "just lie back" y "clouds can ruin it too".
+- **Voz y escenas:** la voz dura 37,3 s (110 palabras). `tlx tsc` pasó sin errores y revisé una hoja de cuadros. La escena la armé directamente en `Video.tsx` con piezas de `cielo.tsx`, así que no sumé objetos nuevos al kit.
+- **Interacción:** la regla para guardar es "dark spot, no screens, 30 minutes, look up after midnight". La pregunta para comentar es "Staying up for it? Yes or no?".
+- **Registros:** anoté el video en `radar.log` y en `produccion.log`.
+
+El video tiene que salir antes del domingo 13, o el tema pierde sentido.
+
+Decisión: se produjo el video de actualidad `en-098-geminids` (pico de las Gemínidas del 13 al 14/12, con NASA como fuente) y quedó en `render`.
+Uso: 14 pasos · 26,755 tokens nuevos · 1,010,868 de caché · 3,181 escritos · equivale a US$ 0.94 de API
+2026-12-11 03:48 Termina el radar (ok).

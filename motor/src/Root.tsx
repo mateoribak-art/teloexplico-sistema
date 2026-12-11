@@ -167,6 +167,7 @@ import { DURACION as DUR_EN086, FPS as FPS_EN086, MicrowaveTubEn086, PortadaEn08
 import { DURACION as DUR_EN095, FPS as FPS_EN095, MoldesEn095, PortadaEn095 } from "./videos/en-095-baking-pan/Video";
 import { DURACION as DUR_EN096, FPS as FPS_EN096, MoldyCheeseEn096, PortadaEn096 } from "./videos/en-096-moldy-cheese/Video";
 import { DURACION as DUR_EN097, FPS as FPS_EN097, PremiumEn097, PortadaEn097 } from "./videos/en-097-premium-gas/Video";
+import { DURACION as DUR_EN098, FPS as FPS_EN098, GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -524,6 +525,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-096-moldy-cheese" component={PortadaEn096} width={ANCHO} height={ALTO} />
         <Composition id="hen-097-premium-gas" component={PremiumEn097} durationInFrames={DUR_EN097} fps={FPS_EN097} width={ANCHO} height={ALTO} />
         <Still id="pen-097-premium-gas" component={PortadaEn097} width={ANCHO} height={ALTO} />
+        <Composition id="hen-098-geminids" component={GeminidsEn098} durationInFrames={DUR_EN098} fps={FPS_EN098} width={ANCHO} height={ALTO} />
+        <Still id="pen-098-geminids" component={PortadaEn098} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

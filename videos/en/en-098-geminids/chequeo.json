@@ -1,0 +1,19 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las cifras y consejos del guion y del caption coinciden con la fuente primaria (NASA Watch the Skies, 8-dic-2026), leida directamente. Nada es falso ni dudoso. Las dos afirmaciones sin fuente primaria (acostarse a mirar, nubes) son de sentido comun, inocuas y no son de seguridad/salud; la frase de las nubes usa 'can' (condicional). Nota no bloqueante: otras fuentes (EarthSky, AMS via prensa) dan tasas maximas mas altas (hasta 120-150/h en condiciones ideales); el video usa 'about 50 under dark skies', que es exactamente la cifra de NASA y es conservadora. Dic 13 2026 es domingo, coherente con 'Sunday'.",
+  "afirmaciones": [
+    {"texto": "A meteor shower peaks this weekend (Geminids peak night of Dec 13 into Dec 14; Sunday night)", "fuente": "NASA Watch the Skies https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/ ; EarthSky; Dec 13 2026 = domingo", "estado": "verificada", "matiz_ok": true},
+    {"texto": "About fifty meteors an hour under dark skies / about 50 meteors an hour under clear, dark skies", "fuente": "NASA Watch the Skies (8-dic-2026): 'About 50 meteors per hour under clear, dark skies'. NASA fact sheet 40-50/h; EarthSky hasta 120 en ideal", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Your eyes need at least thirty minutes in the dark (30 minutes to adjust)", "fuente": "NASA Watch the Skies: 'Give your eyes at least 30 minutes to adapt'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "A bright screen spoils it / avoid your phone and other bright screens", "fuente": "NASA Watch the Skies: 'Avoid checking your phone and other bright screens, which can undo your night vision in seconds'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Skip the telescope / No telescope or binoculars needed", "fuente": "NASA Watch the Skies: 'Skip the telescopes and binoculars'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Watch the whole sky / watch as much sky as you can", "fuente": "NASA Watch the Skies (meteors appear across a broad area of sky); NASA via Futura/otros", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Just lie back (acostarse a mirar)", "fuente": "sin fuente primaria verificada en la pagina de NASA; consejo comun de observacion (EarthSky/AMS lo sugieren habitualmente)", "estado": "probable", "matiz_ok": true},
+    {"texto": "The moon sets around nine (around 9 p.m. Sunday), so it barely gets in the way", "fuente": "NASA Watch the Skies: waxing crescent Moon sinks below horizon around 9 p.m. Sunday; EarthSky: first quarter recien el 17-dic. Nota: Farmers' Almanac (atipico) dice gibbosa, contradicho por NASA/EarthSky", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Best viewing is near three a.m. / around 3 a.m. local time", "fuente": "NASA Watch the Skies: 'around 3 a.m. local time'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "City lights hide the faint ones / fainter meteors; fifty an hour needs dark skies", "fuente": "NASA Watch the Skies: 'from a brightly lit city, only the brightest Geminids may be visible'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Clouds can ruin it too (caption)", "fuente": "sin fuente primaria (sentido comun; no figura en la pagina de NASA). Redactado con 'can', no como absoluto", "estado": "probable", "matiz_ok": true},
+    {"texto": "Look up after midnight (best near 3 a.m.)", "fuente": "NASA: tasas suben durante la noche con maximo ~3 a.m. local; EarthSky/Star Walk recomiendan horas despues de medianoche (el pico predicho cae de dia en America)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Sources: NASA 'Watch the Skies' (Dec. 8, 2026)", "fuente": "URL de NASA arriba, fechada 2026/12/08", "estado": "verificada", "matiz_ok": true}
+  ]
+}
