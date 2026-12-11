@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-11. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -34,6 +34,9 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **222.1x** @proyecto_atom (140989 seg.) · 21988 ♥ · 67 s · 2026-12-01 · https://www.instagram.com/reel/DgbMPQbh65C/
   hoja: `videos/referentes/proyecto_atom/17898915915616077_hoja.jpg`
   caption: ¿Calientas tu auto cada mañana? 🚗 Le estás haciendo daño: con el motor frío echa gasolina de más, y esa gasolina le lava el aceite.  Con inyección bastan 30 segundos: lo que de verdad lo calienta es m
+- **171.2x** @lohabiasoido (17251 seg.) · 105143 ♥ · 47 s · 2026-11-22 · https://www.instagram.com/reel/DgC3rFCmgRr/
+  hoja: `videos/referentes/lohabiasoido/17968273623227244_hoja.jpg`
+  caption: ¿Sabías que "tirar manteca al techo" fue literal? 🧈 Un millonario argentino, Macoco, lo hacía en el restaurante más elegante de París… y después pagaba la cuenta y los daños 😅 ¿Lo habías oído? Dejanos
 - **140.8x** @escuela.evo (6718 seg.) · 11264 ♥ · 94 s · 2026-10-22 · https://www.instagram.com/reel/DeyGX3oonkt/
   hoja: `videos/referentes/escuela.evo/18360081337220891_hoja.jpg`
   caption: Un jet privado con 16 dueños, y cada uno vuela como si fuera solo suyo.  Un jet ligero nuevo cuesta unos 14 millones de dólares, y los pilotos, el hangar y el seguro se pagan vueles o no.   Si vuelas 
@@ -70,6 +73,9 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **56.1x** @nandomovie (6152 seg.) · 35031 ♥ · 37 s · 2026-10-22 · https://www.instagram.com/reel/Dex-jxtxC6y/
   hoja: `videos/referentes/nandomovie/18104063237382597_hoja.jpg`
   caption: Cada vez que tu perro tira de la correa, tú le pagas (y no con comida)  # Tu perro no tira de la correa por cabezota: tira porque cada paso que das detrás de él le dice que funciona.  La próxima vez q
+- **46.8x** @proyecto_atom (148756 seg.) · 5195 ♥ · 63 s · 2026-12-08 · https://www.instagram.com/reel/Dgqx3N4TpUi/
+  hoja: `videos/referentes/proyecto_atom/18157457575560514_hoja.jpg`
+  caption: ¿Aceleras tu auto parado para limpiar el motor? No limpias nada 🚗  La carbonilla se quema con calor de verdad, y ese calor solo sale cuando tu motor empuja el peso del auto. Parado sube un segundo y s
 - **43.3x** @escuela.evo (9236 seg.) · 2099 ♥ · 34 s · 2026-10-31 · https://www.instagram.com/reel/DfJTHQBoHTN/
   hoja: `videos/referentes/escuela.evo/18120484543987831_hoja.jpg`
   caption: Comenta “ESCENAS” y te mando la página por mensaje.
@@ -91,12 +97,21 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **32.2x** @porquetuperro (35783 seg.) · 167598 ♥ · ? s · 2026-10-21 · https://www.instagram.com/reel/Dewi37dsneI/
   hoja: `videos/referentes/porquetuperro/18012679325992671_hoja.jpg`
   caption: Tu perro no tira de la correa por terco ni por mandar: tira porque cada vez que tira, tú avanzas.  Para él vamos lentísimos y lo bueno está siempre delante, así que tirar le funciona y lo repite.  Pru
+- **30.2x** @centro_nativo (18550 seg.) · 26876 ♥ · 35 s · 2026-11-14 · https://www.instagram.com/reel/DftRLNGNxWO/
+  hoja: `videos/referentes/centro_nativo/18117350426143326_hoja.jpg`
+  caption: Este árbol argentino fabrica su propio algodón 🌸  Cuando el fruto del palo borracho se abre, suelta el kapok: una fibra hueca, 80 % aire y 6 veces más liviana que el algodón. Por eso se usó para salva
 - **29.5x** @1action1reaction (203835 seg.) · 153761 ♥ · 109 s · 2026-10-09 · https://www.instagram.com/reel/DeSoxopFBwk/
   hoja: `videos/referentes/1action1reaction/18627269167021240_hoja.jpg`
   caption: Este cachalote baja a 2.000 metros… y la presión no lo aplasta 🐋.  A 2.000 metros el agua aprieta con unas 200 atmósferas: unos 200 kilos sobre cada centímetro cuadrado. Casi ningún submarino de guerr
+- **28.9x** @centro_nativo (18550 seg.) · 25727 ♥ · 36 s · 2026-11-13 · https://www.instagram.com/reel/Dfrp9FdKbUK/
+  hoja: `videos/referentes/centro_nativo/18014050827000089_hoja.jpg`
+  caption: Si un picaflor visita tu jardín, para los guaraníes significa algo hermoso 🕊️ El picaflor común pesa 4 gramos, aletea hasta 50 veces por segundo, vuela hacia atrás y hace su nido con tela de araña. Pa
 - **26.0x** @ense_de_ciencia (1785589 seg.) · 6774 ♥ · 31 s · 2026-12-07 · https://www.instagram.com/reel/DgoR0r1x1z-/
   hoja: `videos/referentes/ense_de_ciencia/18440835514197993_hoja.jpg`
   caption: Pintan de verde un riachuelo para descubrir por dónde viaja el agua bajo tierra y adónde llega.
+- **25.0x** @posta.explica (81643 seg.) · 30243 ♥ · 73 s · 2026-11-18 · https://www.instagram.com/reel/Df3NsmKDarI/
+  hoja: `videos/referentes/posta.explica/18145591318613513_hoja.jpg`
+  caption: Cambiás dos gomas y le pedís al gomero que las ponga adelante. Casi todos lo hacen… y es al revés. 🛞  Michelin y el Automóvil Club de España lo dicen igual: las dos nuevas van ATRÁS, aunque el auto se
 - **22.8x** @1action1reaction (205274 seg.) · 46029 ♥ · 155 s · 2026-10-13 · https://www.instagram.com/reel/Deb65d2gvhH/
   hoja: `videos/referentes/1action1reaction/18218738416346218_hoja.jpg`
   caption: Un mosquito choca con tu parabrisas: ¿quién recibe más fuerza?  Casi todo el mundo responde "el mosquito"… y se equivoca. Por la tercera ley de Newton, si el mosquito empuja el cristal, el cristal emp
@@ -124,6 +139,15 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **13.3x** @1action1reaction (205448 seg.) · 46629 ♥ · 103 s · 2026-10-08 · https://www.instagram.com/reel/DeP3Qn2FKDc/
   hoja: `videos/referentes/1action1reaction/17870472105647587_hoja.jpg`
   caption: Esta hormiga cierra la boca a 230 km/h… y sale volando 🐜.  La hormiga de mandíbula trampa abre las mandíbulas 180° y las cierra en 0,13 milésimas de segundo, hasta a 230 km/h.  Lo hace como una balles
+- **13.2x** @lohabiasoido (17251 seg.) · 8086 ♥ · 39 s · 2026-12-03 · https://www.instagram.com/reel/DgfM1DYMu48/
+  hoja: `videos/referentes/lohabiasoido/17918767245490309_hoja.jpg`
+  caption: En Argentina decimos "no hay tu tía" cuando algo no tiene remedio… pero tu tía no tiene nada que ver 👵 La frase viene de un ungüento para los ojos que se llamaba "atutía" 🧪 ¿Lo habías oído? Si querés 
+- **11.8x** @lohabiasoido (17251 seg.) · 7252 ♥ · 34 s · 2026-11-22 · https://www.instagram.com/reel/DgD1YFNDbRQ/
+  hoja: `videos/referentes/lohabiasoido/18120718768984298_hoja.jpg`
+  caption: ¿Alguna vez quedaste en Pampa y la vía? 🚆 Es un lugar real de Buenos Aires… y llegar ahí era lo peor que te podía pasar después de las carreras 🐎💸 ¿Lo habías oído? Dejanos en los comentarios qué frase
+- **9.7x** @centro_nativo (18550 seg.) · 8603 ♥ · 40 s · 2026-11-30 · https://www.instagram.com/reel/DgXs8Aoq0bX/
+  hoja: `videos/referentes/centro_nativo/18115893323589452_hoja.jpg`
+  caption: solo uno es de acá!!!!🫡  Vive en las orillas de ríos y arroyos, desde el nivel del mar hasta los 2.900 m. De su madera también salen fósforos, remos y mates.  📍 Dónde verlo: en la Reserva Ecológica Co
 - **9.1x** @1action1reaction (205274 seg.) · 18358 ♥ · 73 s · 2026-10-14 · https://www.instagram.com/reel/Defkd5-lnVI/
   hoja: `videos/referentes/1action1reaction/18125333212677900_hoja.jpg`
   caption: Si las palomas vuelan dentro del camión… ¿pesa menos? 🕊️.  Un camión lleva trescientas palomas: cien kilos de pájaros. En la báscula, el conductor da un golpe a la caja y todas echan a volar. Parece q
@@ -139,6 +163,9 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **6.9x** @porquetuperro (44061 seg.) · 37429 ♥ · 52 s · 2026-10-27 · https://www.instagram.com/reel/DfAQ16rxOhY/
   hoja: `videos/referentes/porquetuperro/18078856388679074_hoja.jpg`
   caption: Para saber si tu perro está en su peso no necesitas báscula: necesitas tu mano.  Haz las tres pruebas hoy: 1. Costillas: si se notan como el dorso de tu mano, está en su peso. Como los nudillos del pu
+- **6.7x** @la_ciencia_dice (6404790 seg.) · 242286 ♥ · ? s · 2026-10-27 · https://www.instagram.com/reel/De-q5ONOaAb/
+  hoja: `videos/referentes/la_ciencia_dice/17951059122312759_hoja.jpg`
+  caption: Lo que pasa dentro de tu lavavajillas no es lo que crees.
 - **6.0x** @1action1reaction (204903 seg.) · 11390 ♥ · 152 s · 2026-10-26 · https://www.instagram.com/reel/De9wQ_fDugA/
   hoja: `videos/referentes/1action1reaction/17884372395528489_hoja.jpg`
   caption: Ese bajón en el avión que te hace sentir que caes… casi siempre son unos pocos metros  La turbulencia no es un hueco en el cielo: los "pozos de aire" no existen. Es aire en movimiento, como un río: co
@@ -151,15 +178,6 @@ Actualizado 2026-12-07. Hoja de cuadros = `hoja`.
 - **4.8x** @la_ciencia_dice (6324475 seg.) · 226823 ♥ · 64 s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
   hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
   caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
-- **3.7x** @la_ciencia_dice (6315100 seg.) · 190398 ♥ · ? s · 2026-10-24 · https://www.instagram.com/reel/De23Pi-uRxA/
-  hoja: `videos/referentes/la_ciencia_dice/18141301684719071_hoja.jpg`
-  caption: Sigue haciendo zoom.
-- **3.3x** @la_ciencia_dice (6315100 seg.) · 170702 ♥ · ? s · 2026-10-27 · https://www.instagram.com/reel/De-q5ONOaAb/
-  hoja: `videos/referentes/la_ciencia_dice/17951059122312759_hoja.jpg`
-  caption: Lo que pasa dentro de tu lavavajillas no es lo que crees.
-- **2.2x** @spott.ar (1871 seg.) · 143 ♥ · 69 s · 2026-10-22 · https://www.instagram.com/reel/DeziIRTogAI/
-  hoja: `videos/referentes/spott.ar/18217921330361742_hoja.jpg`
-  caption: Casi nadie entiende el sentido del parquimetro, por qué pagar por dejar el auto en la calle? 🚗  A día de hoy el problema sigue siendo el mismo, donde estacionar 🤔  📎 Link de Spott en la Bio
-- **1.5x** @ense_de_ciencia (1785589 seg.) · 391 ♥ · 30 s · 2026-12-07 · https://www.instagram.com/reel/DgpYjBuxUYn/
-  hoja: `videos/referentes/ense_de_ciencia/18056337737819049_hoja.jpg`
-  caption: En China, casi el 40% de los camioneros viajan con lomitos a bordo. 🐶🇨🇳
+- **4.8x** @ense_de_ciencia (1789614 seg.) · 812 ♥ · 32 s · 2026-12-10 · https://www.instagram.com/reel/Dgwh7VfpXuA/
+  hoja: `videos/referentes/ense_de_ciencia/18361297513221697_hoja.jpg`
+  caption: La técnica japonesa milenaria que convierte peces reales en impresionantes obras de arte.
