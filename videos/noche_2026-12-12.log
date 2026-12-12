@@ -1,0 +1,8 @@
+2026-12-12 08:31 Arranca la producción (27 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `123-hornero-ave-nacional` (el ave nacional es el hornero, no el cóndor: lo votaron los chicos en 1928). El chequeo aparte lo aprobó al primer intento, con la fuente y la aclaración de que fue una encuesta de diario, sin decreto. La voz dura 40,4 s y `tsc` pasó. Falta el render, que lo hace `producir.py`.
+- **Apartados sin rescatar:** no hay ninguno por "chequeo rechazado" con un intento disponible. 113 y 116 ya usaron su único rescate, y 038, 042, 044, 051 y 083 están apartados por otros motivos.
+- **Segundo video:** no lo produje porque hay unos 27 listos en cola, más que el mínimo de 10. Anoté en `videos/produccion.log` el ritmo medido: 1288 seguidores al 2026-12-11, +3.5 por día y hace falta +185.6 por día. También anoté la interacción elegida, comentar y guardar, con el formato de debate argentino.
+Uso: 21 pasos · 16,464 tokens nuevos · 1,346,311 de caché · 4,241 escritos · equivale a US$ 1.10 de API
+2026-12-12 08:36 Render de 123-hornero-ave-nacional (sin Claude).
+2026-12-12 08:42 123-hornero-ave-nacional: listo (render sin Claude)
+2026-12-12 08:42 Termina la producción (ok).

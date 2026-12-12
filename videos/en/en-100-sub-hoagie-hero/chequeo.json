@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas están verificadas contra fuentes de EE. UU. (Harvard Gazette 12/12/2002 sobre la encuesta de Bert Vaux; Philadelphia Encyclopedia). No hay cifras, salud, seguridad ni plata. No hay afirmaciones falsas ni dudosas. El matiz de 'tendencias de encuestas, no reglas' está en el guion y en el caption. Observaciones menores no bloqueantes: (1) el hook 'everyone knows you're not from there' es hipérbole de enganche, no un dato; (2) el Gazette no menciona 'hoagie' ni Filadelfia, por eso el hoagie se apoya en la Philadelphia Encyclopedia (que cita la Harvard Dialect Survey 2003), y el caption ya cita esa fuente; (3) 'self-reported' en el caption es inferencia razonable (encuesta online voluntaria), no literal del Gazette.",
+  "afirmaciones": [
+    {
+      "texto": "Order this sandwich in the wrong city, and everyone knows you're not from there. (guion, hook)",
+      "fuente": "Sin fuente primaria; hipérbole de enganche apoyada en el patrón regional documentado por la Harvard Dialect Survey",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sub, hoagie, hero, grinder. Same sandwich.",
+      "fuente": "Harvard Gazette 12/12/2002 (https://news.harvard.edu/gazette/story/2002/12/standing-on-line-at-the-bubbler-with-a-hoagie-in-my-hand); Philadelphia Encyclopedia (https://philadelphiaencyclopedia.org/?p=12454), que llama a hoagie el nombre regional del sandwich que en otros lados es submarine, grinder o hero",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Most of the country says sub.",
+      "fuente": "Harvard Gazette 12/12/2002: 'Most of the nation, including Boston, calls it a sub'; Philadelphia Encyclopedia: sub es mucho más común a nivel nacional",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In Philadelphia, it's a hoagie.",
+      "fuente": "Philadelphia Encyclopedia (hoagie usado en la región desde los años 30; la Harvard Dialect Survey 2003 lo muestra concentrado en el área de Filadelfia); el alcalde Rendell lo declaró sándwich oficial en 1992",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In New York City, it's a hero.",
+      "fuente": "Harvard Gazette 12/12/2002: 'in New York City it's a hero'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And in parts of Connecticut, New York, and New Jersey, some people say grinder.",
+      "fuente": "Harvard Gazette 12/12/2002: 'in parts of Connecticut, New York, and New Jersey it's a grinder'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: those are tendencies from surveys, not rules, and plenty of towns mix them.",
+      "fuente": "Harvard Gazette (encuesta online de Vaux); mapas de la Harvard Dialect Survey muestran mezcla de términos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Título: What you call it shows where you grew up",
+      "fuente": "Harvard Gazette / Harvard Dialect Survey (patrones regionales de vocabulario)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Linguist Bert Vaux's online dialect survey (Harvard) is where the sub, hero and grinder map comes from.",
+      "fuente": "Harvard Gazette 12/12/2002; Harvard Crimson 29/1/2003 (https://www.thecrimson.com/article/2003/1/29/vaux-conducts-survey-for-online-dialect/)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: these are tendencies from self-reported surveys, not rules.",
+      "fuente": "Harvard Gazette (encuesta online, respuestas voluntarias)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: Harvard Gazette (12/12/2002) on Bert Vaux's dialect survey; Philadelphia Encyclopedia",
+      "fuente": "Ambas fuentes existen y contienen lo atribuido (hoagie solo en la Philadelphia Encyclopedia)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

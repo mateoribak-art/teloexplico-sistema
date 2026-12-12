@@ -13,13 +13,13 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 
 ## 12/8: "Your dad was wrong" series + US regional debates (competitor audit) — go BEFORE every other section
 Nothing here is verified yet: research and fact-check as always. Series key `papa` for "Your dad was wrong". Hook with a cost + `Gancho3D` headline.
-- [ ] (serie: papa) "Coasting in neutral saves gas": with fuel injection, engine braking cuts fuel. Source: automaker or DOE/EPA.
+- [descartada 12/12: sin fuente primaria legible (fueleconomy.gov/DOE); un paper de SAE dice que coasting en neutral puede superar al corte de combustible si es largo, el dato es matizado; seguridad y plata solo verificado] (serie: papa) "Coasting in neutral saves gas": with fuel injection, engine braking cuts fuel. Source: automaker or DOE/EPA.
 - [usada → en-099-tv-close] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
 - [ ] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
 - [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.
-- [ ] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
+- [usada → en-100-sub-hoagie-hero] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
 - [ ] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.
 
 ## Adaptar de Te lo explico (en este orden: primero los que ya probaron que funcionan; mirá `./herramientas/tlx metricas-es` por si el ranking cambió)
