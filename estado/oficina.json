@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T21:31",
+ "actualizado": "2026-12-11T21:32",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 28,
-   "dias": 14.0,
-   "proximo": "089-hola-cambie-de-numero",
-   "publicados": 91,
+   "listos": 27,
+   "dias": 13.5,
+   "proximo": "090-sandia-vino",
+   "publicados": 92,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "089-hola-cambie-de-numero",
+     "link": "https://www.instagram.com/reel/Dg0zx0lSNyU/",
+     "cuando": "2026-12-11T22:33"
+    },
     {
      "slug": "122-birome-apellidos",
      "link": "https://www.instagram.com/reel/Dg0DwWmw98p/",
@@ -35,21 +40,9 @@
      "slug": "087-siesta-nasa",
      "link": "https://www.instagram.com/reel/DgvqOextfp7/",
      "cuando": "2026-12-09T22:33"
-    },
-    {
-     "slug": "118-lunfardo-laburo",
-     "link": "https://www.instagram.com/reel/Dgu6F3vKPax/",
-     "cuando": "2026-12-09T15:32"
     }
    ],
    "linea": [
-    {
-     "slug": "089-hola-cambie-de-numero",
-     "tema": "Estafa del 'hola, cambié de número' por WhatsApp: llamá al número de siempre antes de transferir (La Nación 2023, INCIBE)",
-     "estado": "listo",
-     "cuando": "2026-11-29T00:01",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "090-sandia-vino",
      "tema": "¿Sandía con vino te mata? Mito (Chequeado 2014/2019, Henry Cohen, Organización Mundial de Gastroenterología)",
@@ -69,6 +62,13 @@
      "tema": "¿El pavimento caliente le quema las patas al perro? Prueba de los siete segundos con el dorso de la mano (Vets Now, Royal Kennel Club)",
      "estado": "listo",
      "cuando": "2026-11-29T19:30",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "093-quemadura-manteca",
+     "tema": "¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)",
+     "estado": "listo",
+     "cuando": "2026-11-30T00:14",
      "motivo": "render sin Claude"
     },
     {
@@ -210,8 +210,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-11T12:33",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:33",
+     "hace": "hace 1 h",
      "detalle": [
       "115-seis-siete: aprobado — Todas las afirmaciones fácticas tienen fuente y están verificadas; ninguna es falsa y no hay salud, seguridad ni plata. Observación menor: d",
       "116-luces-arbolito: rechazado — La cifra de ahorro es plata del hogar y no quedó confirmada en la fuente primaria con la atribución exacta. La página energy.gov/energysaver",
@@ -243,8 +243,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-11T12:33",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -266,14 +266,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-11 12:33.",
-     "cuando": "2026-12-11T12:33",
-     "hace": "hace 8 h",
+     "resumen": "Último video terminado: 2026-12-11 19:33.",
+     "cuando": "2026-12-11T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2723f0be1571"
+     "firma": "11db7ab2d044"
     },
     {
      "id": "control",
@@ -290,14 +290,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-11T12:33",
-     "hace": "hace 8 h",
+     "resumen": "27 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-11T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6490a2013f13"
+     "firma": "5fa73a641933"
     },
     {
      "id": "publicador",
@@ -313,28 +313,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (11/12).",
-     "cuando": "2026-12-11T12:34",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: 089-hola-cambie-de-numero.",
+     "cuando": "2026-12-11T19:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "10/12 19:32 088-colectivo-invento publicado: https://www.instagram.com/reel/DgyO9t7JtGo/",
-      "10/12 19:33 088-colectivo-invento publicado en Facebook: https://www.facebook.com/reel/1190789686964110/",
-      "10/12 19:33 088-colectivo-invento en la bandeja de TikTok",
-      "10/12 19:33 088-colectivo-invento https://youtube.com/shorts/Llrp7iUV4uU | privacidad: public",
-      "10/12 19:34 088-colectivo-invento paquete para TikTok/YouTube enviado",
       "11/12 12:33 122-birome-apellidos publicado: https://www.instagram.com/reel/Dg0DwWmw98p/",
       "11/12 12:33 122-birome-apellidos publicado en Facebook: https://www.facebook.com/reel/1514259054006266/",
       "11/12 12:34 122-birome-apellidos en la bandeja de TikTok",
       "11/12 12:34 122-birome-apellidos https://youtube.com/shorts/D3XK9ts1bk8 | privacidad: public",
-      "11/12 12:34 122-birome-apellidos paquete para TikTok/YouTube enviado"
+      "11/12 12:34 122-birome-apellidos paquete para TikTok/YouTube enviado",
+      "11/12 19:33 089-hola-cambie-de-numero publicado: https://www.instagram.com/reel/Dg0zx0lSNyU/",
+      "11/12 19:33 089-hola-cambie-de-numero publicado en Facebook: https://www.facebook.com/reel/1202309978968631/",
+      "11/12 19:34 089-hola-cambie-de-numero en la bandeja de TikTok",
+      "11/12 19:34 089-hola-cambie-de-numero https://youtube.com/shorts/Vjdz8k1HuLw | privacidad: public",
+      "11/12 19:34 089-hola-cambie-de-numero paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 089-hola-cambie-de-numero — Estafa del 'hola, cambié de número' por WhatsApp: llamá al número de siempre antes de transferir (La Nación 2023, INCIBE)"
+      "Próximo: 090-sandia-vino — ¿Sandía con vino te mata? Mito (Chequeado 2014/2019, Henry Cohen, Organización Mundial de Gastroenterología)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "abd66ac60354"
+     "firma": "fa6d954558d3"
     },
     {
      "id": "redes",
@@ -352,17 +352,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-11T12:34",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "10/12 12:34 121-pochoclo-pororo https://youtube.com/shorts/w5jvZjdIKDU | privacidad: public",
-      "10/12 12:34 121-pochoclo-pororo paquete para TikTok/YouTube enviado",
-      "10/12 19:33 088-colectivo-invento en la bandeja de TikTok",
       "10/12 19:33 088-colectivo-invento https://youtube.com/shorts/Llrp7iUV4uU | privacidad: public",
       "10/12 19:34 088-colectivo-invento paquete para TikTok/YouTube enviado",
       "11/12 12:34 122-birome-apellidos en la bandeja de TikTok",
       "11/12 12:34 122-birome-apellidos https://youtube.com/shorts/D3XK9ts1bk8 | privacidad: public",
-      "11/12 12:34 122-birome-apellidos paquete para TikTok/YouTube enviado"
+      "11/12 12:34 122-birome-apellidos paquete para TikTok/YouTube enviado",
+      "11/12 19:34 089-hola-cambie-de-numero en la bandeja de TikTok",
+      "11/12 19:34 089-hola-cambie-de-numero https://youtube.com/shorts/Vjdz8k1HuLw | privacidad: public",
+      "11/12 19:34 089-hola-cambie-de-numero paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -489,17 +489,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (11/12).",
-     "cuando": "2026-12-11T21:31",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-11T21:32",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (11/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "b15d53b3585d"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -533,13 +531,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 33,
-   "dias": 16.5,
+   "listos": 32,
+   "dias": 16.0,
    "proximo": "en-063-fridge-temp",
-   "publicados": 68,
+   "publicados": 69,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-081-ice-thickness",
+     "link": "https://www.instagram.com/reel/Dg00C3QJHkR/",
+     "cuando": "2026-12-11T22:34"
+    },
     {
      "slug": "en-070-bridge-ice",
      "link": "https://www.instagram.com/reel/Dg0D-nbM6dC/",
@@ -559,11 +562,6 @@
      "slug": "en-061-cold-phone",
      "link": "https://www.instagram.com/reel/DgvqdwEBRsa/",
      "cuando": "2026-12-09T22:35"
-    },
-    {
-     "slug": "en-095-baking-pan",
-     "link": "https://www.instagram.com/reel/Dgu6XGohEcm/",
-     "cuando": "2026-12-09T15:35"
     }
    ],
    "linea": [
@@ -698,8 +696,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-11T12:35",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:35",
+     "hace": "hace 1 h",
      "detalle": [
       "en-092-water-heater: aprobado — Todas las afirmaciones de salud, seguridad y dinero estan respaldadas por fuentes de EE. UU. y las unidades (F) son correctas. Ya no hay cif",
       "en-093-tire-tread: aprobado — Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991",
@@ -731,8 +729,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-11T12:35",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -754,14 +752,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-11 12:35.",
-     "cuando": "2026-12-11T12:35",
-     "hace": "hace 8 h",
+     "resumen": "Último video terminado: 2026-12-11 19:35.",
+     "cuando": "2026-12-11T19:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "b15ba7be593f"
+     "firma": "0fa698ed009e"
     },
     {
      "id": "control",
@@ -778,14 +776,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "33 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-11T12:35",
-     "hace": "hace 8 h",
+     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-11T19:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1b71b3987cb0"
+     "firma": "4677b61b392f"
     },
     {
      "id": "publicador",
@@ -801,28 +799,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (11/12).",
-     "cuando": "2026-12-11T12:36",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: en-081-ice-thickness.",
+     "cuando": "2026-12-11T19:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "10/12 12:36 en-097-premium-gas en la bandeja de TikTok",
-      "10/12 12:36 en-097-premium-gas paquete para TikTok/YouTube enviado",
-      "10/12 19:34 en-062-winter-watch-warning publicado: https://www.instagram.com/reel/DgyPNBzh3O6/",
-      "10/12 19:35 en-062-winter-watch-warning publicado en Facebook: https://www.facebook.com/reel/2288852388718101/",
       "10/12 19:35 en-062-winter-watch-warning en la bandeja de TikTok",
       "10/12 19:35 en-062-winter-watch-warning paquete para TikTok/YouTube enviado",
       "11/12 12:35 en-070-bridge-ice publicado: https://www.instagram.com/reel/Dg0D-nbM6dC/",
       "11/12 12:36 en-070-bridge-ice publicado en Facebook: https://www.facebook.com/reel/2271940063353808/",
       "11/12 12:36 en-070-bridge-ice en la bandeja de TikTok",
-      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado"
+      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado",
+      "11/12 19:35 en-081-ice-thickness publicado: https://www.instagram.com/reel/Dg00C3QJHkR/",
+      "11/12 19:35 en-081-ice-thickness publicado en Facebook: https://www.facebook.com/reel/4873423662886352/",
+      "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
+      "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-063-fridge-temp — What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "4a95cf3bfd8c"
+     "firma": "f1b66d255c68"
     },
     {
      "id": "redes",
@@ -840,17 +838,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-11T12:36",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-11T19:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "09/12 19:36 en-061-cold-phone en la bandeja de TikTok",
-      "09/12 19:36 en-061-cold-phone paquete para TikTok/YouTube enviado",
       "10/12 12:36 en-097-premium-gas en la bandeja de TikTok",
       "10/12 12:36 en-097-premium-gas paquete para TikTok/YouTube enviado",
       "10/12 19:35 en-062-winter-watch-warning en la bandeja de TikTok",
       "10/12 19:35 en-062-winter-watch-warning paquete para TikTok/YouTube enviado",
       "11/12 12:36 en-070-bridge-ice en la bandeja de TikTok",
-      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado"
+      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado",
+      "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
+      "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -942,17 +940,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (11/12).",
-     "cuando": "2026-12-11T21:31",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-11T21:32",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (11/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6fa204e0e2c4"
+     "firma": "3e900f50565c"
     }
    ]
   }
