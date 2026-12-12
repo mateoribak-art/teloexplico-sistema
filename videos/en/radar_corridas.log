@@ -221,3 +221,12 @@ El video tiene que salir antes del domingo 13, o el tema pierde sentido.
 Decisión: se produjo el video de actualidad `en-098-geminids` (pico de las Gemínidas del 13 al 14/12, con NASA como fuente) y quedó en `render`.
 Uso: 14 pasos · 26,755 tokens nuevos · 1,010,868 de caché · 3,181 escritos · equivale a US$ 0.94 de API
 2026-12-11 03:48 Termina el radar (ok).
+2026-12-12 03:40 Arranca el radar.
+Decidí no producir ningún video nuevo hoy (12/12). La búsqueda de tormenta invernal del NWS solo devolvió páginas sin fecha y notas viejas, así que no hay tema nuevo con fuente oficial del día.
+
+Descarté tres candidatos y los anoté en `videos/en/radar.log`:
+- **Tormenta invernal:** no hay un boletín fechado de hoy.
+- **Geminidas:** ya están producidas desde ayer (`en-098-geminids`, 🔥, listo), así que no las repito.
+- **Watch vs warning:** ya está cubierto en `en-062`.
+Uso: 9 pasos · 22,459 tokens nuevos · 159,715 de caché · 1,076 escritos · equivale a US$ 0.13 de API
+2026-12-12 03:41 Termina el radar (ok).
