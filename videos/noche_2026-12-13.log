@@ -1,0 +1,10 @@
+2026-12-13 06:18 Arranca la producción (26 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `124-medialuna-manteca`. Es el debate "¿grasa o manteca?" apoyado en el Código Alimentario (arts. 596 y 757). El primer chequeo lo rechazó. Reescribí sacando lo no verificable y el segundo, hecho por un subagente aparte, lo aprobó. Falta el render, que corre `producir.py`.
+- **Voz y escenas:** la voz dura 38,8 s con 102 palabras. `tlx tsc` dio sin errores y hice 2 vueltas de cuadros. Es un dibujo simple: bandeja de medialunas y dos bloques de grasa. El primer cuadro queda algo vacío bajo el titular.
+- **Rescates y segundo video:** no hubo rescates, porque 113 y 116 ya gastaron su único intento y los otros apartados no son por chequeo rechazado. No produje un segundo video porque hay unos 28 listos en la cola.
+
+Anoté en `produccion.log` los seguidores tal cual: 1288 al 2026-12-12, +2.9/día, hace falta +195.4/día.
+Uso: 23 pasos · 21,779 tokens nuevos · 1,447,089 de caché · 8,345 escritos · equivale a US$ 1.63 de API
+2026-12-13 06:27 Render de 124-medialuna-manteca (sin Claude).
+2026-12-13 06:32 124-medialuna-manteca: listo (render sin Claude)
+2026-12-13 06:32 Termina la producción (ok).

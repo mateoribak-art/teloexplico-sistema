@@ -15,7 +15,8 @@ El skill `producir-video-en` alterna: un video **adaptado** de Te lo explico, un
 Nothing here is verified yet: research and fact-check as always. Series key `papa` for "Your dad was wrong". Hook with a cost + `Gancho3D` headline.
 - [descartada 12/12: sin fuente primaria legible (fueleconomy.gov/DOE); un paper de SAE dice que coasting en neutral puede superar al corte de combustible si es largo, el dato es matizado; seguridad y plata solo verificado] (serie: papa) "Coasting in neutral saves gas": with fuel injection, engine braking cuts fuel. Source: automaker or DOE/EPA.
 - [usada → en-099-tv-close] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
-- [ ] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
+- [descartada 13/12: ya publicado como en-017-heat-head] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
+- [usada → en-101-phone-at-pump] (serie: papa) Phone at the gas pump won't start a fire; static can (PEI).
 - [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.

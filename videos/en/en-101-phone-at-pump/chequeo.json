@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revisión, leyendo directamente pei.org/?p=5605 y pei.org/resources/stop-static-campaign/ (ambas coinciden). Todas las afirmaciones fácticas del guion y del caption están textualmente respaldadas por PEI; ninguna es falsa ni solo probable. Se eliminó el mecanismo del asiento. La estática en la alfombra se presenta como comparación de PEI ('the same thing that shocks you after you drag your feet on the carpet'), sin afirmar nada sobre el asiento. Notas menores sin impacto: el guion dice 'fires' donde PEI dice 'incidents' (PEI los enmarca como 'mysterious refueling fires' y conserva 'appear linked'); el caption usa 'incidents', que es lo más fiel.",
+  "afirmaciones": [
+    {
+      "texto": "You hide your phone at the pump, but you're scared of the wrong thing.",
+      "fuente": "Encuadre editorial; respaldado por PEI (pei.org/?p=5605): ningún incidente documentado por celular, casi 200 reportes ligados a estática",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Your dad said a phone call could blow up the station.",
+      "fuente": "Anécdota/creencia popular de la serie; PEI reconoce que los celulares se citan como causa de incendios en correos que circulan (pei.org/?p=5605). No afirma un hecho sobre PEI",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The group investigating pump fires since the nineties hasn't documented one caused by a phone.",
+      "fuente": "pei.org/?p=5605 y stop-static-campaign: 'The Petroleum Equipment Institute began investigating mysterious refueling fires in the mid-1990s'; 'We have not documented a single incident that was caused by a cellular telephone'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "People reported almost two hundred fires to it that appear linked to static.",
+      "fuente": "pei.org/?p=5605 y stop-static-campaign: 'Almost 200 incidents have been reported to PEI that appear to be related to static electrical discharge'. Es 'reportados' y 'appear', como en el guion",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "It's the same static that shocks you on a carpet, and it can ignite gasoline vapors.",
+      "fuente": "pei.org/?p=5605 y stop-static-campaign: 'static electricity—the same thing that shocks you after you drag your feet on the carpet—can ignite gasoline vapors at the pump'. Comparación de PEI; no se dice nada sobre el asiento",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: it still says skip distractions at the pump.",
+      "fuente": "pei.org/?p=5605: 'PEI still advises against using any electronic device that might distract the motorist during the refueling process'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: never re-enter the car while fueling.",
+      "fuente": "pei.org/?p=5605 y stop-static-campaign: 'Never re-enter your vehicle while refueling'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: The Petroleum Equipment Institute says it has not documented a single incident caused by a cell phone.",
+      "fuente": "pei.org/?p=5605: 'We have not documented a single incident that was caused by a cellular telephone'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: almost 200 reported incidents that appear related to static electrical discharge, which can ignite gasoline vapors at the pump.",
+      "fuente": "pei.org/?p=5605 y stop-static-campaign (cita textual de 'Almost 200 incidents...' y 'can ignite gasoline vapors at the pump')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: One of its three rules for safe refueling: never re-enter your vehicle while refueling. / engine off, no smoking, never get back in the car while you're fueling.",
+      "fuente": "pei.org/?p=5605: 'Turn off engine. Don't smoke. Never re-enter your vehicle while refueling.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: PEI still advises against using any electronic device that might distract you while you refuel.",
+      "fuente": "pei.org/?p=5605: 'PEI still advises against using any electronic device that might distract the motorist during the refueling process'",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados con harina y agua, levadura o levadura química, con o sin manteca o grasas comestibles ...'; lista 'Medialuna' entre los nombres comerciales; no contiene ninguna exigencia de declarar la grasa ni define una 'medialuna de manteca'. Art. 596: 'Con el nombre de Manteca se entiende el producto graso obtenido exclusivamente por el batido y amasado, con o sin modificación biológica, de la crema pasteurizada derivada exclusivamente de la leche'; la grasa debe ser exclusivamente láctea. Todas las afirmaciones normativas del guion y del caption están verificadas y dichas con el alcance correcto: las ausencias se atribuyen al 'Código' o 'al artículo' (no a 'toda ley'), se eliminaron 'de vaca', la comparación con galletas, 'no te estafan' y 'hay panaderías que usan manteca'. La única afirmación no verificada es el título/frase 1 ('quizás no tiene nada de manteca'): está marcada como posibilidad con 'quizás', se apoya en que el art. 757 permite facturas sin manteca, y la frase 7 aclara que no se afirma nada sobre la panadería del espectador ('Ojo: esto no dice qué hace tu panadería. Preguntale.'). No se afirma que sea legal rotular 'de manteca' algo sin manteca, ni que se estafe. Sin falsas, sin dudosas, sin afirmaciones de salud o seguridad, y las de consumidor (qué exige o no exige el Código) están verificadas. Observaciones menores no bloqueantes: (a) la frase 2 ('Manteca es una sola cosa') no dice 'para el Código' pero el art. 596 reserva el nombre 'Manteca' a ese producto y el caption sí lo dice ('Según el Código Alimentario Argentino'); (b) la frase 6 ('el Código no te lo asegura') es correcta solo en el sentido de que el Código no exige manteca ni su declaración en facturas, no que la venta como 'de manteca' sin manteca sea lícita (derechoenzapatillas.com, divulgación no primaria, la considera engaño).",
+  "afirmaciones": [
+    {
+      "texto": "Tu medialuna de manteca quizás no tiene nada de manteca. (frase 1, título, caption)",
+      "fuente": "Art. 757 CAA (argentina.gob.ar/normativa/nacional/norma-84448/texto): las facturas pueden hacerse 'con o sin manteca o grasas comestibles'. Que en la práctica algunas se hagan con margarina/grasa: derechoenzapatillas.com/2026/medialunas-de-manteca-o-de-margarina-que-dice-la-ley-y-como-reconocer-una-buena/ (divulgación, no primaria). Sin fuente primaria sobre la frecuencia",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Manteca es una sola cosa: crema de leche batida y amasada, con grasa solo láctea. (frase 2; caption: 'la manteca es crema pasteurizada batida y amasada, con grasa solo láctea')",
+      "fuente": "Art. 596 CAA (argentina.gob.ar/normativa/nacional/norma-120119/texto): 'Con el nombre de Manteca se entiende el producto graso obtenido exclusivamente por el batido y amasado, con o sin modificación biológica, de la crema pasteurizada derivada exclusivamente de la leche'; la grasa debe ser exclusivamente láctea. El caption lo atribuye al Código; la frase hablada no lo dice pero viene de la definición del artículo",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pero el Código Alimentario no define qué es una medialuna de manteca. (frase 3; caption: 'el Código no define qué es una medialuna \"de manteca\"')",
+      "fuente": "Art. 757 CAA: 'Medialuna' aparece solo como nombre comercial dentro de las facturas, sin categoría 'de manteca'; 'manteca' figura solo como ingrediente opcional. Alcance limitado al Código, no a otras normas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Para el Código, una factura se puede hacer con manteca o con grasas comestibles. Con o sin. (frase 4; caption: 'con o sin manteca o grasas comestibles')",
+      "fuente": "Art. 757 CAA: 'elaborados con harina y agua, levadura o levadura química, con o sin manteca o grasas comestibles'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La medialuna es una factura / figura entre los ejemplos del art. 757 (implícito en frases 3-4 y fuentes)",
+      "fuente": "Art. 757 CAA: 'Estos productos se comercializan bajo distintos nombres: Medialuna, Pan de salud, Palmeras, Scones, Roscas, Tortas negras y blancas, Sacramentos, Ensaimadas, etc.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y el artículo de las facturas no pide decir cuál usaron. (frase 5; caption: 'el artículo no pide declarar cuál se usó')",
+      "fuente": "Art. 757 CAA: el texto completo no incluye ningún requisito de rotulado ni de declaración de la grasa (a diferencia del art. 755 de galletas, que no se menciona en la frase). La frase está limitada a 'el artículo'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Entonces, qué grasa lleva, el Código no te lo asegura. (frase 6)",
+      "fuente": "Deducción directa de arts. 757 (grasa opcional y sin exigir declararla) y 596; el sujeto es 'el Código', no la panadería",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: esto no dice qué hace tu panadería. Preguntale. (frase 7; caption)",
+      "fuente": "Consejo y salvedad; coherente con que el art. 757 no exige declarar la grasa",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo: preguntá qué grasa usan. (frase 8; caption)",
+      "fuente": "Consejo, no afirmación fáctica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Grasa o manteca? / Mandáselo al que jura que la de manteca se nota. (frases 9-10; caption)",
+      "fuente": "Pregunta y llamado a la acción; no son afirmaciones fácticas ('jura que se nota' es opinión del tercero)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: Código Alimentario Argentino (arts. 596 y 757). (caption)",
+      "fuente": "Ambos artículos consultados en argentina.gob.ar (norma-120119 para el 596; norma-84448 para el 757)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
