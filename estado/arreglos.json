@@ -576,10 +576,16 @@
   "id": "12131502-en-control",
   "creado": "2026-12-13T15:02",
   "empleado": "en/control",
-  "firma": "f5a2f3e5b41c",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-098-geminids: tema de actualidad vencido (más de 48 h)\n",
-  "actualizado": "2026-12-13T15:02"
+  "firma": "f5a2f3e5b41c",
+  "actualizado": "2026-12-13T15:02",
+  "titulo": "El video de las Gemínidas se había apartado por \"vencido\" aunque el tema sigue vigente; lo devolví a listo.",
+  "resumen": "La cola aparta sola los temas de actualidad a las 48 h de creados. Este se creó el 11/12, pero la lluvia de estrellas tiene su pico esta noche (13 al 14/12), así que todavía sirve. Le puse fecha propia de vencimiento (14/12 a las 6:00) y lo pasé de \"apartado\" a \"listo\", con el motivo anotado en el historial. Como es de actualidad, el próximo turno de publicación debería sacarlo primero. Lo cambié editando `videos/en/cola.json`, porque `tlx cola` con `TLX_CUENTA=en` no me dejó correr. No lo probé con ninguna herramienta.",
+  "commit": "6bf6cf6ca20ac2b3ee9ccba7bbcf03aac20a9e86",
+  "archivos": [
+   "videos/en/cola.json"
+  ]
  }
 ]
