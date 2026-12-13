@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T15:13",
+ "actualizado": "2026-12-13T15:30",
  "oficinas": [
   {
    "clave": "es",
@@ -169,7 +169,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (Gemínidas y alertas SMN): nada verificable fechado de hoy (resultados de 2025; lo único de 2026 es alerta amarilla en Tucumán",
      "cuando": "2026-12-13T02:20",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "10/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Gemínidas, pico 13-14 dic -> todavía no se vive hoy, desde el hemisferio sur se ven pocas y el ángulo \"polvo/roca\" ya está en 051 (Leónidas); reevaluar el 12-13 si hay cielo despejado y fuente fechada; (c) política/economía -> no encajan. Sigue la cola normal.",
       "12/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tienen más de 3 días y sin fuente SMN confirmada; varias notas son de dic 2025). SIN tema nuevo. Descartados: (a) tormentas/ciclones del 9-dic -> pasó hace más de 3 días, tormenta/granizo/lluvia ya cubiertos (004/005/016/018/024); (b) Gemínidas 13-14 dic -> sin fuente fechada ni cielo confirmado, ángulo polvo ya en 051; (c) economía/política/Mundial/Colapinto -> no encajan o sin \"¿por qué?\" chequeable. Sigue la cola normal.",
@@ -454,7 +454,7 @@
      "estado": "ok",
      "resumen": "13/12: 1290 seguidores",
      "cuando": "2026-12-13T10:14",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "10/12: 1287 seguidores",
       "11/12: 1288 seguidores",
@@ -487,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T15:13",
+     "cuando": "2026-12-13T15:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -527,8 +527,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 31,
-   "dias": 15.5,
+   "listos": 30,
+   "dias": 15.0,
    "proximo": "en-063-fridge-temp",
    "publicados": 72,
    "pausa": false,
@@ -588,6 +588,13 @@
      "estado": "listo",
      "cuando": "2026-11-29T19:38",
      "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-098-geminids",
+     "tema": "Geminid meteor shower peak Dec 13-14: how to watch (NASA)",
+     "estado": "apartado",
+     "cuando": "2026-12-13T12:34",
+     "motivo": "tema de actualidad vencido (más de 48 h)"
     },
     {
      "slug": "en-097-premium-gas",
@@ -657,7 +664,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 13/12, tendencias) solo devolvió notas de 2025/ene. 2026, páginas del NWS sin fecha y tendencias hasta el 8",
      "cuando": "2026-12-13T02:20",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "11/12 00:00 Pasada del radar: TEMA ELEGIDO = Geminidas (pico noche 13–14/12, domingo). NASA \"Watch the Skies\" del 8/12/2026 confirma pico, ~50/hora, mejor a las 3 a.m., luna creciente que se pone ~9 p.m. (resuelve la contradicción con Farmers' Almanac), 30 min de adaptación y evitar pantallas. Ángulo guardar: regla de 4 pasos; comentar: \"Staying up for it? Yes or no?\". Búsqueda de tormenta invernal 11/12: sin boletín fechado (descartada). Slug: en-098-geminids.",
       "12/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): ya producido (en-098, 🔥, listo), no se duplica; (3) definiciones watch/warning: ya cubierto (en-062). Sin tema nuevo.",
@@ -689,7 +696,7 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-13T13:00",
+     "cuando": "2026-12-13T12:34",
      "hace": "hace 2 h",
      "detalle": [
       "en-094-dog-paws-salt: aprobado — Verificado de forma independiente contra el artículo de la ASPCA (https://www.aspca.org/news/it-safe-use-de-icers-around-your-dog, 22 ene 20",
@@ -722,7 +729,7 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-13T13:00",
+     "cuando": "2026-12-13T12:34",
      "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
@@ -745,14 +752,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-13 13:00.",
-     "cuando": "2026-12-13T13:00",
+     "resumen": "Último video terminado: 2026-12-13 12:34.",
+     "cuando": "2026-12-13T12:34",
      "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "54641ddebb7f"
+     "firma": "9ecbad429afb"
     },
     {
      "id": "control",
@@ -768,15 +775,17 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "31 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-13T13:00",
+     "estado": "aviso",
+     "resumen": "Apartó 1 video(s) en las últimas 48 h.",
+     "cuando": "2026-12-13T12:34",
      "hace": "hace 2 h",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "en-098-geminids: tema de actualidad vencido (más de 48 h)"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "64fd83bb67c0"
+     "firma": "f5a2f3e5b41c"
     },
     {
      "id": "publicador",
@@ -902,7 +911,7 @@
      "estado": "ok",
      "resumen": "13/12: 6 seguidores",
      "cuando": "2026-12-13T10:15",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "10/12: 6 seguidores",
       "11/12: 6 seguidores",
@@ -933,20 +942,38 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T15:13",
+     "estado": "aviso",
+     "resumen": "Video apartado: en-098-geminids — tema de actualidad vencido (más de 48 h)",
+     "cuando": "2026-12-13T15:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "⚠️ Video apartado: en-098-geminids — tema de actualidad vencido (más de 48 h)"
+     ],
      "tareas": [],
      "arreglo": null,
-     "solo": false,
-     "firma": "3e900f50565c"
+     "solo": true,
+     "firma": "f468af373a7a"
     }
    ]
   }
  ],
  "arreglos": [
+  {
+   "id": "11232201-en-control",
+   "creado": "2026-11-23T22:03",
+   "empleado": "en/control",
+   "estado": "aplicado",
+   "auto": true,
+   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 2 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-029-swim-after-eating: falta en-029-swim-after-eating.mp4\nen-032-gta-13-years: falta en-032-gta-13-years.mp4\n",
+   "firma": "29e3a85e9d1d",
+   "actualizado": "2026-11-23T22:03",
+   "titulo": "Dos videos en inglés apartados por un archivo que no estaba en esa corrida; los devolví a \"listo\"",
+   "resumen": "Los videos `en-029-swim-after-eating` y `en-032-gta-13-years` pasaron el chequeo de datos. Quedaron apartados porque el publicador del 22/11 no encontró el .mp4 en ese momento. A otros tres videos les pasó lo mismo ese día (`en-031`, `en-026` y `en-027`). Ya salieron publicados después de volver a \"listo\". Hice lo mismo con estos dos y los dejé en \"listo\" en la cola de inglés. No pude confirmar que los .mp4 estén en el Release \"videos\", porque no tengo permiso para listarlo. Si siguen sin estar, el publicador los va a apartar otra vez con el mismo motivo, \"falta el .mp4\".",
+   "commit": "0167e8a2c98a0b3ec0fadf4828726ce3db759b8f",
+   "archivos": [
+    "videos/en/cola.json"
+   ]
+  },
   {
    "id": "11241822-es-chequeo",
    "creado": "2026-11-24T18:23",
@@ -1187,22 +1214,6 @@
    "archivos": [
     "videos/120-filtro-aire/guion.json",
     "videos/cola.json"
-   ]
-  },
-  {
-   "id": "12131502-en-control",
-   "creado": "2026-12-13T15:02",
-   "empleado": "en/control",
-   "estado": "aplicado",
-   "auto": true,
-   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-098-geminids: tema de actualidad vencido (más de 48 h)\n",
-   "firma": "f5a2f3e5b41c",
-   "actualizado": "2026-12-13T15:02",
-   "titulo": "El video de las Gemínidas se había apartado por \"vencido\" aunque el tema sigue vigente; lo devolví a listo.",
-   "resumen": "La cola aparta sola los temas de actualidad a las 48 h de creados. Este se creó el 11/12, pero la lluvia de estrellas tiene su pico esta noche (13 al 14/12), así que todavía sirve. Le puse fecha propia de vencimiento (14/12 a las 6:00) y lo pasé de \"apartado\" a \"listo\", con el motivo anotado en el historial. Como es de actualidad, el próximo turno de publicación debería sacarlo primero. Lo cambié editando `videos/en/cola.json`, porque `tlx cola` con `TLX_CUENTA=en` no me dejó correr. No lo probé con ninguna herramienta.",
-   "commit": "6bf6cf6ca20ac2b3ee9ccba7bbcf03aac20a9e86",
-   "archivos": [
-    "videos/en/cola.json"
    ]
   }
  ]
