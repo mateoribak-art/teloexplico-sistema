@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T19:36",
+ "actualizado": "2026-12-12T21:31",
  "oficinas": [
   {
    "clave": "es",
@@ -7,20 +7,15 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 26,
-   "dias": 13.0,
-   "proximo": "091-huevos-puerta",
-   "publicados": 94,
+   "listos": 27,
+   "dias": 13.5,
+   "proximo": "090-sandia-vino",
+   "publicados": 93,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "090-sandia-vino",
-     "link": "https://www.instagram.com/reel/Dg3YlsHo02v/",
-     "cuando": "2026-12-12T22:32"
-    },
     {
      "slug": "123-hornero-ave-nacional",
      "link": "https://www.instagram.com/reel/Dg2ofQLJN8m/",
@@ -40,9 +35,21 @@
      "slug": "088-colectivo-invento",
      "link": "https://www.instagram.com/reel/DgyO9t7JtGo/",
      "cuando": "2026-12-10T22:32"
+    },
+    {
+     "slug": "121-pochoclo-pororo",
+     "link": "https://www.instagram.com/reel/Dgxe5Wauj4s/",
+     "cuando": "2026-12-10T15:32"
     }
    ],
    "linea": [
+    {
+     "slug": "090-sandia-vino",
+     "tema": "¿Sandía con vino te mata? Mito (Chequeado 2014/2019, Henry Cohen, Organización Mundial de Gastroenterología)",
+     "estado": "listo",
+     "cuando": "2026-11-29T09:40",
+     "motivo": "render sin Claude"
+    },
     {
      "slug": "091-huevos-puerta",
      "tema": "¿Los huevos van en el huevero de la puerta de la heladera? No: estante del centro o del fondo, en recipiente hermético (ANMAT)",
@@ -62,13 +69,6 @@
      "tema": "¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)",
      "estado": "listo",
      "cuando": "2026-11-30T00:14",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "094-ducha-bidones",
-     "tema": "¿Cuánta agua gasta una ducha de cinco minutos? Entre 50 y 100 litros, cinco bidones (ERAS)",
-     "estado": "listo",
-     "cuando": "2026-12-01T03:35",
      "motivo": "render sin Claude"
     },
     {
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-12T08:42",
-     "hace": "hace 10 h",
+     "hace": "hace 12 h",
      "detalle": [
       "Uso: 21 pasos · 16,464 tokens nuevos · 1,346,311 de caché · 4,241 escritos · equivale a US$ 1.10 de API",
       "2026-12-12 08:31 Arranca la producción (27 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -138,7 +138,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-11T00:47",
-     "hace": "hace 42 h",
+     "hace": "hace 44 h",
      "detalle": [
       "07/12 21:03 Termina Vera (ok).",
       "11/12 00:45 Arranca Vera (referentes).",
@@ -168,7 +168,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tiene",
      "cuando": "2026-12-12T03:40",
-     "hace": "hace 15 h",
+     "hace": "hace 17 h",
      "detalle": [
       "11/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; lo más reciente es Perfil 1-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Platense-Boca -> deportes, sin \"¿por qué?\"; riesgo país, dólar, Presupuesto 2027, Senado/rectores -> economía/política, no encajan; (c) Gemínidas (pico 13-14 dic) -> todavía no se vive, reevaluar el 12-13. Sigue la cola normal.",
       "10/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Gemínidas, pico 13-14 dic -> todavía no se vive hoy, desde el hemisferio sur se ven pocas y el ángulo \"polvo/roca\" ya está en 051 (Leónidas); reevaluar el 12-13 si hay cielo despejado y fuente fechada; (c) política/economía -> no encajan. Sigue la cola normal.",
@@ -205,8 +205,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-12T19:33",
-     "hace": "hace 3 min",
+     "cuando": "2026-12-12T12:32",
+     "hace": "hace 8 h",
      "detalle": [
       "116-luces-arbolito: rechazado — La cifra de ahorro es plata del hogar y no quedó confirmada en la fuente primaria con la atribución exacta. La página energy.gov/energysaver",
       "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el",
@@ -238,8 +238,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-12T19:33",
-     "hace": "hace 3 min",
+     "cuando": "2026-12-12T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -261,14 +261,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-12 19:33.",
-     "cuando": "2026-12-12T19:33",
-     "hace": "hace 3 min",
+     "resumen": "Último video terminado: 2026-12-12 12:32.",
+     "cuando": "2026-12-12T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "52c93250db3f"
+     "firma": "88bb8a5bc1e5"
     },
     {
      "id": "control",
@@ -285,14 +285,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "26 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-12T19:33",
-     "hace": "hace 3 min",
+     "resumen": "27 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-12T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d5aab413b184"
+     "firma": "5fa73a641933"
     },
     {
      "id": "publicador",
@@ -308,28 +308,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 090-sandia-vino.",
-     "cuando": "2026-12-12T19:34",
-     "hace": "hace 2 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (12/12).",
+     "cuando": "2026-12-12T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "11/12 19:33 089-hola-cambie-de-numero publicado: https://www.instagram.com/reel/Dg0zx0lSNyU/",
+      "11/12 19:33 089-hola-cambie-de-numero publicado en Facebook: https://www.facebook.com/reel/1202309978968631/",
+      "11/12 19:34 089-hola-cambie-de-numero en la bandeja de TikTok",
+      "11/12 19:34 089-hola-cambie-de-numero https://youtube.com/shorts/Vjdz8k1HuLw | privacidad: public",
+      "11/12 19:34 089-hola-cambie-de-numero paquete para TikTok/YouTube enviado",
       "12/12 12:32 123-hornero-ave-nacional publicado: https://www.instagram.com/reel/Dg2ofQLJN8m/",
       "12/12 12:33 123-hornero-ave-nacional publicado en Facebook: https://www.facebook.com/reel/955792224169353/",
       "12/12 12:34 123-hornero-ave-nacional en la bandeja de TikTok",
       "12/12 12:34 123-hornero-ave-nacional https://youtube.com/shorts/_gzGYqdAH9E | privacidad: public",
-      "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado",
-      "12/12 19:33 090-sandia-vino publicado: https://www.instagram.com/reel/Dg3YlsHo02v/",
-      "12/12 19:33 090-sandia-vino publicado en Facebook: https://www.facebook.com/reel/1184365500764324/",
-      "12/12 19:34 090-sandia-vino en la bandeja de TikTok",
-      "12/12 19:34 090-sandia-vino https://youtube.com/shorts/xB7MALiFRVo | privacidad: public",
-      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado"
+      "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 091-huevos-puerta — ¿Los huevos van en el huevero de la puerta de la heladera? No: estante del centro o del fondo, en recipiente hermético (ANMAT)"
+      "Próximo: 090-sandia-vino — ¿Sandía con vino te mata? Mito (Chequeado 2014/2019, Henry Cohen, Organización Mundial de Gastroenterología)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "2c13e879a706"
+     "firma": "94136c36e8a5"
     },
     {
      "id": "redes",
@@ -347,17 +347,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-12T19:34",
-     "hace": "hace 2 min",
+     "cuando": "2026-12-12T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "11/12 12:34 122-birome-apellidos https://youtube.com/shorts/D3XK9ts1bk8 | privacidad: public",
+      "11/12 12:34 122-birome-apellidos paquete para TikTok/YouTube enviado",
+      "11/12 19:34 089-hola-cambie-de-numero en la bandeja de TikTok",
       "11/12 19:34 089-hola-cambie-de-numero https://youtube.com/shorts/Vjdz8k1HuLw | privacidad: public",
       "11/12 19:34 089-hola-cambie-de-numero paquete para TikTok/YouTube enviado",
       "12/12 12:34 123-hornero-ave-nacional en la bandeja de TikTok",
       "12/12 12:34 123-hornero-ave-nacional https://youtube.com/shorts/_gzGYqdAH9E | privacidad: public",
-      "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado",
-      "12/12 19:34 090-sandia-vino en la bandeja de TikTok",
-      "12/12 19:34 090-sandia-vino https://youtube.com/shorts/xB7MALiFRVo | privacidad: public",
-      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado"
+      "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -414,7 +414,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-11T05:40",
-     "hace": "hace 37 h",
+     "hace": "hace 39 h",
      "detalle": [
       "03/12 16:02 Hay 5 comentarios nuevos: arranca la respuesta.",
       "03/12 00:00 Respondí 4 · salteé 1 · alerté 0. (059-pibe-chango-guri: ale_saldanha_473, nahu657898 y clau.c2023 respondidos con humor y complicidad; nikk.sy_ salteado (palabra suelta \"Guili\"); 076-calentar-el-auto: perez_lucas011 preguntó por una moto de 2007, fuera del guion, respondido con \"lo anoto para un video\")",
@@ -453,7 +453,7 @@
      "estado": "ok",
      "resumen": "12/12: 1288 seguidores",
      "cuando": "2026-12-12T11:42",
-     "hace": "hace 7 h",
+     "hace": "hace 9 h",
      "detalle": [
       "09/12: 1282 seguidores",
       "10/12: 1287 seguidores",
@@ -484,15 +484,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-12T19:36",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (12/12).",
+     "cuando": "2026-12-12T21:31",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (12/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cf3a22f5d39c"
+     "firma": "28235e5aea32"
     },
     {
      "id": "planb",
@@ -526,18 +528,13 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 31,
-   "dias": 15.5,
+   "listos": 32,
+   "dias": 16.0,
    "proximo": "en-063-fridge-temp",
-   "publicados": 71,
+   "publicados": 70,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-089-flood-turn-around",
-     "link": "https://www.instagram.com/reel/Dg3Y3wIuv-S/",
-     "cuando": "2026-12-12T22:35"
-    },
     {
      "slug": "en-083-snow-tailpipe",
      "link": "https://www.instagram.com/reel/Dg2ow1VOCAp/",
@@ -557,6 +554,11 @@
      "slug": "en-062-winter-watch-warning",
      "link": "https://www.instagram.com/reel/DgyPNBzh3O6/",
      "cuando": "2026-12-10T22:34"
+    },
+    {
+     "slug": "en-097-premium-gas",
+     "link": "https://www.instagram.com/reel/DgxfLGelJcC/",
+     "cuando": "2026-12-10T15:35"
     }
    ],
    "linea": [
@@ -621,7 +623,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-12T09:19",
-     "hace": "hace 10 h",
+     "hace": "hace 12 h",
      "detalle": [
       "Uso: 22 pasos · 16,565 tokens nuevos · 1,201,186 de caché · 4,987 escritos · equivale a US$ 1.07 de API",
       "2026-12-12 08:42 Arranca la producción (32 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -655,7 +657,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados:",
      "cuando": "2026-12-12T03:41",
-     "hace": "hace 15 h",
+     "hace": "hace 17 h",
      "detalle": [
       "10/12 00:00 Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico noche 13–14/12, activas desde ya): el mejor candidato, pero las fuentes se contradicen sobre la luna (EarthSky/Space.com vs Farmers' Almanac), todavía no hay confirmación de NASA/AMS, el ángulo de guardar es flojo (consejos de observación) y faltan 3 días; reevaluar el 11–12/12 con fuente oficial; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "11/12 00:00 Pasada del radar: TEMA ELEGIDO = Geminidas (pico noche 13–14/12, domingo). NASA \"Watch the Skies\" del 8/12/2026 confirma pico, ~50/hora, mejor a las 3 a.m., luna creciente que se pone ~9 p.m. (resuelve la contradicción con Farmers' Almanac), 30 min de adaptación y evitar pantallas. Ángulo guardar: regla de 4 pasos; comentar: \"Staying up for it? Yes or no?\". Búsqueda de tormenta invernal 11/12: sin boletín fechado (descartada). Slug: en-098-geminids.",
@@ -687,8 +689,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-12T19:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-12-12T12:35",
+     "hace": "hace 8 h",
      "detalle": [
       "en-093-tire-tread: aprobado — Segunda pasada con fuentes primarias. Todas las afirmaciones quedan verificadas o son consejos practicos sin cifra dudosa. NHTSA (61 FR 2991",
       "en-094-dog-paws-salt: aprobado — Verificado de forma independiente contra el artículo de la ASPCA (https://www.aspca.org/news/it-safe-use-de-icers-around-your-dog, 22 ene 20",
@@ -720,8 +722,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-12T19:35",
-     "hace": "hace 1 min",
+     "cuando": "2026-12-12T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -743,14 +745,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-12 19:35.",
-     "cuando": "2026-12-12T19:35",
-     "hace": "hace 1 min",
+     "resumen": "Último video terminado: 2026-12-12 12:35.",
+     "cuando": "2026-12-12T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "4db7bec65e60"
+     "firma": "2c426b6a7651"
     },
     {
      "id": "control",
@@ -767,14 +769,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "31 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-12T19:35",
-     "hace": "hace 1 min",
+     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-12T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "64fd83bb67c0"
+     "firma": "4677b61b392f"
     },
     {
      "id": "publicador",
@@ -790,28 +792,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-089-flood-turn-around.",
-     "cuando": "2026-12-12T19:36",
-     "hace": "recién",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (12/12).",
+     "cuando": "2026-12-12T12:36",
+     "hace": "hace 8 h",
      "detalle": [
+      "11/12 12:36 en-070-bridge-ice en la bandeja de TikTok",
+      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado",
+      "11/12 19:35 en-081-ice-thickness publicado: https://www.instagram.com/reel/Dg00C3QJHkR/",
+      "11/12 19:35 en-081-ice-thickness publicado en Facebook: https://www.facebook.com/reel/4873423662886352/",
       "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
       "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado",
       "12/12 12:35 en-083-snow-tailpipe publicado: https://www.instagram.com/reel/Dg2ow1VOCAp/",
       "12/12 12:35 en-083-snow-tailpipe publicado en Facebook: https://www.facebook.com/reel/1691985475670902/",
       "12/12 12:35 en-083-snow-tailpipe en la bandeja de TikTok",
-      "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado",
-      "12/12 19:35 en-089-flood-turn-around publicado: https://www.instagram.com/reel/Dg3Y3wIuv-S/",
-      "12/12 19:36 en-089-flood-turn-around publicado en Facebook: https://www.facebook.com/reel/1960819945084533/",
-      "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado"
+      "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-063-fridge-temp — What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "5bca9f926bf8"
+     "firma": "4e9a29ceeab8"
     },
     {
      "id": "redes",
@@ -829,17 +831,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-12T19:36",
-     "hace": "recién",
+     "cuando": "2026-12-12T12:36",
+     "hace": "hace 8 h",
      "detalle": [
+      "10/12 19:35 en-062-winter-watch-warning en la bandeja de TikTok",
+      "10/12 19:35 en-062-winter-watch-warning paquete para TikTok/YouTube enviado",
       "11/12 12:36 en-070-bridge-ice en la bandeja de TikTok",
       "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado",
       "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
       "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado",
       "12/12 12:35 en-083-snow-tailpipe en la bandeja de TikTok",
-      "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado",
-      "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado"
+      "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -900,7 +902,7 @@
      "estado": "ok",
      "resumen": "12/12: 6 seguidores",
      "cuando": "2026-12-12T11:43",
-     "hace": "hace 7 h",
+     "hace": "hace 9 h",
      "detalle": [
       "09/12: 6 seguidores",
       "10/12: 6 seguidores",
@@ -931,15 +933,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-12T19:36",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (12/12).",
+     "cuando": "2026-12-12T21:31",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (12/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "02987cb6241d"
     }
    ]
   }
