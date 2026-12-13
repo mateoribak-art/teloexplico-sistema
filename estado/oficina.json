@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T03:06",
+ "actualizado": "2026-12-13T03:30",
  "oficinas": [
   {
    "clave": "es",
@@ -166,13 +166,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (Gemínidas y alertas SMN): nada verificable fechado de hoy (resultados de 2025; lo único de 2026 es alerta amarilla en Tucumán",
-     "cuando": "2026-12-13T02:20",
-     "hace": "hace 46 min",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tiene",
+     "cuando": "2026-12-12T03:40",
+     "hace": "hace 23 h",
      "detalle": [
+      "11/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026; lo más reciente es Perfil 1-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Copa Argentina Platense-Boca -> deportes, sin \"¿por qué?\"; riesgo país, dólar, Presupuesto 2027, Senado/rectores -> economía/política, no encajan; (c) Gemínidas (pico 13-14 dic) -> todavía no se vive, reevaluar el 12-13. Sigue la cola normal.",
       "10/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Gemínidas, pico 13-14 dic -> todavía no se vive hoy, desde el hemisferio sur se ven pocas y el ángulo \"polvo/roca\" ya está en 051 (Leónidas); reevaluar el 12-13 si hay cielo despejado y fuente fechada; (c) política/economía -> no encajan. Sigue la cola normal.",
-      "12/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tienen más de 3 días y sin fuente SMN confirmada; varias notas son de dic 2025). SIN tema nuevo. Descartados: (a) tormentas/ciclones del 9-dic -> pasó hace más de 3 días, tormenta/granizo/lluvia ya cubiertos (004/005/016/018/024); (b) Gemínidas 13-14 dic -> sin fuente fechada ni cielo confirmado, ángulo polvo ya en 051; (c) economía/política/Mundial/Colapinto -> no encajan o sin \"¿por qué?\" chequeable. Sigue la cola normal.",
-      "13/12 00:00 | Revisión radar. Dos búsquedas web (Gemínidas y alertas SMN): nada verificable fechado de hoy (resultados de 2025; lo único de 2026 es alerta amarilla en Tucumán del 10-dic y alertas de Chile). SIN tema nuevo. Descartados: (a) Gemínidas, pico 13-14 dic -> sin fuente 2026 ni pronóstico de cielo confirmado, pocas se ven desde el sur y el ángulo polvo ya está en 051; (b) alertas de tormenta (sin fuente SMN de hoy; ya cubiertos 005/024/018/004); (c) alerta Tucumán 10-dic -> regional y de hace más de 3 días. Sigue la cola normal."
+      "12/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tienen más de 3 días y sin fuente SMN confirmada; varias notas son de dic 2025). SIN tema nuevo. Descartados: (a) tormentas/ciclones del 9-dic -> pasó hace más de 3 días, tormenta/granizo/lluvia ya cubiertos (004/005/016/018/024); (b) Gemínidas 13-14 dic -> sin fuente fechada ni cielo confirmado, ángulo polvo ya en 051; (c) economía/política/Mundial/Colapinto -> no encajan o sin \"¿por qué?\" chequeable. Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -187,7 +187,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "7365c9c88aa3"
+     "firma": "96e7e5da0138"
     },
     {
      "id": "chequeo",
@@ -486,7 +486,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T03:06",
+     "cuando": "2026-12-13T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -621,7 +621,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-12T09:19",
-     "hace": "hace 17 h",
+     "hace": "hace 18 h",
      "detalle": [
       "Uso: 22 pasos · 16,565 tokens nuevos · 1,201,186 de caché · 4,987 escritos · equivale a US$ 1.07 de API",
       "2026-12-12 08:42 Arranca la producción (32 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -653,13 +653,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 13/12, tendencias) solo devolvió notas de 2025/ene. 2026, páginas del NWS sin fecha y tendencias hasta el 8",
-     "cuando": "2026-12-13T02:20",
-     "hace": "hace 46 min",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados:",
+     "cuando": "2026-12-12T03:41",
+     "hace": "hace 23 h",
      "detalle": [
+      "10/12 00:00 Pasada del radar: la búsqueda (tormenta invernal semana del 10/12) solo devolvió notas de enero 2026 y 2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico noche 13–14/12, activas desde ya): el mejor candidato, pero las fuentes se contradicen sobre la luna (EarthSky/Space.com vs Farmers' Almanac), todavía no hay confirmación de NASA/AMS, el ángulo de guardar es flojo (consejos de observación) y faltan 3 días; reevaluar el 11–12/12 con fuente oficial; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "11/12 00:00 Pasada del radar: TEMA ELEGIDO = Geminidas (pico noche 13–14/12, domingo). NASA \"Watch the Skies\" del 8/12/2026 confirma pico, ~50/hora, mejor a las 3 a.m., luna creciente que se pone ~9 p.m. (resuelve la contradicción con Farmers' Almanac), 30 min de adaptación y evitar pantallas. Ángulo guardar: regla de 4 pasos; comentar: \"Staying up for it? Yes or no?\". Búsqueda de tormenta invernal 11/12: sin boletín fechado (descartada). Slug: en-098-geminids.",
-      "12/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): ya producido (en-098, 🔥, listo), no se duplica; (3) definiciones watch/warning: ya cubierto (en-062). Sin tema nuevo.",
-      "13/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 13/12, tendencias) solo devolvió notas de 2025/ene. 2026, páginas del NWS sin fecha y tendencias hasta el 8/12. Descartados: (1) tormenta invernal: sin boletín fechado; (2) tendencias (Spotify Wrapped, GTA 6, Zendaya, Fed, política): entretenimiento/negocios/política, GTA ya cubierto; (3) Geminidas (pico esta noche): ya producido (en-098), no se duplica; tornado de Michigan en diciembre: sin fuente fechada y con riesgo de daños. Sin tema nuevo."
+      "12/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): ya producido (en-098, 🔥, listo), no se duplica; (3) definiciones watch/warning: ya cubierto (en-062). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -669,7 +669,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "a5873a60a1ca"
+     "firma": "d31a91dedc2b"
     },
     {
      "id": "chequeo",
@@ -933,7 +933,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T03:06",
+     "cuando": "2026-12-13T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
