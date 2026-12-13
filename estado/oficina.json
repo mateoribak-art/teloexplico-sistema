@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T11:12",
+ "actualizado": "2026-12-13T12:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1290,
-   "listos": 27,
-   "dias": 13.5,
+   "listos": 26,
+   "dias": 13.0,
    "proximo": "091-huevos-puerta",
-   "publicados": 94,
+   "publicados": 95,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "107-aguinaldo-mitad",
+     "link": "https://www.instagram.com/reel/Dg5NRkpx3Xs/",
+     "cuando": "2026-12-13T15:32"
+    },
     {
      "slug": "090-sandia-vino",
      "link": "https://www.instagram.com/reel/Dg3YlsHo02v/",
@@ -35,11 +40,6 @@
      "slug": "122-birome-apellidos",
      "link": "https://www.instagram.com/reel/Dg0DwWmw98p/",
      "cuando": "2026-12-11T15:33"
-    },
-    {
-     "slug": "088-colectivo-invento",
-     "link": "https://www.instagram.com/reel/DgyO9t7JtGo/",
-     "cuando": "2026-12-10T22:32"
     }
    ],
    "linea": [
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-13T06:32",
-     "hace": "hace 4 h",
+     "hace": "hace 6 h",
      "detalle": [
       "Uso: 23 pasos · 21,779 tokens nuevos · 1,447,089 de caché · 8,345 escritos · equivale a US$ 1.63 de API",
       "2026-12-13 06:18 Arranca la producción (26 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -169,7 +169,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (Gemínidas y alertas SMN): nada verificable fechado de hoy (resultados de 2025; lo único de 2026 es alerta amarilla en Tucumán",
      "cuando": "2026-12-13T02:20",
-     "hace": "hace 8 h",
+     "hace": "hace 10 h",
      "detalle": [
       "10/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y astronomía): nada verificable fechado de hoy (lo más reciente es del 1-dic; el resto de 2025 o meses anteriores). SIN tema nuevo. Descartados: (a) alertas de tormenta/granizo/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) Gemínidas, pico 13-14 dic -> todavía no se vive hoy, desde el hemisferio sur se ven pocas y el ángulo \"polvo/roca\" ya está en 051 (Leónidas); reevaluar el 12-13 si hay cielo despejado y fuente fechada; (c) política/economía -> no encajan. Sigue la cola normal.",
       "12/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tienen más de 3 días y sin fuente SMN confirmada; varias notas son de dic 2025). SIN tema nuevo. Descartados: (a) tormentas/ciclones del 9-dic -> pasó hace más de 3 días, tormenta/granizo/lluvia ya cubiertos (004/005/016/018/024); (b) Gemínidas 13-14 dic -> sin fuente fechada ni cielo confirmado, ángulo polvo ya en 051; (c) economía/política/Mundial/Colapinto -> no encajan o sin \"¿por qué?\" chequeable. Sigue la cola normal.",
@@ -206,8 +206,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-13T06:32",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-13T12:32",
+     "hace": "hace 3 min",
      "detalle": [
       "117-obelisco-31-dias: aprobado — La cifra de 31 días no se afirma como hecho: se atribuye en todas las apariciones (titulo, frase 2, regla guardable, frase 7, caption) a 'el",
       "118-lunfardo-laburo: aprobado — Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunf",
@@ -239,8 +239,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-13T06:32",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-13T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -262,14 +262,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-13 06:32.",
-     "cuando": "2026-12-13T06:32",
-     "hace": "hace 4 h",
+     "resumen": "Último video terminado: 2026-12-13 12:32.",
+     "cuando": "2026-12-13T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6001d52928b6"
+     "firma": "75323b58625c"
     },
     {
      "id": "control",
@@ -286,14 +286,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "27 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-13T06:32",
-     "hace": "hace 4 h",
+     "resumen": "26 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-13T12:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5fa73a641933"
+     "firma": "d5aab413b184"
     },
     {
      "id": "publicador",
@@ -310,27 +310,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 090-sandia-vino.",
-     "cuando": "2026-12-12T19:34",
-     "hace": "hace 15 h",
+     "resumen": "Último: 107-aguinaldo-mitad.",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [
-      "12/12 12:32 123-hornero-ave-nacional publicado: https://www.instagram.com/reel/Dg2ofQLJN8m/",
-      "12/12 12:33 123-hornero-ave-nacional publicado en Facebook: https://www.facebook.com/reel/955792224169353/",
-      "12/12 12:34 123-hornero-ave-nacional en la bandeja de TikTok",
-      "12/12 12:34 123-hornero-ave-nacional https://youtube.com/shorts/_gzGYqdAH9E | privacidad: public",
-      "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado",
       "12/12 19:33 090-sandia-vino publicado: https://www.instagram.com/reel/Dg3YlsHo02v/",
       "12/12 19:33 090-sandia-vino publicado en Facebook: https://www.facebook.com/reel/1184365500764324/",
       "12/12 19:34 090-sandia-vino en la bandeja de TikTok",
       "12/12 19:34 090-sandia-vino https://youtube.com/shorts/xB7MALiFRVo | privacidad: public",
-      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado"
+      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado",
+      "13/12 12:32 107-aguinaldo-mitad publicado: https://www.instagram.com/reel/Dg5NRkpx3Xs/",
+      "13/12 12:33 107-aguinaldo-mitad publicado en Facebook: https://www.facebook.com/reel/2572727613249749/",
+      "13/12 12:33 107-aguinaldo-mitad en la bandeja de TikTok",
+      "13/12 12:33 107-aguinaldo-mitad https://youtube.com/shorts/8hru0LusMuA | privacidad: public",
+      "13/12 12:34 107-aguinaldo-mitad paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 091-huevos-puerta — ¿Los huevos van en el huevero de la puerta de la heladera? No: estante del centro o del fondo, en recipiente hermético (ANMAT)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "2c13e879a706"
+     "firma": "3ce2b72e46e0"
     },
     {
      "id": "redes",
@@ -348,17 +348,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-12T19:34",
-     "hace": "hace 15 h",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [
-      "11/12 19:34 089-hola-cambie-de-numero https://youtube.com/shorts/Vjdz8k1HuLw | privacidad: public",
-      "11/12 19:34 089-hola-cambie-de-numero paquete para TikTok/YouTube enviado",
-      "12/12 12:34 123-hornero-ave-nacional en la bandeja de TikTok",
       "12/12 12:34 123-hornero-ave-nacional https://youtube.com/shorts/_gzGYqdAH9E | privacidad: public",
       "12/12 12:34 123-hornero-ave-nacional paquete para TikTok/YouTube enviado",
       "12/12 19:34 090-sandia-vino en la bandeja de TikTok",
       "12/12 19:34 090-sandia-vino https://youtube.com/shorts/xB7MALiFRVo | privacidad: public",
-      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado"
+      "12/12 19:34 090-sandia-vino paquete para TikTok/YouTube enviado",
+      "13/12 12:33 107-aguinaldo-mitad en la bandeja de TikTok",
+      "13/12 12:33 107-aguinaldo-mitad https://youtube.com/shorts/8hru0LusMuA | privacidad: public",
+      "13/12 12:34 107-aguinaldo-mitad paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -415,7 +415,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-13T04:02",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "03/12 16:03 Termina la respuesta de comentarios (ok).",
       "11/12 05:39 Hay 2 comentarios nuevos: arranca la respuesta.",
@@ -454,7 +454,7 @@
      "estado": "ok",
      "resumen": "13/12: 1290 seguidores",
      "cuando": "2026-12-13T10:14",
-     "hace": "hace 58 min",
+     "hace": "hace 2 h",
      "detalle": [
       "10/12: 1287 seguidores",
       "11/12: 1288 seguidores",
@@ -487,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T11:12",
+     "cuando": "2026-12-13T12:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -527,13 +527,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 32,
-   "dias": 16.0,
+   "listos": 30,
+   "dias": 15.0,
    "proximo": "en-063-fridge-temp",
-   "publicados": 71,
+   "publicados": 72,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-101-phone-at-pump",
+     "link": "https://www.instagram.com/reel/Dg5NhcZpft-/",
+     "cuando": "2026-12-13T15:34"
+    },
     {
      "slug": "en-089-flood-turn-around",
      "link": "https://www.instagram.com/reel/Dg3Y3wIuv-S/",
@@ -553,11 +558,6 @@
      "slug": "en-070-bridge-ice",
      "link": "https://www.instagram.com/reel/Dg0D-nbM6dC/",
      "cuando": "2026-12-11T15:35"
-    },
-    {
-     "slug": "en-062-winter-watch-warning",
-     "link": "https://www.instagram.com/reel/DgyPNBzh3O6/",
-     "cuando": "2026-12-10T22:34"
     }
    ],
    "linea": [
@@ -590,11 +590,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-096-moldy-cheese",
-     "tema": "Moldy cheese: cut it off? USDA: hard cheese 1 inch; soft cheese and bread toss (own; kitchen)",
-     "estado": "publicado",
-     "cuando": "2026-12-08T12:34",
-     "motivo": "https://www.instagram.com/reel/DgsVjt8hEAv/"
+     "slug": "en-098-geminids",
+     "tema": "Geminid meteor shower peak Dec 13-14: how to watch (NASA)",
+     "estado": "apartado",
+     "cuando": "2026-12-13T12:34",
+     "motivo": "tema de actualidad vencido (más de 48 h)"
     },
     {
      "slug": "en-097-premium-gas",
@@ -602,6 +602,13 @@
      "estado": "publicado",
      "cuando": "2026-12-10T12:35",
      "motivo": "https://www.instagram.com/reel/DgxfLGelJcC/"
+    },
+    {
+     "slug": "en-101-phone-at-pump",
+     "tema": "Your dad was wrong: phone at the gas pump won't start a fire; static from re-entering the car can (PEI; papa #3)",
+     "estado": "publicado",
+     "cuando": "2026-12-13T12:34",
+     "motivo": "https://www.instagram.com/reel/Dg5NhcZpft-/"
     }
    ],
    "empleados": [
@@ -622,7 +629,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-13T06:43",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "Uso: 28 pasos · 23,170 tokens nuevos · 1,882,557 de caché · 10,835 escritos · equivale a US$ 1.31 de API",
       "2026-12-13 06:32 Arranca la producción (31 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -657,7 +664,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 13/12, tendencias) solo devolvió notas de 2025/ene. 2026, páginas del NWS sin fecha y tendencias hasta el 8",
      "cuando": "2026-12-13T02:20",
-     "hace": "hace 8 h",
+     "hace": "hace 10 h",
      "detalle": [
       "11/12 00:00 Pasada del radar: TEMA ELEGIDO = Geminidas (pico noche 13–14/12, domingo). NASA \"Watch the Skies\" del 8/12/2026 confirma pico, ~50/hora, mejor a las 3 a.m., luna creciente que se pone ~9 p.m. (resuelve la contradicción con Farmers' Almanac), 30 min de adaptación y evitar pantallas. Ángulo guardar: regla de 4 pasos; comentar: \"Staying up for it? Yes or no?\". Búsqueda de tormenta invernal 11/12: sin boletín fechado (descartada). Slug: en-098-geminids.",
       "12/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): ya producido (en-098, 🔥, listo), no se duplica; (3) definiciones watch/warning: ya cubierto (en-062). Sin tema nuevo.",
@@ -689,8 +696,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-13T06:43",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [
       "en-094-dog-paws-salt: aprobado — Verificado de forma independiente contra el artículo de la ASPCA (https://www.aspca.org/news/it-safe-use-de-icers-around-your-dog, 22 ene 20",
       "en-095-baking-pan: aprobado — Todas las cifras son aritmética verificable (8x8=64, 9x13=117, 2x64=128, 117/64=1.83 'casi el doble'). Las afirmaciones de proceso (batido m",
@@ -722,8 +729,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-13T06:43",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -745,14 +752,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-13 06:43.",
-     "cuando": "2026-12-13T06:43",
-     "hace": "hace 4 h",
+     "resumen": "Último video terminado: 2026-12-13 12:34.",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "9e8eb8850081"
+     "firma": "9ecbad429afb"
     },
     {
      "id": "control",
@@ -768,15 +775,17 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "32 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-13T06:43",
-     "hace": "hace 4 h",
+     "estado": "aviso",
+     "resumen": "Apartó 1 video(s) en las últimas 48 h.",
+     "cuando": "2026-12-13T12:34",
+     "hace": "hace 1 min",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "en-098-geminids: tema de actualidad vencido (más de 48 h)"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "4677b61b392f"
+     "firma": "f5a2f3e5b41c"
     },
     {
      "id": "publicador",
@@ -793,27 +802,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-089-flood-turn-around.",
-     "cuando": "2026-12-12T19:36",
-     "hace": "hace 15 h",
+     "resumen": "Último: en-101-phone-at-pump.",
+     "cuando": "2026-12-13T12:35",
+     "hace": "recién",
      "detalle": [
-      "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
-      "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado",
-      "12/12 12:35 en-083-snow-tailpipe publicado: https://www.instagram.com/reel/Dg2ow1VOCAp/",
-      "12/12 12:35 en-083-snow-tailpipe publicado en Facebook: https://www.facebook.com/reel/1691985475670902/",
       "12/12 12:35 en-083-snow-tailpipe en la bandeja de TikTok",
       "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado",
       "12/12 19:35 en-089-flood-turn-around publicado: https://www.instagram.com/reel/Dg3Y3wIuv-S/",
       "12/12 19:36 en-089-flood-turn-around publicado en Facebook: https://www.facebook.com/reel/1960819945084533/",
       "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado"
+      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado",
+      "13/12 12:34 en-101-phone-at-pump publicado: https://www.instagram.com/reel/Dg5NhcZpft-/",
+      "13/12 12:35 en-101-phone-at-pump publicado en Facebook: https://www.facebook.com/reel/1430703292475430/",
+      "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
+      "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-063-fridge-temp — What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5bca9f926bf8"
+     "firma": "99a3d273eaa3"
     },
     {
      "id": "redes",
@@ -831,17 +840,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-12T19:36",
-     "hace": "hace 15 h",
+     "cuando": "2026-12-13T12:35",
+     "hace": "recién",
      "detalle": [
-      "11/12 12:36 en-070-bridge-ice en la bandeja de TikTok",
-      "11/12 12:36 en-070-bridge-ice paquete para TikTok/YouTube enviado",
       "11/12 19:36 en-081-ice-thickness en la bandeja de TikTok",
       "11/12 19:36 en-081-ice-thickness paquete para TikTok/YouTube enviado",
       "12/12 12:35 en-083-snow-tailpipe en la bandeja de TikTok",
       "12/12 12:36 en-083-snow-tailpipe paquete para TikTok/YouTube enviado",
       "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado"
+      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado",
+      "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
+      "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -902,7 +911,7 @@
      "estado": "ok",
      "resumen": "13/12: 6 seguidores",
      "cuando": "2026-12-13T10:15",
-     "hace": "hace 57 min",
+     "hace": "hace 2 h",
      "detalle": [
       "10/12: 6 seguidores",
       "11/12: 6 seguidores",
@@ -933,15 +942,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-13T11:12",
+     "estado": "aviso",
+     "resumen": "Video apartado: en-098-geminids — tema de actualidad vencido (más de 48 h)",
+     "cuando": "2026-12-13T12:35",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "⚠️ Video apartado: en-098-geminids — tema de actualidad vencido (más de 48 h)"
+     ],
      "tareas": [],
      "arreglo": null,
-     "solo": false,
-     "firma": "3e900f50565c"
+     "solo": true,
+     "firma": "f468af373a7a"
     }
    ]
   }
