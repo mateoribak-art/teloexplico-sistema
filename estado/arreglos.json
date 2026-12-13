@@ -1,14 +1,5 @@
 [
  {
-  "id": "10310227-en-chequeo",
-  "creado": "2026-10-31T02:27",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-31T02:27"
- },
- {
   "id": "10310312-en-chequeo",
   "creado": "2026-10-31T03:13",
   "estado": "fallo",
@@ -580,5 +571,15 @@
    "videos/120-filtro-aire/guion.json",
    "videos/cola.json"
   ]
+ },
+ {
+  "id": "12131502-en-control",
+  "creado": "2026-12-13T15:02",
+  "empleado": "en/control",
+  "firma": "f5a2f3e5b41c",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-098-geminids: tema de actualidad vencido (más de 48 h)\n",
+  "actualizado": "2026-12-13T15:02"
  }
 ]
