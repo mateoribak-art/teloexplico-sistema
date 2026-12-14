@@ -86,6 +86,7 @@ import { DURACION as DUR_121, FPS as FPS_121, PochocloPororo3D, Portada121 } fro
 import { DURACION as DUR_122, FPS as FPS_122, BiromeApellidos3D, Portada122 } from "./videos/122-birome-apellidos/Video";
 import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
+import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
 import { DURACION as DUR_107,FPS as FPS_107, AguinaldoMitad3D, Portada107 } from "./videos/107-aguinaldo-mitad/Video";
 import { DURACION as DUR_106, FPS as FPS_106, PerroPirotecnia3D, Portada106 } from "./videos/106-perro-pirotecnia/Video";
 import { DURACION as DUR_093, FPS as FPS_093, Quemadura3D, Portada093 } from "./videos/093-quemadura-manteca/Video";
@@ -172,6 +173,7 @@ import { DURACION as DUR_EN096, FPS as FPS_EN096, MoldyCheeseEn096, PortadaEn096
 import { DURACION as DUR_EN099, FPS as FPS_EN099, TeleEn099, PortadaEn099 } from "./videos/en-099-tv-close/Video";
 import { DURACION as DUR_EN100, FPS as FPS_EN100, SubHoagieHeroEn100, PortadaEn100 } from "./videos/en-100-sub-hoagie-hero/Video";
 import { DURACION as DUR_EN101, FPS as FPS_EN101, PhonePumpEn101, PortadaEn101 } from "./videos/en-101-phone-at-pump/Video";
+import { DURACION as DUR_EN102, FPS as FPS_EN102, SneakersTennisEn102, PortadaEn102 } from "./videos/en-102-sneakers-tennis/Video";
 import { DURACION as DUR_EN097,FPS as FPS_EN097, PremiumEn097, PortadaEn097 } from "./videos/en-097-premium-gas/Video";
 import { DURACION as DUR_EN098, FPS as FPS_EN098, GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
@@ -350,6 +352,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p123-hornero-ave-nacional" component={Portada123} width={ANCHO} height={ALTO} />
         <Composition id="h124-medialuna-manteca" component={MedialunaManteca3D} durationInFrames={DUR_124} fps={FPS_124} width={ANCHO} height={ALTO} />
         <Still id="p124-medialuna-manteca" component={Portada124} width={ANCHO} height={ALTO} />
+        <Composition id="h125-huevo-duro-semana" component={HuevoDuroSemana3D} durationInFrames={DUR_125} fps={FPS_125} width={ANCHO} height={ALTO} />
+        <Still id="p125-huevo-duro-semana" component={Portada125} width={ANCHO} height={ALTO} />
         <Composition id="h110-pan-dulce-italia" component={PanDulceItalia3D} durationInFrames={DUR_110} fps={FPS_110} width={ANCHO} height={ALTO} />
         <Still id="p110-pan-dulce-italia" component={Portada110} width={ANCHO} height={ALTO} />
         <Composition id="h109-celular-al-sol" component={CelularAlSol3D} durationInFrames={DUR_109} fps={FPS_109} width={ANCHO} height={ALTO} />
@@ -545,6 +549,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-100-sub-hoagie-hero" component={PortadaEn100} width={ANCHO} height={ALTO} />
         <Composition id="hen-101-phone-at-pump" component={PhonePumpEn101} durationInFrames={DUR_EN101} fps={FPS_EN101} width={ANCHO} height={ALTO} />
         <Still id="pen-101-phone-at-pump" component={PortadaEn101} width={ANCHO} height={ALTO} />
+        <Composition id="hen-102-sneakers-tennis" component={SneakersTennisEn102} durationInFrames={DUR_EN102} fps={FPS_EN102} width={ANCHO} height={ALTO} />
+        <Still id="pen-102-sneakers-tennis" component={PortadaEn102} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

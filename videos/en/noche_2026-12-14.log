@@ -1,0 +1,12 @@
+2026-12-14 06:54 Arranca la producción (30 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `en-102-sneakers-tennis`, "Sneakers or tennis shoes?", es el capítulo #13 de Everyday science. Es un debate regional con comentario de una palabra, que es el formato que pide el objetivo de seguidores. Pasó el chequeo a la primera, la voz dura 30,2 s y `tsc` da OK. `producir.py` lo renderiza y lo pasa a `listo`.
+- **Apartados por chequeo rechazado:** ninguno, así que no hubo nada que rescatar.
+- **A revisar:**
+  - **Voz:** el alineador reconoció solo 36 de 89 palabras en la voz definitiva. La primera generación había salido con tiempos rotos y regeneré una vez. No pude escuchar el audio, así que conviene mirarlo en el control.
+  - **Chequeo:** las cifras (45,5 % y 41,34 %) y la frase de DARE están confirmadas solo por Wordnik. No se pudo abrir la página original de la encuesta Harvard ni la de DARE.
+
+Seguidores anotados en `produccion.log`: 6 al 2026-12-13, +0,0/día en los últimos 7 días, hacen falta +55,2/día para llegar a 1000 el 2026-12-31.
+Uso: 24 pasos · 20,440 tokens nuevos · 1,446,348 de caché · 8,830 escritos · equivale a US$ 0.92 de API
+2026-12-14 07:01 Render de en-102-sneakers-tennis (sin Claude).
+2026-12-14 07:17 en-102-sneakers-tennis: listo (render sin Claude)
+2026-12-14 07:17 Termina la producción (ok).

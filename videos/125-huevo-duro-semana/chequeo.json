@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o pelados; 2 horas fuera de la heladera; 1 hora por encima de 90 °F, unos 32 °C). La corrección pedida está bien resuelta: el guion y el caption ya no dicen que los pelados duran una semana igual; dicen 'con cáscara, una semana' y 'pelados, conviene comerlos antes'. Eso es coherente con el American Egg Board (pelados: usar el mismo día para mejor calidad; con cáscara: hasta una semana) y con otras guías (3 a 5 días para pelados). No contradice a la FDA, porque la semana de la FDA es un tope máximo y la frase solo recomienda no llegar a él. Todas las afirmaciones de seguridad alimentaria están verificadas; no hay afirmaciones falsas ni dudosas. Observación menor, que no justifica rechazo: la cifra del American Egg Board se confirmó por resúmenes de búsqueda y no se abrió su página directamente. Por eso el guion no da ningún número para los pelados, y eso es lo correcto.",
+  "afirmaciones": [
+    {
+      "texto": "Si tenés huevos duros hace más de una semana en la heladera, tiralos.",
+      "fuente": "FDA, 'What You Need to Know About Egg Safety' (https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): 'Use or eat hard-cooked eggs (in the shell or peeled) within 1 week after cooking.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Hervirlos no los vuelve eternos.",
+      "fuente": "Afirmación general; coherente con el límite de 1 semana de la FDA. Sin fuente primaria específica (no es un dato cuantitativo).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con cáscara, el límite es una semana desde que los cocinaste.",
+      "fuente": "FDA (misma página): 1 semana después de la cocción, en cáscara o pelados. American Egg Board: con cáscara, hasta una semana en la heladera.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pelados, conviene comerlos antes.",
+      "fuente": "American Egg Board: pelados, usar el mismo día para mejor calidad (confirmado por resumen de búsqueda, no por lectura directa de su página). Otras guías de extensión universitaria y medios: 3 a 5 días. La FDA fija 1 semana como tope máximo para pelados, así que 'antes' no la contradice.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y afuera de la heladera, todavía menos: dos horas como máximo.",
+      "fuente": "FDA: 'Never leave cooked eggs or egg dishes out of the refrigerator for more than 2 hours'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con más de treinta y dos grados, una sola hora.",
+      "fuente": "FDA: 'for more than 1 hour when temperatures are above 90° F'. 90 °F = 32,2 °C, redondeo a 32 correcto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: una semana es el tope. No hace falta esperar al último día.",
+      "fuente": "FDA: 'within 1 week' (es un máximo). La segunda oración es un consejo, no un dato.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Anotá la fecha en la cáscara con lápiz, y a la heladera. / Guardalo: una semana desde que los cocinaste.",
+      "fuente": "Consejo práctico, no una afirmación fáctica. La parte 'una semana desde que los cocinaste' coincide con la FDA ('after cooking'). Sin fuente primaria para escribir con lápiz (no hace falta).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Según la FDA, los huevos duros se comen dentro de la semana de cocinados. Si ya los pelaste, conviene comerlos antes.'",
+      "fuente": "FDA, misma página. La segunda oración coincide con el American Egg Board y no contradice a la FDA.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'fuera de la heladera, dos horas como máximo: una sola hora si hace más de 32 °C.'",
+      "fuente": "FDA, misma página (2 horas; 1 hora por encima de 90 °F).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'FDA (agencia de alimentos de Estados Unidos)'",
+      "fuente": "fda.gov: la Food and Drug Administration es la agencia federal de alimentos y medicamentos de EE. UU.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tennis shoe) y la frase de DARE figuran textuales en Wordnik (Angela Tung, 8/8/2017). El guion las atribuye a la encuesta y no a todo el país, y las redondea con 'about'. El carácter autoseleccionado de la muestra figura en Harvard Magazine (2003) y el guion lo aclara. Limitación: no se pudo abrir la página primaria de la encuesta, así que las cifras están confirmadas por una fuente secundaria que cita a Harvard. No hay temas de salud, seguridad ni plata, ni afirmaciones falsas, dudosas o probables.",
+  "afirmaciones": [
+    {
+      "texto": "What you call your shoes can hint at where you grew up.",
+      "fuente": "Vaux, 'American Dialects' (2003), https://choicesmagazine.org/UserFiles/file/article_115.pdf: sneakers se usa sobre todo en el Nordeste, y tennis shoes o gym shoes en la mayor parte del resto del país; Harvard Magazine 2003; DARE",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Same shoes. Two words.",
+      "fuente": "Wordnik 'The language of sneakers', https://blog.wordnik.com/the-language-of-sneakers; Merriam-Webster (ambos términos designan el mismo calzado)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In the Harvard Dialect Survey, about forty-five percent of people said sneakers.",
+      "fuente": "Wordnik, Angela Tung, 8/8/2017: 'According to the Harvard Dialect Survey, 45.5% of Americans say sneaker' (https://blog.wordnik.com/the-language-of-sneakers). Página primaria de la encuesta no accesible.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "About forty-one percent said tennis shoes.",
+      "fuente": "Wordnik (misma nota): '41.34% say tennis shoe'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sneakers runs stronger in the Northeast and the north central states.",
+      "fuente": "DARE vía Wordnik: sneaker 'widespread, but somewhat more frequent in the Northeast and North Central states'. Coincide con Vaux 2003 en el Nordeste.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tennis shoes is less common in the Northeast.",
+      "fuente": "DARE vía Wordnik: 'tennis shoe is less frequent in the Northeast'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: that survey was self-selected, so it's a snapshot, not a census.",
+      "fuente": "Harvard Magazine, 'Jabber and Bael' (marzo 2003), https://www.harvardmagazine.com/2003/03/jabber-and-bael-html: 'Since respondents are self-selected, it's not a random sample'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: In the Harvard Dialect Survey, about 45% of people said sneakers and about 41% said tennis shoes.",
+      "fuente": "Wordnik (45.5% / 41.34%); el redondeo coincide",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: The Dictionary of American Regional English says sneaker is more frequent in the Northeast and north central states, and tennis shoe is less frequent in the Northeast.",
+      "fuente": "DARE vía Wordnik. La fuente primaria de DARE no se abrió; la frase coincide con la cita de Wordnik.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: Harvard Dialect Survey (Vaux and Golder, 2003); Dictionary of American Regional English",
+      "fuente": "Harvard Crimson 2003 (Vaux dirigió la encuesta con Scott Golder), https://www.thecrimson.com/article/2003/1/29/vaux-conducts-survey-for-online-dialect/",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

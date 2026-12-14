@@ -1,0 +1,11 @@
+2026-12-14 06:43 Arranca la producción (25 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+Quedó un video en cola de render y no produje el segundo.
+
+- **Listo para render:** `125-huevo-duro-semana`. Dice que los huevos duros con cáscara duran una semana y que pelados conviene comerlos antes (FDA). Afuera de la heladera son dos horas, o una sola con más de 32 °C. La voz dura 38,2 s (107 palabras), `tlx tsc` salió sin errores y revisé una hoja de cuadros. Todavía no está renderizado. Pasa a `listo` o `apartado` cuando corra el render nocturno y el control.
+- **Chequeo:** el primer chequeo lo rechazó porque el guion decía que los pelados duran lo mismo que los de cáscara y el American Egg Board recomienda comerlos antes. Corregí el guion y el caption, y el segundo chequeo lo aprobó. No pude abrir la página del American Egg Board (la leyó el subagente solo en resúmenes de búsqueda), pero la frase no depende de su cifra.
+- **Apartados:** no rescaté ninguno. Los rechazados por chequeo (113, 116 y otros) ya habían gastado su único intento, y 038, 042, 044, 051 y 083 quedaron apartados por otros motivos. No produje un segundo video porque la cola tiene 25 listos, más que el mínimo de 10.
+- **Seguidores:** anoté en `produccion.log` 1290 al 2026-12-13, +2.6 por día y +206.1 por día necesarios. Como vamos atrás, usé el formato de error cotidiano de cocina con regla para guardar. La `interaccion` elegida fue guardar y comentar.
+Uso: 10 pasos · 8,224 tokens nuevos · 975,754 de caché · 1,762 escritos · equivale a US$ 1.25 de API
+2026-12-14 06:48 Render de 125-huevo-duro-semana (sin Claude).
+2026-12-14 06:54 125-huevo-duro-semana: listo (render sin Claude)
+2026-12-14 06:54 Termina la producción (ok).

@@ -21,7 +21,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.
 - [usada → en-100-sub-hoagie-hero] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
-- [ ] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.
+- [usada → en-102-sneakers-tennis] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.
 
 ## Adaptar de Te lo explico (en este orden: primero los que ya probaron que funcionan; mirá `./herramientas/tlx metricas-es` por si el ranking cambió)
 - [usada → en-001-phone-rice] 014-celular-arroz · Does rice fix a wet phone? (Apple) — serie: casa
