@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T16:52",
+ "actualizado": "2026-12-14T19:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 25,
-   "dias": 12.5,
-   "proximo": "092-pavimento-perro",
-   "publicados": 97,
+   "listos": 24,
+   "dias": 12.0,
+   "proximo": "093-quemadura-manteca",
+   "publicados": 98,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "092-pavimento-perro",
+     "link": "https://www.instagram.com/reel/Dg8iI7QqVYJ/",
+     "cuando": "2026-12-14T22:32"
+    },
     {
      "slug": "125-huevo-duro-semana",
      "link": "https://www.instagram.com/reel/Dg7x-OxBVE8/",
@@ -35,21 +40,9 @@
      "slug": "090-sandia-vino",
      "link": "https://www.instagram.com/reel/Dg3YlsHo02v/",
      "cuando": "2026-12-12T22:32"
-    },
-    {
-     "slug": "123-hornero-ave-nacional",
-     "link": "https://www.instagram.com/reel/Dg2ofQLJN8m/",
-     "cuando": "2026-12-12T15:32"
     }
    ],
    "linea": [
-    {
-     "slug": "092-pavimento-perro",
-     "tema": "¿El pavimento caliente le quema las patas al perro? Prueba de los siete segundos con el dorso de la mano (Vets Now, Royal Kennel Club)",
-     "estado": "listo",
-     "cuando": "2026-11-29T19:30",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "093-quemadura-manteca",
      "tema": "¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)",
@@ -69,6 +62,13 @@
      "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
      "estado": "listo",
      "cuando": "2026-12-01T07:24",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "096-heladera-abierta",
+     "tema": "¿Quedarte frente a la heladera abierta refresca la cocina? No: la calienta (Physics Van, Universidad de Illinois)",
+     "estado": "listo",
+     "cuando": "2026-12-01T19:04",
      "motivo": "render sin Claude"
     },
     {
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-14T06:54",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "Uso: 10 pasos · 8,224 tokens nuevos · 975,754 de caché · 1,762 escritos · equivale a US$ 1.25 de API",
       "2026-12-14 06:43 Arranca la producción (25 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -170,7 +170,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto de 2025/principios de 2",
      "cuando": "2026-12-14T01:30",
-     "hace": "hace 15 h",
+     "hace": "hace 18 h",
      "detalle": [
       "12/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy con fuente oficial (alertas por \"tres ciclones\" del 9-dic ya tienen más de 3 días y sin fuente SMN confirmada; varias notas son de dic 2025). SIN tema nuevo. Descartados: (a) tormentas/ciclones del 9-dic -> pasó hace más de 3 días, tormenta/granizo/lluvia ya cubiertos (004/005/016/018/024); (b) Gemínidas 13-14 dic -> sin fuente fechada ni cielo confirmado, ángulo polvo ya en 051; (c) economía/política/Mundial/Colapinto -> no encajan o sin \"¿por qué?\" chequeable. Sigue la cola normal.",
       "13/12 00:00 | Revisión radar. Dos búsquedas web (Gemínidas y alertas SMN): nada verificable fechado de hoy (resultados de 2025; lo único de 2026 es alerta amarilla en Tucumán del 10-dic y alertas de Chile). SIN tema nuevo. Descartados: (a) Gemínidas, pico 13-14 dic -> sin fuente 2026 ni pronóstico de cielo confirmado, pocas se ven desde el sur y el ángulo polvo ya está en 051; (b) alertas de tormenta (sin fuente SMN de hoy; ya cubiertos 005/024/018/004); (c) alerta Tucumán 10-dic -> regional y de hace más de 3 días. Sigue la cola normal.",
@@ -207,8 +207,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 3 min",
      "detalle": [
       "118-lunfardo-laburo: aprobado — Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunf",
       "119-perro-siete-anios: aprobado — Todas las afirmaciones quedan verificadas. La regla 15/9/5 para un perro mediano figura como guía AVMA en la página de salud de UC Davis Sch",
@@ -240,8 +240,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -263,14 +263,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-14 12:32.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 4 h",
+     "resumen": "Último video terminado: 2026-12-14 19:32.",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5774fd10e13d"
+     "firma": "efa7478c690f"
     },
     {
      "id": "control",
@@ -287,14 +287,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 4 h",
+     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "04ff70a11691"
+     "firma": "adc51b2e6276"
     },
     {
      "id": "publicador",
@@ -311,27 +311,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 125-huevo-duro-semana.",
-     "cuando": "2026-12-14T12:33",
-     "hace": "hace 4 h",
+     "resumen": "Último: 092-pavimento-perro.",
+     "cuando": "2026-12-14T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "13/12 19:33 091-huevos-puerta publicado: https://www.instagram.com/reel/Dg59ZAPgOBB/",
-      "13/12 19:33 091-huevos-puerta publicado en Facebook: https://www.facebook.com/reel/1146658611339735/",
-      "13/12 19:34 091-huevos-puerta en la bandeja de TikTok",
-      "13/12 19:34 091-huevos-puerta https://youtube.com/shorts/jHosagmNcbI | privacidad: public",
-      "13/12 19:34 091-huevos-puerta paquete para TikTok/YouTube enviado",
       "14/12 12:32 125-huevo-duro-semana publicado: https://www.instagram.com/reel/Dg7x-OxBVE8/",
       "14/12 12:32 125-huevo-duro-semana publicado en Facebook: https://www.facebook.com/reel/1163581249804018/",
       "14/12 12:33 125-huevo-duro-semana en la bandeja de TikTok",
       "14/12 12:33 125-huevo-duro-semana https://youtube.com/shorts/clEzPsWfRL0 | privacidad: public",
-      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado"
+      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado",
+      "14/12 19:32 092-pavimento-perro publicado: https://www.instagram.com/reel/Dg8iI7QqVYJ/",
+      "14/12 19:33 092-pavimento-perro publicado en Facebook: https://www.facebook.com/reel/3128224934188455/",
+      "14/12 19:33 092-pavimento-perro en la bandeja de TikTok",
+      "14/12 19:33 092-pavimento-perro https://youtube.com/shorts/RSrSKBz9Qss | privacidad: public",
+      "14/12 19:33 092-pavimento-perro paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 092-pavimento-perro — ¿El pavimento caliente le quema las patas al perro? Prueba de los siete segundos con el dorso de la mano (Vets Now, Royal Kennel Club)"
+      "Próximo: 093-quemadura-manteca — ¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "86fdbb583863"
+     "firma": "af55de88df1a"
     },
     {
      "id": "redes",
@@ -349,17 +349,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-14T12:33",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "13/12 12:33 107-aguinaldo-mitad https://youtube.com/shorts/8hru0LusMuA | privacidad: public",
-      "13/12 12:34 107-aguinaldo-mitad paquete para TikTok/YouTube enviado",
-      "13/12 19:34 091-huevos-puerta en la bandeja de TikTok",
       "13/12 19:34 091-huevos-puerta https://youtube.com/shorts/jHosagmNcbI | privacidad: public",
       "13/12 19:34 091-huevos-puerta paquete para TikTok/YouTube enviado",
       "14/12 12:33 125-huevo-duro-semana en la bandeja de TikTok",
       "14/12 12:33 125-huevo-duro-semana https://youtube.com/shorts/clEzPsWfRL0 | privacidad: public",
-      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado"
+      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado",
+      "14/12 19:33 092-pavimento-perro en la bandeja de TikTok",
+      "14/12 19:33 092-pavimento-perro https://youtube.com/shorts/RSrSKBz9Qss | privacidad: public",
+      "14/12 19:33 092-pavimento-perro paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -416,7 +416,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-13T04:02",
-     "hace": "hace 36 h",
+     "hace": "hace 39 h",
      "detalle": [
       "03/12 16:03 Termina la respuesta de comentarios (ok).",
       "11/12 05:39 Hay 2 comentarios nuevos: arranca la respuesta.",
@@ -455,7 +455,7 @@
      "estado": "ok",
      "resumen": "14/12: 1288 seguidores",
      "cuando": "2026-12-14T10:54",
-     "hace": "hace 5 h",
+     "hace": "hace 8 h",
      "detalle": [
       "11/12: 1288 seguidores",
       "12/12: 1288 seguidores",
@@ -488,7 +488,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-14T16:52",
+     "cuando": "2026-12-14T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -528,13 +528,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 30,
-   "dias": 15.0,
-   "proximo": "en-063-fridge-temp",
-   "publicados": 74,
+   "listos": 29,
+   "dias": 14.5,
+   "proximo": "en-064-gift-card-scam",
+   "publicados": 75,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-063-fridge-temp",
+     "link": "https://www.instagram.com/reel/Dg8iWnKhcLk/",
+     "cuando": "2026-12-14T22:34"
+    },
     {
      "slug": "en-102-sneakers-tennis",
      "link": "https://www.instagram.com/reel/Dg7yPmWs-1j/",
@@ -554,21 +559,9 @@
      "slug": "en-089-flood-turn-around",
      "link": "https://www.instagram.com/reel/Dg3Y3wIuv-S/",
      "cuando": "2026-12-12T22:35"
-    },
-    {
-     "slug": "en-083-snow-tailpipe",
-     "link": "https://www.instagram.com/reel/Dg2ow1VOCAp/",
-     "cuando": "2026-12-12T15:34"
     }
    ],
    "linea": [
-    {
-     "slug": "en-063-fridge-temp",
-     "tema": "What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)",
-     "estado": "listo",
-     "cuando": "2026-11-29T00:21",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-064-gift-card-scam",
      "tema": "Anyone who demands payment by gift card is a scammer (FTC; pillar phone scams)",
@@ -588,6 +581,13 @@
      "tema": "Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)",
      "estado": "listo",
      "cuando": "2026-11-29T19:38",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-067-windshield-ice",
+     "tema": "Hot water on a frozen windshield can crack it (thermal shock; own; ciencia)",
+     "estado": "listo",
+     "cuando": "2026-11-30T00:29",
      "motivo": "render sin Claude"
     },
     {
@@ -623,7 +623,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-14T07:17",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "Uso: 24 pasos · 20,440 tokens nuevos · 1,446,348 de caché · 8,830 escritos · equivale a US$ 0.92 de API",
       "2026-12-14 06:54 Arranca la producción (30 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -660,7 +660,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 14/12, tendencias) solo devolvió páginas del NWS sin fecha, notas de dic. 2025/ene. 2026 y tendencias hasta",
      "cuando": "2026-12-14T01:31",
-     "hace": "hace 15 h",
+     "hace": "hace 18 h",
      "detalle": [
       "12/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 12/12) solo devolvió páginas del NWS sin fecha y notas de ene. 2026/2025; sin boletín fechado. Descartados: (1) tormenta invernal: sin fuente oficial fechada; (2) Geminidas (pico 13–14/12): ya producido (en-098, 🔥, listo), no se duplica; (3) definiciones watch/warning: ya cubierto (en-062). Sin tema nuevo.",
       "13/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 13/12, tendencias) solo devolvió notas de 2025/ene. 2026, páginas del NWS sin fecha y tendencias hasta el 8/12. Descartados: (1) tormenta invernal: sin boletín fechado; (2) tendencias (Spotify Wrapped, GTA 6, Zendaya, Fed, política): entretenimiento/negocios/política, GTA ya cubierto; (3) Geminidas (pico esta noche): ya producido (en-098), no se duplica; tornado de Michigan en diciembre: sin fuente fechada y con riesgo de daños. Sin tema nuevo.",
@@ -692,8 +692,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 min",
      "detalle": [
       "en-095-baking-pan: aprobado — Todas las cifras son aritmética verificable (8x8=64, 9x13=117, 2x64=128, 117/64=1.83 'casi el doble'). Las afirmaciones de proceso (batido m",
       "en-096-moldy-cheese: aprobado — Todas las afirmaciones de salud/seguridad quedan verificadas con fuentes universitarias de EE. UU. que citan o reproducen USDA FSIS 'Molds o",
@@ -725,8 +725,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -748,14 +748,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-14 12:34.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 4 h",
+     "resumen": "Último video terminado: 2026-12-14 19:34.",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0b71483c9895"
+     "firma": "9015ced5354f"
     },
     {
      "id": "control",
@@ -772,14 +772,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 4 h",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c7a3a99b9825"
+     "firma": "ec9082e9d854"
     },
     {
      "id": "publicador",
@@ -796,27 +796,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-102-sneakers-tennis.",
-     "cuando": "2026-12-14T12:35",
-     "hace": "hace 4 h",
+     "resumen": "Último: en-063-fridge-temp.",
+     "cuando": "2026-12-14T19:35",
+     "hace": "recién",
      "detalle": [
-      "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
-      "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado",
-      "13/12 19:34 en-098-geminids publicado: https://www.instagram.com/reel/Dg59nRoBgQt/",
-      "13/12 19:35 en-098-geminids publicado en Facebook: https://www.facebook.com/reel/1645959333505899/",
       "13/12 19:35 en-098-geminids en la bandeja de TikTok",
       "13/12 19:36 en-098-geminids paquete para TikTok/YouTube enviado",
       "14/12 12:34 en-102-sneakers-tennis publicado: https://www.instagram.com/reel/Dg7yPmWs-1j/",
       "14/12 12:34 en-102-sneakers-tennis publicado en Facebook: https://www.facebook.com/reel/1799713097758540/",
       "14/12 12:35 en-102-sneakers-tennis en la bandeja de TikTok",
-      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado"
+      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado",
+      "14/12 19:34 en-063-fridge-temp publicado: https://www.instagram.com/reel/Dg8iWnKhcLk/",
+      "14/12 19:35 en-063-fridge-temp publicado en Facebook: https://www.facebook.com/reel/2095681964424038/",
+      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
+      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-063-fridge-temp — What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)"
+      "Próximo: en-064-gift-card-scam — Anyone who demands payment by gift card is a scammer (FTC; pillar phone scams)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "5fcf4ef64531"
+     "firma": "8b4120771880"
     },
     {
      "id": "redes",
@@ -834,17 +834,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-14T12:35",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-14T19:35",
+     "hace": "recién",
      "detalle": [
-      "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado",
       "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
       "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado",
       "13/12 19:35 en-098-geminids en la bandeja de TikTok",
       "13/12 19:36 en-098-geminids paquete para TikTok/YouTube enviado",
       "14/12 12:35 en-102-sneakers-tennis en la bandeja de TikTok",
-      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado"
+      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado",
+      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
+      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -905,7 +905,7 @@
      "estado": "ok",
      "resumen": "14/12: 6 seguidores",
      "cuando": "2026-12-14T10:55",
-     "hace": "hace 5 h",
+     "hace": "hace 8 h",
      "detalle": [
       "11/12: 6 seguidores",
       "12/12: 6 seguidores",
@@ -938,7 +938,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-14T16:52",
+     "cuando": "2026-12-14T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
