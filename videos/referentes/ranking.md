@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-12-11. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -112,6 +112,9 @@ Actualizado 2026-12-11. Hoja de cuadros = `hoja`.
 - **25.0x** @posta.explica (81643 seg.) · 30243 ♥ · 73 s · 2026-11-18 · https://www.instagram.com/reel/Df3NsmKDarI/
   hoja: `videos/referentes/posta.explica/18145591318613513_hoja.jpg`
   caption: Cambiás dos gomas y le pedís al gomero que las ponga adelante. Casi todos lo hacen… y es al revés. 🛞  Michelin y el Automóvil Club de España lo dicen igual: las dos nuevas van ATRÁS, aunque el auto se
+- **23.6x** @posta.explica (88706 seg.) · 47118 ♥ · 82 s · 2026-12-14 · https://www.instagram.com/reel/Dg8ox9XhoKZ/
+  hoja: `videos/referentes/posta.explica/17999577561058084_hoja.jpg`
+  caption: ¿Te hicieron cambio de luces de frente en la ruta (carretera)? No es para molestarte: te avisan que adelante hay algo. Un choque, animales sueltos o un control 🚨  En la ruta se habla con luces, y casi
 - **22.8x** @1action1reaction (205274 seg.) · 46029 ♥ · 155 s · 2026-10-13 · https://www.instagram.com/reel/Deb65d2gvhH/
   hoja: `videos/referentes/1action1reaction/18218738416346218_hoja.jpg`
   caption: Un mosquito choca con tu parabrisas: ¿quién recibe más fuerza?  Casi todo el mundo responde "el mosquito"… y se equivoca. Por la tercera ley de Newton, si el mosquito empuja el cristal, el cristal emp
@@ -145,12 +148,21 @@ Actualizado 2026-12-11. Hoja de cuadros = `hoja`.
 - **11.8x** @lohabiasoido (17251 seg.) · 7252 ♥ · 34 s · 2026-11-22 · https://www.instagram.com/reel/DgD1YFNDbRQ/
   hoja: `videos/referentes/lohabiasoido/18120718768984298_hoja.jpg`
   caption: ¿Alguna vez quedaste en Pampa y la vía? 🚆 Es un lugar real de Buenos Aires… y llegar ahí era lo peor que te podía pasar después de las carreras 🐎💸 ¿Lo habías oído? Dejanos en los comentarios qué frase
+- **11.1x** @la_ciencia_dice (6406110 seg.) · 382132 ♥ · ? s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
+  hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
+  caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
+- **10.5x** @proyecto_atom (151654 seg.) · 921 ♥ · 57 s · 2026-12-10 · https://www.instagram.com/reel/DgyLxc3ppwb/
+  hoja: `videos/referentes/proyecto_atom/18132272071890886_hoja.jpg`
+  caption: ¿Cocinas tu pasta con el fuego prendido? Estás botando gas 🍝  Por más fuego que le pongas, el agua no pasa de 100 grados, y la pasta se cocina desde unos 80. Se hace así: hierve el agua, echa la pasta
 - **9.7x** @centro_nativo (18550 seg.) · 8603 ♥ · 40 s · 2026-11-30 · https://www.instagram.com/reel/DgXs8Aoq0bX/
   hoja: `videos/referentes/centro_nativo/18115893323589452_hoja.jpg`
   caption: solo uno es de acá!!!!🫡  Vive en las orillas de ríos y arroyos, desde el nivel del mar hasta los 2.900 m. De su madera también salen fósforos, remos y mates.  📍 Dónde verlo: en la Reserva Ecológica Co
 - **9.1x** @1action1reaction (205274 seg.) · 18358 ♥ · 73 s · 2026-10-14 · https://www.instagram.com/reel/Defkd5-lnVI/
   hoja: `videos/referentes/1action1reaction/18125333212677900_hoja.jpg`
   caption: Si las palomas vuelan dentro del camión… ¿pesa menos? 🕊️.  Un camión lleva trescientas palomas: cien kilos de pájaros. En la báscula, el conductor da un golpe a la caja y todas echan a volar. Parece q
+- **7.6x** @1action1reaction (203724 seg.) · 11418 ♥ · ? s · 2026-10-26 · https://www.instagram.com/reel/De9wQ_fDugA/
+  hoja: `videos/referentes/1action1reaction/17884372395528489_hoja.jpg`
+  caption: Ese bajón en el avión que te hace sentir que caes… casi siempre son unos pocos metros  La turbulencia no es un hueco en el cielo: los "pozos de aire" no existen. Es aire en movimiento, como un río: co
 - **7.5x** @porquetuperro (55889 seg.) · 45203 ♥ · 76 s · 2026-11-17 · https://www.instagram.com/reel/Df2cc46O1_3/
   hoja: `videos/referentes/porquetuperro/18038904245854524_hoja.jpg`
   caption: El perro más listo del mundo aprende una orden en menos de cinco repeticiones. Y eso tiene letra pequeña. 🧠🐾 Chaser se aprendió el nombre de 1.022 juguetes, Striker bajó una ventanilla a manivela en 1
@@ -160,24 +172,12 @@ Actualizado 2026-12-11. Hoja de cuadros = `hoja`.
 - **7.3x** @la_ciencia_dice (6390192 seg.) · 288297 ♥ · 129 s · 2026-11-08 · https://www.instagram.com/reel/Dffs07au2Xl/
   hoja: `videos/referentes/la_ciencia_dice/18172210669496919_hoja.jpg`
   caption: Hay una conversación entre la barra y tus huesos que nunca escuchaste.  Animado y narrado por la_ciencia_dice Inspirado en muscle40plus_  Fuentes: - Huesos, ensayo LIFTMOR: Watson et al., Journal of B
-- **6.9x** @porquetuperro (44061 seg.) · 37429 ♥ · 52 s · 2026-10-27 · https://www.instagram.com/reel/DfAQ16rxOhY/
-  hoja: `videos/referentes/porquetuperro/18078856388679074_hoja.jpg`
-  caption: Para saber si tu perro está en su peso no necesitas báscula: necesitas tu mano.  Haz las tres pruebas hoy: 1. Costillas: si se notan como el dorso de tu mano, está en su peso. Como los nudillos del pu
-- **6.7x** @la_ciencia_dice (6404790 seg.) · 242286 ♥ · ? s · 2026-10-27 · https://www.instagram.com/reel/De-q5ONOaAb/
-  hoja: `videos/referentes/la_ciencia_dice/17951059122312759_hoja.jpg`
-  caption: Lo que pasa dentro de tu lavavajillas no es lo que crees.
-- **6.0x** @1action1reaction (204903 seg.) · 11390 ♥ · 152 s · 2026-10-26 · https://www.instagram.com/reel/De9wQ_fDugA/
-  hoja: `videos/referentes/1action1reaction/17884372395528489_hoja.jpg`
-  caption: Ese bajón en el avión que te hace sentir que caes… casi siempre son unos pocos metros  La turbulencia no es un hueco en el cielo: los "pozos de aire" no existen. Es aire en movimiento, como un río: co
-- **5.8x** @1action1reaction (204903 seg.) · 10915 ♥ · 160 s · 2026-10-15 · https://www.instagram.com/reel/DehNwDBCuFn/
-  hoja: `videos/referentes/1action1reaction/18639364558005129_hoja.jpg`
-  caption: ¿Por qué duele más pegarle a una pared que a una almohada?  Mismo puño, misma velocidad… y uno duele muchísimo más. Lo que te duele es la fuerza con que la pared te devuelve el golpe: la tercera ley d
-- **5.2x** @1action1reaction (204717 seg.) · 9619 ♥ · 94 s · 2026-10-23 · https://www.instagram.com/reel/De2eYj8FBpM/
-  hoja: `videos/referentes/1action1reaction/18398499385205821_hoja.jpg`
-  caption: Un ancla de 20 toneladas sujeta 300.000. ¿Cómo? ⚓.  El peso del barco ya lo sostiene el agua: el casco empuja el agua hacia abajo y el agua lo empuja hacia arriba. Al ancla solo le toca aguantar el em
-- **4.8x** @la_ciencia_dice (6324475 seg.) · 226823 ♥ · 64 s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
-  hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
-  caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
-- **4.8x** @ense_de_ciencia (1789614 seg.) · 812 ♥ · 32 s · 2026-12-10 · https://www.instagram.com/reel/Dgwh7VfpXuA/
-  hoja: `videos/referentes/ense_de_ciencia/18361297513221697_hoja.jpg`
-  caption: La técnica japonesa milenaria que convierte peces reales en impresionantes obras de arte.
+- **7.3x** @centro_nativo (19127 seg.) · 4761 ♥ · 59 s · 2026-11-15 · https://www.instagram.com/reel/DfxxyvxqM21/
+  hoja: `videos/referentes/centro_nativo/18112554464270764_hoja.jpg`
+  caption: ¿Vivís en zona oeste? Estos árboles son nativos de tu región💛  Anacahuita, sen de campo, espinillo, espina de bañado y ombú: son las nativas que la Provincia eligió para plantar en la cuenca del río R
+- **7.2x** @la_ciencia_dice (6406110 seg.) · 247496 ♥ · 94 s · 2026-12-09 · https://www.instagram.com/reel/Dgu5qSIAmuH/
+  hoja: `videos/referentes/la_ciencia_dice/18148388779596165_hoja.jpg`
+  caption: Esta semana vas a ver morir pedazos de un asteroide.
+- **7.1x** @proyecto_atom (151654 seg.) · 624 ♥ · 82 s · 2026-12-15 · https://www.instagram.com/reel/Dg89aJIAxWK/
+  hoja: `videos/referentes/proyecto_atom/18125975789472172_hoja.jpg`
+  caption: ¿Afeitarte hace que te salga más barba? No: a los días sale más dura y oscura, pero no crece más ni más rápido.  Al cortarlo, el pelo queda con la punta plana y se ve más oscuro porque es nuevo. Lo qu
