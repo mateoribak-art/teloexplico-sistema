@@ -310,3 +310,20 @@ Estoy cerrando el radar del 14/12: ya anoté el resultado en `videos/radar.log`.
 Decisión: no hay tema de actualidad verificable de hoy. Las búsquedas no devolvieron nada fechado de hoy con fuente oficial. Lo más reciente era una alerta del SMN del 1/12. Descarté tres candidatos: las alertas de tormenta y calor, que ya están cubiertas en 005, 024, 018, 004, 019, 048 y 049. También descarté la final de la Copa Argentina, que es deporte y no tiene un "¿por qué?" para explicar. Y descarté el Presupuesto 2027, la inflación de CABA y el Senado, que son política y economía. No produje video y sigue la cola normal.
 Uso: 10 pasos · 32,965 tokens nuevos · 170,773 de caché · 1,682 escritos · equivale a US$ 0.19 de API
 2026-12-14 01:30 Termina el radar (ok).
+2026-12-15 07:56 Arranca el radar.
+No produje ningún video de actualidad hoy (15/12). Las dos búsquedas web no devolvieron nada verificable fechado de hoy.
+
+Descarté tres candidatos y los anoté en `videos/radar.log`:
+- **Alertas de tormenta o calor:** no hay fuente del SMN de hoy, y esos temas ya están cubiertos en la cola (005, 024, 018, 004, 019, 048, 049).
+- **Pronóstico de lluvias de diciembre y semana de Navidad:** es tema de fondo o futuro, y el 016 ya lo cubre.
+- **Tormentas del 23/12:** es futuro y no hay fuente confirmada.
+
+Sigue la cola normal.
+
+Una nota sobre el log: la entrada de hoy quedó arriba de la del 14/12, no abajo, porque el primer intento de edición falló. Está bien de contenido, pero el orden cronológico queda invertido en esas dos líneas.
+
+Sources:
+- [La Nación: alertas SMN (julio 2026)](https://www.lanacion.com.ar/sociedad/tormentas-viento-zonda-y-nevadas-las-provincias-bajo-alerta-del-smn-este-viernes-y-el-pronostico-nid31072026/)
+- [Perfil: pronóstico de diciembre (informe trimestral)](https://www.perfil.com/clima/el-pronostico-para-las-ultimas-semanas-del-ano-como-va-a-estar-el-clima-en-diciembre-a50-aEwIf4q08P6N)
+Uso: 12 pasos · 34,174 tokens nuevos · 248,417 de caché · 2,343 escritos · equivale a US$ 0.21 de API
+2026-12-15 07:57 Termina el radar (ok).
