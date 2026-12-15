@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 25,
-   "dias": 12.5,
-   "proximo": "092-pavimento-perro",
-   "publicados": 97,
+   "listos": 24,
+   "dias": 12.0,
+   "proximo": "093-quemadura-manteca",
+   "publicados": 98,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "092-pavimento-perro",
+     "link": "https://www.instagram.com/reel/Dg8iI7QqVYJ/",
+     "cuando": "2026-12-14T22:32"
+    },
     {
      "slug": "125-huevo-duro-semana",
      "link": "https://www.instagram.com/reel/Dg7x-OxBVE8/",
@@ -35,21 +40,9 @@
      "slug": "090-sandia-vino",
      "link": "https://www.instagram.com/reel/Dg3YlsHo02v/",
      "cuando": "2026-12-12T22:32"
-    },
-    {
-     "slug": "123-hornero-ave-nacional",
-     "link": "https://www.instagram.com/reel/Dg2ofQLJN8m/",
-     "cuando": "2026-12-12T15:32"
     }
    ],
    "linea": [
-    {
-     "slug": "092-pavimento-perro",
-     "tema": "¿El pavimento caliente le quema las patas al perro? Prueba de los siete segundos con el dorso de la mano (Vets Now, Royal Kennel Club)",
-     "estado": "listo",
-     "cuando": "2026-11-29T19:30",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "093-quemadura-manteca",
      "tema": "¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)",
@@ -69,6 +62,13 @@
      "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
      "estado": "listo",
      "cuando": "2026-12-01T07:24",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "096-heladera-abierta",
+     "tema": "¿Quedarte frente a la heladera abierta refresca la cocina? No: la calienta (Physics Van, Universidad de Illinois)",
+     "estado": "listo",
+     "cuando": "2026-12-01T19:04",
      "motivo": "render sin Claude"
     },
     {
@@ -207,8 +207,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 1 h",
      "detalle": [
       "118-lunfardo-laburo: aprobado — Todas las afirmaciones tienen respaldo en fuentes consultadas. Las verificadas se dicen como hecho; las probables (origen de la palabra lunf",
       "119-perro-siete-anios: aprobado — Todas las afirmaciones quedan verificadas. La regla 15/9/5 para un perro mediano figura como guía AVMA en la página de salud de UC Davis Sch",
@@ -240,8 +240,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -263,14 +263,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-14 12:32.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 8 h",
+     "resumen": "Último video terminado: 2026-12-14 19:32.",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5774fd10e13d"
+     "firma": "efa7478c690f"
     },
     {
      "id": "control",
@@ -287,14 +287,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-14T12:32",
-     "hace": "hace 8 h",
+     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-14T19:32",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "04ff70a11691"
+     "firma": "adc51b2e6276"
     },
     {
      "id": "publicador",
@@ -310,28 +310,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (14/12).",
-     "cuando": "2026-12-14T12:33",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: 092-pavimento-perro.",
+     "cuando": "2026-12-14T19:33",
+     "hace": "hace 1 h",
      "detalle": [
-      "13/12 19:33 091-huevos-puerta publicado: https://www.instagram.com/reel/Dg59ZAPgOBB/",
-      "13/12 19:33 091-huevos-puerta publicado en Facebook: https://www.facebook.com/reel/1146658611339735/",
-      "13/12 19:34 091-huevos-puerta en la bandeja de TikTok",
-      "13/12 19:34 091-huevos-puerta https://youtube.com/shorts/jHosagmNcbI | privacidad: public",
-      "13/12 19:34 091-huevos-puerta paquete para TikTok/YouTube enviado",
       "14/12 12:32 125-huevo-duro-semana publicado: https://www.instagram.com/reel/Dg7x-OxBVE8/",
       "14/12 12:32 125-huevo-duro-semana publicado en Facebook: https://www.facebook.com/reel/1163581249804018/",
       "14/12 12:33 125-huevo-duro-semana en la bandeja de TikTok",
       "14/12 12:33 125-huevo-duro-semana https://youtube.com/shorts/clEzPsWfRL0 | privacidad: public",
-      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado"
+      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado",
+      "14/12 19:32 092-pavimento-perro publicado: https://www.instagram.com/reel/Dg8iI7QqVYJ/",
+      "14/12 19:33 092-pavimento-perro publicado en Facebook: https://www.facebook.com/reel/3128224934188455/",
+      "14/12 19:33 092-pavimento-perro en la bandeja de TikTok",
+      "14/12 19:33 092-pavimento-perro https://youtube.com/shorts/RSrSKBz9Qss | privacidad: public",
+      "14/12 19:33 092-pavimento-perro paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 092-pavimento-perro — ¿El pavimento caliente le quema las patas al perro? Prueba de los siete segundos con el dorso de la mano (Vets Now, Royal Kennel Club)"
+      "Próximo: 093-quemadura-manteca — ¿Manteca o pasta de dientes en una quemadura? No: agua corriente fresca unos 20 minutos (NHS)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "093948b9ed5a"
+     "firma": "af55de88df1a"
     },
     {
      "id": "redes",
@@ -349,17 +349,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-14T12:33",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:33",
+     "hace": "hace 1 h",
      "detalle": [
-      "13/12 12:33 107-aguinaldo-mitad https://youtube.com/shorts/8hru0LusMuA | privacidad: public",
-      "13/12 12:34 107-aguinaldo-mitad paquete para TikTok/YouTube enviado",
-      "13/12 19:34 091-huevos-puerta en la bandeja de TikTok",
       "13/12 19:34 091-huevos-puerta https://youtube.com/shorts/jHosagmNcbI | privacidad: public",
       "13/12 19:34 091-huevos-puerta paquete para TikTok/YouTube enviado",
       "14/12 12:33 125-huevo-duro-semana en la bandeja de TikTok",
       "14/12 12:33 125-huevo-duro-semana https://youtube.com/shorts/clEzPsWfRL0 | privacidad: public",
-      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado"
+      "14/12 12:33 125-huevo-duro-semana paquete para TikTok/YouTube enviado",
+      "14/12 19:33 092-pavimento-perro en la bandeja de TikTok",
+      "14/12 19:33 092-pavimento-perro https://youtube.com/shorts/RSrSKBz9Qss | privacidad: public",
+      "14/12 19:33 092-pavimento-perro paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -486,17 +486,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (14/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-14T21:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (14/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "63c5b2722ea0"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -530,13 +528,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 30,
-   "dias": 15.0,
-   "proximo": "en-063-fridge-temp",
-   "publicados": 74,
+   "listos": 29,
+   "dias": 14.5,
+   "proximo": "en-064-gift-card-scam",
+   "publicados": 75,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-063-fridge-temp",
+     "link": "https://www.instagram.com/reel/Dg8iWnKhcLk/",
+     "cuando": "2026-12-14T22:34"
+    },
     {
      "slug": "en-102-sneakers-tennis",
      "link": "https://www.instagram.com/reel/Dg7yPmWs-1j/",
@@ -556,21 +559,9 @@
      "slug": "en-089-flood-turn-around",
      "link": "https://www.instagram.com/reel/Dg3Y3wIuv-S/",
      "cuando": "2026-12-12T22:35"
-    },
-    {
-     "slug": "en-083-snow-tailpipe",
-     "link": "https://www.instagram.com/reel/Dg2ow1VOCAp/",
-     "cuando": "2026-12-12T15:34"
     }
    ],
    "linea": [
-    {
-     "slug": "en-063-fridge-temp",
-     "tema": "What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)",
-     "estado": "listo",
-     "cuando": "2026-11-29T00:21",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-064-gift-card-scam",
      "tema": "Anyone who demands payment by gift card is a scammer (FTC; pillar phone scams)",
@@ -590,6 +581,13 @@
      "tema": "Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)",
      "estado": "listo",
      "cuando": "2026-11-29T19:38",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-067-windshield-ice",
+     "tema": "Hot water on a frozen windshield can crack it (thermal shock; own; ciencia)",
+     "estado": "listo",
+     "cuando": "2026-11-30T00:29",
      "motivo": "render sin Claude"
     },
     {
@@ -694,8 +692,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 h",
      "detalle": [
       "en-095-baking-pan: aprobado — Todas las cifras son aritmética verificable (8x8=64, 9x13=117, 2x64=128, 117/64=1.83 'casi el doble'). Las afirmaciones de proceso (batido m",
       "en-096-moldy-cheese: aprobado — Todas las afirmaciones de salud/seguridad quedan verificadas con fuentes universitarias de EE. UU. que citan o reproducen USDA FSIS 'Molds o",
@@ -727,8 +725,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -750,14 +748,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-14 12:34.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 8 h",
+     "resumen": "Último video terminado: 2026-12-14 19:34.",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0b71483c9895"
+     "firma": "9015ced5354f"
     },
     {
      "id": "control",
@@ -774,14 +772,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-14T12:34",
-     "hace": "hace 8 h",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-14T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c7a3a99b9825"
+     "firma": "ec9082e9d854"
     },
     {
      "id": "publicador",
@@ -797,28 +795,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (14/12).",
-     "cuando": "2026-12-14T12:35",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: en-063-fridge-temp.",
+     "cuando": "2026-12-14T19:35",
+     "hace": "hace 1 h",
      "detalle": [
-      "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
-      "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado",
-      "13/12 19:34 en-098-geminids publicado: https://www.instagram.com/reel/Dg59nRoBgQt/",
-      "13/12 19:35 en-098-geminids publicado en Facebook: https://www.facebook.com/reel/1645959333505899/",
       "13/12 19:35 en-098-geminids en la bandeja de TikTok",
       "13/12 19:36 en-098-geminids paquete para TikTok/YouTube enviado",
       "14/12 12:34 en-102-sneakers-tennis publicado: https://www.instagram.com/reel/Dg7yPmWs-1j/",
       "14/12 12:34 en-102-sneakers-tennis publicado en Facebook: https://www.facebook.com/reel/1799713097758540/",
       "14/12 12:35 en-102-sneakers-tennis en la bandeja de TikTok",
-      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado"
+      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado",
+      "14/12 19:34 en-063-fridge-temp publicado: https://www.instagram.com/reel/Dg8iWnKhcLk/",
+      "14/12 19:35 en-063-fridge-temp publicado en Facebook: https://www.facebook.com/reel/2095681964424038/",
+      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
+      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-063-fridge-temp — What temperature should your fridge and freezer be? 40 F / 0 F (USDA FSIS; own; kitchen)"
+      "Próximo: en-064-gift-card-scam — Anyone who demands payment by gift card is a scammer (FTC; pillar phone scams)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "a2b6bd10dd50"
+     "firma": "8b4120771880"
     },
     {
      "id": "redes",
@@ -836,17 +834,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-14T12:35",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-14T19:35",
+     "hace": "hace 1 h",
      "detalle": [
-      "12/12 19:36 en-089-flood-turn-around en la bandeja de TikTok",
-      "12/12 19:36 en-089-flood-turn-around paquete para TikTok/YouTube enviado",
       "13/12 12:35 en-101-phone-at-pump en la bandeja de TikTok",
       "13/12 12:35 en-101-phone-at-pump paquete para TikTok/YouTube enviado",
       "13/12 19:35 en-098-geminids en la bandeja de TikTok",
       "13/12 19:36 en-098-geminids paquete para TikTok/YouTube enviado",
       "14/12 12:35 en-102-sneakers-tennis en la bandeja de TikTok",
-      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado"
+      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado",
+      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
+      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -938,17 +936,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (14/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-14T21:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (14/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5704670f68f9"
+     "firma": "3e900f50565c"
     }
    ]
   }
