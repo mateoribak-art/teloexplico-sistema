@@ -19,6 +19,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-101-phone-at-pump] (serie: papa) Phone at the gas pump won't start a fire; static can (PEI).
 - [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
+- [usada → en-103-oil-change] (serie: papa) Oil change every 3,000 miles (Consumer Reports, owner's manual; own)
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.
 - [usada → en-100-sub-hoagie-hero] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
 - [usada → en-102-sneakers-tennis] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.

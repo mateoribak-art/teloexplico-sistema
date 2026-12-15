@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las presenta como hipótesis. La de los caños figura ahí como no confirmada por falta de fuentes documentales. Las frases las presentan como 'cuentan que', 'otra versión' y 'la tercera', y cierran con 'ninguna está confirmada, el origen es incierto'. No hay afirmaciones falsas. Salvedades menores: (1) no pude abrir la entrada de rae.es/tdhle (403). Que atorrante es un americanismo con cita de 1933 sale solo del campo 'fuentes' del guion y no está en el texto del video. (2) concepto.de sitúa la marca de los caños en la década de 1860 y Billiken dice 1880. La frase usa 'cuentan que hacia 1880', que sigue a Billiken y está bien como atribución de una versión no comprobada.",
+  "afirmaciones": [
+    {
+      "texto": "Decís atorrante todos los días y nadie sabe de dónde viene.",
+      "fuente": "Billiken (https://billiken.lat/interesante/sabias-que-hay-tres-versiones-sobre-el-origen-de-la-palabra-atorrante/) y concepto.de (https://concepto.de/atorrante/): etimología debatida y sin origen confirmado. 'Todos los días' es una exageración de gancho.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La historia más famosa habla de unos caños de Buenos Aires.",
+      "fuente": "Billiken (2023) y concepto.de: versión de los caños pluviales, la más difundida.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cuentan que hacia mil ochocientos ochenta, los vagabundos dormían ahí, en caños con la marca A. Torrant.",
+      "fuente": "Billiken (8/1/2023): vagabundos de zonas costeras de Buenos Aires hacia 1880, caños con la inscripción de la contratista 'A. Torrant' o 'A. Torrants'. Concepto.de da otra fecha (década de 1860). Es una versión sin documentos.",
+      "estado": "dudosa",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pero no hay ningún documento que lo confirme.",
+      "fuente": "Billiken: 'no se encontraron fuentes documentales que la respalden'. También La Nación (opinión, 2025) y concepto.de, que señala que autores de la época que estudiaban la vagancia no citan la palabra.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Otra versión viene del café: torrar es tostarlo, y al esclavizado que encontraban descansando le decían que estaba atorrando.",
+      "fuente": "Billiken (2023): hipótesis ligada a la esclavitud en el Río de la Plata. Las personas esclavizadas tostaban café ('torrar') y a quien encontraban descansando se le decía que 'atorraba'. Que torrar significa tostar es un hecho del diccionario (DLE/RAE).",
+      "estado": "dudosa",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y la tercera: un verbo napolitano, atorrar, que significaba holgazanear.",
+      "fuente": "Billiken (2023): hipótesis de un verbo del dialecto napolitano, 'atorrar', derivado de 'atorar', que significaba holgazanear. Sin confirmación independiente.",
+      "estado": "dudosa",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: ninguna está confirmada. El origen es incierto.",
+      "fuente": "Billiken, concepto.de y Diccionario histórico del español de Canarias (RAE), que remite a distintas hipótesis. No hay origen documentado.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Atorrante es insulto o cariño en tu casa? / Mandáselo al que usa atorrante y jura saber el origen.",
+      "fuente": "Pregunta e invitación a compartir, sin afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Fuentes: Billiken (2023), Diccionario histórico del español de Canarias (RAE), La Nación' y 'atorrante tiene tres versiones de origen y ninguna comprobada'.",
+      "fuente": "Billiken confirmado. El tdhle de la RAE aparece en las búsquedas, pero no pude abrirlo (403). No verifiqué La Nación directamente. El resto del caption repite las frases del guion con el mismo matiz.",
+      "estado": "probable",
+      "matiz_ok": true
+    }
+  ]
+}

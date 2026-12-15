@@ -1,0 +1,9 @@
+2026-12-15 09:16 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+Resumen:
+- **Listo para render:** `126-atorrante-origen`, sobre el origen de "atorrante" (tres versiones, ninguna comprobada). El chequeo lo aprobó al primer intento, la voz salió bien (41,2 s, 102 de 102 palabras), `tsc` pasó y revisé los cuadros en 2 vueltas. Falta el render, que lo hace `producir.py`.
+- **Rescates:** no había videos apartados por "chequeo rechazado" con intento disponible. 113 y 116 ya usaron su único rescate, y 038, 042, 044, 051 y 083 están apartados por otros motivos.
+- **Segundo video:** no lo produje porque ya hay más de 10 listos en la cola. Anoté en `produccion.log` los seguidores medidos (1288 al 14/12, +1,9/día, hace falta +218,4/día), la interacción elegida y el radar de hoy (sin tema nuevo).
+Uso: 21 pasos · 19,733 tokens nuevos · 1,365,137 de caché · 7,329 escritos · equivale a US$ 1.21 de API
+2026-12-15 09:22 Render de 126-atorrante-origen (sin Claude).
+2026-12-15 09:28 126-atorrante-origen: listo (render sin Claude)
+2026-12-15 09:28 Termina la producción (ok).

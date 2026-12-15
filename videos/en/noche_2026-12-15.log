@@ -1,0 +1,11 @@
+2026-12-15 09:28 Arranca la producción (29 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `en-103-oil-change` ("Your dad was wrong #4", el cambio de aceite cada 3.000 millas) quedó en estado `render`. El chequeo de datos lo aprobó a la primera. La voz salió con 108 palabras y 36,5 s, `tsc` pasa y revisé los cuadros en 2 vueltas. Lo renderiza `producir.py`.
+- **Límite del chequeo:** el artículo de Consumer Reports está detrás de un paywall, así que el subagente lo verificó con el extracto del buscador y no con el texto completo. Recorté el guion de 114 a 108 palabras después del chequeo, solo acortando la frase "Heads up".
+- **Rescates y radar:** no había videos apartados por rechazo del chequeo, así que no rescaté ninguno. El radar de hoy ya se había hecho y no encontró tema nuevo.
+- **Seguidores:** 6 al 2026-12-14, ritmo de los últimos 7 días +0,0 por día, hace falta +58,5 por día. Vamos atrás, por eso elegí la serie papa con una pregunta de una palabra. Los números quedaron anotados tal cual en `videos/en/produccion.log`.
+Uso: 46 pasos · 91,340 tokens nuevos · 1,745,444 de caché · 18,195 escritos · equivale a US$ 0.89 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-103-oil-change; cat > chequeo.json <<'EOF'\n{\n  \"veredicto\":
+2026-12-15 09:32 Render de en-103-oil-change (sin Claude).
+2026-12-15 09:35 en-103-oil-change: listo (render sin Claude)
+2026-12-15 09:35 Termina la producción (ok).
