@@ -24,6 +24,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.
 - [usada → en-100-sub-hoagie-hero] (serie: mate) US regional debate: sub, hoagie, hero or grinder? One word, regional map, documented sources (Harvard Dialect Survey). Comment: "What do you call it?".
 - [usada → en-102-sneakers-tennis] (serie: mate) US regional debate: sneakers or tennis shoes? Harvard Dialect Survey / Cambridge survey maps.
+- [usada → en-105-firefly-bug] (serie: ciencia) US regional debate: firefly or lightning bug? Harvard Dialect Survey Q65 + YouGov 2021.
 
 ## Adaptar de Te lo explico (en este orden: primero los que ya probaron que funcionan; mirá `./herramientas/tlx metricas-es` por si el ranking cambió)
 - [usada → en-001-phone-rice] 014-celular-arroz · Does rice fix a wet phone? (Apple) — serie: casa

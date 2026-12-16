@@ -11,3 +11,15 @@ Permisos negados (1):
 2026-12-16 06:43 Render de 127-facturas-vigilante (sin Claude).
 2026-12-16 06:47 127-facturas-vigilante: listo (render sin Claude)
 2026-12-16 06:47 Termina la producción (ok).
+2026-12-16 11:44 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+No queda nada por hacer en `128-me-cayo-la-ficha`: ese aviso es el que programé antes de que llegara el chequeo.
+
+- **Chequeo:** `chequeo.json` dice `aprobado`, del segundo intento.
+- **Producción:** la voz, las escenas, `meta.json` y el registro en `Root.tsx` están hechos. El video está en estado `render`, y el render y el control los hace `producir.py` esta noche.
+- **Log:** `videos/produccion.log` ya tiene la línea del turno con los seguidores medidos.
+
+No produje un segundo video porque la cola ya tiene unos 25 listos.
+Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API
+2026-12-16 11:50 Render de 128-me-cayo-la-ficha (sin Claude).
+2026-12-16 11:56 128-me-cayo-la-ficha: listo (render sin Claude)
+2026-12-16 11:56 Termina la producción (ok).

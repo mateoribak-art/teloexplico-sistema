@@ -6,3 +6,13 @@ Uso: 59 pasos · 95,168 tokens nuevos · 2,380,774 de caché · 20,926 escritos 
 2026-12-16 06:52 Render de en-104-carrots-eyes (sin Claude).
 2026-12-16 06:55 en-104-carrots-eyes: listo (render sin Claude)
 2026-12-16 06:55 Termina la producción (ok).
+2026-12-16 11:56 Arranca la producción (29 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `en-105-firefly-bug` (debate "firefly or lightning bug?", serie ciencia #14). El chequeo lo rechazó la primera vez y lo aprobó en el segundo intento. La voz dura 32.8 s, `tlx tsc` pasó y revisé los cuadros en 2 vueltas. Lo renderiza `producir.py`.
+- **Apartados:** ninguno en la cola, así que no hubo nada que rescatar. El radar de hoy ya estaba hecho y no encontró tema nuevo.
+- **Seguidores (medidos hoy):** 6 al 2026-12-16, ritmo +0.0/día y hace falta +66.3/día para 1000 el 2026-12-31. Quedó anotado en `videos/en/produccion.log`. Ese día elegí un debate regional de una palabra, que da comentarios, y dejé la serie papa para alternar.
+Uso: 48 pasos · 84,333 tokens nuevos · 1,616,949 de caché · 14,856 escritos · equivale a US$ 0.94 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-105-firefly-bug; python3 - <<'E'\nimport json\nH=\"Harvard Dial
+2026-12-16 12:01 Render de en-105-firefly-bug (sin Claude).
+2026-12-16 12:26 en-105-firefly-bug: listo (render sin Claude)
+2026-12-16 12:26 Termina la producción (ok).

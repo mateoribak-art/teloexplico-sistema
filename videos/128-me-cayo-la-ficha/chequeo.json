@@ -1,0 +1,48 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está presentado con el matiz correcto ('se cree', 'explicación más repetida', 'no es una prueba documentada'). No hay cifras, fechas ni afirmaciones de salud, seguridad o plata. 'Durante décadas ... fichas y no monedas' queda acotado a la era ENTel (1956-1990); tras la privatización de 1990 se aceptaron monedas y tarjetas, pero la frase no lo niega porque dice 'durante décadas'. Ninguna afirmación falsa.",
+  "afirmaciones": [
+    {
+      "texto": "Decís «me cayó la ficha» todos los días y no sabés qué ficha cayó.",
+      "fuente": "Billiken y MDZ: es una expresión coloquial argentina de uso cotidiano que significa 'darse cuenta'. El 'todos los días' es recurso retórico y no una cifra.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Durante décadas, en Argentina andaban con fichas y no con monedas: unos discos de metal que se llamaban cospeles.",
+      "fuente": "Billiken (https://billiken.lat/saber-mas/fichas-telefonicas-como-se-usaban-en-argentina-antes-de-los-celulares/): las fichas o cospeles eran piezas metálicas que habilitaban la llamada. En los teléfonos de ENTel (1956-1990) no se usaban monedas, para reducir el vandalismo y el robo. Tras la privatización de 1990 se aceptaron monedas y tarjetas.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Marcabas el número, metías la ficha en la ranura, y cuando caía, se abría la línea.",
+      "fuente": "Billiken: orden de uso 'marcar el número, colocar el cospel en la ranura; al caer dentro del aparato, el sistema abría la línea y permitía hablar'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "De ahí se cree que viene el dicho: cae la ficha, y por fin se conecta la idea.",
+      "fuente": "MDZ (https://www.mdzol.com/tendencias/la-decimos-todos-los-dias-pero-casi-nadie-sabe-que-significa-el-curioso-origen-la-frase-me-cayo-la-ficha-n1538659) y Billiken (¿Cuál es el origen de la frase 'Me cayó la ficha'?) lo vinculan con teléfonos públicos y máquinas de discos. Ninguna fuente aporta un primer registro documentado. Existen paralelos en otros países ('me cayó el veinte' en México, 'the penny has dropped' en inglés).",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: es la explicación más repetida, pero no es una prueba documentada.",
+      "fuente": "Las búsquedas de origen no encontraron ningún registro documental ni estudio lingüístico. Las fuentes son notas de divulgación.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Se cree que viene de los teléfonos públicos de antes (fichas/cospeles; se abría la línea al caer).",
+      "fuente": "Billiken y MDZ, igual que arriba.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Fuentes: Billiken (fichas telefónicas en Argentina), MDZ (origen de la frase).",
+      "fuente": "Ambas notas existen y tratan esos temas (Billiken sobre fichas telefónicas, MDZ sobre el origen de la frase). MDZ devolvió 403 al abrirla, pero sus datos se confirmaron por el resultado de búsqueda.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
