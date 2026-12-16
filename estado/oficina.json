@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:53",
+ "actualizado": "2026-12-16T19:36",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 24,
-   "dias": 12.0,
-   "proximo": "094-ducha-bidones",
-   "publicados": 101,
+   "listos": 23,
+   "dias": 11.5,
+   "proximo": "095-aire-auto-ventanas",
+   "publicados": 102,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "094-ducha-bidones",
+     "link": "https://www.instagram.com/reel/DhBr0aYKsRw/",
+     "cuando": "2026-12-16T22:33"
+    },
     {
      "slug": "099-dia-mas-largo",
      "link": "https://www.instagram.com/reel/DhA7uXkvaO0/",
@@ -35,21 +40,9 @@
      "slug": "092-pavimento-perro",
      "link": "https://www.instagram.com/reel/Dg8iI7QqVYJ/",
      "cuando": "2026-12-14T22:32"
-    },
-    {
-     "slug": "125-huevo-duro-semana",
-     "link": "https://www.instagram.com/reel/Dg7x-OxBVE8/",
-     "cuando": "2026-12-14T15:31"
     }
    ],
    "linea": [
-    {
-     "slug": "094-ducha-bidones",
-     "tema": "¿Cuánta agua gasta una ducha de cinco minutos? Entre 50 y 100 litros, cinco bidones (ERAS)",
-     "estado": "listo",
-     "cuando": "2026-12-01T03:35",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "095-aire-auto-ventanas",
      "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
@@ -69,6 +62,13 @@
      "tema": "Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)",
      "estado": "listo",
      "cuando": "2026-12-02T10:28",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "098-feriados-se-mueven",
+     "tema": "¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)",
+     "estado": "listo",
+     "cuando": "2026-12-02T14:25",
      "motivo": "render sin Claude"
     },
     {
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-16T11:56",
-     "hace": "hace 6 h",
+     "hace": "hace 7 h",
      "detalle": [
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
       "2026-12-16 11:44 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -140,7 +140,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-15T04:55",
-     "hace": "hace 37 h",
+     "hace": "hace 38 h",
      "detalle": [
       "11/12 00:47 Termina Vera (ok).",
       "15/12 04:54 Arranca Vera (referentes).",
@@ -170,7 +170,7 @@
      "estado": "ok",
      "resumen": "Revisión radar (segunda pasada). Dos búsquedas web (alerta SMN y calor/tendencias): nada verificable fechado de hoy (resultados de 2024/2025, México, o alertas ",
      "cuando": "2026-12-16T18:52",
-     "hace": "hace 1 min",
+     "hace": "hace 44 min",
      "detalle": [
       "14/12 00:00 |Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) final Copa Argentina Boca-Platense -> deportes, sin \"¿por qué?\"; (c) Presupuesto 2027, inflación CABA, Senado/rectores -> política/economía, no encajan. Sigue la cola normal.",
       "16/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente: alertas naranjas por tormentas del 13-14 dic, con mejora desde el 15; el resto de 2024/2025). SIN tema nuevo. Descartados: (a) tormentas del 13-14 dic en el norte y Litoral (más de 48 h, regional; tormenta/granizo ya cubiertos 005/024/018/004); (b) calor de fin de año/31-dic (notas de 2025, futuro); (c) política/economía -> no encajan. Sigue la cola normal.",
@@ -207,8 +207,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-16T12:33",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 3 min",
      "detalle": [
       "121-pochoclo-pororo: aprobado — No hay cifras, salud, seguridad ni plata. Los nombres regionales coinciden entre Agrofy News (2018, leído en la nota original) y Wikipedia e",
       "122-birome-apellidos: aprobado — Segunda revisión con búsqueda web. Las dos frases dudosas del primer chequeo (manchas y tinta de secado rápido) ya no están en el guion ni e",
@@ -240,8 +240,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-16T12:33",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -263,14 +263,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-16 12:33.",
-     "cuando": "2026-12-16T12:33",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-16 19:33.",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "53486623b901"
+     "firma": "49c9c386a0b1"
     },
     {
      "id": "control",
@@ -287,14 +287,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-16T12:33",
-     "hace": "hace 6 h",
+     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "adc51b2e6276"
+     "firma": "fef3b51186ab"
     },
     {
      "id": "publicador",
@@ -311,27 +311,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 099-dia-mas-largo.",
-     "cuando": "2026-12-16T12:34",
-     "hace": "hace 6 h",
+     "resumen": "Último: 094-ducha-bidones.",
+     "cuando": "2026-12-16T19:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "15/12 19:32 093-quemadura-manteca publicado: https://www.instagram.com/reel/Dg_G7ChRENu/",
-      "15/12 19:33 093-quemadura-manteca publicado en Facebook: https://www.facebook.com/reel/3026740184367809/",
-      "15/12 19:33 093-quemadura-manteca en la bandeja de TikTok",
-      "15/12 19:33 093-quemadura-manteca https://youtube.com/shorts/jw-uJ_X_DqY | privacidad: public",
-      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado",
       "16/12 12:33 099-dia-mas-largo publicado: https://www.instagram.com/reel/DhA7uXkvaO0/",
       "16/12 12:34 099-dia-mas-largo publicado en Facebook: https://www.facebook.com/reel/2727002721091905/",
       "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
       "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
-      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado"
+      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado",
+      "16/12 19:33 094-ducha-bidones publicado: https://www.instagram.com/reel/DhBr0aYKsRw/",
+      "16/12 19:33 094-ducha-bidones publicado en Facebook: https://www.facebook.com/reel/1111811601904181/",
+      "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
+      "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
+      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 094-ducha-bidones — ¿Cuánta agua gasta una ducha de cinco minutos? Entre 50 y 100 litros, cinco bidones (ERAS)"
+      "Próximo: 095-aire-auto-ventanas — ¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "c8db88bded57"
+     "firma": "b9adf1da2b1a"
     },
     {
      "id": "redes",
@@ -349,17 +349,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-16T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "15/12 12:34 126-atorrante-origen https://youtube.com/shorts/-JfzPQZoXvU | privacidad: public",
-      "15/12 12:34 126-atorrante-origen paquete para TikTok/YouTube enviado",
-      "15/12 19:33 093-quemadura-manteca en la bandeja de TikTok",
       "15/12 19:33 093-quemadura-manteca https://youtube.com/shorts/jw-uJ_X_DqY | privacidad: public",
       "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado",
       "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
       "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
-      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado"
+      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado",
+      "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
+      "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
+      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -416,7 +416,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-16T05:09",
-     "hace": "hace 13 h",
+     "hace": "hace 14 h",
      "detalle": [
       "13/12 04:02 Termina la respuesta de comentarios (ok).",
       "15/12 10:27 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -488,7 +488,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T18:53",
+     "cuando": "2026-12-16T19:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -528,13 +528,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 29,
-   "dias": 14.5,
-   "proximo": "en-065-pizza-size",
-   "publicados": 78,
+   "listos": 28,
+   "dias": 14.0,
+   "proximo": "en-066-oven-heat",
+   "publicados": 79,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-065-pizza-size",
+     "link": "https://www.instagram.com/reel/DhBsB9NtzpY/",
+     "cuando": "2026-12-16T22:35"
+    },
     {
      "slug": "en-105-firefly-bug",
      "link": "https://www.instagram.com/reel/DhA7_jBxkDL/",
@@ -554,21 +559,9 @@
      "slug": "en-063-fridge-temp",
      "link": "https://www.instagram.com/reel/Dg8iWnKhcLk/",
      "cuando": "2026-12-14T22:34"
-    },
-    {
-     "slug": "en-102-sneakers-tennis",
-     "link": "https://www.instagram.com/reel/Dg7yPmWs-1j/",
-     "cuando": "2026-12-14T15:34"
     }
    ],
    "linea": [
-    {
-     "slug": "en-065-pizza-size",
-     "tema": "Is a 16-inch pizza twice an 8-inch? Area math (own; everyday math)",
-     "estado": "listo",
-     "cuando": "2026-11-29T15:46",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-066-oven-heat",
      "tema": "Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)",
@@ -588,6 +581,13 @@
      "tema": "Is raw cookie dough safe? Flour is a raw food (FDA, CDC; own; kitchen)",
      "estado": "listo",
      "cuando": "2026-11-30T11:22",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-069-eight-glasses",
+     "tema": "Do you need eight glasses of water a day? (NASEM; own; body)",
+     "estado": "listo",
+     "cuando": "2026-11-30T20:06",
      "motivo": "render sin Claude"
     },
     {
@@ -623,7 +623,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-16T12:26",
-     "hace": "hace 6 h",
+     "hace": "hace 7 h",
      "detalle": [
       "Uso: 48 pasos · 84,333 tokens nuevos · 1,616,949 de caché · 14,856 escritos · equivale a US$ 0.94 de API",
       "2026-12-16 11:56 Arranca la producción (29 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -659,7 +659,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) ",
      "cuando": "2026-12-16T18:53",
-     "hace": "recién",
+     "hace": "hace 43 min",
      "detalle": [
       "15/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 15/12, tendencias) solo devolvió notas de 2025/ene. 2026 y agregadores sin fecha. Descartados: (1) tormenta de mitad de diciembre (lluvia/inundación en el Este, nieve en el Medio Oeste): titular sin boletín oficial fechado y con riesgo de daños; (2) tornado EF-0 de Michigan en diciembre: regional, sin fuente oficial del día; (3) tendencias (Bad Bunny TIME, Heisman, Tesla/SpaceX, bolsa): entretenimiento/deportes/negocios. Sin tema nuevo.",
       "16/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 16/12, tendencias/ciencia de diciembre 2026) solo devolvió notas de 2018/2023/2025, página del NWS sin fecha y archivos de Live Science de dic. 2025. Descartados: (1) tormenta invernal: sin boletín oficial fechado; (2) tendencias de ciencia (resumen del año de Science News, IA/matemática): retrospectiva sin ángulo de guardar/comentar; (3) Geminidas: ya producido (en-098). Sin tema nuevo.",
@@ -691,8 +691,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-16T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 1 min",
      "detalle": [
       "en-098-geminids: aprobado — Todas las cifras y consejos del guion y del caption coinciden con la fuente primaria (NASA Watch the Skies, 8-dic-2026), leida directamente.",
       "en-099-tv-close: aprobado — Todas las afirmaciones de salud estan respaldadas por la AAO y el NEI y la atribucion a cada institucion es exacta. Matiz menor no bloqueant",
@@ -724,8 +724,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-16T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -747,14 +747,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-16 12:35.",
-     "cuando": "2026-12-16T12:35",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-16 19:35.",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5afbfca16809"
+     "firma": "70a7c3065747"
     },
     {
      "id": "control",
@@ -771,14 +771,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-16T12:35",
-     "hace": "hace 6 h",
+     "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ec9082e9d854"
+     "firma": "6c31ad84468e"
     },
     {
      "id": "publicador",
@@ -795,27 +795,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-105-firefly-bug.",
-     "cuando": "2026-12-16T12:36",
-     "hace": "hace 6 h",
+     "resumen": "Último: en-065-pizza-size.",
+     "cuando": "2026-12-16T19:36",
+     "hace": "recién",
      "detalle": [
-      "15/12 12:35 en-103-oil-change en la bandeja de TikTok",
-      "15/12 12:36 en-103-oil-change paquete para TikTok/YouTube enviado",
-      "15/12 19:34 en-064-gift-card-scam publicado: https://www.instagram.com/reel/Dg_HK5HB-f7/",
-      "15/12 19:35 en-064-gift-card-scam publicado en Facebook: https://www.facebook.com/reel/1160014303587329/",
       "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
       "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
       "16/12 12:35 en-105-firefly-bug publicado: https://www.instagram.com/reel/DhA7_jBxkDL/",
       "16/12 12:35 en-105-firefly-bug publicado en Facebook: https://www.facebook.com/reel/2310572629720690/",
       "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
-      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado"
+      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
+      "16/12 19:35 en-065-pizza-size publicado: https://www.instagram.com/reel/DhBsB9NtzpY/",
+      "16/12 19:35 en-065-pizza-size publicado en Facebook: https://www.facebook.com/reel/2247825702816260/",
+      "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
+      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-065-pizza-size — Is a 16-inch pizza twice an 8-inch? Area math (own; everyday math)"
+      "Próximo: en-066-oven-heat — Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "1c5d9cb8b59a"
+     "firma": "29c3c370029f"
     },
     {
      "id": "redes",
@@ -833,17 +833,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-16T12:36",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T19:36",
+     "hace": "recién",
      "detalle": [
-      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
-      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado",
       "15/12 12:35 en-103-oil-change en la bandeja de TikTok",
       "15/12 12:36 en-103-oil-change paquete para TikTok/YouTube enviado",
       "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
       "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
       "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
-      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado"
+      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
+      "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
+      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -937,7 +937,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T18:53",
+     "cuando": "2026-12-16T19:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
