@@ -17,7 +17,8 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-099-tv-close] (serie: papa) "Sitting too close to the TV ruins your eyes": American Academy of Ophthalmology.
 - [descartada 13/12: ya publicado como en-017-heat-head] (serie: papa) "You lose most of your body heat through your head": BMJ 2008 and later studies.
 - [usada → en-101-phone-at-pump] (serie: papa) Phone at the gas pump won't start a fire; static can (PEI).
-- [ ] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure). Only if a primary source confirms.
+- [descartada 16/12: sin página primaria legible del DOE (energy.gov 404), solo fuentes secundarias; plata solo verificado] (serie: papa) "Close the vents in rooms you don't use to save money": DOE/ENERGY STAR on closed registers (can raise duct pressure).
+- [usada → en-104-carrots-eyes] (serie: papa #5) Carrots improve your eyesight? AAO: vitamin A keeps eyes healthy, won't improve vision or replace glasses.
 - [usada → en-097-premium-gas] (serie: papa) "Premium gas is better for any car": AAA 2016 study, fueleconomy.gov (FTC no se pudo leer, sacada).
 - [usada → en-103-oil-change] (serie: papa) Oil change every 3,000 miles (Consumer Reports, owner's manual; own)
 - [ ] (serie: papa) "Feed a cold, starve a fever": only with a medical source; if unclear, drop it.

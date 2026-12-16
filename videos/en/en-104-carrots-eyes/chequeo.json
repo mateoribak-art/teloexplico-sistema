@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están respaldadas por la American Academy of Ophthalmology (Five vision myths) y fuentes de NIH. No hay cifras, ni afirmaciones dudosas o falsas; la creencia del papá sobre ver en la oscuridad se presenta explícitamente como creencia ajena. Observación menor no bloqueante: las zanahorias aportan provitamina A (betacaroteno), no vitamina A preformada; 'full of it / packed with it' es una simplificación aceptable (el AAO dice que tienen alta cantidad de este nutriente).",
+  "afirmaciones": [
+    {
+      "texto": "All those carrots you were forced to eat did not sharpen your eyesight.",
+      "fuente": "AAO, Five vision myths (aao.org/eye-health/tips-prevention/five-vision-myths): comer zanahorias no mejora la vista. 'Forced to eat' es color humorístico, no afirmación fáctica.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Your dad swore they'd help you see in the dark.",
+      "fuente": "Anécdota/creencia atribuida al papá, no afirmación fáctica sobre el mundo; el origen del mito (campaña británica de la WWII sobre visión nocturna) está en NPR/KQED, pero la frase no lo afirma.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Here's the real part: your eyes need vitamin A, and carrots are full of it.",
+      "fuente": "AAO, Five vision myths: la vitamina A es esencial para una vista sana y las zanahorias tienen altas cantidades. NIH ODS (ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/): zanahorias fuente de carotenoides provitamina A; vitamina A esencial para la rodopsina.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "That helps keep your eyes healthy. It won't fix blurry vision or get you out of glasses.",
+      "fuente": "AAO, Five vision myths: comer zanahorias no mejora la vista ni evita necesitar anteojos o lentes de contacto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tip: eat them with a little fat, like olive oil, and you absorb more of it.",
+      "fuente": "AAO, Five vision myths: comer alimentos ricos en vitamina A junto con grasa para absorber mejor; NPR/NIH ODS: la vitamina A es liposoluble y la cocción aumenta la biodisponibilidad. El aceite de oliva es solo un ejemplo de grasa.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: blurry vision is a job for an eye doctor, not a snack.",
+      "fuente": "AAO (aao.org/eye-health/tips-prevention/why-ophthalmologist-eye-exam-2020-vision) y NEI (nei.nih.gov, Refractive Errors / Finding an Eye Doctor): la visión borrosa requiere un examen ocular; el cambio repentino es urgente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: carrots protect your eyes, they don't fix them.",
+      "fuente": "AAO, Five vision myths. 'Protect' es ligeramente más fuerte que 'help keep healthy' del AAO; está dentro de lo razonable como resumen guardable y el caption/otras frases usan 'help keep your eyes healthy'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Did your dad push carrots? Yes or no? / Send this to the dad who swears carrots give you night vision.",
+      "fuente": "Preguntas e invitación de interacción; sin afirmación fáctica (la creencia se atribuye al papá).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Your eyes do need vitamin A, and carrots are packed with it... the American Academy of Ophthalmology says eating carrots won't improve your vision or keep you from needing glasses or contacts.",
+      "fuente": "AAO, Five vision myths (misma fuente citada en el caption). Atribución correcta.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Tip: eat vitamin A foods with a little fat, like olive oil, to absorb more of it.",
+      "fuente": "AAO, Five vision myths.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

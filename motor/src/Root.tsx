@@ -85,6 +85,7 @@ import { DURACION as DUR_120, FPS as FPS_120, FiltroAire3D, Portada120 } from ".
 import { DURACION as DUR_121, FPS as FPS_121, PochocloPororo3D, Portada121 } from "./videos/121-pochoclo-pororo/Video";
 import { DURACION as DUR_122, FPS as FPS_122, BiromeApellidos3D, Portada122 } from "./videos/122-birome-apellidos/Video";
 import { DURACION as DUR_126, FPS as FPS_126, Atorrante3D, Portada126 } from "./videos/126-atorrante-origen/Video";
+import { DURACION as DUR_127, FPS as FPS_127, Facturas3D, Portada127 } from "./videos/127-facturas-vigilante/Video";
 import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -175,6 +176,7 @@ import { DURACION as DUR_EN099, FPS as FPS_EN099, TeleEn099, PortadaEn099 } from
 import { DURACION as DUR_EN100, FPS as FPS_EN100, SubHoagieHeroEn100, PortadaEn100 } from "./videos/en-100-sub-hoagie-hero/Video";
 import { DURACION as DUR_EN101, FPS as FPS_EN101, PhonePumpEn101, PortadaEn101 } from "./videos/en-101-phone-at-pump/Video";
 import { DURACION as DUR_EN103, FPS as FPS_EN103, OilChangeEn103, PortadaEn103 } from "./videos/en-103-oil-change/Video";
+import { CarrotsEyesEn104, DURACION as DUR_EN104, FPS as FPS_EN104, PortadaEn104 } from "./videos/en-104-carrots-eyes/Video";
 import { DURACION as DUR_EN102,FPS as FPS_EN102, SneakersTennisEn102, PortadaEn102 } from "./videos/en-102-sneakers-tennis/Video";
 import { DURACION as DUR_EN097,FPS as FPS_EN097, PremiumEn097, PortadaEn097 } from "./videos/en-097-premium-gas/Video";
 import { DURACION as DUR_EN098, FPS as FPS_EN098, GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
@@ -352,6 +354,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p122-birome-apellidos" component={Portada122} width={ANCHO} height={ALTO} />
         <Composition id="h126-atorrante-origen" component={Atorrante3D} durationInFrames={DUR_126} fps={FPS_126} width={ANCHO} height={ALTO} />
         <Still id="p126-atorrante-origen" component={Portada126} width={ANCHO} height={ALTO} />
+        <Composition id="h127-facturas-vigilante" component={Facturas3D} durationInFrames={DUR_127} fps={FPS_127} width={ANCHO} height={ALTO} />
+        <Still id="p127-facturas-vigilante" component={Portada127} width={ANCHO} height={ALTO} />
         <Composition id="h123-hornero-ave-nacional" component={HorneroAveNacional3D} durationInFrames={DUR_123} fps={FPS_123} width={ANCHO} height={ALTO} />
         <Still id="p123-hornero-ave-nacional" component={Portada123} width={ANCHO} height={ALTO} />
         <Composition id="h124-medialuna-manteca" component={MedialunaManteca3D} durationInFrames={DUR_124} fps={FPS_124} width={ANCHO} height={ALTO} />
@@ -557,6 +561,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-102-sneakers-tennis" component={PortadaEn102} width={ANCHO} height={ALTO} />
         <Composition id="hen-103-oil-change" component={OilChangeEn103} durationInFrames={DUR_EN103} fps={FPS_EN103} width={ANCHO} height={ALTO} />
         <Still id="pen-103-oil-change" component={PortadaEn103} width={ANCHO} height={ALTO} />
+        <Composition id="hen-104-carrots-eyes" component={CarrotsEyesEn104} durationInFrames={DUR_EN104} fps={FPS_EN104} width={ANCHO} height={ALTO} />
+        <Still id="pen-104-carrots-eyes" component={PortadaEn104} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

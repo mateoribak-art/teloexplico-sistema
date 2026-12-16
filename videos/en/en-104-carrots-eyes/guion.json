@@ -1,0 +1,26 @@
+{
+  "titulo": "Your dad was wrong #5: carrots and your eyesight",
+  "serie": "papa",
+  "fondo": "oscuro",
+  "receta": "afirmacion con costo en 2da persona + creencia del papa + regla guardable + pregunta de una palabra",
+  "pilar": "cuerpo / cocina",
+  "destinatario": "se lo manda alguien a su papa (o a un amigo) que insiste en que las zanahorias te hacen ver mejor, para decirle que cuidan los ojos pero no arreglan la vista",
+  "interaccion": {
+    "guardar": "Carrots help keep your eyes healthy; they won't fix blurry vision. Eat them with a little fat to absorb more vitamin A.",
+    "comentar": "Did your dad push carrots? Yes or no?"
+  },
+  "fuentes": [
+    "American Academy of Ophthalmology (aao.org, Five vision myths): vitamin A is essential for healthy eyesight and carrots are rich in it, but eating carrots won't improve your vision or keep you from needing glasses or contacts; eat vitamin A foods with fat to absorb more"
+  ],
+  "frases": [
+    {"texto": "All those carrots you were forced to eat did not sharpen your eyesight.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Your dad swore they'd help you see in the dark.", "estilo": "Playful, mimicking dad."},
+    {"texto": "Your eyes need vitamin A, and carrots are full of it.", "estilo": "Informative, a beat of intrigue."},
+    {"texto": "That helps keep your eyes healthy. It won't fix blurry vision or get you out of glasses.", "estilo": "Clear, confident, building surprise."},
+    {"texto": "Tip: eat them with a little fat, like olive oil, to absorb more.", "estilo": "Clear and simple."},
+    {"texto": "Heads up: blurry vision is a job for an eye doctor, not a snack.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: carrots help your eyes, they don't fix them.", "estilo": "Clear, steady, helpful."},
+    {"texto": "Did your dad push carrots? Yes or no?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the dad who swears carrots give you night vision.", "estilo": "Playful and funny."}
+  ]
+}
