@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:26",
+ "actualizado": "2026-12-16T12:36",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 25,
-   "dias": 12.5,
+   "listos": 24,
+   "dias": 12.0,
    "proximo": "094-ducha-bidones",
-   "publicados": 100,
+   "publicados": 101,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "099-dia-mas-largo",
+     "link": "https://www.instagram.com/reel/DhA7uXkvaO0/",
+     "cuando": "2026-12-16T15:33"
+    },
     {
      "slug": "093-quemadura-manteca",
      "link": "https://www.instagram.com/reel/Dg_G7ChRENu/",
@@ -35,11 +40,6 @@
      "slug": "125-huevo-duro-semana",
      "link": "https://www.instagram.com/reel/Dg7x-OxBVE8/",
      "cuando": "2026-12-14T15:31"
-    },
-    {
-     "slug": "091-huevos-puerta",
-     "link": "https://www.instagram.com/reel/Dg59ZAPgOBB/",
-     "cuando": "2026-12-13T22:32"
     }
    ],
    "linea": [
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-16T11:56",
-     "hace": "hace 30 min",
+     "hace": "hace 40 min",
      "detalle": [
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
       "2026-12-16 11:44 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -207,8 +207,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-16T11:56",
-     "hace": "hace 30 min",
+     "cuando": "2026-12-16T12:33",
+     "hace": "hace 3 min",
      "detalle": [
       "121-pochoclo-pororo: aprobado — No hay cifras, salud, seguridad ni plata. Los nombres regionales coinciden entre Agrofy News (2018, leído en la nota original) y Wikipedia e",
       "122-birome-apellidos: aprobado — Segunda revisión con búsqueda web. Las dos frases dudosas del primer chequeo (manchas y tinta de secado rápido) ya no están en el guion ni e",
@@ -240,8 +240,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-16T11:56",
-     "hace": "hace 30 min",
+     "cuando": "2026-12-16T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -263,14 +263,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-16 11:56.",
-     "cuando": "2026-12-16T11:56",
-     "hace": "hace 30 min",
+     "resumen": "Último video terminado: 2026-12-16 12:33.",
+     "cuando": "2026-12-16T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "71a560d3c86a"
+     "firma": "53486623b901"
     },
     {
      "id": "control",
@@ -287,14 +287,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "25 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-16T11:56",
-     "hace": "hace 30 min",
+     "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-16T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "04ff70a11691"
+     "firma": "adc51b2e6276"
     },
     {
      "id": "publicador",
@@ -311,27 +311,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 093-quemadura-manteca.",
-     "cuando": "2026-12-15T19:33",
-     "hace": "hace 16 h",
+     "resumen": "Último: 099-dia-mas-largo.",
+     "cuando": "2026-12-16T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "15/12 12:32 126-atorrante-origen publicado: https://www.instagram.com/reel/Dg-W3ZbhvsG/",
-      "15/12 12:33 126-atorrante-origen publicado en Facebook: https://www.facebook.com/reel/29392822197065367/",
-      "15/12 12:33 126-atorrante-origen en la bandeja de TikTok",
-      "15/12 12:34 126-atorrante-origen https://youtube.com/shorts/-JfzPQZoXvU | privacidad: public",
-      "15/12 12:34 126-atorrante-origen paquete para TikTok/YouTube enviado",
       "15/12 19:32 093-quemadura-manteca publicado: https://www.instagram.com/reel/Dg_G7ChRENu/",
       "15/12 19:33 093-quemadura-manteca publicado en Facebook: https://www.facebook.com/reel/3026740184367809/",
       "15/12 19:33 093-quemadura-manteca en la bandeja de TikTok",
       "15/12 19:33 093-quemadura-manteca https://youtube.com/shorts/jw-uJ_X_DqY | privacidad: public",
-      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado"
+      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado",
+      "16/12 12:33 099-dia-mas-largo publicado: https://www.instagram.com/reel/DhA7uXkvaO0/",
+      "16/12 12:34 099-dia-mas-largo publicado en Facebook: https://www.facebook.com/reel/2727002721091905/",
+      "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
+      "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
+      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 094-ducha-bidones — ¿Cuánta agua gasta una ducha de cinco minutos? Entre 50 y 100 litros, cinco bidones (ERAS)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "24963e82f524"
+     "firma": "c8db88bded57"
     },
     {
      "id": "redes",
@@ -349,17 +349,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-15T19:33",
-     "hace": "hace 16 h",
+     "cuando": "2026-12-16T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "14/12 19:33 092-pavimento-perro https://youtube.com/shorts/RSrSKBz9Qss | privacidad: public",
-      "14/12 19:33 092-pavimento-perro paquete para TikTok/YouTube enviado",
-      "15/12 12:33 126-atorrante-origen en la bandeja de TikTok",
       "15/12 12:34 126-atorrante-origen https://youtube.com/shorts/-JfzPQZoXvU | privacidad: public",
       "15/12 12:34 126-atorrante-origen paquete para TikTok/YouTube enviado",
       "15/12 19:33 093-quemadura-manteca en la bandeja de TikTok",
       "15/12 19:33 093-quemadura-manteca https://youtube.com/shorts/jw-uJ_X_DqY | privacidad: public",
-      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado"
+      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado",
+      "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
+      "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
+      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -488,7 +488,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T12:26",
+     "cuando": "2026-12-16T12:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -528,13 +528,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 30,
-   "dias": 15.0,
+   "listos": 29,
+   "dias": 14.5,
    "proximo": "en-065-pizza-size",
-   "publicados": 77,
+   "publicados": 78,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-105-firefly-bug",
+     "link": "https://www.instagram.com/reel/DhA7_jBxkDL/",
+     "cuando": "2026-12-16T15:35"
+    },
     {
      "slug": "en-064-gift-card-scam",
      "link": "https://www.instagram.com/reel/Dg_HK5HB-f7/",
@@ -554,11 +559,6 @@
      "slug": "en-102-sneakers-tennis",
      "link": "https://www.instagram.com/reel/Dg7yPmWs-1j/",
      "cuando": "2026-12-14T15:34"
-    },
-    {
-     "slug": "en-098-geminids",
-     "link": "https://www.instagram.com/reel/Dg59nRoBgQt/",
-     "cuando": "2026-12-13T22:34"
     }
    ],
    "linea": [
@@ -591,18 +591,18 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-102-sneakers-tennis",
-     "tema": "Sneakers or tennis shoes? What you call them hints where you grew up (Harvard Dialect Survey, DARE; own; regional debate)",
-     "estado": "publicado",
-     "cuando": "2026-12-14T12:34",
-     "motivo": "https://www.instagram.com/reel/Dg7yPmWs-1j/"
-    },
-    {
      "slug": "en-103-oil-change",
      "tema": "Your dad was wrong #4: oil change every 3,000 miles? (owner's manual; papa)",
      "estado": "publicado",
      "cuando": "2026-12-15T12:34",
      "motivo": "https://www.instagram.com/reel/Dg-XIBDojoQ/"
+    },
+    {
+     "slug": "en-105-firefly-bug",
+     "tema": "Firefly or lightning bug? Harvard Dialect Survey (own; regional debate)",
+     "estado": "publicado",
+     "cuando": "2026-12-16T12:35",
+     "motivo": "https://www.instagram.com/reel/DhA7_jBxkDL/"
     }
    ],
    "empleados": [
@@ -623,7 +623,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-16T12:26",
-     "hace": "recién",
+     "hace": "hace 10 min",
      "detalle": [
       "Uso: 48 pasos · 84,333 tokens nuevos · 1,616,949 de caché · 14,856 escritos · equivale a US$ 0.94 de API",
       "2026-12-16 11:56 Arranca la producción (29 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -691,8 +691,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-16T12:26",
-     "hace": "recién",
+     "cuando": "2026-12-16T12:35",
+     "hace": "hace 1 min",
      "detalle": [
       "en-098-geminids: aprobado — Todas las cifras y consejos del guion y del caption coinciden con la fuente primaria (NASA Watch the Skies, 8-dic-2026), leida directamente.",
       "en-099-tv-close: aprobado — Todas las afirmaciones de salud estan respaldadas por la AAO y el NEI y la atribucion a cada institucion es exacta. Matiz menor no bloqueant",
@@ -724,8 +724,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-16T12:26",
-     "hace": "recién",
+     "cuando": "2026-12-16T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -747,14 +747,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-16 12:26.",
-     "cuando": "2026-12-16T12:26",
-     "hace": "recién",
+     "resumen": "Último video terminado: 2026-12-16 12:35.",
+     "cuando": "2026-12-16T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "59bbcf2758e7"
+     "firma": "5afbfca16809"
     },
     {
      "id": "control",
@@ -771,14 +771,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "30 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-16T12:26",
-     "hace": "recién",
+     "resumen": "29 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-16T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c7a3a99b9825"
+     "firma": "ec9082e9d854"
     },
     {
      "id": "publicador",
@@ -795,27 +795,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-064-gift-card-scam.",
-     "cuando": "2026-12-15T19:35",
-     "hace": "hace 16 h",
+     "resumen": "Último: en-105-firefly-bug.",
+     "cuando": "2026-12-16T12:36",
+     "hace": "recién",
      "detalle": [
-      "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
-      "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado",
-      "15/12 12:34 en-103-oil-change publicado: https://www.instagram.com/reel/Dg-XIBDojoQ/",
-      "15/12 12:35 en-103-oil-change publicado en Facebook: https://www.facebook.com/reel/3268908679970111/",
       "15/12 12:35 en-103-oil-change en la bandeja de TikTok",
       "15/12 12:36 en-103-oil-change paquete para TikTok/YouTube enviado",
       "15/12 19:34 en-064-gift-card-scam publicado: https://www.instagram.com/reel/Dg_HK5HB-f7/",
       "15/12 19:35 en-064-gift-card-scam publicado en Facebook: https://www.facebook.com/reel/1160014303587329/",
       "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
-      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado"
+      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
+      "16/12 12:35 en-105-firefly-bug publicado: https://www.instagram.com/reel/DhA7_jBxkDL/",
+      "16/12 12:35 en-105-firefly-bug publicado en Facebook: https://www.facebook.com/reel/2310572629720690/",
+      "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
+      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-065-pizza-size — Is a 16-inch pizza twice an 8-inch? Area math (own; everyday math)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "cbf7b9acca7a"
+     "firma": "1c5d9cb8b59a"
     },
     {
      "id": "redes",
@@ -833,17 +833,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-15T19:35",
-     "hace": "hace 16 h",
+     "cuando": "2026-12-16T12:36",
+     "hace": "recién",
      "detalle": [
-      "14/12 12:35 en-102-sneakers-tennis en la bandeja de TikTok",
-      "14/12 12:35 en-102-sneakers-tennis paquete para TikTok/YouTube enviado",
       "14/12 19:35 en-063-fridge-temp en la bandeja de TikTok",
       "14/12 19:35 en-063-fridge-temp paquete para TikTok/YouTube enviado",
       "15/12 12:35 en-103-oil-change en la bandeja de TikTok",
       "15/12 12:36 en-103-oil-change paquete para TikTok/YouTube enviado",
       "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
-      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado"
+      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
+      "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
+      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -937,7 +937,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T12:26",
+     "cuando": "2026-12-16T12:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
