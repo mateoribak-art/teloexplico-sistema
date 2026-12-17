@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:15",
+ "actualizado": "2026-12-17T14:16",
  "oficinas": [
   {
    "clave": "es",
@@ -44,6 +44,13 @@
    ],
    "linea": [
     {
+     "slug": "129-pan-heladera",
+     "tema": "¿Guardar el pan en la heladera lo conserva? No: se pone duro más rápido (retrogradación del almidón); freezer para el resto",
+     "estado": "produccion",
+     "cuando": "2026-12-17T14:16",
+     "motivo": "guion corregido tras rechazo de Bea (frase del freezer, un solo tipo de pan, cortado)"
+    },
+    {
      "slug": "095-aire-auto-ventanas",
      "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
      "estado": "listo",
@@ -70,13 +77,6 @@
      "estado": "listo",
      "cuando": "2026-12-02T14:25",
      "motivo": "render sin Claude"
-    },
-    {
-     "slug": "129-pan-heladera",
-     "tema": "¿Guardar el pan en la heladera lo conserva? No: se pone duro más rápido (retrogradación del almidón); freezer para el resto",
-     "estado": "apartado",
-     "cuando": "2026-12-17T07:22",
-     "motivo": "chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forman cristales nuevos); 'un solo tipo de pa"
     },
     {
      "slug": "126-atorrante-origen",
@@ -211,8 +211,8 @@
        "cuenta": "es"
       }
      },
-     "estado": "aviso",
-     "resumen": "Frenó 1 video(s): 129-pan-heladera.",
+     "estado": "ok",
+     "resumen": "Aprobó 7 de los últimos 8 guiones.",
      "cuando": "2026-12-17T12:33",
      "hace": "hace 1 h",
      "detalle": [
@@ -225,12 +225,10 @@
       "129-pan-heladera: rechazado — No hay afirmaciones falsas ni de seguridad alimentaria, pero la frase 4 del guion ('En el freezer, en cambio, la miga casi no cambió') se pr",
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or"
      ],
-     "tareas": [
-      "129-pan-heladera: chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forman cristales nuevos); 'un solo tipo de pa"
-     ],
-     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "55a95c212eca"
+     "firma": "a95dff729c70"
     },
     {
      "id": "voz",
@@ -494,17 +492,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: 129-pan-heladera — chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forma",
-     "cuando": "2026-12-17T14:15",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-17T14:16",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: 129-pan-heladera — chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forma"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "3f92ce36708b"
+     "solo": false,
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -945,7 +941,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T14:15",
+     "cuando": "2026-12-17T14:16",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -1200,11 +1196,19 @@
    "id": "12171415-es-chequeo",
    "creado": "2026-12-17T14:15",
    "empleado": "es/chequeo",
-   "firma": "55a95c212eca",
-   "estado": "pedido",
+   "estado": "aplicado",
    "auto": true,
    "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 129-pan-heladera.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n129-pan-heladera: chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forman cristales nuevos); 'un solo tipo de pa\nRegistro:\n123-hornero-ave-nacional: aprobado — Todas las cifras (unos 40.000 cupones; hornero 10.725, cóndor 5.803, tero 4.002), el año 1928, el diario La Razón, los chicos como votantes \n124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados \n125-huevo-duro-semana: aprobado — Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o \n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n12",
-   "actualizado": "2026-12-17T14:15"
+   "firma": "55a95c212eca",
+   "actualizado": "2026-12-17T14:16",
+   "titulo": "Bea frenó el video del pan en la heladera; corregí el guion y lo devolví a producción",
+   "resumen": "Bea rechazó el 129 por tres frases que decían más de lo que dice el estudio. Una era \"en el freezer la miga casi no cambió\". Otra era \"un solo tipo de pan\", que no se pudo verificar. La tercera era \"cortado\", que el estudio no respalda. Reescribí el guion y el caption. Ahora dicen \"no se formaron cristales nuevos\" y \"estudio de laboratorio, no una prueba en tu cocina\", y el consejo es solo \"al freezer\". Pasé el video de apartado a producción. En la próxima corrida se va a rehacer y Bea lo va a volver a chequear. No lo corrí ni chequeé yo, así que no sé si lo aprueba.",
+   "commit": "7e50007f972b4f05f474f7bc8bfb9491af281956",
+   "archivos": [
+    "videos/129-pan-heladera/caption.txt",
+    "videos/129-pan-heladera/guion.json",
+    "videos/cola.json"
+   ]
   }
  ]
 }
