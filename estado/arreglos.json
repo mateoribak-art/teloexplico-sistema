@@ -1,14 +1,5 @@
 [
  {
-  "id": "10310312-en-chequeo",
-  "creado": "2026-10-31T03:13",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-31T03:13"
- },
- {
   "id": "10310342-en-chequeo",
   "creado": "2026-10-31T03:44",
   "estado": "fallo",
@@ -587,5 +578,15 @@
   "archivos": [
    "videos/en/cola.json"
   ]
+ },
+ {
+  "id": "12171415-es-chequeo",
+  "creado": "2026-12-17T14:15",
+  "empleado": "es/chequeo",
+  "firma": "55a95c212eca",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 129-pan-heladera.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n129-pan-heladera: chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forman cristales nuevos); 'un solo tipo de pa\nRegistro:\n123-hornero-ave-nacional: aprobado — Todas las cifras (unos 40.000 cupones; hornero 10.725, cóndor 5.803, tero 4.002), el año 1928, el diario La Razón, los chicos como votantes \n124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados \n125-huevo-duro-semana: aprobado — Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o \n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n12",
+  "actualizado": "2026-12-17T14:15"
  }
 ]
