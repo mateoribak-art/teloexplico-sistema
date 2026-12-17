@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:16",
+ "actualizado": "2026-12-17T14:30",
  "oficinas": [
   {
    "clave": "es",
@@ -10,17 +10,12 @@
    "listos": 23,
    "dias": 11.5,
    "proximo": "095-aire-auto-ventanas",
-   "publicados": 103,
+   "publicados": 102,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "130-quilombo-origen",
-     "link": "https://www.instagram.com/reel/DhDgd-EzmLz/",
-     "cuando": "2026-12-17T15:32"
-    },
     {
      "slug": "094-ducha-bidones",
      "link": "https://www.instagram.com/reel/DhBr0aYKsRw/",
@@ -40,16 +35,14 @@
      "slug": "126-atorrante-origen",
      "link": "https://www.instagram.com/reel/Dg-W3ZbhvsG/",
      "cuando": "2026-12-15T15:32"
+    },
+    {
+     "slug": "092-pavimento-perro",
+     "link": "https://www.instagram.com/reel/Dg8iI7QqVYJ/",
+     "cuando": "2026-12-14T22:32"
     }
    ],
    "linea": [
-    {
-     "slug": "129-pan-heladera",
-     "tema": "¿Guardar el pan en la heladera lo conserva? No: se pone duro más rápido (retrogradación del almidón); freezer para el resto",
-     "estado": "produccion",
-     "cuando": "2026-12-17T14:16",
-     "motivo": "guion corregido tras rechazo de Bea (frase del freezer, un solo tipo de pan, cortado)"
-    },
     {
      "slug": "095-aire-auto-ventanas",
      "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
@@ -79,18 +72,18 @@
      "motivo": "render sin Claude"
     },
     {
+     "slug": "125-huevo-duro-semana",
+     "tema": "Huevos duros: una semana desde que los cocinaste, con cáscara o pelados; afuera 2 horas (FDA)",
+     "estado": "publicado",
+     "cuando": "2026-12-14T12:32",
+     "motivo": "https://www.instagram.com/reel/Dg7x-OxBVE8/"
+    },
+    {
      "slug": "126-atorrante-origen",
      "tema": "¿De dónde viene 'atorrante'? Tres versiones del origen y ninguna comprobada (Billiken, DHECan RAE)",
      "estado": "publicado",
      "cuando": "2026-12-15T12:32",
      "motivo": "https://www.instagram.com/reel/Dg-W3ZbhvsG/"
-    },
-    {
-     "slug": "130-quilombo-origen",
-     "tema": "¿De dónde viene 'quilombo'? Del kimbundu (Angola) kilombo: campamento/refugio; en el Río de la Plata pasó a significar lío (Billiken, DLE)",
-     "estado": "publicado",
-     "cuando": "2026-12-17T12:33",
-     "motivo": "https://www.instagram.com/reel/DhDgd-EzmLz/"
     }
    ],
    "empleados": [
@@ -110,19 +103,24 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-17T07:36",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T22:57",
+     "hace": "hace 15 h",
      "detalle": [
-      "Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API",
-      "2026-12-17 07:19 Arranca la producción (23 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
-      "- **Listo para render:** `130-quilombo-origen` (el origen africano de \"quilombo\"). Pasó el chequeo en el rescate, con la voz y las escenas 3D hechas. Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. Interacción: c",
-      "- **Apartado:** `129-pan-heladera`. El chequeo lo rechazó 2 veces: \"en el freezer la miga casi no cambió\" estaba dicho como hecho, y \"un solo tipo de pan\" y \"cortado\" no tenían fuente. Pasé a otro tema porque ya había 23 o más videos listos",
-      "- **Seguidores (anotado en `produccion.log`):** 1289 al 2026-12-17, +0.3 por día en los últimos 7 días, hacen falta +265.1 por día para llegar a 5000 el 2026-12-31. Vamos atrás, así que elegí un formato de debate y de identidad argentina.",
-      "El 130 pasó recién en el tercer chequeo. Los dos primeros lo rechazaron: el primero por atribuir \"kimbundu\" a la RAE sin matiz, el segundo por el campo `titulo` y `regla_guardable`. Lo aparté y lo rescaté en esta misma corrida con un solo i",
-      "Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API",
-      "2026-12-17 07:28 Render de 130-quilombo-origen (sin Claude).",
-      "2026-12-17 07:36 130-quilombo-origen: listo (render sin Claude)",
-      "2026-12-17 07:36 Termina la producción (ok)."
+      "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
+      "No queda nada por hacer en `128-me-cayo-la-ficha`: ese aviso es el que programé antes de que llegara el chequeo.",
+      "- **Chequeo:** `chequeo.json` dice `aprobado`, del segundo intento.",
+      "- **Producción:** la voz, las escenas, `meta.json` y el registro en `Root.tsx` están hechos. El video está en estado `render`, y el render y el control los hace `producir.py` esta noche.",
+      "- **Log:** `videos/produccion.log` ya tiene la línea del turno con los seguidores medidos.",
+      "No produje un segundo video porque la cola ya tiene unos 25 listos.",
+      "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
+      "2026-12-16 11:50 Render de 128-me-cayo-la-ficha (sin Claude).",
+      "2026-12-16 11:56 128-me-cayo-la-ficha: listo (render sin Claude)",
+      "2026-12-16 11:56 Termina la producción (ok).",
+      "2026-12-16 22:56 Hay 23 videos listos (meta 10): no hace falta producir ahora.",
+      "2026-12-16 22:56 Arranca el carrusel (1 listos, meta 2).",
+      "`serie-cocina-1`: quedó **listo**. Es una recopilación de Mitos de cocina de 8 placas, armada con los chequeos de los reels 011, 082, 085, 091 y 125, ninguno incluido antes en otro carrusel. El control del render dio LISTO y en `hoja.png` n",
+      "Uso: 19 pasos · 41,234 tokens nuevos · 458,484 de caché · 4,214 escritos · equivale a US$ 0.25 de API",
+      "2026-12-16 22:57 Termina el carrusel (ok; quedan 2 listos)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -212,23 +210,23 @@
       }
      },
      "estado": "ok",
-     "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 1 h",
+     "resumen": "Aprobó 8 de los últimos 8 guiones.",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 18 h",
      "detalle": [
+      "121-pochoclo-pororo: aprobado — No hay cifras, salud, seguridad ni plata. Los nombres regionales coinciden entre Agrofy News (2018, leído en la nota original) y Wikipedia e",
+      "122-birome-apellidos: aprobado — Segunda revisión con búsqueda web. Las dos frases dudosas del primer chequeo (manchas y tinta de secado rápido) ya no están en el guion ni e",
       "123-hornero-ave-nacional: aprobado — Todas las cifras (unos 40.000 cupones; hornero 10.725, cóndor 5.803, tero 4.002), el año 1928, el diario La Razón, los chicos como votantes ",
       "124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados ",
       "125-huevo-duro-semana: aprobado — Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o ",
       "126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las ",
       "127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y",
-      "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está",
-      "129-pan-heladera: rechazado — No hay afirmaciones falsas ni de seguridad alimentaria, pero la frase 4 del guion ('En el freezer, en cambio, la miga casi no cambió') se pr",
-      "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or"
+      "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está"
      ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "a95dff729c70"
+     "firma": "f021dae776ff"
     },
     {
      "id": "voz",
@@ -246,8 +244,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -269,14 +267,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-17 12:33.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 1 h",
+     "resumen": "Último video terminado: 2026-12-16 19:33.",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "7650b06d0a6a"
+     "firma": "49c9c386a0b1"
     },
     {
      "id": "control",
@@ -294,8 +292,8 @@
      },
      "estado": "ok",
      "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -316,28 +314,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 130-quilombo-origen.",
-     "cuando": "2026-12-17T12:34",
-     "hace": "hace 1 h",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (17/12).",
+     "cuando": "2026-12-16T19:34",
+     "hace": "hace 18 h",
      "detalle": [
+      "16/12 12:33 099-dia-mas-largo publicado: https://www.instagram.com/reel/DhA7uXkvaO0/",
+      "16/12 12:34 099-dia-mas-largo publicado en Facebook: https://www.facebook.com/reel/2727002721091905/",
+      "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
+      "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
+      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado",
       "16/12 19:33 094-ducha-bidones publicado: https://www.instagram.com/reel/DhBr0aYKsRw/",
       "16/12 19:33 094-ducha-bidones publicado en Facebook: https://www.facebook.com/reel/1111811601904181/",
       "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
       "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
-      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado",
-      "17/12 12:33 130-quilombo-origen publicado: https://www.instagram.com/reel/DhDgd-EzmLz/",
-      "17/12 12:33 130-quilombo-origen publicado en Facebook: https://www.facebook.com/reel/1028442033035774/",
-      "17/12 12:34 130-quilombo-origen en la bandeja de TikTok",
-      "17/12 12:34 130-quilombo-origen https://youtube.com/shorts/rMzkjAmkF20 | privacidad: public",
-      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado"
+      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 095-aire-auto-ventanas — ¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "70d7184505bb"
+     "firma": "0ed806443fdb"
     },
     {
      "id": "redes",
@@ -355,17 +353,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-17T12:34",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:34",
+     "hace": "hace 18 h",
      "detalle": [
+      "15/12 19:33 093-quemadura-manteca https://youtube.com/shorts/jw-uJ_X_DqY | privacidad: public",
+      "15/12 19:33 093-quemadura-manteca paquete para TikTok/YouTube enviado",
+      "16/12 12:34 099-dia-mas-largo en la bandeja de TikTok",
       "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
       "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado",
       "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
       "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
-      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado",
-      "17/12 12:34 130-quilombo-origen en la bandeja de TikTok",
-      "17/12 12:34 130-quilombo-origen https://youtube.com/shorts/rMzkjAmkF20 | privacidad: public",
-      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado"
+      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -421,21 +419,21 @@
      },
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
-     "cuando": "2026-12-17T03:56",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-16T05:09",
+     "hace": "hace 33 h",
      "detalle": [
+      "13/12 04:02 Termina la respuesta de comentarios (ok).",
+      "15/12 10:27 Hay 1 comentarios nuevos: arranca la respuesta.",
+      "15/12 00:00 Respondí 0 · salteé 1 · alerté 0. (091-huevos-puerta: ale.sakura2015, respuesta de una palabra (\"Si\") sin pregunta ni contexto; salteado.)",
       "15/12 10:27 Termina la respuesta de comentarios (ok).",
       "16/12 05:09 Hay 1 comentarios nuevos: arranca la respuesta.",
       "16/12 00:00 Respondí 1 · salteé 0 · alerté 0. (093-quemadura-manteca: daniilsdd, anécdota de la Adermicina, respondido con humor.)",
       "16/12 00:00 Termina la respuesta de comentarios (ok).",
-      "16/12 05:09 Termina la respuesta de comentarios (ok).",
-      "17/12 03:55 Hay 1 comentarios nuevos: arranca la respuesta.",
-      "17/12 00:00 responder-comentarios: 1 respondido, 0 salteados, 0 alertados",
-      "17/12 03:56 Termina la respuesta de comentarios (ok)."
+      "16/12 05:09 Termina la respuesta de comentarios (ok)."
      ],
      "tareas": [
       "13 alerta",
-      "204 respondido",
+      "203 respondido",
       "41 salteado",
       "⚠️ leonardo_navarrobessone: dice que en Tucumán chango no es frecuente (le dicen chicos, criatura, niños) y que en Buenos A",
       "⚠️ leonardo_navarrobessone: mismo hilo — dice que chango no es frecuente en Tucumán y que 'villerín'; discute la regla de c",
@@ -492,15 +490,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T14:16",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (17/12).",
+     "cuando": "2026-12-17T14:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 12:30 (17/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cf3a22f5d39c"
+     "firma": "89ed358221af"
     },
     {
      "id": "planb",
@@ -537,15 +537,10 @@
    "listos": 28,
    "dias": 14.0,
    "proximo": "en-066-oven-heat",
-   "publicados": 80,
+   "publicados": 79,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-106-dim-light-reading",
-     "link": "https://www.instagram.com/reel/DhDguwMikNd/",
-     "cuando": "2026-12-17T15:35"
-    },
     {
      "slug": "en-065-pizza-size",
      "link": "https://www.instagram.com/reel/DhBsB9NtzpY/",
@@ -565,6 +560,11 @@
      "slug": "en-103-oil-change",
      "link": "https://www.instagram.com/reel/Dg-XIBDojoQ/",
      "cuando": "2026-12-15T15:34"
+    },
+    {
+     "slug": "en-063-fridge-temp",
+     "link": "https://www.instagram.com/reel/Dg8iWnKhcLk/",
+     "cuando": "2026-12-14T22:34"
     }
    ],
    "linea": [
@@ -597,18 +597,18 @@
      "motivo": "render sin Claude"
     },
     {
+     "slug": "en-103-oil-change",
+     "tema": "Your dad was wrong #4: oil change every 3,000 miles? (owner's manual; papa)",
+     "estado": "publicado",
+     "cuando": "2026-12-15T12:34",
+     "motivo": "https://www.instagram.com/reel/Dg-XIBDojoQ/"
+    },
+    {
      "slug": "en-105-firefly-bug",
      "tema": "Firefly or lightning bug? Harvard Dialect Survey (own; regional debate)",
      "estado": "publicado",
      "cuando": "2026-12-16T12:35",
      "motivo": "https://www.instagram.com/reel/DhA7_jBxkDL/"
-    },
-    {
-     "slug": "en-106-dim-light-reading",
-     "tema": "Your dad was wrong #6: does reading in dim light ruin your eyes? (Harvard Health, AAO; papa; body)",
-     "estado": "publicado",
-     "cuando": "2026-12-17T12:35",
-     "motivo": "https://www.instagram.com/reel/DhDguwMikNd/"
     }
    ],
    "empleados": [
@@ -628,18 +628,20 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-17T07:49",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-16T12:26",
+     "hace": "hace 26 h",
      "detalle": [
-      "Uso: 17 pasos · 9,846 tokens nuevos · 844,265 de caché · 3,390 escritos · equivale a US$ 1.14 de API",
-      "2026-12-17 07:36 Arranca la producción (28 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
-      "- **Listo para render:** `en-106-dim-light-reading` (\"Your dad was wrong #6\", sobre leer con poca luz). Quedó en estado `render` y lo renderiza `producir.py`. El chequeo lo rechazó la primera vez y lo aprobó en el segundo intento, tras corr",
-      "- **Seguidores:** 6 al 2026-12-17, +0.0/día en los últimos 7 días y hace falta +71.0/día; está anotado en `produccion.log`. Voz de 108 palabras y 34.3 s; `tsc` sin errores; revisé los cuadros en una vuelta.",
-      "- **Apartados o incompletos:** ninguno. No había videos apartados por chequeo rechazado para rescatar y el radar no encontró tema del día.",
-      "Uso: 17 pasos · 9,846 tokens nuevos · 844,265 de caché · 3,390 escritos · equivale a US$ 1.14 de API",
-      "2026-12-17 07:41 Render de en-106-dim-light-reading (sin Claude).",
-      "2026-12-17 07:49 en-106-dim-light-reading: listo (render sin Claude)",
-      "2026-12-17 07:49 Termina la producción (ok)."
+      "Uso: 48 pasos · 84,333 tokens nuevos · 1,616,949 de caché · 14,856 escritos · equivale a US$ 0.94 de API",
+      "2026-12-16 11:56 Arranca la producción (29 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
+      "- **Listo para render:** `en-105-firefly-bug` (debate \"firefly or lightning bug?\", serie ciencia #14). El chequeo lo rechazó la primera vez y lo aprobó en el segundo intento. La voz dura 32.8 s, `tlx tsc` pasó y revisé los cuadros en 2 vuel",
+      "- **Apartados:** ninguno en la cola, así que no hubo nada que rescatar. El radar de hoy ya estaba hecho y no encontró tema nuevo.",
+      "- **Seguidores (medidos hoy):** 6 al 2026-12-16, ritmo +0.0/día y hace falta +66.3/día para 1000 el 2026-12-31. Quedó anotado en `videos/en/produccion.log`. Ese día elegí un debate regional de una palabra, que da comentarios, y dejé la seri",
+      "Uso: 48 pasos · 84,333 tokens nuevos · 1,616,949 de caché · 14,856 escritos · equivale a US$ 0.94 de API",
+      "Permisos negados (1):",
+      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-105-firefly-bug; python3 - <<'E'\\nimport json\\nH=\\\"Harvard Dial",
+      "2026-12-16 12:01 Render de en-105-firefly-bug (sin Claude).",
+      "2026-12-16 12:26 en-105-firefly-bug: listo (render sin Claude)",
+      "2026-12-16 12:26 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -661,13 +663,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS winter storm warning 17/12/2026) solo devolvió notas de dic. 2025 y ene./feb. 2026 y páginas del NWS sin fecha. Sin boletín f",
-     "cuando": "2026-12-17T00:00",
-     "hace": "hace 14 h",
+     "resumen": "Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) ",
+     "cuando": "2026-12-16T18:53",
+     "hace": "hace 19 h",
      "detalle": [
+      "15/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 15/12, tendencias) solo devolvió notas de 2025/ene. 2026 y agregadores sin fecha. Descartados: (1) tormenta de mitad de diciembre (lluvia/inundación en el Este, nieve en el Medio Oeste): titular sin boletín oficial fechado y con riesgo de daños; (2) tornado EF-0 de Michigan en diciembre: regional, sin fuente oficial del día; (3) tendencias (Bad Bunny TIME, Heisman, Tesla/SpaceX, bolsa): entretenimiento/deportes/negocios. Sin tema nuevo.",
       "16/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 16/12, tendencias/ciencia de diciembre 2026) solo devolvió notas de 2018/2023/2025, página del NWS sin fecha y archivos de Live Science de dic. 2025. Descartados: (1) tormenta invernal: sin boletín oficial fechado; (2) tendencias de ciencia (resumen del año de Science News, IA/matemática): retrospectiva sin ángulo de guardar/comentar; (3) Geminidas: ya producido (en-098). Sin tema nuevo.",
-      "16/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) tormenta invernal: sin boletín fechado; (2) guía de avisos watch/warning: ya cubierta (en-062); (3) Geminidas: ya producido (en-098). Sin tema nuevo.",
-      "17/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 17/12/2026) solo devolvió notas de dic. 2025 y ene./feb. 2026 y páginas del NWS sin fecha. Sin boletín fechado de hoy. Sin tema nuevo."
+      "16/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) tormenta invernal: sin boletín fechado; (2) guía de avisos watch/warning: ya cubierta (en-062); (3) Geminidas: ya producido (en-098). Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -677,7 +679,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "412d8368a153"
+     "firma": "84282208bca9"
     },
     {
      "id": "chequeo",
@@ -695,17 +697,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 18 h",
      "detalle": [
+      "en-098-geminids: aprobado — Todas las cifras y consejos del guion y del caption coinciden con la fuente primaria (NASA Watch the Skies, 8-dic-2026), leida directamente.",
       "en-099-tv-close: aprobado — Todas las afirmaciones de salud estan respaldadas por la AAO y el NEI y la atribucion a cada institucion es exacta. Matiz menor no bloqueant",
       "en-100-sub-hoagie-hero: aprobado — Todas las afirmaciones fácticas están verificadas contra fuentes de EE. UU. (Harvard Gazette 12/12/2002 sobre la encuesta de Bert Vaux; Phil",
       "en-101-phone-at-pump: aprobado — Segunda revisión, leyendo directamente pei.org/?p=5605 y pei.org/resources/stop-static-campaign/ (ambas coinciden). Todas las afirmaciones f",
       "en-102-sneakers-tennis: aprobado — Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tenni",
       "en-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact",
       "en-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res",
-      "en-105-firefly-bug: aprobado — Segunda revision con busqueda web. Todas las cifras coinciden con las fuentes: Harvard Dialect Survey q.65 (firefly 30.43%, lightning bug 29",
-      "en-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en H"
+      "en-105-firefly-bug: aprobado — Segunda revision con busqueda web. Todas las cifras coinciden con las fuentes: Harvard Dialect Survey q.65 (firefly 30.43%, lightning bug 29"
      ],
      "tareas": [],
      "arreglo": null,
@@ -728,8 +730,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -751,14 +753,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-17 12:35.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 1 h",
+     "resumen": "Último video terminado: 2026-12-16 19:35.",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2d24a5d8f419"
+     "firma": "70a7c3065747"
     },
     {
      "id": "control",
@@ -776,8 +778,8 @@
      },
      "estado": "ok",
      "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -798,28 +800,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-106-dim-light-reading.",
-     "cuando": "2026-12-17T12:36",
-     "hace": "hace 1 h",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (17/12).",
+     "cuando": "2026-12-16T19:36",
+     "hace": "hace 18 h",
      "detalle": [
+      "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
+      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
+      "16/12 12:35 en-105-firefly-bug publicado: https://www.instagram.com/reel/DhA7_jBxkDL/",
+      "16/12 12:35 en-105-firefly-bug publicado en Facebook: https://www.facebook.com/reel/2310572629720690/",
       "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
       "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
       "16/12 19:35 en-065-pizza-size publicado: https://www.instagram.com/reel/DhBsB9NtzpY/",
       "16/12 19:35 en-065-pizza-size publicado en Facebook: https://www.facebook.com/reel/2247825702816260/",
       "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
-      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado",
-      "17/12 12:35 en-106-dim-light-reading publicado: https://www.instagram.com/reel/DhDguwMikNd/",
-      "17/12 12:35 en-106-dim-light-reading publicado en Facebook: https://www.facebook.com/reel/1835100567729017/",
-      "17/12 12:36 en-106-dim-light-reading en la bandeja de TikTok",
-      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado"
+      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-066-oven-heat — Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "b489bf2e4cea"
+     "firma": "1e602c54e962"
     },
     {
      "id": "redes",
@@ -837,17 +839,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-17T12:36",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-16T19:36",
+     "hace": "hace 18 h",
      "detalle": [
+      "15/12 12:35 en-103-oil-change en la bandeja de TikTok",
+      "15/12 12:36 en-103-oil-change paquete para TikTok/YouTube enviado",
       "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
       "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
       "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
       "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
       "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
-      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado",
-      "17/12 12:36 en-106-dim-light-reading en la bandeja de TikTok",
-      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado"
+      "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -939,20 +941,41 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T14:16",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (17/12).",
+     "cuando": "2026-12-17T14:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 12:30 (17/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "18996210cbf5"
     }
    ]
   }
  ],
  "arreglos": [
+  {
+   "id": "11241822-es-chequeo",
+   "creado": "2026-11-24T18:23",
+   "empleado": "es/chequeo",
+   "estado": "aplicado",
+   "auto": true,
+   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 072-diez-por-ciento-cerebro.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n072-diez-por-ciento-cerebro: chequeo rechazado 2 veces: atribución en plural a 'neurólogos de Johns Hopkins' cuando la fuente es un solo neurólogo (Barry Gordon); sugerido: 'Un neurólogo de\nRegistro:\n066-billetes-animales: aprobado — Todas las cifras, valores, animales, regiones y la cita del BCRA coinciden con fuentes primarias del BCRA. Nota sobre fechas: el anuncio fue\n067-dulce-de-leche-origen: aprobado — Segunda revision. Tema de historia/anecdota, sin salud, seguridad ni plata. La leyenda de 1829 esta presentada explicitamente como leyenda (\n068-superluna-no-tan-grande: aprobado — Todas las afirmaciones quedaron verificadas o son simplificaciones correctas con el matiz adecuado. Los 14 % y 30 % son de NASA Science y la\n069-chicle-siete-anios: aprobado — Todas las afirmaciones, incluidas las de salud, estan verificadas contra las paginas primarias. Atribuciones correctas: la Cleveland Clinic \n070-rayo-despues-lluvia: aprobado — Todas las afirmaciones de seguridad están verificadas contra NWS/NOAA (weather.gov, noaa.gov/jetstream). Ninguna es falsa, dudosa ni probabl\n071-peces-memoria: aprobado — Todas las afirmaciones de salud/seguridad/plata: no hay ninguna (el consejo de darles de comer a la misma hora es ",
+   "firma": "99c2085f6213",
+   "actualizado": "2026-11-24T18:23",
+   "titulo": "Bea frenó el video 072 por decir \"neurólogos\" en plural; lo corregí y lo devolví a producción.",
+   "resumen": "La fuente de Johns Hopkins cita a un solo neurólogo (Barry Gordon), y el guion y el caption decían \"Neurólogos\" en plural. Cambié las dos frases a \"Un neurólogo de la Universidad Johns Hopkins explica…\", como sugería Bea, y dejé el chequeo como aprobado con esa corrección anotada. No volví a pasar el chequeo por Bea: ese cambio lo hice yo mismo. El video quedó en la cola en estado \"produccion\". Todavía le faltan la voz, las escenas y el render, así que en la próxima corrida de producción se arma y sale como los demás.",
+   "commit": "b9d383fd36acc24895af76da978abf461def3071",
+   "archivos": [
+    "videos/072-diez-por-ciento-cerebro/caption.txt",
+    "videos/072-diez-por-ciento-cerebro/chequeo.json",
+    "videos/072-diez-por-ciento-cerebro/guion.json",
+    "videos/cola.json"
+   ]
+  },
   {
    "id": "11260505-es-chequeo",
    "creado": "2026-11-26T05:05",
@@ -1190,24 +1213,6 @@
    "commit": "6bf6cf6ca20ac2b3ee9ccba7bbcf03aac20a9e86",
    "archivos": [
     "videos/en/cola.json"
-   ]
-  },
-  {
-   "id": "12171415-es-chequeo",
-   "creado": "2026-12-17T14:15",
-   "empleado": "es/chequeo",
-   "estado": "aplicado",
-   "auto": true,
-   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 129-pan-heladera.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n129-pan-heladera: chequeo rechazado 2 veces: 'en el freezer la miga casi no cambió' dicho como hecho (el estudio solo dice que no se forman cristales nuevos); 'un solo tipo de pa\nRegistro:\n123-hornero-ave-nacional: aprobado — Todas las cifras (unos 40.000 cupones; hornero 10.725, cóndor 5.803, tero 4.002), el año 1928, el diario La Razón, los chicos como votantes \n124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados \n125-huevo-duro-semana: aprobado — Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o \n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n12",
-   "firma": "55a95c212eca",
-   "actualizado": "2026-12-17T14:16",
-   "titulo": "Bea frenó el video del pan en la heladera; corregí el guion y lo devolví a producción",
-   "resumen": "Bea rechazó el 129 por tres frases que decían más de lo que dice el estudio. Una era \"en el freezer la miga casi no cambió\". Otra era \"un solo tipo de pan\", que no se pudo verificar. La tercera era \"cortado\", que el estudio no respalda. Reescribí el guion y el caption. Ahora dicen \"no se formaron cristales nuevos\" y \"estudio de laboratorio, no una prueba en tu cocina\", y el consejo es solo \"al freezer\". Pasé el video de apartado a producción. En la próxima corrida se va a rehacer y Bea lo va a volver a chequear. No lo corrí ni chequeé yo, así que no sé si lo aprueba.",
-   "commit": "7e50007f972b4f05f474f7bc8bfb9491af281956",
-   "archivos": [
-    "videos/129-pan-heladera/caption.txt",
-    "videos/129-pan-heladera/guion.json",
-    "videos/cola.json"
    ]
   }
  ]
