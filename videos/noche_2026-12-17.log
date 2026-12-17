@@ -1,0 +1,10 @@
+2026-12-17 07:19 Arranca la producción (23 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `130-quilombo-origen` (el origen africano de "quilombo"). Pasó el chequeo en el rescate, con la voz y las escenas 3D hechas. Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. Interacción: comentar y guardar.
+- **Apartado:** `129-pan-heladera`. El chequeo lo rechazó 2 veces: "en el freezer la miga casi no cambió" estaba dicho como hecho, y "un solo tipo de pan" y "cortado" no tenían fuente. Pasé a otro tema porque ya había 23 o más videos listos en la cola, así que no produje un tercero. Los apartados 113 y 116 ya habían usado su intento de rescate.
+- **Seguidores (anotado en `produccion.log`):** 1289 al 2026-12-17, +0.3 por día en los últimos 7 días, hacen falta +265.1 por día para llegar a 5000 el 2026-12-31. Vamos atrás, así que elegí un formato de debate y de identidad argentina.
+
+El 130 pasó recién en el tercer chequeo. Los dos primeros lo rechazaron: el primero por atribuir "kimbundu" a la RAE sin matiz, el segundo por el campo `titulo` y `regla_guardable`. Lo aparté y lo rescaté en esta misma corrida con un solo intento de rescate. Las escenas dejan una esfera naranja (España) sin función en el mapa. No afecta el contenido.
+Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API
+2026-12-17 07:28 Render de 130-quilombo-origen (sin Claude).
+2026-12-17 07:36 130-quilombo-origen: listo (render sin Claude)
+2026-12-17 07:36 Termina la producción (ok).

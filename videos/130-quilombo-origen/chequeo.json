@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El origen kimbundu (kilombo, campamento de guerra/guerreros) está bien respaldado en fuentes secundarias (Wikipedia, Infopédia, EcuRed), pero la RAE no nombra el kimbundu: el guion y el caption lo presentan con «se cree» / «probablemente», así que el matiz es correcto. El paso por el Río de la Plata (primero prostíbulo, luego lío) está admitido y el guion aclara que el camino exacto no está documentado. Ninguna afirmación es falsa y no hay dudosas sin matiz. Pendiente menor, no bloqueante: la fuente RAE solo respalda «origen africano», no kimbundu; el caption lo dice bien.",
+  "afirmaciones": [
+    {
+      "texto": "Quilombo es una palabra africana.",
+      "fuente": "RAE (DLE: de origen africano); Billiken: ¿Sabías que la palabra «quilombo» proviene de África?",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Se cree que viene del kimbundu, una lengua de Angola.",
+      "fuente": "Billiken; EcuRed; Infopédia (do quimbundo kilombo); Wiktionary (préstamo del kimbundu). La RAE no nombra la lengua.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En kimbundu, kilombo se asocia a un campamento de guerreros.",
+      "fuente": "Wikipedia (Quilombo/Kilombo: war camp); Dicio (acampamento); estudios sobre los imbangala (siglo XVII)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Brasil, quilombos se llamaron los refugios de esclavizados que escapaban.",
+      "fuente": "Wikipedia (Quilombo); EcuRed; Time sobre quilombos de Brasil",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La palabra cruzó el Atlántico, llegó al Río de la Plata y cambió de sentido hasta significar lío y desorden.",
+      "fuente": "Billiken (en el Río de la Plata pasó a prostíbulo y luego a desorden/lío); Wikipedia en español (lunfardo desde el siglo XIX)",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El camino exacto hasta Buenos Aires no está del todo documentado.",
+      "fuente": "Búsqueda web: ninguna fuente documenta la vía exacta de llegada al Río de la Plata",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En su origen, quilombo no era un lío.",
+      "fuente": "RAE; Billiken; Wikipedia (sentido original: campamento/refugio)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes citadas: Billiken y Diccionario de la lengua española (RAE) existen y respaldan el origen africano.",
+      "fuente": "https://billiken.lat/interesante/sabias-que-la-palabra-quilombo-proviene-de-africa/ ; RAE (drae2001 y DLE)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

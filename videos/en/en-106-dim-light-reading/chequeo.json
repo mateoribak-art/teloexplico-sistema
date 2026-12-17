@@ -1,0 +1,48 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en Harvard Health Publishing (leida en la pagina). La atribucion a la AAO esta verificada solo via CBS News Baltimore (3/3/2020); aao.org devolvio 403 y no se pudo leer la pagina primaria, por lo que la frase debe seguir presentandola como lo que dice la AAO segun ese medio (la fuente del caption cita a la AAO, aceptable, pero queda marcado). El aviso medico es consejo prudente estandar, apoyado por fuentes secundarias (Merck Manual, AARP, UPMC) y no afirma nada cuantitativo. No hay afirmaciones falsas ni dudosas.",
+  "afirmaciones": [
+    {
+      "texto": "Reading with the lights low did not ruin your eyes. / Reading in dim light won't ruin your eyes",
+      "fuente": "Harvard Health Publishing, 5 truths about protecting your eyes: \"Dim lighting will not damage your eyesight or eye health.\" https://www.health.harvard.edu/staying-healthy/5-truths-about-protecting-your-eyes (redirige a harvardhealth.org); corroborado por CBS News Baltimore citando a la AAO",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In dim light, your eyes tire out faster. / Tired eyes, yes. Damaged eyes, no. / dim light tires your eyes, it doesn't damage them",
+      "fuente": "Harvard Health Publishing: \"However, it will tire your eyes out more quickly.\"",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Harvard Health says dim lighting will not damage your eyesight or eye health, but it will tire your eyes out more quickly.",
+      "fuente": "Harvard Health Publishing, 5 truths about protecting your eyes (cita textual confirmada; publicador Harvard Health Publishing)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The American Academy of Ophthalmology says the same: fatigue, not damage.",
+      "fuente": "CBS News Baltimore, Eye myths debunked (3/3/2020), https://www.cbsnews.com/baltimore/news/eye-myths-debunked : \"While reading in dim light can cause eye fatigue... [AAO] it does not cause damage.\" Pagina de aao.org no accesible (403): la AAO se lee solo via medio secundario.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Tip: aim the (reading) lamp straight at the page, not over your shoulder.",
+      "fuente": "Harvard Health Publishing: \"The best way to position a reading light is to have it shine directly onto the page, not over your shoulder.\"",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: eye pain or blurry vision that doesn't get better with rest needs an eye doctor, not a lamp.",
+      "fuente": "Merck Manual (sudden vision loss -> ophthalmologist), AARP, UPMC (severe eye pain); consejo de seguridad estandar, no una cifra. No lo afirma Harvard/AAO en esas palabras exactas.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Attribution in caption: Sources: Harvard Health Publishing (5 truths about protecting your eyes); American Academy of Ophthalmology.",
+      "fuente": "Harvard Health Publishing confirmada en pagina primaria; AAO confirmada solo via CBS News Baltimore",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
