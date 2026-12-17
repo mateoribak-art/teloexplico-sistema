@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-17T03:29",
+ "actualizado": "2026-12-17T03:30",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1289,
+   "seguidores": 1288,
    "listos": 23,
    "dias": 11.5,
    "proximo": "095-aire-auto-ventanas",
@@ -103,10 +103,11 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-16T22:57",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-16T11:56",
+     "hace": "hace 15 h",
      "detalle": [
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
+      "2026-12-16 11:44 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
       "No queda nada por hacer en `128-me-cayo-la-ficha`: ese aviso es el que programé antes de que llegara el chequeo.",
       "- **Chequeo:** `chequeo.json` dice `aprobado`, del segundo intento.",
       "- **Producción:** la voz, las escenas, `meta.json` y el registro en `Root.tsx` están hechos. El video está en estado `render`, y el render y el control los hace `producir.py` esta noche.",
@@ -115,12 +116,7 @@
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
       "2026-12-16 11:50 Render de 128-me-cayo-la-ficha (sin Claude).",
       "2026-12-16 11:56 128-me-cayo-la-ficha: listo (render sin Claude)",
-      "2026-12-16 11:56 Termina la producción (ok).",
-      "2026-12-16 22:56 Hay 23 videos listos (meta 10): no hace falta producir ahora.",
-      "2026-12-16 22:56 Arranca el carrusel (1 listos, meta 2).",
-      "`serie-cocina-1`: quedó **listo**. Es una recopilación de Mitos de cocina de 8 placas, armada con los chequeos de los reels 011, 082, 085, 091 y 125, ninguno incluido antes en otro carrusel. El control del render dio LISTO y en `hoja.png` n",
-      "Uso: 19 pasos · 41,234 tokens nuevos · 458,484 de caché · 4,214 escritos · equivale a US$ 0.25 de API",
-      "2026-12-16 22:57 Termina el carrusel (ok; quedan 2 listos)."
+      "2026-12-16 11:56 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -385,19 +381,19 @@
      },
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-16T22:57",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-06T23:56",
+     "hace": "hace 10 días",
      "detalle": [
+      "2026-12-05 21:41 serie-mate-1: publicado https://www.instagram.com/p/DgllywJjEkW/",
+      "2026-12-06 00:12 serie-argentina-1: listo control OK",
       "2026-12-06 00:13 serie-argentina-1: listo control OK",
       "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/",
       "2026-12-06 23:55 serie-casa-2: apartado texto demasiado largo (91 > 90): \"Mandáselo a ese que calienta el guiso en…\"",
-      "2026-12-06 23:56 serie-casa-2: listo control OK",
-      "2026-12-16 21:41 serie-argentina-1: publicado https://www.instagram.com/p/DhB6fb_j4l9/",
-      "2026-12-16 22:57 serie-cocina-1: listo control OK"
+      "2026-12-06 23:56 serie-casa-2: listo control OK"
      ],
      "tareas": [
-      "serie-casa-2",
-      "serie-cocina-1"
+      "serie-argentina-1",
+      "serie-casa-2"
      ],
      "arreglo": null,
      "solo": false,
@@ -457,25 +453,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "17/12: 1289 seguidores",
-     "cuando": "2026-12-17T02:41",
-     "hace": "hace 48 min",
+     "resumen": "16/12: 1288 seguidores",
+     "cuando": "2026-12-16T08:41",
+     "hace": "hace 18 h",
      "detalle": [
+      "13/12: 1290 seguidores",
       "14/12: 1288 seguidores",
       "15/12: 1288 seguidores",
-      "16/12: 1288 seguidores",
-      "17/12: 1289 seguidores"
+      "16/12: 1288 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.541 vistas · 7709 enviados · 3629 ♥",
-      "026-mediodia-hora-corrida: 161.547 vistas · 508 enviados · 2933 ♥",
-      "059-pibe-chango-guri: 87.129 vistas · 518 enviados · 5827 ♥",
-      "007-bts-13-anios: 30.869 vistas · 623 enviados · 3133 ♥",
+      "001-heladera: 167.531 vistas · 7709 enviados · 3628 ♥",
+      "026-mediodia-hora-corrida: 161.541 vistas · 508 enviados · 2933 ♥",
+      "059-pibe-chango-guri: 86.938 vistas · 517 enviados · 5805 ♥",
+      "007-bts-13-anios: 30.844 vistas · 623 enviados · 3128 ♥",
       "006-army-bomb: 8.744 vistas · 55 enviados · 580 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "95167da0ae2b"
+     "firma": "6b5dda7c009e"
     },
     {
      "id": "vigilante",
@@ -492,7 +488,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T03:29",
+     "cuando": "2026-12-17T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -906,14 +902,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "17/12: 6 seguidores",
-     "cuando": "2026-12-17T02:41",
-     "hace": "hace 48 min",
+     "resumen": "16/12: 6 seguidores",
+     "cuando": "2026-12-16T08:42",
+     "hace": "hace 18 h",
      "detalle": [
+      "13/12: 6 seguidores",
       "14/12: 6 seguidores",
       "15/12: 6 seguidores",
-      "16/12: 6 seguidores",
-      "17/12: 6 seguidores"
+      "16/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -924,7 +920,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "78c0d6249288"
+     "firma": "061c0eae83bb"
     },
     {
      "id": "vigilante",
@@ -941,7 +937,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T03:29",
+     "cuando": "2026-12-17T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
