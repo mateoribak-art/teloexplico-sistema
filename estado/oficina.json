@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:28",
+ "actualizado": "2026-12-17T19:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1289,
-   "listos": 23,
-   "dias": 11.5,
-   "proximo": "095-aire-auto-ventanas",
-   "publicados": 103,
+   "listos": 22,
+   "dias": 11.0,
+   "proximo": "096-heladera-abierta",
+   "publicados": 104,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "095-aire-auto-ventanas",
+     "link": "https://www.instagram.com/reel/DhEQha7CkLU/",
+     "cuando": "2026-12-17T22:32"
+    },
     {
      "slug": "130-quilombo-origen",
      "link": "https://www.instagram.com/reel/DhDgd-EzmLz/",
@@ -35,11 +40,6 @@
      "slug": "093-quemadura-manteca",
      "link": "https://www.instagram.com/reel/Dg_G7ChRENu/",
      "cuando": "2026-12-15T22:32"
-    },
-    {
-     "slug": "126-atorrante-origen",
-     "link": "https://www.instagram.com/reel/Dg-W3ZbhvsG/",
-     "cuando": "2026-12-15T15:32"
     }
    ],
    "linea": [
@@ -49,13 +49,6 @@
      "estado": "produccion",
      "cuando": "2026-12-17T14:16",
      "motivo": "guion corregido tras rechazo de Bea (frase del freezer, un solo tipo de pan, cortado)"
-    },
-    {
-     "slug": "095-aire-auto-ventanas",
-     "tema": "¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)",
-     "estado": "listo",
-     "cuando": "2026-12-01T07:24",
-     "motivo": "render sin Claude"
     },
     {
      "slug": "096-heladera-abierta",
@@ -76,6 +69,13 @@
      "tema": "¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)",
      "estado": "listo",
      "cuando": "2026-12-02T14:25",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "100-ola-de-calor",
+     "tema": "¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)",
+     "estado": "listo",
+     "cuando": "2026-12-03T09:11",
      "motivo": "render sin Claude"
     },
     {
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-17T07:36",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API",
       "2026-12-17 07:19 Arranca la producción (23 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -176,7 +176,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en",
      "cuando": "2026-12-17T15:33",
-     "hace": "hace 2 h",
+     "hace": "hace 4 h",
      "detalle": [
       "16/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente: alertas naranjas por tormentas del 13-14 dic, con mejora desde el 15; el resto de 2024/2025). SIN tema nuevo. Descartados: (a) tormentas del 13-14 dic en el norte y Litoral (más de 48 h, regional; tormenta/granizo ya cubiertos 005/024/018/004); (b) calor de fin de año/31-dic (notas de 2025, futuro); (c) política/economía -> no encajan. Sigue la cola normal.",
       "16/12 00:00 | Revisión radar (segunda pasada). Dos búsquedas web (alerta SMN y calor/tendencias): nada verificable fechado de hoy (resultados de 2024/2025, México, o alertas del 14-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta del 14-dic (Tucumán/norte, más de 48 h, regional; ya cubiertos 005/024/018/004); (b) calor extremo/ola de calor (notas de 2025 o sin fecha; ya cubiertos 019/048/049/100); (c) Navidad/aguinaldo -> ya en cola (105/106/107). Sigue la cola normal.",
@@ -213,8 +213,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:32",
+     "hace": "hace 3 min",
      "detalle": [
       "123-hornero-ave-nacional: aprobado — Todas las cifras (unos 40.000 cupones; hornero 10.725, cóndor 5.803, tero 4.002), el año 1928, el diario La Razón, los chicos como votantes ",
       "124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados ",
@@ -246,8 +246,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -269,14 +269,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-17 12:33.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 5 h",
+     "resumen": "Último video terminado: 2026-12-17 19:32.",
+     "cuando": "2026-12-17T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "7650b06d0a6a"
+     "firma": "5073b75c7af0"
     },
     {
      "id": "control",
@@ -293,14 +293,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-17T12:33",
-     "hace": "hace 5 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-17T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "fef3b51186ab"
+     "firma": "205078009dab"
     },
     {
      "id": "publicador",
@@ -317,27 +317,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 130-quilombo-origen.",
-     "cuando": "2026-12-17T12:34",
-     "hace": "hace 5 h",
+     "resumen": "Último: 095-aire-auto-ventanas.",
+     "cuando": "2026-12-17T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "16/12 19:33 094-ducha-bidones publicado: https://www.instagram.com/reel/DhBr0aYKsRw/",
-      "16/12 19:33 094-ducha-bidones publicado en Facebook: https://www.facebook.com/reel/1111811601904181/",
-      "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
-      "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
-      "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado",
       "17/12 12:33 130-quilombo-origen publicado: https://www.instagram.com/reel/DhDgd-EzmLz/",
       "17/12 12:33 130-quilombo-origen publicado en Facebook: https://www.facebook.com/reel/1028442033035774/",
       "17/12 12:34 130-quilombo-origen en la bandeja de TikTok",
       "17/12 12:34 130-quilombo-origen https://youtube.com/shorts/rMzkjAmkF20 | privacidad: public",
-      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado"
+      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado",
+      "17/12 19:32 095-aire-auto-ventanas publicado: https://www.instagram.com/reel/DhEQha7CkLU/",
+      "17/12 19:33 095-aire-auto-ventanas publicado en Facebook: https://www.facebook.com/reel/1010816968319762/",
+      "17/12 19:33 095-aire-auto-ventanas en la bandeja de TikTok",
+      "17/12 19:33 095-aire-auto-ventanas https://youtube.com/shorts/3SE7yEURjko | privacidad: public",
+      "17/12 19:33 095-aire-auto-ventanas paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 095-aire-auto-ventanas — ¿Aire del auto con todo cerrado? Primero ventanas abiertas uno o dos minutos (RAC)"
+      "Próximo: 096-heladera-abierta — ¿Quedarte frente a la heladera abierta refresca la cocina? No: la calienta (Physics Van, Universidad de Illinois)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "70d7184505bb"
+     "firma": "70a87f2d7410"
     },
     {
      "id": "redes",
@@ -355,17 +355,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-17T12:34",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "16/12 12:34 099-dia-mas-largo https://youtube.com/shorts/bWzSKb7llWE | privacidad: public",
-      "16/12 12:34 099-dia-mas-largo paquete para TikTok/YouTube enviado",
-      "16/12 19:34 094-ducha-bidones en la bandeja de TikTok",
       "16/12 19:34 094-ducha-bidones https://youtube.com/shorts/RfM7NEEL4CY | privacidad: public",
       "16/12 19:34 094-ducha-bidones paquete para TikTok/YouTube enviado",
       "17/12 12:34 130-quilombo-origen en la bandeja de TikTok",
       "17/12 12:34 130-quilombo-origen https://youtube.com/shorts/rMzkjAmkF20 | privacidad: public",
-      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado"
+      "17/12 12:34 130-quilombo-origen paquete para TikTok/YouTube enviado",
+      "17/12 19:33 095-aire-auto-ventanas en la bandeja de TikTok",
+      "17/12 19:33 095-aire-auto-ventanas https://youtube.com/shorts/3SE7yEURjko | privacidad: public",
+      "17/12 19:33 095-aire-auto-ventanas paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -388,7 +388,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-16T22:57",
-     "hace": "hace 19 h",
+     "hace": "hace 20 h",
      "detalle": [
       "2026-12-06 00:13 serie-argentina-1: listo control OK",
       "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/",
@@ -422,7 +422,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-17T03:56",
-     "hace": "hace 14 h",
+     "hace": "hace 15 h",
      "detalle": [
       "15/12 10:27 Termina la respuesta de comentarios (ok).",
       "16/12 05:09 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -461,7 +461,7 @@
      "estado": "ok",
      "resumen": "17/12: 1289 seguidores",
      "cuando": "2026-12-17T02:41",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "14/12: 1288 seguidores",
       "15/12: 1288 seguidores",
@@ -494,7 +494,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T18:28",
+     "cuando": "2026-12-17T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -534,13 +534,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 6,
-   "listos": 28,
-   "dias": 14.0,
-   "proximo": "en-066-oven-heat",
-   "publicados": 80,
+   "listos": 27,
+   "dias": 13.5,
+   "proximo": "en-067-windshield-ice",
+   "publicados": 81,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-066-oven-heat",
+     "link": "https://www.instagram.com/reel/DhEQvetRl_p/",
+     "cuando": "2026-12-17T22:34"
+    },
     {
      "slug": "en-106-dim-light-reading",
      "link": "https://www.instagram.com/reel/DhDguwMikNd/",
@@ -560,21 +565,9 @@
      "slug": "en-064-gift-card-scam",
      "link": "https://www.instagram.com/reel/Dg_HK5HB-f7/",
      "cuando": "2026-12-15T22:34"
-    },
-    {
-     "slug": "en-103-oil-change",
-     "link": "https://www.instagram.com/reel/Dg-XIBDojoQ/",
-     "cuando": "2026-12-15T15:34"
     }
    ],
    "linea": [
-    {
-     "slug": "en-066-oven-heat",
-     "tema": "Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)",
-     "estado": "listo",
-     "cuando": "2026-11-29T19:38",
-     "motivo": "render sin Claude"
-    },
     {
      "slug": "en-067-windshield-ice",
      "tema": "Hot water on a frozen windshield can crack it (thermal shock; own; ciencia)",
@@ -594,6 +587,13 @@
      "tema": "Do you need eight glasses of water a day? (NASEM; own; body)",
      "estado": "listo",
      "cuando": "2026-11-30T20:06",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-071-car-seat-coat",
+     "tema": "Puffy coat in a car seat: AAP says no (own; kid safety)",
+     "estado": "listo",
+     "cuando": "2026-12-01T03:51",
      "motivo": "render sin Claude"
     },
     {
@@ -629,7 +629,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-17T07:49",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "Uso: 17 pasos · 9,846 tokens nuevos · 844,265 de caché · 3,390 escritos · equivale a US$ 1.14 de API",
       "2026-12-17 07:36 Arranca la producción (28 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -663,7 +663,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar: la búsqueda (NWS tormenta invernal 17/12, tendencias) solo devolvió notas de dic. 2025, snapshots de Google Trends sin fecha (Boeing, ",
      "cuando": "2026-12-17T15:34",
-     "hace": "hace 2 h",
+     "hace": "hace 4 h",
      "detalle": [
       "16/12 00:00 Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) tormenta invernal: sin boletín fechado; (2) guía de avisos watch/warning: ya cubierta (en-062); (3) Geminidas: ya producido (en-098). Sin tema nuevo.",
       "17/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 17/12/2026) solo devolvió notas de dic. 2025 y ene./feb. 2026 y páginas del NWS sin fecha. Sin boletín fechado de hoy. Sin tema nuevo.",
@@ -695,8 +695,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:34",
+     "hace": "hace 1 min",
      "detalle": [
       "en-099-tv-close: aprobado — Todas las afirmaciones de salud estan respaldadas por la AAO y el NEI y la atribucion a cada institucion es exacta. Matiz menor no bloqueant",
       "en-100-sub-hoagie-hero: aprobado — Todas las afirmaciones fácticas están verificadas contra fuentes de EE. UU. (Harvard Gazette 12/12/2002 sobre la encuesta de Bert Vaux; Phil",
@@ -728,8 +728,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -751,14 +751,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-17 12:35.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 5 h",
+     "resumen": "Último video terminado: 2026-12-17 19:34.",
+     "cuando": "2026-12-17T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2d24a5d8f419"
+     "firma": "85976b98c5e3"
     },
     {
      "id": "control",
@@ -775,14 +775,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-17T12:35",
-     "hace": "hace 5 h",
+     "resumen": "27 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-17T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6c31ad84468e"
+     "firma": "6330721b4310"
     },
     {
      "id": "publicador",
@@ -799,27 +799,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-106-dim-light-reading.",
-     "cuando": "2026-12-17T12:36",
-     "hace": "hace 5 h",
+     "resumen": "Último: en-066-oven-heat.",
+     "cuando": "2026-12-17T19:35",
+     "hace": "recién",
      "detalle": [
-      "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
-      "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
-      "16/12 19:35 en-065-pizza-size publicado: https://www.instagram.com/reel/DhBsB9NtzpY/",
-      "16/12 19:35 en-065-pizza-size publicado en Facebook: https://www.facebook.com/reel/2247825702816260/",
       "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
       "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado",
       "17/12 12:35 en-106-dim-light-reading publicado: https://www.instagram.com/reel/DhDguwMikNd/",
       "17/12 12:35 en-106-dim-light-reading publicado en Facebook: https://www.facebook.com/reel/1835100567729017/",
       "17/12 12:36 en-106-dim-light-reading en la bandeja de TikTok",
-      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado"
+      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado",
+      "17/12 19:34 en-066-oven-heat publicado: https://www.instagram.com/reel/DhEQvetRl_p/",
+      "17/12 19:35 en-066-oven-heat publicado en Facebook: https://www.facebook.com/reel/1507400132460040/",
+      "17/12 19:35 en-066-oven-heat en la bandeja de TikTok",
+      "17/12 19:35 en-066-oven-heat paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-066-oven-heat — Heating your home with the gas oven? CDC: never; CO detector near bedrooms (own; casa)"
+      "Próximo: en-067-windshield-ice — Hot water on a frozen windshield can crack it (thermal shock; own; ciencia)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "b489bf2e4cea"
+     "firma": "b70e1a9be48e"
     },
     {
      "id": "redes",
@@ -837,17 +837,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-17T12:36",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T19:35",
+     "hace": "recién",
      "detalle": [
-      "15/12 19:35 en-064-gift-card-scam en la bandeja de TikTok",
-      "15/12 19:35 en-064-gift-card-scam paquete para TikTok/YouTube enviado",
       "16/12 12:36 en-105-firefly-bug en la bandeja de TikTok",
       "16/12 12:36 en-105-firefly-bug paquete para TikTok/YouTube enviado",
       "16/12 19:36 en-065-pizza-size en la bandeja de TikTok",
       "16/12 19:36 en-065-pizza-size paquete para TikTok/YouTube enviado",
       "17/12 12:36 en-106-dim-light-reading en la bandeja de TikTok",
-      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado"
+      "17/12 12:36 en-106-dim-light-reading paquete para TikTok/YouTube enviado",
+      "17/12 19:35 en-066-oven-heat en la bandeja de TikTok",
+      "17/12 19:35 en-066-oven-heat paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -873,7 +873,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-17T18:28",
-     "hace": "recién",
+     "hace": "hace 1 h",
      "detalle": [
       "26/11 22:09 Termina la respuesta de comentarios (ok).",
       "01/12 04:54 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -908,7 +908,7 @@
      "estado": "ok",
      "resumen": "17/12: 6 seguidores",
      "cuando": "2026-12-17T02:41",
-     "hace": "hace 15 h",
+     "hace": "hace 16 h",
      "detalle": [
       "14/12: 6 seguidores",
       "15/12: 6 seguidores",
@@ -941,7 +941,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-17T18:28",
+     "cuando": "2026-12-17T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
