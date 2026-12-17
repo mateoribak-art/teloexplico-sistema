@@ -618,5 +618,23 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-cocina-1",
+  "estado": "listo",
+  "origen": [
+   "011-sal-agua-hierve",
+   "082-microondas-vitaminas",
+   "085-fideos-pared",
+   "091-huevos-puerta",
+   "125-huevo-duro-semana"
+  ],
+  "historial": [
+   {
+    "estado": "listo",
+    "cuando": "2026-12-16T22:57",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

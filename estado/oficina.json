@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:49",
+ "actualizado": "2026-12-16T22:57",
  "oficinas": [
   {
    "clave": "es",
@@ -103,11 +103,10 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-16T11:56",
-     "hace": "hace 10 h",
+     "cuando": "2026-12-16T22:57",
+     "hace": "recién",
      "detalle": [
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
-      "2026-12-16 11:44 Arranca la producción (24 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
       "No queda nada por hacer en `128-me-cayo-la-ficha`: ese aviso es el que programé antes de que llegara el chequeo.",
       "- **Chequeo:** `chequeo.json` dice `aprobado`, del segundo intento.",
       "- **Producción:** la voz, las escenas, `meta.json` y el registro en `Root.tsx` están hechos. El video está en estado `render`, y el render y el control los hace `producir.py` esta noche.",
@@ -116,7 +115,12 @@
       "Uso: 3 pasos · 763 tokens nuevos · 260,063 de caché · 437 escritos · equivale a US$ 1.43 de API",
       "2026-12-16 11:50 Render de 128-me-cayo-la-ficha (sin Claude).",
       "2026-12-16 11:56 128-me-cayo-la-ficha: listo (render sin Claude)",
-      "2026-12-16 11:56 Termina la producción (ok)."
+      "2026-12-16 11:56 Termina la producción (ok).",
+      "2026-12-16 22:56 Hay 23 videos listos (meta 10): no hace falta producir ahora.",
+      "2026-12-16 22:56 Arranca el carrusel (1 listos, meta 2).",
+      "`serie-cocina-1`: quedó **listo**. Es una recopilación de Mitos de cocina de 8 placas, armada con los chequeos de los reels 011, 082, 085, 091 y 125, ninguno incluido antes en otro carrusel. El control del render dio LISTO y en `hoja.png` n",
+      "Uso: 19 pasos · 41,234 tokens nuevos · 458,484 de caché · 4,214 escritos · equivale a US$ 0.25 de API",
+      "2026-12-16 22:57 Termina el carrusel (ok; quedan 2 listos)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -140,7 +144,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-15T04:55",
-     "hace": "hace 41 h",
+     "hace": "hace 42 h",
      "detalle": [
       "11/12 00:47 Termina Vera (ok).",
       "15/12 04:54 Arranca Vera (referentes).",
@@ -170,7 +174,7 @@
      "estado": "ok",
      "resumen": "Revisión radar (segunda pasada). Dos búsquedas web (alerta SMN y calor/tendencias): nada verificable fechado de hoy (resultados de 2024/2025, México, o alertas ",
      "cuando": "2026-12-16T18:52",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "14/12 00:00 |Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente es Perfil 1-dic; el resto de 2025/principios de 2026). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049); (b) final Copa Argentina Boca-Platense -> deportes, sin \"¿por qué?\"; (c) Presupuesto 2027, inflación CABA, Senado/rectores -> política/economía, no encajan. Sigue la cola normal.",
       "16/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente: alertas naranjas por tormentas del 13-14 dic, con mejora desde el 15; el resto de 2024/2025). SIN tema nuevo. Descartados: (a) tormentas del 13-14 dic en el norte y Litoral (más de 48 h, regional; tormenta/granizo ya cubiertos 005/024/018/004); (b) calor de fin de año/31-dic (notas de 2025, futuro); (c) política/economía -> no encajan. Sigue la cola normal.",
@@ -380,23 +384,24 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "1 listo(s) para las 16:00.",
-     "cuando": "2026-12-16T21:41",
-     "hace": "hace 1 h",
+     "resumen": "2 listo(s) para las 16:00.",
+     "cuando": "2026-12-16T22:57",
+     "hace": "recién",
      "detalle": [
-      "2026-12-06 00:12 serie-argentina-1: listo control OK",
       "2026-12-06 00:13 serie-argentina-1: listo control OK",
       "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/",
       "2026-12-06 23:55 serie-casa-2: apartado texto demasiado largo (91 > 90): \"Mandáselo a ese que calienta el guiso en…\"",
       "2026-12-06 23:56 serie-casa-2: listo control OK",
-      "2026-12-16 21:41 serie-argentina-1: publicado https://www.instagram.com/p/DhB6fb_j4l9/"
+      "2026-12-16 21:41 serie-argentina-1: publicado https://www.instagram.com/p/DhB6fb_j4l9/",
+      "2026-12-16 22:57 serie-cocina-1: listo control OK"
      ],
      "tareas": [
-      "serie-casa-2"
+      "serie-casa-2",
+      "serie-cocina-1"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "10b66f0c49b3"
+     "firma": "6791e873e9cc"
     },
     {
      "id": "comentarios",
@@ -487,7 +492,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T22:49",
+     "cuando": "2026-12-16T22:57",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -658,7 +663,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar: la búsqueda (NWS winter storm warning 16/12/2026) solo devolvió notas de 2025/ene. 2026 y páginas del NWS sin fecha. Descartados: (1) ",
      "cuando": "2026-12-16T18:53",
-     "hace": "hace 3 h",
+     "hace": "hace 4 h",
      "detalle": [
       "15/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 15/12, tendencias) solo devolvió notas de 2025/ene. 2026 y agregadores sin fecha. Descartados: (1) tormenta de mitad de diciembre (lluvia/inundación en el Este, nieve en el Medio Oeste): titular sin boletín oficial fechado y con riesgo de daños; (2) tornado EF-0 de Michigan en diciembre: regional, sin fuente oficial del día; (3) tendencias (Bad Bunny TIME, Heisman, Tesla/SpaceX, bolsa): entretenimiento/deportes/negocios. Sin tema nuevo.",
       "16/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 16/12, tendencias/ciencia de diciembre 2026) solo devolvió notas de 2018/2023/2025, página del NWS sin fecha y archivos de Live Science de dic. 2025. Descartados: (1) tormenta invernal: sin boletín oficial fechado; (2) tendencias de ciencia (resumen del año de Science News, IA/matemática): retrospectiva sin ángulo de guardar/comentar; (3) Geminidas: ya producido (en-098). Sin tema nuevo.",
@@ -936,7 +941,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-16T22:49",
+     "cuando": "2026-12-16T22:57",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
