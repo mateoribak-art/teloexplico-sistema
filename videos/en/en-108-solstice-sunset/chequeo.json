@@ -1,0 +1,78 @@
+{
+  "veredicto": "rechazado",
+  "motivo": "Segunda pasada. Las correcciones de alcance funcionan: 'most of the Lower 48 / early to mid December' y 'the farther north, the closer to the solstice' coinciden con USNO (a 40 N earliest sunset ~Dec 8, latest sunrise ~Jan 5; 'the range of these dates is wider at lower latitudes and narrower at higher latitudes') y con Fox Weather ('much of the U.S.' earliest sunsets two weeks or more before the solstice; Key West cerca de Thanksgiving; Anchorage ~Dec 16-17, Seattle ~una semana antes). Solsticio lunes 21/12/2026 3:50 p.m. EST confirmado (Fox 5, Old Farmer's Almanac, Star Walk, NBC Chicago 2:50 p.m. CST, RMG 8:50 pm GMT). UNICO problema restante, por la regla 'cifras solo verificadas': el caption dice 'In December the sun's noon drifts about 30 seconds later each day'. USNO solo respalda 'by up to a half minute' (ejemplo concreto: 15 dic vs 14 dic ~medio minuto); a principios de diciembre el corrimiento diario es menor (~20 s), asi que 'about 30 seconds each day' en todo diciembre es precision inflada. Correccion minima en el caption: 'drifts later each day, by up to half a minute (U.S. Naval Observatory)'. El guion (frases) no trae cifra de segundos y queda bien. Con ese ajuste, aprobado. Nota menor no bloqueante: 'most of the Lower 48' deja afuera el extremo sur (Florida/sur de Texas, finales de noviembre) y esta bien cubierto por el hedge 'most'.",
+  "afirmaciones": [
+    {
+      "texto": "Monday is the shortest day of the year (winter solstice Mon Dec 21, 2026; Dec 21 en la regla guardable)",
+      "fuente": "Fox 5 / Fox 29 (3:50 p.m. EST), Old Farmer's Almanac, Star Walk (20:50 GMT), NBC Chicago (2:50 p.m. CST), Royal Museums Greenwich (8:50 pm GMT). Farmers' Almanac 10:50 a.m. EST es atipico y contradice su propio UTC; la fecha coincide igual.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Most U.S. sunsets are already getting later (frase 1 / caption: 'for most of the U.S. sunsets are already getting later')",
+      "fuente": "USNO rs_solstices (40 N earliest sunset ~Dec 8; mas cerca del solsticio al norte); Fox Weather ('much of the U.S.' earliest sunsets 2+ semanas antes del solsticio); Anchorage ~Dec 16-17 (Farmers' Almanac/StarDate, aprox.), por lo que a hoy 18/12 incluso Alaska ya paso la fecha. 'Most' es el hedge correcto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "For most of the Lower forty-eight, the earliest sunset came in early to mid December.",
+      "fuente": "USNO (40 N ~Dec 8); Fox Weather (mayor parte de EE. UU. 2+ semanas antes del solsticio, o sea ~7 dic o antes; Seattle/norte a mediados de dic); NBC Chicago (sunsets empiezan a atrasarse 'second week of December'). Excepcion sur (Key West/Florida ~Thanksgiving) queda cubierta por 'most'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Earliest sunset early to mid December (caption y regla guardable)",
+      "fuente": "Idem anterior; USNO y Fox Weather.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Clocks run on an even twenty-four hours. The sun doesn't. (caption: the sun's day isn't exactly even)",
+      "fuente": "USNO: dias solares de mediados de noviembre a principios de febrero son 'longer than 24 hours by anywhere from a few seconds to a half minute'; ecuacion del tiempo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In December, the sun's noon slides a little later every day. (frase 4)",
+      "fuente": "USNO: el efecto del reloj retrasa por igual salida, transito (mediodia solar) y puesta de sol; el sol 'runs slow compared to clock time' en esa epoca.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In December the sun's noon drifts about 30 seconds later each day (caption)",
+      "fuente": "USNO: 'by up to a half minute' de un dia al siguiente; ejemplo 15 dic vs 14 dic ~medio minuto. No respalda 'about 30 seconds' como valor de todo diciembre (a principios de mes es menor).",
+      "estado": "dudosa",
+      "matiz_ok": false
+    },
+    {
+      "texto": "That pushes sunsets later, even while daylight keeps shrinking until Monday.",
+      "fuente": "USNO rs_solstices: el efecto del reloj retrasa los eventos solares y a principios de diciembre domina sobre el cambio geometrico en la puesta; la duracion del dia sigue bajando hasta el solsticio.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And sunrises keep getting later until early January. / The same drift keeps sunrises getting later into early January",
+      "fuente": "USNO (40 N latest sunrise ~Jan 5); NBC Chicago ('sunrises will continue getting later into early January'). Hacia el sur es mas tarde (ecuador ~Feb 11), pero para el Lower 48 'early January' es correcto.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: the farther north you are, the closer it lands to the solstice. (frase 7 / caption)",
+      "fuente": "USNO: 'The range of these dates is wider at lower latitudes and narrower at higher latitudes'; ecuador ~Nov 2 vs 40 N ~Dec 8; Key West ~Thanksgiving vs Anchorage ~Dec 16-17.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "USNO example at 40 N: earliest sunset around Dec 8, latest sunrise around Jan 5 (caption)",
+      "fuente": "U.S. Naval Observatory, Sunrise and Sunset Times Near the Solstices (aa.usno.navy.mil/faq/rs_solstices): 'earliest sunset occurs around December 8 each year, and latest sunrise occurs around January 5'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Atribucion 'Sources: U.S. Naval Observatory (aa.usno.navy.mil, \"Sunrise and Sunset Times Near the Solstices\")'",
+      "fuente": "Pagina USNO abierta y leida directamente; titulo y URL coinciden. (timeanddate figura solo en 'fuentes' internas del guion, no en el caption; no pude abrir su URL, no se usa para ninguna cifra.)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Monday is the shortest day, but your sunsets are already getting later",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "actualidad con paradoja en 2da persona + regla guardable de 3 fechas + pregunta con un numero",
+  "pilar": "actualidad / cielo",
+  "destinatario": "se lo manda alguien que se quejo de que oscurece temprano a un amigo que dice que el invierno ya casi termina",
+  "interaccion": {
+    "guardar": "Earliest sunset early December, shortest day Dec 21, latest sunrise early January.",
+    "comentar": "What time does the sun set where you are tonight?"
+  },
+  "fuentes": [
+    "U.S. Naval Observatory, Sunrise and Sunset Times Near the Solstices (aa.usno.navy.mil/faq/rs_solstices): the equation of time and the Sun's declination set the timing; at 40 N the earliest sunset is around Dec 8 and the latest sunrise around Jan 5",
+    "timeanddate.com, Why Isn't the Year's Earliest Sunset on the Winter Solstice?: dates depend on latitude",
+    "Winter solstice 2026: Monday Dec 21, 3:50 p.m. EST (Fox 5, NBC Chicago, Almanac, 2026 explainers)"
+  ],
+  "frases": [
+    {"texto": "Monday is the shortest day, but most U.S. sunsets are already getting later.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "For most of the Lower forty-eight, the earliest sunset came in early to mid December.", "estilo": "Clear, a little surprised."},
+    {"texto": "Clocks run on an even twenty-four hours. The sun doesn't.", "estilo": "Confident, punchy."},
+    {"texto": "In December, the sun's noon slides a little later every day.", "estilo": "Curious, steady."},
+    {"texto": "That pushes sunsets later, even while daylight keeps shrinking until Monday.", "estilo": "Clear, explaining."},
+    {"texto": "And sunrises keep getting later until early January.", "estilo": "Matter of fact, a little wry."},
+    {"texto": "Heads up: the farther north you are, the closer it lands to the solstice.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: earliest sunset early to mid December, shortest day the twenty-first, latest sunrise early January.", "estilo": "Clear, steady, helpful."},
+    {"texto": "What time does the sun set where you are tonight?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the friend who says winter is almost over.", "estilo": "Playful and funny."}
+  ]
+}

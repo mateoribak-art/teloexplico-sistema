@@ -267,3 +267,17 @@ Uso: 7 pasos · 18,226 tokens nuevos · 116,855 de caché · 912 escritos · equ
 No produje ningún video. Las búsquedas de clima y tendencias solo devolvieron notas de 2025, páginas sin fecha y snapshots de Google Trends sin fecha, así que no hubo ningún tema verificable de hoy. Anoté los descartados en `videos/en/radar.log`.
 Uso: 8 pasos · 20,534 tokens nuevos · 119,792 de caché · 911 escritos · equivale a US$ 0.13 de API
 2026-12-17 15:34 Termina el radar (ok).
+2026-12-18 15:16 Arranca el radar.
+Elegí el tema del solsticio de invierno (lunes 21/12), pero el video quedó **apartado**: el chequeo de datos lo rechazó dos veces y no sale hoy.
+
+- **Tema:** el día más corto del año no trae el atardecer más temprano. Según el U.S. Naval Observatory, a 40°N ese atardecer cae cerca del 8/12 y el amanecer más tardío cerca del 5/1.
+- **Por qué se rechazó:**
+  - La primera vez, el guion generalizaba «principios de diciembre» a todo EE. UU. Lo corregí a «most of the Lower 48 / early to mid December».
+  - La segunda vez, el caption decía «30 segundos por día» y el Observatorio solo respalda «hasta medio minuto». Ya lo corregí.
+- **Por qué no lo rescaté:** la regla dice que un segundo rechazo aparta el video, y `chequeo.json` no lo puedo escribir yo. Un tercer chequeo es lo único que falta para aprobarlo.
+- **Qué quedó hecho:** `guion.json`, `caption.txt` y `Video.tsx` con textos en pantalla ya alineados al guion, y la composición registrada en `Root.tsx`. No pedí la voz, así que no se gastó cuota de Gemini, y no corrí `tsc`.
+- **Para rescatarlo:** un tercer chequeo; si aprueba, siguen voz, `tsc`, cuadros y estado `render`. El tema vence el lunes 21/12. Dejé el detalle en `videos/en/produccion.log` y `videos/en/radar.log`.
+
+Decisión: radar con tema (solsticio, slug `en-108-solstice-sunset`), pero apartado por chequeo rechazado dos veces; no hay video nuevo en cola hoy.
+Uso: 9 pasos · 5,674 tokens nuevos · 545,720 de caché · 3,294 escritos · equivale a US$ 1.03 de API
+2026-12-18 15:19 Termina el radar (ok).

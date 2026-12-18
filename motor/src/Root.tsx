@@ -185,7 +185,8 @@ import { ShavingThickerEn107, DURACION as DUR_EN107, FPS as FPS_EN107, PortadaEn
 import { DURACION as DUR_EN102,FPS as FPS_EN102, SneakersTennisEn102, PortadaEn102 } from "./videos/en-102-sneakers-tennis/Video";
 import { DURACION as DUR_EN105, FPS as FPS_EN105, FireflyBugEn105, PortadaEn105 } from "./videos/en-105-firefly-bug/Video";
 import { DURACION as DUR_EN097,FPS as FPS_EN097, PremiumEn097, PortadaEn097 } from "./videos/en-097-premium-gas/Video";
-import { DURACION as DUR_EN098, FPS as FPS_EN098, GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
+import { DURACION as DUR_EN108, FPS as FPS_EN108, SolsticeEn108, PortadaEn108 } from "./videos/en-108-solstice-sunset/Video";
+import { DURACION as DUR_EN098,FPS as FPS_EN098, GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -581,6 +582,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-106-dim-light-reading" component={PortadaEn106} width={ANCHO} height={ALTO} />
         <Composition id="hen-107-shaving-thicker" component={ShavingThickerEn107} durationInFrames={DUR_EN107} fps={FPS_EN107} width={ANCHO} height={ALTO} />
         <Still id="pen-107-shaving-thicker" component={PortadaEn107} width={ANCHO} height={ALTO} />
+        <Composition id="hen-108-solstice-sunset" component={SolsticeEn108} durationInFrames={DUR_EN108} fps={FPS_EN108} width={ANCHO} height={ALTO} />
+        <Still id="pen-108-solstice-sunset" component={PortadaEn108} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />
