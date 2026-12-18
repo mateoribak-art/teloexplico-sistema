@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:19",
+ "actualizado": "2026-12-18T03:30",
  "oficinas": [
   {
    "clave": "es",
@@ -110,24 +110,19 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-17T22:02",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-17T07:36",
+     "hace": "hace 19 h",
      "detalle": [
       "Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API",
+      "2026-12-17 07:19 Arranca la producción (23 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
+      "- **Listo para render:** `130-quilombo-origen` (el origen africano de \"quilombo\"). Pasó el chequeo en el rescate, con la voz y las escenas 3D hechas. Quedó en estado `render` y `producir.py` lo renderiza al terminar el turno. Interacción: c",
       "- **Apartado:** `129-pan-heladera`. El chequeo lo rechazó 2 veces: \"en el freezer la miga casi no cambió\" estaba dicho como hecho, y \"un solo tipo de pan\" y \"cortado\" no tenían fuente. Pasé a otro tema porque ya había 23 o más videos listos",
       "- **Seguidores (anotado en `produccion.log`):** 1289 al 2026-12-17, +0.3 por día en los últimos 7 días, hacen falta +265.1 por día para llegar a 5000 el 2026-12-31. Vamos atrás, así que elegí un formato de debate y de identidad argentina.",
       "El 130 pasó recién en el tercer chequeo. Los dos primeros lo rechazaron: el primero por atribuir \"kimbundu\" a la RAE sin matiz, el segundo por el campo `titulo` y `regla_guardable`. Lo aparté y lo rescaté en esta misma corrida con un solo i",
       "Uso: 12 pasos · 8,248 tokens nuevos · 1,382,935 de caché · 1,914 escritos · equivale a US$ 2.35 de API",
       "2026-12-17 07:28 Render de 130-quilombo-origen (sin Claude).",
       "2026-12-17 07:36 130-quilombo-origen: listo (render sin Claude)",
-      "2026-12-17 07:36 Termina la producción (ok).",
-      "2026-12-17 22:01 Hay 22 videos listos (meta 10): no hace falta producir ahora.",
-      "2026-12-17 22:01 Arranca el carrusel (1 listos, meta 2).",
-      "`quemadura-manteca`: quedó listo (8 placas, el control pasó, `hoja.png` revisada sin textos pisados ni cortados).",
-      "Salió del reel 093-quemadura-manteca. No tenía carrusel y su chequeo estaba aprobado. Todos los datos son verificados y vienen de NHS y UNICEF.",
-      "Anoté la corrida en `videos/produccion.log`. No publiqué nada.",
-      "Uso: 17 pasos · 32,798 tokens nuevos · 300,382 de caché · 3,469 escritos · equivale a US$ 0.20 de API",
-      "2026-12-17 22:02 Termina el carrusel (ok; quedan 2 listos)."
+      "2026-12-17 07:36 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -391,24 +386,23 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-17T22:02",
-     "hace": "hace 5 h",
+     "resumen": "1 listo(s) para las 16:00.",
+     "cuando": "2026-12-17T19:38",
+     "hace": "hace 7 h",
      "detalle": [
+      "2026-12-06 21:48 serie-ciencia-1: publicado https://www.instagram.com/p/DgoLZLCjliM/",
       "2026-12-06 23:55 serie-casa-2: apartado texto demasiado largo (91 > 90): \"Mandáselo a ese que calienta el guiso en…\"",
       "2026-12-06 23:56 serie-casa-2: listo control OK",
       "2026-12-16 21:41 serie-argentina-1: publicado https://www.instagram.com/p/DhB6fb_j4l9/",
       "2026-12-16 22:57 serie-cocina-1: listo control OK",
-      "2026-12-17 19:38 serie-casa-2: publicado https://www.instagram.com/p/DhERQ5FD1qg/",
-      "2026-12-17 22:02 quemadura-manteca: listo control OK"
+      "2026-12-17 19:38 serie-casa-2: publicado https://www.instagram.com/p/DhERQ5FD1qg/"
      ],
      "tareas": [
-      "serie-cocina-1",
-      "quemadura-manteca"
+      "serie-cocina-1"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6791e873e9cc"
+     "firma": "10b66f0c49b3"
     },
     {
      "id": "comentarios",
@@ -464,25 +458,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "18/12: 1289 seguidores",
-     "cuando": "2026-12-18T02:07",
-     "hace": "hace 1 h",
+     "resumen": "17/12: 1289 seguidores",
+     "cuando": "2026-12-17T02:41",
+     "hace": "hace 24 h",
      "detalle": [
+      "14/12: 1288 seguidores",
       "15/12: 1288 seguidores",
       "16/12: 1288 seguidores",
-      "17/12: 1289 seguidores",
-      "18/12: 1289 seguidores"
+      "17/12: 1289 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.545 vistas · 7709 enviados · 3628 ♥",
-      "026-mediodia-hora-corrida: 161.560 vistas · 508 enviados · 2933 ♥",
-      "059-pibe-chango-guri: 87.323 vistas · 519 enviados · 5845 ♥",
-      "007-bts-13-anios: 30.877 vistas · 623 enviados · 3134 ♥",
+      "001-heladera: 167.541 vistas · 7709 enviados · 3629 ♥",
+      "026-mediodia-hora-corrida: 161.547 vistas · 508 enviados · 2933 ♥",
+      "059-pibe-chango-guri: 87.129 vistas · 518 enviados · 5827 ♥",
+      "007-bts-13-anios: 30.869 vistas · 623 enviados · 3133 ♥",
       "006-army-bomb: 8.744 vistas · 55 enviados · 580 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "a5c64fbd9401"
+     "firma": "95167da0ae2b"
     },
     {
      "id": "vigilante",
@@ -499,7 +493,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-18T03:19",
+     "cuando": "2026-12-18T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -878,7 +872,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-17T18:28",
-     "hace": "hace 8 h",
+     "hace": "hace 9 h",
      "detalle": [
       "26/11 22:09 Termina la respuesta de comentarios (ok).",
       "01/12 04:54 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -911,14 +905,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "18/12: 6 seguidores",
-     "cuando": "2026-12-18T02:08",
-     "hace": "hace 1 h",
+     "resumen": "17/12: 6 seguidores",
+     "cuando": "2026-12-17T02:41",
+     "hace": "hace 24 h",
      "detalle": [
+      "14/12: 6 seguidores",
       "15/12: 6 seguidores",
       "16/12: 6 seguidores",
-      "17/12: 6 seguidores",
-      "18/12: 6 seguidores"
+      "17/12: 6 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
@@ -929,7 +923,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "1484ed526f53"
+     "firma": "78c0d6249288"
     },
     {
      "id": "vigilante",
@@ -946,7 +940,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-18T03:19",
+     "cuando": "2026-12-18T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
