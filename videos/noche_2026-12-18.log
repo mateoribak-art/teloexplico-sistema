@@ -1,0 +1,9 @@
+2026-12-18 06:57 Arranca la producción (22 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+Resumen:
+- **Listo para render:** `129-pan-heladera`, rescatado del chequeo rechazado. Saqué las afirmaciones que no se pudieron verificar, el chequeo de un subagente aparte lo aprobó (9 afirmaciones verificadas), la voz salió de 34,7 s y 108/108 palabras, y `tsc` dio OK. Falta el render, que corre `producir.py` esta noche; el control y el paso a `listo` ocurren después de ese render.
+- **Apartados sin cambios:** 113 y 116 ya gastaron su único intento. 038, 042, 044, 051, 083 y 005 no están por chequeo rechazado.
+- **Segundo video no producido:** hay más de 10 listos en cola (unos 24). El ritmo de seguidores (+0.1 por día, hace falta +285.5) quedó anotado tal cual en `produccion.log`.
+Uso: 29 pasos · 30,849 tokens nuevos · 1,588,598 de caché · 8,825 escritos · equivale a US$ 0.84 de API
+2026-12-18 07:02 Render de 129-pan-heladera (sin Claude).
+2026-12-18 07:17 129-pan-heladera: listo (render sin Claude)
+2026-12-18 07:17 Termina la producción (ok).

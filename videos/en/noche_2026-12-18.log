@@ -1,0 +1,8 @@
+2026-12-18 07:17 Arranca la producción (27 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `en-107-shaving-thicker` ("Your dad was wrong #7": afeitarse no hace el pelo más grueso, adaptado de `074-afeitar-pelo-grueso`). El chequeo lo rechazó la primera vez por dos atribuciones sin respaldo; las corregí y quedó aprobado en el segundo intento. La voz dura 32,8 s (106 palabras) y `tlx tsc` pasó. Está en estado `render`, así que `producir.py` hace el render, el control y el paso a `listo`. No rendericé ni verifiqué el video terminado.
+- **Apartados:** ninguno por "chequeo rechazado", así que no había nada que rescatar. El radar del 18/12 no encontró tema del momento.
+- **Seguidores (anotado tal cual en `videos/en/produccion.log`):** 6 al 2026-12-18, ritmo de los últimos 7 días +0.0 por día, hacen falta +76.5 por día para 1000 el 2026-12-31. Elegí la serie papa con una pregunta de una palabra, que es el formato indicado para cuando vamos atrás.
+Uso: 23 pasos · 13,283 tokens nuevos · 1,147,031 de caché · 5,072 escritos · equivale a US$ 1.27 de API
+2026-12-18 07:23 Render de en-107-shaving-thicker (sin Claude).
+2026-12-18 07:29 en-107-shaving-thicker: listo (render sin Claude)
+2026-12-18 07:29 Termina la producción (ok).

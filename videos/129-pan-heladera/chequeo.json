@@ -1,63 +1,61 @@
 {
-  "veredicto": "rechazado",
-  "motivo": "No hay afirmaciones falsas ni de seguridad alimentaria, pero la frase 4 del guion ('En el freezer, en cambio, la miga casi no cambió') se presenta como hecho y la fuente no la respalda tal cual: el resumen de Aguirre et al. dice que a -18 °C solo crecen los cristales ya existentes (no se forman nuevos) y que la actividad de agua queda casi constante 23 días; no dice que la miga casi no cambió ni mide dureza en esos términos. Es una afirmación dudosa dicha como segura (el caption sí la redacta bien). Además, 'con un solo tipo de pan' no pudo verificarse (solo se accedió al resumen en AGRIS; el texto completo no estaba disponible) y 'cortado' no tiene respaldo en el estudio. Arreglo mínimo: frase 4 -> 'En el freezer, en cambio, no se formaron cristales nuevos en la miga.'; verificar o suavizar 'un solo tipo de pan' (p. ej. 'fue un estudio de laboratorio'); 'cortado' dejarlo como consejo práctico sin atribuirlo al estudio, o sacarlo. El consejo 'al freezer el pan que no vas a comer pronto' queda razonablemente respaldado por lo verificado (a -18 °C no hay cristales nuevos y la actividad de agua es casi constante 23 días, vs. retrogradación más rápida a 4 °C), siempre que se presente como consejo de conservación derivado de un estudio de laboratorio y no como medición directa de dureza ni comparación con panera.",
-  "fuentes_abiertas": [
-    "https://agris.fao.org/search/en/records/65df4ed90f3e94b9e5d73a52 (resumen: Aguirre, Osella, Carrara, Sánchez, Buera. 'Effect of storage temperature on starch retrogradation of bread staling'. Starch/Stärke 63(9):587-593, 2011, DOI 10.1002/star.201100023)"
-  ],
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.1002/star.201100023) y fuentes secundarias coherentes. No hay afirmaciones probables, dudosas ni falsas. No hay cifras ni afirmaciones de salud, seguridad o plata sin verificar. El alcance del estudio (laboratorio, no tu cocina) ya está aclarado en el guion y el caption.",
   "afirmaciones": [
     {
-      "texto": "Guardás el pan en la heladera para que dure, y lo estás poniendo duro. (guion f1 / caption)",
-      "fuente": "Aguirre et al. 2011 (AGRIS): retrogradación más rápida a 4 °C entre las condiciones estudiadas (25, 4, -18 °C)",
+      "texto": "Guardás el pan en la heladera para que dure, y lo estás poniendo duro.",
+      "fuente": "Aguirre et al. 2011 (https://agris.fao.org/search/en/records/65df4ed90f3e94b9e5d73a52): a 4 °C la retrogradación es la más alta de las condiciones estudiadas. Coincide con Quadram Institute (https://quadram.ac.uk/blogs/what-is-the-best-way-to-store-bread/): a 3-5 °C el pan se endurece más rápido que en freezer o a temperatura ambiente.",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Cuando el pan se enfría, el almidón de la miga se reacomoda y se vuelve firme.",
-      "fuente": "Aguirre et al. 2011: recristalización del almidón (patrón B, pico 17,4°) asociada al envejecimiento del pan. Matiz menor: el endurecimiento también ocurre a 25 °C (más lento); la frase sugiere que solo ocurre al enfriar",
-      "estado": "probable",
+      "texto": "Con el tiempo, el almidón de la miga se reacomoda y se vuelve firme, y el frío lo acelera.",
+      "fuente": "Aguirre et al. 2011 (retrogradación del almidón como causa del envejecimiento del pan, cristales tipo B por difracción de rayos X); The Complexities of Bread Staling (IUFoST, https://iufost.org/iufostold/wp-content/uploads/2017/04/66-The-Complexities-of-Bread-Staling.pdf): la refrigeración por encima de 0 °C promueve la retrogradación. 'El frío' se refiere al rango de heladera, y la frase siguiente lo precisa.",
+      "estado": "verificada",
       "matiz_ok": true
     },
     {
       "texto": "Ese proceso va más rápido a unos cuatro grados, justo la temperatura de la heladera.",
-      "fuente": "Aguirre et al. 2011 (AGRIS): 'retrogradation is fastest at 4 °C' entre las temperaturas ensayadas. Heladera ~4 °C es común, no una cifra oficial fija",
+      "fuente": "Aguirre et al. 2011, abstract (https://agris.fao.org/search/en/records/65df4ed90f3e94b9e5d73a52): 'At 4°C the rate of starch retrogradation is the highest for the studied conditions'. La heladera doméstica ronda 4 °C. 'Unos cuatro grados' es aproximación correcta, sin falsa precisión.",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "En el freezer, en cambio, la miga casi no cambió en el laboratorio.",
-      "fuente": "Aguirre et al. 2011 (AGRIS): a -18 °C solo crecen cristales existentes y no se forman nuevos; actividad de agua casi constante 23 días. 'La miga casi no cambió' es una paráfrasis más fuerte que lo informado (los cristales existentes siguen creciendo)",
-      "estado": "dudosa",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Ojo: fue un estudio de laboratorio con un solo tipo de pan.",
-      "fuente": "Aguirre et al. 2011: estudio de laboratorio confirmado; 'un solo tipo de pan' no se pudo confirmar (resumen no detalla el pan; texto completo no accesible)",
-      "estado": "dudosa",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Guardalo: el pan que no vas a comer pronto, cortado, al freezer. (guion f6 / caption / regla_guardable)",
-      "fuente": "Consejo de conservación de calidad (no de seguridad). Freezer respaldado por Aguirre et al. 2011 (-18 °C: sin cristales nuevos, aw casi constante 23 días). 'Cortado' sin fuente primaria (consejo práctico)",
-      "estado": "probable",
-      "matiz_ok": false
-    },
-    {
-      "texto": "Un estudio de 2011 (Starch/Stärke) comparó 25, 4 y -18 °C: el proceso fue más rápido a 4 °C, la temperatura de la heladera. (caption)",
-      "fuente": "Aguirre et al. 2011, Starch/Stärke 63(9):587-593 (AGRIS)",
+      "texto": "En el freezer, en cambio, en el laboratorio no se formaron cristales nuevos en la miga.",
+      "fuente": "Aguirre et al. 2011, abstract: a -18 °C solo ocurre crecimiento de cristales existentes, mientras que a 25 y 4 °C también se forman cristales nuevos. La frase queda acotada a 'en el laboratorio' y a 'cristales nuevos', así que no afirma que el freezer frene todo el endurecimiento. Sin esa precisión sería engañosa, pero la tiene.",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "En el freezer (-18 °C) no se formaron cristales nuevos en la miga. (caption)",
-      "fuente": "Aguirre et al. 2011 (AGRIS): a -18 °C solo crecen cristales existentes",
+      "texto": "Ojo: fue un estudio de laboratorio, no una prueba en tu cocina.",
+      "fuente": "Aguirre et al. 2011: estudio de laboratorio con agua de actividad y difracción de rayos X (https://agris.fao.org/search/en/records/65df4ed90f3e94b9e5d73a52). Es un matiz de alcance, correcto.",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Fuentes: Aguirre et al., Starch/Stärke 63(9), 2011, efecto de la temperatura de almacenamiento sobre la retrogradación del almidón del pan. (caption / guion fuentes)",
-      "fuente": "AGRIS FAO 65df4ed90f3e94b9e5d73a52; DOI 10.1002/star.201100023; autores y volumen/páginas coinciden",
+      "texto": "Guardalo: el pan que no vas a comer pronto, al freezer.",
+      "fuente": "Consejo práctico coherente con el estudio y con la guía citada por Futura-Sciences (https://www.futura-sciences.com/en/say-goodbye-to-stale-bread-the-one-place-in-your-kitchen-where-it-goes-stale-c1_901969/): temperatura ambiente para el corto plazo y freezer para el largo plazo. No es una cifra ni un riesgo de salud.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Un estudio de 2011 (Starch/Stärke) comparó 25, 4 y -18 °C: el proceso fue más rápido a 4 °C, la temperatura de la heladera.",
+      "fuente": "Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.1002/star.201100023 (https://bibliotecadigital.exactas.uba.ar/collection/paper/document/paper_00389056_v63_n9_p587_Aguirre). Revista, año, volumen, páginas y las tres temperaturas coinciden con el registro.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) En el freezer (-18 °C) no se formaron cristales nuevos en la miga.",
+      "fuente": "Aguirre et al. 2011, abstract (ver arriba). La frase siguiente del caption ('fue un estudio de laboratorio, no una prueba en tu cocina') mantiene el alcance.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "(caption) Fuentes: Aguirre et al., Starch/Stärke 63(9), 2011, efecto de la temperatura de almacenamiento sobre la retrogradación del almidón del pan.",
+      "fuente": "Título real: 'Effect of storage temperature on starch retrogradation of bread staling' (https://zendy.io/title/10.1002/star.201100023). La atribución es correcta.",
       "estado": "verificada",
       "matiz_ok": true
     }
-  ]
+  ],
+  "observaciones": "Solo pude leer el abstract y registros bibliográficos, no el texto completo. Los hallazgos usados (4 °C más rápido, sin cristales nuevos a -18 °C) están en el abstract. Matiz opcional, no bloqueante: a -18 °C el estudio indica que sí hay crecimiento de cristales, solo más lento. La frase dice 'cristales nuevos', que es exacto."
 }

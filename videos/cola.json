@@ -4615,7 +4615,7 @@
  {
   "slug": "129-pan-heladera",
   "tema": "¿Guardar el pan en la heladera lo conserva? No: se pone duro más rápido (retrogradación del almidón); freezer para el resto",
-  "estado": "produccion",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -4636,6 +4636,16 @@
     "estado": "produccion",
     "cuando": "2026-12-17T14:16",
     "motivo": "guion corregido tras rechazo de Bea (frase del freezer, un solo tipo de pan, cortado)"
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-18T07:02",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-18T07:17",
+    "motivo": "render sin Claude"
    }
   ]
  },
