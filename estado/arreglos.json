@@ -1,5 +1,14 @@
 [
  {
+  "id": "10310648-en-chequeo",
+  "creado": "2026-10-31T06:49",
+  "estado": "fallo",
+  "firma": null,
+  "titulo": "Claude no pudo trabajar ahora",
+  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
+  "actualizado": "2026-10-31T06:49"
+ },
+ {
   "id": "10311311-en-chequeo",
   "creado": "2026-10-31T13:12",
   "estado": "fallo",
@@ -583,20 +592,17 @@
   "id": "12181814-en-chequeo",
   "creado": "2026-12-18T18:14",
   "empleado": "en/chequeo",
-  "firma": "913f7344f0c5",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Nueva York (@letmeexplain.us), Grace (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): en-108-solstice-sunset.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\nen-108-solstice-sunset: chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca\nRegistro:\nen-101-phone-at-pump: aprobado — Segunda revisión, leyendo directamente pei.org/?p=5605 y pei.org/resources/stop-static-campaign/ (ambas coinciden). Todas las afirmaciones f\nen-102-sneakers-tennis: aprobado — Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tenni\nen-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact\nen-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res\nen-105-firefly-bug: aprobado — Segunda revision con busqueda web. Todas las cifras coinciden con las fuentes: Harvard Dialect Survey q.65 (firefly 30.43%, lightning bug 29\nen-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en",
-  "actualizado": "2026-12-18T18:14"
- },
- {
-  "id": "12181814-en-voz",
-  "creado": "2026-12-18T18:14",
-  "empleado": "en/voz",
-  "firma": "756905ee767b",
-  "estado": "pedido",
-  "auto": true,
-  "problema": "En la oficina de Nueva York (@letmeexplain.us), Leo (Locutor) está en \"aviso\": La voz no coincidió con el guion en en-108-solstice-sunset.\nLo que sugiere la oficina: Suele ser un falso rechazo del control (91–92 %). Si lo querés publicar igual, pasalo a listo.\nTareas:\nen-108-solstice-sunset: chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca\n",
-  "actualizado": "2026-12-18T18:14"
+  "actualizado": "2026-12-18T18:35",
+  "titulo": "en-108 sigue sin voz ni render porque a esta máquina le falta numpy, pero el chequeo ya está aprobado.",
+  "resumen": "Volví a probar `tlx voz` y falla igual: a esta máquina de la nube le falta numpy, y TypeScript también. El tercer chequeo ya está aprobado y el video quedó en \"producción\" en `videos/en/cola.json`. En una máquina con las dependencias hay que correr voz, `tsc`, cuadros y render. Hay tiempo hasta el lunes 21/12, que es cuando vence el tema.",
+  "commit": "f882b1c6646ac37ac941d9962326150efbd98a70",
+  "archivos": [
+   "videos/en/cola.json",
+   "videos/en/en-108-solstice-sunset/chequeo.json",
+   "videos/en/produccion.log"
+  ]
  }
 ]
