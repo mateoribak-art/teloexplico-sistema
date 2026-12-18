@@ -1,6 +1,6 @@
 {
-  "veredicto": "rechazado",
-  "motivo": "Segunda pasada. Las correcciones de alcance funcionan: 'most of the Lower 48 / early to mid December' y 'the farther north, the closer to the solstice' coinciden con USNO (a 40 N earliest sunset ~Dec 8, latest sunrise ~Jan 5; 'the range of these dates is wider at lower latitudes and narrower at higher latitudes') y con Fox Weather ('much of the U.S.' earliest sunsets two weeks or more before the solstice; Key West cerca de Thanksgiving; Anchorage ~Dec 16-17, Seattle ~una semana antes). Solsticio lunes 21/12/2026 3:50 p.m. EST confirmado (Fox 5, Old Farmer's Almanac, Star Walk, NBC Chicago 2:50 p.m. CST, RMG 8:50 pm GMT). UNICO problema restante, por la regla 'cifras solo verificadas': el caption dice 'In December the sun's noon drifts about 30 seconds later each day'. USNO solo respalda 'by up to a half minute' (ejemplo concreto: 15 dic vs 14 dic ~medio minuto); a principios de diciembre el corrimiento diario es menor (~20 s), asi que 'about 30 seconds each day' en todo diciembre es precision inflada. Correccion minima en el caption: 'drifts later each day, by up to half a minute (U.S. Naval Observatory)'. El guion (frases) no trae cifra de segundos y queda bien. Con ese ajuste, aprobado. Nota menor no bloqueante: 'most of the Lower 48' deja afuera el extremo sur (Florida/sur de Texas, finales de noviembre) y esta bien cubierto por el hedge 'most'.",
+  "veredicto": "aprobado",
+  "motivo": "Tercera pasada (independiente, con busqueda web): aprobado. Caption corregido a 'by up to half a minute' (USNO, respaldado). Solsticio lun 21/12/2026 3:50 p.m. EST; USNO 40 N: atardecer mas temprano ~8 dic, amanecer mas tardio ~5 ene; 'early to mid December for most of the Lower 48' respaldado por EarthSky/StarDate/Fox Weather. Segunda pasada previa: Las correcciones de alcance funcionan: 'most of the Lower 48 / early to mid December' y 'the farther north, the closer to the solstice' coinciden con USNO (a 40 N earliest sunset ~Dec 8, latest sunrise ~Jan 5; 'the range of these dates is wider at lower latitudes and narrower at higher latitudes') y con Fox Weather ('much of the U.S.' earliest sunsets two weeks or more before the solstice; Key West cerca de Thanksgiving; Anchorage ~Dec 16-17, Seattle ~una semana antes). Solsticio lunes 21/12/2026 3:50 p.m. EST confirmado (Fox 5, Old Farmer's Almanac, Star Walk, NBC Chicago 2:50 p.m. CST, RMG 8:50 pm GMT). UNICO problema restante, por la regla 'cifras solo verificadas': el caption dice 'In December the sun's noon drifts about 30 seconds later each day'. USNO solo respalda 'by up to a half minute' (ejemplo concreto: 15 dic vs 14 dic ~medio minuto); a principios de diciembre el corrimiento diario es menor (~20 s), asi que 'about 30 seconds each day' en todo diciembre es precision inflada. Correccion minima en el caption: 'drifts later each day, by up to half a minute (U.S. Naval Observatory)'. El guion (frases) no trae cifra de segundos y queda bien. Con ese ajuste, aprobado. Nota menor no bloqueante: 'most of the Lower 48' deja afuera el extremo sur (Florida/sur de Texas, finales de noviembre) y esta bien cubierto por el hedge 'most'.",
   "afirmaciones": [
     {
       "texto": "Monday is the shortest day of the year (winter solstice Mon Dec 21, 2026; Dec 21 en la regla guardable)",
@@ -39,10 +39,10 @@
       "matiz_ok": true
     },
     {
-      "texto": "In December the sun's noon drifts about 30 seconds later each day (caption)",
-      "fuente": "USNO: 'by up to a half minute' de un dia al siguiente; ejemplo 15 dic vs 14 dic ~medio minuto. No respalda 'about 30 seconds' como valor de todo diciembre (a principios de mes es menor).",
-      "estado": "dudosa",
-      "matiz_ok": false
+      "texto": "In December the sun's noon drifts later each day, by up to half a minute (caption corregido)",
+      "fuente": "USNO: 'by up to a half minute' de un dia al siguiente.",
+      "estado": "verificada",
+      "matiz_ok": true
     },
     {
       "texto": "That pushes sunsets later, even while daylight keeps shrinking until Monday.",
