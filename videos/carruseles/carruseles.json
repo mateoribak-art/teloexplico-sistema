@@ -626,7 +626,7 @@
  },
  {
   "clave": "serie-cocina-1",
-  "estado": "listo",
+  "estado": "publicado",
   "origen": [
    "011-sal-agua-hierve",
    "082-microondas-vitaminas",
@@ -639,6 +639,11 @@
     "estado": "listo",
     "cuando": "2026-12-16T22:57",
     "motivo": "control OK"
+   },
+   {
+    "estado": "publicado",
+    "cuando": "2026-12-18T19:37",
+    "motivo": "https://www.instagram.com/p/DhG18MFiSfg/"
    }
   ]
  },
