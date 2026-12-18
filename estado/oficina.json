@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:19",
+ "actualizado": "2026-12-18T15:30",
  "oficinas": [
   {
    "clave": "es",
@@ -167,13 +167,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía",
-     "cuando": "2026-12-18T15:16",
-     "hace": "hace 3 min",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en",
+     "cuando": "2026-12-17T15:33",
+     "hace": "hace 23 h",
      "detalle": [
+      "16/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (lo más reciente: alertas naranjas por tormentas del 13-14 dic, con mejora desde el 15; el resto de 2024/2025). SIN tema nuevo. Descartados: (a) tormentas del 13-14 dic en el norte y Litoral (más de 48 h, regional; tormenta/granizo ya cubiertos 005/024/018/004); (b) calor de fin de año/31-dic (notas de 2025, futuro); (c) política/economía -> no encajan. Sigue la cola normal.",
       "16/12 00:00 | Revisión radar (segunda pasada). Dos búsquedas web (alerta SMN y calor/tendencias): nada verificable fechado de hoy (resultados de 2024/2025, México, o alertas del 14-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta del 14-dic (Tucumán/norte, más de 48 h, regional; ya cubiertos 005/024/018/004); (b) calor extremo/ola de calor (notas de 2025 o sin fecha; ya cubiertos 019/048/049/100); (c) Navidad/aguinaldo -> ya en cola (105/106/107). Sigue la cola normal.",
-      "17/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en 90 localidades (C5N, sin fecha visible; tormenta/granizo ya cubiertos 005/024/018/004); (b) alertas del 13-14 dic (más de 48 h, regionales); (c) calor de fin de año (notas de 2025, futuro; ya cubierto 019/048/049/100). Sigue la cola normal.",
-      "18/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía/política). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) Presupuesto 2027, inflación CABA, dólar, Senado/rectores, Mercosur -> política/economía, no encajan; (c) Colapinto/fútbol -> deportes, sin \"¿por qué?\". Sigue la cola normal."
+      "17/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en 90 localidades (C5N, sin fecha visible; tormenta/granizo ya cubiertos 005/024/018/004); (b) alertas del 13-14 dic (más de 48 h, regionales); (c) calor de fin de año (notas de 2025, futuro; ya cubierto 019/048/049/100). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -188,7 +188,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "9d60542b329f"
+     "firma": "73e35e543125"
     },
     {
      "id": "chequeo",
@@ -487,7 +487,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-18T15:19",
+     "cuando": "2026-12-18T15:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -590,13 +590,6 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-108-solstice-sunset",
-     "tema": "Shortest day isn't the earliest sunset (winter solstice Dec 21)",
-     "estado": "apartado",
-     "cuando": "2026-12-18T15:19",
-     "motivo": "chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca"
-    },
-    {
      "slug": "en-106-dim-light-reading",
      "tema": "Your dad was wrong #6: does reading in dim light ruin your eyes? (Harvard Health, AAO; papa; body)",
      "estado": "publicado",
@@ -629,7 +622,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-18T07:29",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "Uso: 23 pasos · 13,283 tokens nuevos · 1,147,031 de caché · 5,072 escritos · equivale a US$ 1.27 de API",
       "2026-12-18 07:17 Arranca la producción (27 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -661,24 +654,23 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer m",
-     "cuando": "2026-12-18T15:19",
-     "hace": "recién",
+     "resumen": "Pasada del radar: la búsqueda (NWS winter storm warning 18/12/2026) solo devolvió notas de 2025/ene.-feb. 2026; sin boletín fechado de hoy. Sin tema nuevo. Se p",
+     "cuando": "2026-12-18T00:00",
+     "hace": "hace 15 h",
      "detalle": [
+      "17/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 17/12/2026) solo devolvió notas de dic. 2025 y ene./feb. 2026 y páginas del NWS sin fecha. Sin boletín fechado de hoy. Sin tema nuevo.",
       "17/12 00:00 Segunda pasada del radar: la búsqueda (NWS tormenta invernal 17/12, tendencias) solo devolvió notas de dic. 2025, snapshots de Google Trends sin fecha (Boeing, volcano, federal holiday) y blogs genéricos. Descartados: (1) tormenta invernal: sin boletín oficial fechado; (2) tendencias sin fecha (Boeing stock, volcano): sin fuente verificable ni ángulo de guardar/comentar; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
-      "18/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 18/12/2026) solo devolvió notas de 2025/ene.-feb. 2026; sin boletín fechado de hoy. Sin tema nuevo. Se produce adaptado de 074-afeitar-pelo-grueso (en-107).",
-      "18/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer más tardío ~5/1). Ángulo guardar: 3 fechas; comentar: \"¿a qué hora se pone el sol donde estás?\". Búsqueda de tormenta invernal 18/12: sin boletín fechado (descartada). Slug: en-108-solstice-sunset (quedó apartado por el chequeo, ver produccion.log)."
+      "18/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 18/12/2026) solo devolvió notas de 2025/ene.-feb. 2026; sin boletín fechado de hoy. Sin tema nuevo. Se produce adaptado de 074-afeitar-pelo-grueso (en-107)."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
       "🔥 en-030-violent-games — Do violent video games make you violent? (APA 2020; GTA 6 just launched)",
       "🔥 en-031-gta-vice-city — GTA 6: Vice City = Miami? Which place did you spot? (adapted from 055)",
-      "🔥 en-098-geminids — Geminid meteor shower peak Dec 13-14: how to watch (NASA)",
-      "🔥 en-108-solstice-sunset — Shortest day isn't the earliest sunset (winter solstice Dec 21)"
+      "🔥 en-098-geminids — Geminid meteor shower peak Dec 13-14: how to watch (NASA)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "70cdfbff9d98"
+     "firma": "465997fd92f6"
     },
     {
      "id": "chequeo",
@@ -694,26 +686,24 @@
        "cuenta": "en"
       }
      },
-     "estado": "aviso",
-     "resumen": "Frenó 1 video(s): en-108-solstice-sunset.",
+     "estado": "ok",
+     "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-18T12:35",
      "hace": "hace 2 h",
      "detalle": [
+      "en-100-sub-hoagie-hero: aprobado — Todas las afirmaciones fácticas están verificadas contra fuentes de EE. UU. (Harvard Gazette 12/12/2002 sobre la encuesta de Bert Vaux; Phil",
       "en-101-phone-at-pump: aprobado — Segunda revisión, leyendo directamente pei.org/?p=5605 y pei.org/resources/stop-static-campaign/ (ambas coinciden). Todas las afirmaciones f",
       "en-102-sneakers-tennis: aprobado — Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tenni",
       "en-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact",
       "en-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res",
       "en-105-firefly-bug: aprobado — Segunda revision con busqueda web. Todas las cifras coinciden con las fuentes: Harvard Dialect Survey q.65 (firefly 30.43%, lightning bug 29",
       "en-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en H",
-      "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT",
-      "en-108-solstice-sunset: rechazado — Segunda pasada. Las correcciones de alcance funcionan: 'most of the Lower 48 / early to mid December' y 'the farther north, the closer to th"
+      "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT"
      ],
-     "tareas": [
-      "en-108-solstice-sunset: chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca"
-     ],
-     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "913f7344f0c5"
+     "firma": "7d1f5d89afa4"
     },
     {
      "id": "voz",
@@ -729,17 +719,15 @@
        "cuenta": "en"
       }
      },
-     "estado": "aviso",
-     "resumen": "La voz no coincidió con el guion en en-108-solstice-sunset.",
+     "estado": "ok",
+     "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-18T12:35",
      "hace": "hace 2 h",
      "detalle": [],
-     "tareas": [
-      "en-108-solstice-sunset: chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca"
-     ],
-     "arreglo": "Suele ser un falso rechazo del control (91–92 %). Si lo querés publicar igual, pasalo a listo.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "756905ee767b"
+     "firma": "c766d204df67"
     },
     {
      "id": "animador",
@@ -878,7 +866,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-17T18:28",
-     "hace": "hace 20 h",
+     "hace": "hace 21 h",
      "detalle": [
       "26/11 22:09 Termina la respuesta de comentarios (ok).",
       "01/12 04:54 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -944,17 +932,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: en-108-solstice-sunset — chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falt",
-     "cuando": "2026-12-18T15:19",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-18T15:30",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: en-108-solstice-sunset — chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falt"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "0fdcc942df78"
+     "solo": false,
+     "firma": "3e900f50565c"
     }
    ]
   }
