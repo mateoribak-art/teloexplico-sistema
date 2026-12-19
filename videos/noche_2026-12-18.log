@@ -7,3 +7,16 @@ Uso: 29 pasos · 30,849 tokens nuevos · 1,588,598 de caché · 8,825 escritos �
 2026-12-18 07:02 Render de 129-pan-heladera (sin Claude).
 2026-12-18 07:17 129-pan-heladera: listo (render sin Claude)
 2026-12-18 07:17 Termina la producción (ok).
+2026-12-18 21:55 Hay 21 videos listos (meta 10): no hace falta producir ahora.
+2026-12-18 21:55 Arranca el carrusel (1 listos, meta 2).
+`mediodia-hora-corrida`: apartado, sin renderizar, así que no sale a las 16:00.
+
+Elegí el reel `026-mediodia-hora-corrida`. Es el de más compartidos (508) que no tenía carrusel, y su chequeo está aprobado. Escribí `placas.json` (9 placas) y `caption.txt` con datos de su `chequeo.json`.
+
+El render falló dos veces:
+- **Primer intento:** `tlx carrusel` no pudo armar el bundle de Remotion. El error es un import de `kit/tiempos` y `kit/piezas`, y la salida venía cortada.
+- **Segundo intento:** chocó con `motor/.bundle-cuadros`, que quedó sin `index.html` tras la falla. No lo puedo borrar con los comandos permitidos.
+
+No hay placas JPG, ni `hoja.png`, ni control. Dejé una línea en `videos/produccion.log`. Hay que borrar esa carpeta a mano y volver a correr `./herramientas/tlx carrusel mediodia-hora-corrida`.
+Uso: 29 pasos · 43,183 tokens nuevos · 717,848 de caché · 6,746 escritos · equivale a US$ 0.31 de API
+2026-12-18 21:56 Termina el carrusel (ok; quedan 1 listos).

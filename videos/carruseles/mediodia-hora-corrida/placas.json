@@ -1,0 +1,10 @@
+{"origen": ["026-mediodia-hora-corrida"], "serie": "argentina en datos", "placas": [
+ {"tipo": "tapa", "arriba": "¿A qué hora es el mediodía en Argentina?", "grande": "es más tarde", "promesa": "deslizá y guardalo", "dibujo": [{"objeto": "Sol", "x": 540, "y": 1150, "s": 0.8}]},
+ {"tipo": "paso", "etiqueta": "// por qué importa", "titulo": "Para el sol, el mediodía llega bastante más tarde", "cuerpo": "Tu reloj no está mal: el sol va a su ritmo, no al de la hora oficial.", "fuente": "Ley 26.350"},
+ {"tipo": "paso", "etiqueta": "// la hora oficial", "titulo": "Nuestra hora es la de una línea que pasa por el mar", "dato": "45° O", "colorDato": "azul", "cuerpo": "Es el meridiano de UTC−3, muy al este del país.", "fuente": "Ley 26.350"},
+ {"tipo": "paso", "etiqueta": "// la cuenta", "titulo": "El sol avanza un grado cada 4 minutos", "dato": "4 min", "colorDato": "rojo", "cuerpo": "De punta a punta del país son unos 20 grados.", "fuente": "Cálculo propio"},
+ {"tipo": "paso", "etiqueta": "// el resultado", "titulo": "Tarda más de una hora en cruzar el país", "dato": "80 min", "colorDato": "verde", "cuerpo": "Unos 80 minutos desde Misiones hasta la cordillera.", "fuente": "Cálculo propio"},
+ {"tipo": "paso", "etiqueta": "// en Buenos Aires", "titulo": "Allá el sol llega arriba pasadas las doce y media", "cuerpo": "Entre las 12:37 y las 13:08, según la época del año.", "fuente": "Ecuación del tiempo"},
+ {"tipo": "paso", "etiqueta": "// en Mendoza", "titulo": "Acá el sol llega arriba cerca de la una y media", "cuerpo": "Entre las 13:19 y las 13:50, según la época del año.", "fuente": "Ecuación del tiempo"},
+ {"tipo": "resumen", "titulo": "El mediodía argentino, en 4 datos", "items": [[true, "El reloj no está mal: es la hora del país"], [true, "El sol tarda unos 80 min en cruzar el país"], [true, "Buenos Aires: sol más alto entre 12:37 y 13:08"], [true, "Mendoza: entre 13:19 y 13:50"]]},
+ {"tipo": "cierre", "texto": "Mandáselo al que dice que almorzar a la una es tarde", "serie": "argentina en datos"}]}
