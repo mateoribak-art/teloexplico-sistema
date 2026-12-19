@@ -174,7 +174,7 @@ export const SolsticeEn108: React.FC = () => {
         desde={E.fin + 4}
         mandar="send it to the friend who says winter is almost over"
         guardar="Save this: earliest sunset early–mid Dec, shortest day Dec 21, latest sunrise early Jan"
-        comentar="What time does the sun set where you are tonight?"
+        comentar="What time does the sun set where you are?"
       />
       <Audio src={staticFile("en-108-solstice-sunset/voz.wav")} volume={1} />
       <Musica hasta={DURACION} volumen={0.12} />

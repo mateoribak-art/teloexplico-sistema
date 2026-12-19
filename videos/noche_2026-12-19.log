@@ -1,0 +1,10 @@
+2026-12-19 06:32 Arranca la producción (21 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+- **Listo para render:** `131-mango-gamba-luca-palo` (mango 1, gamba 100, luca mil, palo un millón). El chequeo lo aprobó al primer intento, la voz salió de 35,3 s con 89 palabras de 89, y quedó en estado `render`. Interacción: guardar y comentar. No hice revisión visual: `tlx cuadros` falló porque a `en-108-solstice-sunset` le falta su `tiempos.json` y eso rompe el empaquetado de Remotion. Ese mismo error puede frenar el render nocturno hasta que se arregle `en-108`.
+- **Apartados y segundo video:** no había nada que rescatar, porque todos los apartados por chequeo ya habían gastado su único intento. No produje un segundo video porque la cola ya tiene más de 10 listos.
+- **Seguidores:** anoté en `produccion.log` los números medidos: 1289 el 2026-12-19, +0.1 por día y +309.2 por día necesarios.
+Uso: 12 pasos · 9,202 tokens nuevos · 875,295 de caché · 2,967 escritos · equivale a US$ 1.10 de API
+2026-12-19 06:36 Render de 131-mango-gamba-luca-palo (sin Claude).
+2026-12-19 06:36 131-mango-gamba-luca-palo: apartado (render/control: js:180:53)[39m
+[31m    at async render (/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/node_modules/@remotion/cli/dist/render.js:166:5)[39m
+[31m    at async cli (/)
+2026-12-19 06:36 Termina la producción (ok).

@@ -1,0 +1,8 @@
+2026-12-19 06:36 Arranca la producción (26 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+No quedó ningún video listo: `en-108-solstice-sunset` (solsticio del lunes 21/12) sigue incompleto, en `produccion`.
+- **Hecho en `en-108`:** el chequeo ya estaba aprobado en el 3.er intento. Recorté el guion de 119 a 110 palabras para entrar en el tope y generé la voz (42,8 s). `tlx tsc` pasa y dejé listos el caption, `meta.json` y el renglón de serie.
+- **Qué falta y por qué:** no pude revisar los cuadros. `tlx cuadros` aborta porque `motor/.bundle-cuadros` es una carpeta a medias, sin `index.html`, y no puedo borrarla (`rm` está negado). Por eso no lo pasé a `render`. Cuando alguien borre esa carpeta, hay que correr `tlx cuadros` y después `tlx cola estado en-108-solstice-sunset render`. El tema vence el lunes 21/12.
+- **Voz:** en la frase 7 los tiempos salen solapados con la 8. Hay que mirarlo en el control.
+- **Rescates y log:** no había videos apartados por chequeo rechazado que rescatar. En `videos/en/produccion.log` anoté los seguidores tal cual vinieron: 6 al 2026-12-19, +0,0/día y hace falta +82,8/día. También anoté la `interaccion` elegida.
+Uso: 26 pasos · 55,415 tokens nuevos · 785,801 de caché · 5,638 escritos · equivale a US$ 0.36 de API
+2026-12-19 06:37 Termina la producción (ok).

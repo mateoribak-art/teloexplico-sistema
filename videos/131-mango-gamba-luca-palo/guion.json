@@ -1,0 +1,25 @@
+{
+  "titulo": "¿Cuánto es un mango, una gamba, una luca y un palo? Uno, cien, mil y un millón de pesos",
+  "fondo": "oscuro",
+  "receta": "17 ¿De dónde viene el dicho? (versión diccionario) + debate argentino de todos los días",
+  "pilar": "argentina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda alguien a su amigo que dice «son dos lucas» o «te debo una gamba» sin aclarar cuánto es, o a un extranjero que acaba de llegar a Argentina",
+  "regla_guardable": "Mango = un peso, gamba = cien, luca = mil, palo = un millón.",
+  "fuentes": [
+    "Billiken: Luca, gamba, palo, mango: ¿de dónde vienen estas formas de llamar al dinero?",
+    "La Nación: Argentinidad al palo (el origen de estas palabras no está claro)",
+    "Wikipedia: Lunfardo"
+  ],
+  "frases": [
+    {"texto": "Si te dicen «una luca» y entendés cien pesos, te equivocás por diez veces.", "estilo": "Seco y contundente, con media sonrisa."},
+    {"texto": "Vamos de menor a mayor. Mango es un peso.", "estilo": "Narrando, claro."},
+    {"texto": "Una gamba son cien pesos.", "estilo": "Narrando, con ritmo."},
+    {"texto": "Una luca son mil.", "estilo": "Narrando, con ritmo."},
+    {"texto": "Y un palo es un millón.", "estilo": "Con peso, marcando la cifra."},
+    {"texto": "Ojo: nadie sabe bien de dónde salen estas palabras, y los pesos de hoy valen otra cosa que los de antes.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Guardalo: mango uno, gamba cien, luca mil, palo un millón.", "estilo": "Claro y contundente."},
+    {"texto": "¿Cuál decís vos? Contestá con una palabra.", "estilo": "Cercano, invitando."},
+    {"texto": "Mandáselo al que dice «son dos lucas» y nunca aclara de qué habla.", "estilo": "Cómplice, con humor."}
+  ]
+}
