@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:47",
+ "actualizado": "2026-12-19T15:30",
  "oficinas": [
   {
    "clave": "es",
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-19T12:08",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 12 pasos · 9,202 tokens nuevos · 875,295 de caché · 2,967 escritos · equivale a US$ 1.10 de API",
       "2026-12-19 06:36 131-mango-gamba-luca-palo: apartado (render/control: js:180:53)\u001b[39m",
@@ -181,13 +181,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y clima/solsticio): nada verificable fechado de hoy (resultados de México, 2025 o sin año). SIN tema nuevo. Desca",
-     "cuando": "2026-12-19T14:47",
-     "hace": "recién",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía",
+     "cuando": "2026-12-18T15:16",
+     "hace": "hace 24 h",
      "detalle": [
+      "16/12 00:00 | Revisión radar (segunda pasada). Dos búsquedas web (alerta SMN y calor/tendencias): nada verificable fechado de hoy (resultados de 2024/2025, México, o alertas del 14-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta del 14-dic (Tucumán/norte, más de 48 h, regional; ya cubiertos 005/024/018/004); (b) calor extremo/ola de calor (notas de 2025 o sin fecha; ya cubiertos 019/048/049/100); (c) Navidad/aguinaldo -> ya en cola (105/106/107). Sigue la cola normal.",
       "17/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en 90 localidades (C5N, sin fecha visible; tormenta/granizo ya cubiertos 005/024/018/004); (b) alertas del 13-14 dic (más de 48 h, regionales); (c) calor de fin de año (notas de 2025, futuro; ya cubierto 019/048/049/100). Sigue la cola normal.",
-      "18/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía/política). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) Presupuesto 2027, inflación CABA, dólar, Senado/rectores, Mercosur -> política/economía, no encajan; (c) Colapinto/fútbol -> deportes, sin \"¿por qué?\". Sigue la cola normal.",
-      "19/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/solsticio): nada verificable fechado de hoy (resultados de México, 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/viento (sin fuente de hoy; ya cubiertos 005/024/018/004); (b) solsticio de verano 21/12 -> ya hecho (099-dia-mas-largo), sin dato nuevo del SHN 2026; (c) calor del sábado ~32 °C (pronóstico genérico; ya cubierto 019/048/049/100). Sigue la cola normal."
+      "18/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía/política). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) Presupuesto 2027, inflación CABA, dólar, Senado/rectores, Mercosur -> política/economía, no encajan; (c) Colapinto/fútbol -> deportes, sin \"¿por qué?\". Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -202,7 +202,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "2b2c9cfc42bf"
+     "firma": "9d60542b329f"
     },
     {
      "id": "chequeo",
@@ -397,7 +397,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-19T12:08",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "2026-12-16 21:41 serie-argentina-1: publicado https://www.instagram.com/p/DhB6fb_j4l9/",
       "2026-12-16 22:57 serie-cocina-1: listo control OK",
@@ -470,7 +470,7 @@
      "estado": "ok",
      "resumen": "19/12: 1289 seguidores",
      "cuando": "2026-12-19T01:58",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "16/12: 1288 seguidores",
       "17/12: 1289 seguidores",
@@ -503,7 +503,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-19T14:47",
+     "cuando": "2026-12-19T15:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -677,13 +677,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 19/12, tendencias) solo devolvió notas de 2025, páginas del NWS sin fecha y titulares sin fecha clara. Desc",
-     "cuando": "2026-12-19T14:47",
-     "hace": "recién",
+     "resumen": "Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer m",
+     "cuando": "2026-12-18T15:19",
+     "hace": "hace 24 h",
      "detalle": [
+      "17/12 00:00 Segunda pasada del radar: la búsqueda (NWS tormenta invernal 17/12, tendencias) solo devolvió notas de dic. 2025, snapshots de Google Trends sin fecha (Boeing, volcano, federal holiday) y blogs genéricos. Descartados: (1) tormenta invernal: sin boletín oficial fechado; (2) tendencias sin fecha (Boeing stock, volcano): sin fuente verificable ni ángulo de guardar/comentar; (3) invierno/El Niño: ya en cola (en-026, en-062). Sin tema nuevo.",
       "18/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 18/12/2026) solo devolvió notas de 2025/ene.-feb. 2026; sin boletín fechado de hoy. Sin tema nuevo. Se produce adaptado de 074-afeitar-pelo-grueso (en-107).",
-      "18/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer más tardío ~5/1). Ángulo guardar: 3 fechas; comentar: \"¿a qué hora se pone el sol donde estás?\". Búsqueda de tormenta invernal 18/12: sin boletín fechado (descartada). Slug: en-108-solstice-sunset (quedó apartado por el chequeo, ver produccion.log).",
-      "19/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 19/12, tendencias) solo devolvió notas de 2025, páginas del NWS sin fecha y titulares sin fecha clara. Descartados: (1) tormenta invernal: sin boletín fechado; (2) titulares (Nvidia, Fed, presupuesto, protestas): política/negocios/delito; (3) solsticio (21/12): ya producido (en-108), no se duplica. Sin tema nuevo."
+      "18/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer más tardío ~5/1). Ángulo guardar: 3 fechas; comentar: \"¿a qué hora se pone el sol donde estás?\". Búsqueda de tormenta invernal 18/12: sin boletín fechado (descartada). Slug: en-108-solstice-sunset (quedó apartado por el chequeo, ver produccion.log)."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -694,7 +694,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "94fd3a41ee1c"
+     "firma": "70cdfbff9d98"
     },
     {
      "id": "chequeo",
@@ -890,7 +890,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-17T18:28",
-     "hace": "hace 44 h",
+     "hace": "hace 45 h",
      "detalle": [
       "26/11 22:09 Termina la respuesta de comentarios (ok).",
       "01/12 04:54 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -925,7 +925,7 @@
      "estado": "ok",
      "resumen": "19/12: 6 seguidores",
      "cuando": "2026-12-19T01:59",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "16/12: 6 seguidores",
       "17/12: 6 seguidores",
@@ -958,7 +958,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-19T14:47",
+     "cuando": "2026-12-19T15:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
