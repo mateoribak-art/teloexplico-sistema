@@ -8,3 +8,16 @@ Uso: 12 pasos · 9,202 tokens nuevos · 875,295 de caché · 2,967 escritos · e
 [31m    at async render (/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/node_modules/@remotion/cli/dist/render.js:166:5)[39m
 [31m    at async cli (/)
 2026-12-19 06:36 Termina la producción (ok).
+2026-12-19 12:07 Hay 21 videos listos (meta 10): no hace falta producir ahora.
+2026-12-19 12:07 Arranca el carrusel (1 listos, meta 2).
+`serie-costumbres-1`: quedó **listo**. Son 8 placas y salen a las 16:00. El control dio LISTO y revisé `hoja.png` una vez: no hay textos pisados ni cortados.
+
+- **Origen:** la recopilación de la serie "Costumbres argentinas". Usé los reels 033 (gracias en el mate), 050 (martes 13), 063 (che), 065 (vos) y 067 (dulce de leche). Los cinco tienen el chequeo aprobado y ninguno estaba en otro carrusel.
+- **Datos:** usé solo afirmaciones verificadas. El origen del che y el del dulce de leche van con matiz de versión o leyenda. Dejé afuera "Italia" del caption de 050, porque el chequeo lo marcó como incorrecto.
+- **Aviso:** el carrusel `mediodia-hora-corrida` del 18/12 quedó sin renderizar. Falló el bundle de Remotion y hay que borrar `motor/.bundle-cuadros` a mano. Esta vez el render funcionó.
+
+Anoté la corrida en `videos/produccion.log`.
+
+`serie-costumbres-1`: listo.
+Uso: 23 pasos · 43,387 tokens nuevos · 529,261 de caché · 4,935 escritos · equivale a US$ 0.28 de API
+2026-12-19 12:08 Termina el carrusel (ok; quedan 2 listos).
