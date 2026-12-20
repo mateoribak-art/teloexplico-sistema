@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:14",
+ "actualizado": "2026-12-20T14:30",
  "oficinas": [
   {
    "clave": "es",
@@ -7,20 +7,15 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 20,
-   "dias": 10.0,
+   "listos": 19,
+   "dias": 9.5,
    "proximo": "097-persianas-verano",
-   "publicados": 109,
+   "publicados": 108,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "108-bebida-fria-sal",
-     "link": "https://www.instagram.com/reel/DhLO5UoBlEZ/",
-     "cuando": "2026-12-20T15:33"
-    },
     {
      "slug": "106-perro-pirotecnia",
      "link": "https://www.instagram.com/reel/DhJaKCloAtT/",
@@ -40,9 +35,21 @@
      "slug": "129-pan-heladera",
      "link": "https://www.instagram.com/reel/DhGFRiVtPd6/",
      "cuando": "2026-12-18T15:32"
+    },
+    {
+     "slug": "095-aire-auto-ventanas",
+     "link": "https://www.instagram.com/reel/DhEQha7CkLU/",
+     "cuando": "2026-12-17T22:32"
     }
    ],
    "linea": [
+    {
+     "slug": "131-mango-gamba-luca-palo",
+     "tema": "¿Cuánto es un mango, una gamba, una luca y un palo? 1, 100, mil y un millón de pesos (Billiken, La Nación)",
+     "estado": "render",
+     "cuando": "2026-12-19T12:57",
+     "motivo": "reintento auto: apartado por render/control; se renderiza y controla de nuevo"
+    },
     {
      "slug": "097-persianas-verano",
      "tema": "Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)",
@@ -103,26 +110,28 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-20T06:57",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-19T12:08",
+     "hace": "hace 26 h",
      "detalle": [
-      "Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos · equivale a US$ 1.62 de API",
-      "- **Tema:** \"Si ya no está rosada, igual podés intoxicarte\". El color de la hamburguesa miente, así que hay que medir con termómetro: 71 °C para carne picada de vaca y 74 °C para pollo picado (USDA FSIS). Voz de 36,6 s. Hay que guardar la r",
-      "- **Chequeo:** el primer intento se rechazó porque la regla de 71 °C no estaba acotada a carne de vaca y faltaba el pollo picado. El segundo, con el guion corregido, salió aprobado.",
-      "- **Imagen:** la hamburguesa se ve entera y el titular ya no se pisa, pero a la tabla le falta un borde a la derecha. No me quedan vueltas de revisión.",
-      "- **Rescates:** no había ninguno posible. Los apartados 113 y 116 ya usaron su único intento, y 038, 042, 044, 051, 083 y 005 no fueron por chequeo rechazado.",
-      "- **Un solo video:** hay 14 videos listos en la cola, así que no produje el segundo. Descarté antes el tema \"punto muerto en bajada\" porque no encontré fuente primaria.",
-      "- **Seguidores:** el log lleva los números tal cual: 1288 al 2026-12-20, −0.3 por día y hace falta +337.5 por día. Usé el formato de error cotidiano de cocina con regla para guardar. Anoté la línea en `videos/produccion.log`.",
-      "Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos · equivale a US$ 1.62 de API",
-      "2026-12-20 06:52 Render de 132-hamburguesa-color (sin Claude).",
-      "2026-12-20 06:56 132-hamburguesa-color: listo (render sin Claude)",
-      "2026-12-20 06:56 Termina la producción (ok).",
-      "2026-12-20 06:56 Arranca el carrusel (1 listos, meta 2).",
-      "`serie-casa-3`: quedó listo. Es una recopilación de Mitos de casa con 4 reels publicados (084 florero, 092 pavimento y perro, 094 ducha, 096 heladera abierta). Tiene 7 placas, el control salió OK y la hoja no tiene textos pisados ni cortado",
-      "Uso: 18 pasos · 30,374 tokens nuevos · 414,361 de caché · 4,150 escritos · equivale a US$ 0.20 de API",
-      "2026-12-20 06:57 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 12 pasos · 9,202 tokens nuevos · 875,295 de caché · 2,967 escritos · equivale a US$ 1.10 de API",
+      "2026-12-19 06:36 131-mango-gamba-luca-palo: apartado (render/control: js:180:53)\u001b[39m",
+      "\u001b[31m    at async render (/home/runner/work/teloexplico-sistema/teloexplico-sistema/motor/node_modules/@remotion/cli/dist/render.js:166:5)\u001b[39m",
+      "\u001b[31m    at async cli (/)",
+      "2026-12-19 06:36 Termina la producción (ok).",
+      "2026-12-19 12:07 Hay 21 videos listos (meta 10): no hace falta producir ahora.",
+      "2026-12-19 12:07 Arranca el carrusel (1 listos, meta 2).",
+      "`serie-costumbres-1`: quedó **listo**. Son 8 placas y salen a las 16:00. El control dio LISTO y revisé `hoja.png` una vez: no hay textos pisados ni cortados.",
+      "- **Origen:** la recopilación de la serie \"Costumbres argentinas\". Usé los reels 033 (gracias en el mate), 050 (martes 13), 063 (che), 065 (vos) y 067 (dulce de leche). Los cinco tienen el chequeo aprobado y ninguno estaba en otro carrusel.",
+      "- **Datos:** usé solo afirmaciones verificadas. El origen del che y el del dulce de leche van con matiz de versión o leyenda. Dejé afuera \"Italia\" del caption de 050, porque el chequeo lo marcó como incorrecto.",
+      "- **Aviso:** el carrusel `mediodia-hora-corrida` del 18/12 quedó sin renderizar. Falló el bundle de Remotion y hay que borrar `motor/.bundle-cuadros` a mano. Esta vez el render funcionó.",
+      "Anoté la corrida en `videos/produccion.log`.",
+      "`serie-costumbres-1`: listo.",
+      "Uso: 23 pasos · 43,387 tokens nuevos · 529,261 de caché · 4,935 escritos · equivale a US$ 0.28 de API",
+      "2026-12-19 12:08 Termina el carrusel (ok; quedan 2 listos)."
      ],
-     "tareas": [],
+     "tareas": [
+      "131-mango-gamba-luca-palo — ¿Cuánto es un mango, una gamba, una luca y un palo? 1, 100, mil y un millón de pesos (Billiken, La Nación)"
+     ],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -174,7 +183,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y clima/solsticio): nada verificable fechado de hoy (resultados de México, 2025 o sin año). SIN tema nuevo. Desca",
      "cuando": "2026-12-19T14:47",
-     "hace": "hace 22 h",
+     "hace": "hace 23 h",
      "detalle": [
       "17/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy. SIN tema nuevo. Descartados: (a) alerta por tormentas y viento en 90 localidades (C5N, sin fecha visible; tormenta/granizo ya cubiertos 005/024/018/004); (b) alertas del 13-14 dic (más de 48 h, regionales); (c) calor de fin de año (notas de 2025, futuro; ya cubierto 019/048/049/100). Sigue la cola normal.",
       "18/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía/política). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) Presupuesto 2027, inflación CABA, dólar, Senado/rectores, Mercosur -> política/economía, no encajan; (c) Colapinto/fútbol -> deportes, sin \"¿por qué?\". Sigue la cola normal.",
@@ -211,17 +220,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-20T12:33",
-     "hace": "hace 41 min",
+     "cuando": "2026-12-19T19:33",
+     "hace": "hace 18 h",
      "detalle": [
+      "124-medialuna-manteca: aprobado — 2.ª revisión. Se releyeron los textos oficiales del CAA en argentina.gob.ar. Art. 757: 'facturas de panadería y/o pastelería ... elaborados ",
       "125-huevo-duro-semana: aprobado — Segunda pasada. Se releyó la página de la FDA y confirma textualmente los tres datos de seguridad (1 semana para huevos duros con cáscara o ",
       "126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las ",
       "127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y",
       "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está",
       "129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.",
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
-      "131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac",
-      "132-hamburguesa-color: aprobado — Segunda revisión. Se corrigió el problema del primer rechazo: guion, caption y regla_guardable ahora acotan a 'carne picada de vaca' (71 °C "
+      "131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac"
      ],
      "tareas": [],
      "arreglo": null,
@@ -244,8 +253,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-20T12:33",
-     "hace": "hace 41 min",
+     "cuando": "2026-12-19T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -266,15 +275,17 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-20 12:33.",
-     "cuando": "2026-12-20T12:33",
-     "hace": "hace 41 min",
+     "estado": "trabajando",
+     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
+     "cuando": "2026-12-19T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
-     "tareas": [],
+     "tareas": [
+      "131-mango-gamba-luca-palo"
+     ],
      "arreglo": null,
      "solo": false,
-     "firma": "05d0e1c54256"
+     "firma": "26b16992f9f3"
     },
     {
      "id": "control",
@@ -291,14 +302,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "20 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-20T12:33",
-     "hace": "hace 41 min",
+     "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-19T19:33",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3af221c38015"
+     "firma": "caf299d5329d"
     },
     {
      "id": "publicador",
@@ -314,28 +325,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 108-bebida-fria-sal.",
-     "cuando": "2026-12-20T12:34",
-     "hace": "hace 40 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (20/12).",
+     "cuando": "2026-12-19T19:34",
+     "hace": "hace 18 h",
      "detalle": [
+      "19/12 12:32 105-comida-afuera-dos-horas publicado: https://www.instagram.com/reel/DhIqCjvBUkk/",
+      "19/12 12:33 105-comida-afuera-dos-horas publicado en Facebook: https://www.facebook.com/reel/1654355669693201/",
+      "19/12 12:34 105-comida-afuera-dos-horas en la bandeja de TikTok",
+      "19/12 12:34 105-comida-afuera-dos-horas https://youtube.com/shorts/RVJM2eukAUk | privacidad: public",
+      "19/12 12:34 105-comida-afuera-dos-horas paquete para TikTok/YouTube enviado",
       "19/12 19:33 106-perro-pirotecnia publicado: https://www.instagram.com/reel/DhJaKCloAtT/",
       "19/12 19:33 106-perro-pirotecnia publicado en Facebook: https://www.facebook.com/reel/2390087598493292/",
       "19/12 19:34 106-perro-pirotecnia en la bandeja de TikTok",
       "19/12 19:34 106-perro-pirotecnia https://youtube.com/shorts/V5pwOza-mxo | privacidad: public",
-      "19/12 19:34 106-perro-pirotecnia paquete para TikTok/YouTube enviado",
-      "20/12 12:33 108-bebida-fria-sal publicado: https://www.instagram.com/reel/DhLO5UoBlEZ/",
-      "20/12 12:33 108-bebida-fria-sal publicado en Facebook: https://www.facebook.com/reel/2733324407118431/",
-      "20/12 12:34 108-bebida-fria-sal en la bandeja de TikTok",
-      "20/12 12:34 108-bebida-fria-sal https://youtube.com/shorts/wl-izgeiUxQ | privacidad: public",
-      "20/12 12:34 108-bebida-fria-sal paquete para TikTok/YouTube enviado"
+      "19/12 19:34 106-perro-pirotecnia paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 097-persianas-verano — Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "2ad7afb9d25d"
+     "firma": "5b0b854aa02d"
     },
     {
      "id": "redes",
@@ -353,17 +364,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-20T12:34",
-     "hace": "hace 40 min",
+     "cuando": "2026-12-19T19:34",
+     "hace": "hace 18 h",
      "detalle": [
+      "18/12 19:34 096-heladera-abierta https://youtube.com/shorts/7PCLVVGJIks | privacidad: public",
+      "18/12 19:34 096-heladera-abierta paquete para TikTok/YouTube enviado",
+      "19/12 12:34 105-comida-afuera-dos-horas en la bandeja de TikTok",
       "19/12 12:34 105-comida-afuera-dos-horas https://youtube.com/shorts/RVJM2eukAUk | privacidad: public",
       "19/12 12:34 105-comida-afuera-dos-horas paquete para TikTok/YouTube enviado",
       "19/12 19:34 106-perro-pirotecnia en la bandeja de TikTok",
       "19/12 19:34 106-perro-pirotecnia https://youtube.com/shorts/V5pwOza-mxo | privacidad: public",
-      "19/12 19:34 106-perro-pirotecnia paquete para TikTok/YouTube enviado",
-      "20/12 12:34 108-bebida-fria-sal en la bandeja de TikTok",
-      "20/12 12:34 108-bebida-fria-sal https://youtube.com/shorts/wl-izgeiUxQ | privacidad: public",
-      "20/12 12:34 108-bebida-fria-sal paquete para TikTok/YouTube enviado"
+      "19/12 19:34 106-perro-pirotecnia paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -384,24 +395,23 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-20T06:57",
-     "hace": "hace 6 h",
+     "resumen": "1 listo(s) para las 16:00.",
+     "cuando": "2026-12-19T18:48",
+     "hace": "hace 19 h",
      "detalle": [
+      "2026-12-16 22:57 serie-cocina-1: listo control OK",
       "2026-12-17 19:38 serie-casa-2: publicado https://www.instagram.com/p/DhERQ5FD1qg/",
       "2026-12-17 22:02 quemadura-manteca: listo control OK",
       "2026-12-18 19:37 serie-cocina-1: publicado https://www.instagram.com/p/DhG18MFiSfg/",
       "2026-12-19 12:08 serie-costumbres-1: listo control OK",
-      "2026-12-19 18:48 quemadura-manteca: publicado https://www.instagram.com/p/DhJVG1ADZOi/",
-      "2026-12-20 06:57 serie-casa-3: listo control OK"
+      "2026-12-19 18:48 quemadura-manteca: publicado https://www.instagram.com/p/DhJVG1ADZOi/"
      ],
      "tareas": [
-      "serie-costumbres-1",
-      "serie-casa-3"
+      "serie-costumbres-1"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6791e873e9cc"
+     "firma": "10b66f0c49b3"
     },
     {
      "id": "comentarios",
@@ -459,7 +469,7 @@
      "estado": "ok",
      "resumen": "20/12: 1288 seguidores",
      "cuando": "2026-12-20T01:48",
-     "hace": "hace 11 h",
+     "hace": "hace 12 h",
      "detalle": [
       "17/12: 1289 seguidores",
       "18/12: 1289 seguidores",
@@ -490,15 +500,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-20T13:14",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (20/12).",
+     "cuando": "2026-12-20T14:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 12:30 (20/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cf3a22f5d39c"
+     "firma": "b627033ff15a"
     },
     {
      "id": "planb",
@@ -535,15 +547,10 @@
    "listos": 24,
    "dias": 12.0,
    "proximo": "en-069-eight-glasses",
-   "publicados": 86,
+   "publicados": 85,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-108-solstice-sunset",
-     "link": "https://www.instagram.com/reel/DhLPJkfz2lM/",
-     "cuando": "2026-12-20T15:35"
-    },
     {
      "slug": "en-068-raw-dough",
      "link": "https://www.instagram.com/reel/DhJaYjABAbM/",
@@ -563,9 +570,21 @@
      "slug": "en-107-shaving-thicker",
      "link": "https://www.instagram.com/reel/DhGFkDVIFTw/",
      "cuando": "2026-12-18T15:35"
+    },
+    {
+     "slug": "en-066-oven-heat",
+     "link": "https://www.instagram.com/reel/DhEQvetRl_p/",
+     "cuando": "2026-12-17T22:34"
     }
    ],
    "linea": [
+    {
+     "slug": "en-108-solstice-sunset",
+     "tema": "Shortest day isn't the earliest sunset (winter solstice Dec 21)",
+     "estado": "produccion",
+     "cuando": "2026-12-18T15:19",
+     "motivo": "chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, ca"
+    },
     {
      "slug": "en-069-eight-glasses",
      "tema": "Do you need eight glasses of water a day? (NASEM; own; body)",
@@ -595,18 +614,18 @@
      "motivo": "render sin Claude"
     },
     {
+     "slug": "en-106-dim-light-reading",
+     "tema": "Your dad was wrong #6: does reading in dim light ruin your eyes? (Harvard Health, AAO; papa; body)",
+     "estado": "publicado",
+     "cuando": "2026-12-17T12:35",
+     "motivo": "https://www.instagram.com/reel/DhDguwMikNd/"
+    },
+    {
      "slug": "en-107-shaving-thicker",
      "tema": "Your dad was wrong #7: does shaving make hair grow back thicker? (adapted from 074)",
      "estado": "publicado",
      "cuando": "2026-12-18T12:35",
      "motivo": "https://www.instagram.com/reel/DhGFkDVIFTw/"
-    },
-    {
-     "slug": "en-108-solstice-sunset",
-     "tema": "Shortest day isn't the earliest sunset (winter solstice Dec 21)",
-     "estado": "publicado",
-     "cuando": "2026-12-20T12:35",
-     "motivo": "https://www.instagram.com/reel/DhLPJkfz2lM/"
     }
    ],
    "empleados": [
@@ -626,20 +645,18 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-20T07:03",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-19T06:37",
+     "hace": "hace 31 h",
      "detalle": [
-      "Uso: 18 pasos · 49,157 tokens nuevos · 505,671 de caché · 2,485 escritos · equivale a US$ 0.27 de API",
-      "2026-12-20 06:57 Arranca la producción (24 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
-      "En esta corrida cerré un solo video, `en-108-solstice-sunset`, el del solsticio. Quedó en estado `render` y lo renderiza `producir.py`. Todavía no está en `listo`.",
-      "- **Estado:** el chequeo de datos aprobó en la 3.ª pasada. Después corrí `tlx tsc` sin errores y revisé la hoja de cuadros en una vuelta. El titular y los chips se leen, y el sol queda con un halo grande pero se entiende. El caption está co",
-      "- **Sin rescates y sin otro video:** no había videos apartados por \"chequeo rechazado\". No produje otro porque en-108 era el pendiente y vence el lunes 21/12.",
-      "- **Pendiente:** la hoja de cuadros llega hasta el frame 1250 y no vi la tarjeta de cierre. Además, el alineador oyó solo 104 de 110 palabras y la frase 7 sale con tiempos solapados con la 8. Conviene mirarlo en el control posterior al rend",
-      "Anoté en `produccion.log` los seguidores tal cual los pasaste (7, +0.1/día, hace falta +90.3/día) y la `interaccion` elegida: guardar y comentar.",
-      "Uso: 18 pasos · 49,157 tokens nuevos · 505,671 de caché · 2,485 escritos · equivale a US$ 0.27 de API",
-      "2026-12-20 06:59 Render de en-108-solstice-sunset (sin Claude).",
-      "2026-12-20 07:03 en-108-solstice-sunset: listo (render sin Claude)",
-      "2026-12-20 07:03 Termina la producción (ok)."
+      "Uso: 26 pasos · 55,415 tokens nuevos · 785,801 de caché · 5,638 escritos · equivale a US$ 0.36 de API",
+      "2026-12-19 06:36 Arranca la producción (26 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
+      "No quedó ningún video listo: `en-108-solstice-sunset` (solsticio del lunes 21/12) sigue incompleto, en `produccion`.",
+      "- **Hecho en `en-108`:** el chequeo ya estaba aprobado en el 3.er intento. Recorté el guion de 119 a 110 palabras para entrar en el tope y generé la voz (42,8 s). `tlx tsc` pasa y dejé listos el caption, `meta.json` y el renglón de serie.",
+      "- **Qué falta y por qué:** no pude revisar los cuadros. `tlx cuadros` aborta porque `motor/.bundle-cuadros` es una carpeta a medias, sin `index.html`, y no puedo borrarla (`rm` está negado). Por eso no lo pasé a `render`. Cuando alguien bor",
+      "- **Voz:** en la frase 7 los tiempos salen solapados con la 8. Hay que mirarlo en el control.",
+      "- **Rescates y log:** no había videos apartados por chequeo rechazado que rescatar. En `videos/en/produccion.log` anoté los seguidores tal cual vinieron: 6 al 2026-12-19, +0,0/día y hace falta +82,8/día. También anoté la `interaccion` elegi",
+      "Uso: 26 pasos · 55,415 tokens nuevos · 785,801 de caché · 5,638 escritos · equivale a US$ 0.36 de API",
+      "2026-12-19 06:37 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -663,7 +680,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 19/12, tendencias) solo devolvió notas de 2025, páginas del NWS sin fecha y titulares sin fecha clara. Desc",
      "cuando": "2026-12-19T14:47",
-     "hace": "hace 22 h",
+     "hace": "hace 23 h",
      "detalle": [
       "18/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 18/12/2026) solo devolvió notas de 2025/ene.-feb. 2026; sin boletín fechado de hoy. Sin tema nuevo. Se produce adaptado de 074-afeitar-pelo-grueso (en-107).",
       "18/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = solsticio de invierno (lunes 21/12): el día más corto no trae el atardecer más temprano (USNO: ~8/12 a 40 N; amanecer más tardío ~5/1). Ángulo guardar: 3 fechas; comentar: \"¿a qué hora se pone el sol donde estás?\". Búsqueda de tormenta invernal 18/12: sin boletín fechado (descartada). Slug: en-108-solstice-sunset (quedó apartado por el chequeo, ver produccion.log).",
@@ -696,8 +713,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-20T12:35",
-     "hace": "hace 39 min",
+     "cuando": "2026-12-19T19:35",
+     "hace": "hace 18 h",
      "detalle": [
       "en-101-phone-at-pump: aprobado — Segunda revisión, leyendo directamente pei.org/?p=5605 y pei.org/resources/stop-static-campaign/ (ambas coinciden). Todas las afirmaciones f",
       "en-102-sneakers-tennis: aprobado — Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tenni",
@@ -729,8 +746,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-20T12:35",
-     "hace": "hace 39 min",
+     "cuando": "2026-12-19T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -752,14 +769,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-20 12:35.",
-     "cuando": "2026-12-20T12:35",
-     "hace": "hace 39 min",
+     "resumen": "Último video terminado: 2026-12-19 19:35.",
+     "cuando": "2026-12-19T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "11d25b829d56"
+     "firma": "0b366b8af137"
     },
     {
      "id": "control",
@@ -777,8 +794,8 @@
      },
      "estado": "ok",
      "resumen": "24 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-20T12:35",
-     "hace": "hace 39 min",
+     "cuando": "2026-12-19T19:35",
+     "hace": "hace 18 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -799,28 +816,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-108-solstice-sunset.",
-     "cuando": "2026-12-20T12:36",
-     "hace": "hace 38 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (20/12).",
+     "cuando": "2026-12-19T19:36",
+     "hace": "hace 18 h",
      "detalle": [
+      "18/12 19:35 en-067-windshield-ice en la bandeja de TikTok",
+      "18/12 19:35 en-067-windshield-ice paquete para TikTok/YouTube enviado",
+      "19/12 12:35 en-104-carrots-eyes publicado: https://www.instagram.com/reel/DhIqZ8FgCiy/",
+      "19/12 12:36 en-104-carrots-eyes publicado en Facebook: https://www.facebook.com/reel/1747812230243776/",
       "19/12 12:36 en-104-carrots-eyes en la bandeja de TikTok",
       "19/12 12:36 en-104-carrots-eyes paquete para TikTok/YouTube enviado",
       "19/12 19:35 en-068-raw-dough publicado: https://www.instagram.com/reel/DhJaYjABAbM/",
       "19/12 19:35 en-068-raw-dough publicado en Facebook: https://www.facebook.com/reel/2410046389736411/",
       "19/12 19:36 en-068-raw-dough en la bandeja de TikTok",
-      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado",
-      "20/12 12:35 en-108-solstice-sunset publicado: https://www.instagram.com/reel/DhLPJkfz2lM/",
-      "20/12 12:36 en-108-solstice-sunset publicado en Facebook: https://www.facebook.com/reel/2439969113202045/",
-      "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
-      "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado"
+      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-069-eight-glasses — Do you need eight glasses of water a day? (NASEM; own; body)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "27d7d3932e44"
+     "firma": "8ee598edc5de"
     },
     {
      "id": "redes",
@@ -838,17 +855,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-20T12:36",
-     "hace": "hace 38 min",
+     "cuando": "2026-12-19T19:36",
+     "hace": "hace 18 h",
      "detalle": [
+      "18/12 12:36 en-107-shaving-thicker en la bandeja de TikTok",
+      "18/12 12:36 en-107-shaving-thicker paquete para TikTok/YouTube enviado",
       "18/12 19:35 en-067-windshield-ice en la bandeja de TikTok",
       "18/12 19:35 en-067-windshield-ice paquete para TikTok/YouTube enviado",
       "19/12 12:36 en-104-carrots-eyes en la bandeja de TikTok",
       "19/12 12:36 en-104-carrots-eyes paquete para TikTok/YouTube enviado",
       "19/12 19:36 en-068-raw-dough en la bandeja de TikTok",
-      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado",
-      "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
-      "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado"
+      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -909,7 +926,7 @@
      "estado": "ok",
      "resumen": "20/12: 7 seguidores",
      "cuando": "2026-12-20T01:49",
-     "hace": "hace 11 h",
+     "hace": "hace 12 h",
      "detalle": [
       "17/12: 6 seguidores",
       "18/12: 6 seguidores",
@@ -940,15 +957,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-20T13:14",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 12:30 (20/12).",
+     "cuando": "2026-12-20T14:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 12:30 (20/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "55b07206a803"
     }
    ]
   }
