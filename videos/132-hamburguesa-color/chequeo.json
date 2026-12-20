@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda revisión. Se corrigió el problema del primer rechazo: guion, caption y regla_guardable ahora acotan a 'carne picada de vaca' (71 °C / 160 °F) y aclaran que el pollo picado va a 74 °C (165 °F). Confirmé las cifras con copias que reproducen la tabla USDA/FSIS (Safe Minimum Internal Temperature Chart, incluidas versiones archivadas 2012-2013) y con extensión universitaria (UNL, Cornell, UMaine): carne picada de vaca, cerdo, cordero y ternera 160 °F (71,1 °C); ave, incluida la picada, 165 °F (73,9 °C). fsis.usda.gov y foodsafety.gov dieron 403 en la lectura directa, así que la cita textual de la tabla viene de los resultados de búsqueda y de UNL, que la reproduce. El estudio de Kansas State (Hunt et al., 1995) lo cita FSIS: una cantidad suficiente de hamburguesas se ponía marrón mucho antes de llegar a 160 °F; 'muchas' es fiel y no inventa cifra. No hay afirmaciones falsas ni consejos de seguridad sin acotar. Nota menor: el texto FSIS completo del porcentaje (más de 25 %) no se pudo leer entero, pero el guion no usa cifra.",
+  "afirmaciones": [
+    {
+      "texto": "Si sabés que la hamburguesa está lista porque ya no está rosada, te arriesgás a una intoxicación.",
+      "fuente": "USDA FSIS, Color of Cooked Ground Beef as It Relates to Doneness; UNL Food: 'Using color is not a good way to decide whether meat, poultry or fish has been cooked to a safe temperature'.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El color te miente.",
+      "fuente": "FSIS, mismo documento: el color no es indicador confiable de cocción segura.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En la carne picada, las bacterias de la superficie quedan mezcladas por dentro.",
+      "fuente": "FSIS, Ground Beef and Food Safety (copia archivada UNT): la molienda permite que las bacterias de la superficie se mezclen en toda la carne.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En un estudio de Kansas State, muchas hamburguesas ya estaban marrones antes de los 71 °C (160 °F).",
+      "fuente": "FSIS, Color of Cooked Ground Beef as It Relates to Doneness: estudio de Kansas State University (Hunt et al., 1995), una cantidad suficiente de patties se ponían marrones mucho antes de llegar a 160 °F (el 25 % o 1 de cada 4 aparece en fichas FSIS relacionadas).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Setenta y un grados (71 °C / 160 °F) en el centro, con termómetro.",
+      "fuente": "USDA FSIS / foodsafety.gov, Safe Minimum Internal Temperature Chart (vía copias archivadas y UNL): carne picada de vaca, cerdo, cordero y ternera 160 °F (71,1 °C), medido con termómetro en la parte más gruesa.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: esto es para carne picada de vaca. El pollo picado pide setenta y cuatro (74 °C / 165 °F).",
+      "fuente": "USDA FSIS, Safe Minimum Internal Temperature Chart (UNL, Cornell, UMaine): todas las aves, incluida el ave picada, 165 °F (73,9 °C). El matiz acota correctamente a vaca y no afirma nada falso sobre cerdo o cordero.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guardalo: carne picada de vaca, 71 °C (160 °F) en el centro.",
+      "fuente": "Misma tabla USDA/FSIS: 160 °F para carne picada de vaca.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes citadas: USDA FSIS, «Color of Cooked Ground Beef as It Relates to Doneness» y «Safe Minimum Internal Temperature Chart». Serie Mitos de cocina #17 / #18.",
+      "fuente": "Ambos títulos existen en FSIS. La numeración de la serie es interna.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

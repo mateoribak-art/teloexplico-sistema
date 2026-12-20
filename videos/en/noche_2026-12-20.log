@@ -1,0 +1,11 @@
+2026-12-20 06:57 Arranca la producción (24 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+En esta corrida cerré un solo video, `en-108-solstice-sunset`, el del solsticio. Quedó en estado `render` y lo renderiza `producir.py`. Todavía no está en `listo`.
+- **Estado:** el chequeo de datos aprobó en la 3.ª pasada. Después corrí `tlx tsc` sin errores y revisé la hoja de cuadros en una vuelta. El titular y los chips se leen, y el sol queda con un halo grande pero se entiende. El caption está completo. La voz y los tiempos ya estaban hechos.
+- **Sin rescates y sin otro video:** no había videos apartados por "chequeo rechazado". No produje otro porque en-108 era el pendiente y vence el lunes 21/12.
+- **Pendiente:** la hoja de cuadros llega hasta el frame 1250 y no vi la tarjeta de cierre. Además, el alineador oyó solo 104 de 110 palabras y la frase 7 sale con tiempos solapados con la 8. Conviene mirarlo en el control posterior al render.
+
+Anoté en `produccion.log` los seguidores tal cual los pasaste (7, +0.1/día, hace falta +90.3/día) y la `interaccion` elegida: guardar y comentar.
+Uso: 18 pasos · 49,157 tokens nuevos · 505,671 de caché · 2,485 escritos · equivale a US$ 0.27 de API
+2026-12-20 06:59 Render de en-108-solstice-sunset (sin Claude).
+2026-12-20 07:03 en-108-solstice-sunset: listo (render sin Claude)
+2026-12-20 07:03 Termina la producción (ok).

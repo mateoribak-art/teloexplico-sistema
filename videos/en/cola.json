@@ -3548,7 +3548,7 @@
  {
   "slug": "en-108-solstice-sunset",
   "tema": "Shortest day isn't the earliest sunset (winter solstice Dec 21)",
-  "estado": "produccion",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -3564,6 +3564,16 @@
     "estado": "apartado",
     "cuando": "2026-12-18T15:19",
     "motivo": "chequeo rechazado 2 veces; la 2da por una cifra del caption (30 s/dia), ya corregida a 'hasta medio minuto' (USNO). Falta un 3er chequeo para aprobar; guion, caption y Video.tsx listos, sin voz"
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-20T06:58",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-20T07:03",
+    "motivo": "render sin Claude"
    }
   ],
   "prioridad": "actualidad",

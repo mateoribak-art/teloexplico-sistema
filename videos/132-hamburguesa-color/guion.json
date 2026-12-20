@@ -1,0 +1,24 @@
+{
+  "titulo": "¿Está lista la hamburguesa cuando ya no está rosada? No: el color miente, setenta y un grados en el centro",
+  "fondo": "oscuro",
+  "receta": "20 Mito de cocina con medidor (termómetro con número) + 6 El que lo hace mal",
+  "pilar": "cocina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda alguien a su amigo o a su viejo que corta la hamburguesa al medio en la parrilla para ver si ya no está rosada",
+  "regla_guardable": "Carne picada de vaca: 71 °C (160 °F) en el centro, con termómetro; el color no sirve. Pollo picado: 74 °C (165 °F).",
+  "fuentes": [
+    "USDA FSIS: Color of Cooked Ground Beef as It Relates to Doneness",
+    "USDA FSIS: Safe Minimum Internal Temperature Chart"
+  ],
+  "frases": [
+    {"texto": "Si sabés que la hamburguesa está lista porque ya no está rosada, te arriesgás a una intoxicación.", "estilo": "Seco y contundente, con media sonrisa."},
+    {"texto": "El color te miente.", "estilo": "Seco, con pausa después."},
+    {"texto": "En la carne picada, las bacterias de la superficie quedan mezcladas por dentro.", "estilo": "Narrando, claro, con intriga."},
+    {"texto": "En un estudio de Kansas State, muchas ya estaban marrones antes de los setenta y un grados.", "estilo": "Narrando, con ritmo."},
+    {"texto": "Setenta y un grados en el centro. Lo dice un termómetro, no el ojo.", "estilo": "Con peso, marcando la cifra."},
+    {"texto": "Ojo: esto es para carne picada de vaca. El pollo picado pide setenta y cuatro.", "estilo": "Matiz honesto, calmo."},
+    {"texto": "Guardalo: carne picada de vaca, setenta y un grados.", "estilo": "Claro y contundente."},
+    {"texto": "¿Termómetro o color? Contestá con una palabra.", "estilo": "Cercano, invitando."},
+    {"texto": "Mandáselo al que corta la hamburguesa al medio para ver si está lista.", "estilo": "Cómplice, con humor."}
+  ]
+}

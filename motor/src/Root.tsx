@@ -89,6 +89,7 @@ import { DURACION as DUR_127, FPS as FPS_127, Facturas3D, Portada127 } from "./v
 import { DURACION as DUR_128, FPS as FPS_128, FichaTel3D, Portada128 } from "./videos/128-me-cayo-la-ficha/Video";
 import { DURACION as DUR_130, FPS as FPS_130, Portada130, Quilombo3D } from "./videos/130-quilombo-origen/Video";
 import { DURACION as DUR_131, FPS as FPS_131, MangoGambaLucaPalo3D, Portada131 } from "./videos/131-mango-gamba-luca-palo/Video";
+import { DURACION as DUR_132, FPS as FPS_132, HamburguesaColor132, Portada132 } from "./videos/132-hamburguesa-color/Video";
 import { DURACION as DUR_129, FPS as FPS_129, PanHeladera3D, Portada129 } from "./videos/129-pan-heladera/Video";
 import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
@@ -368,6 +369,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p128-me-cayo-la-ficha" component={Portada128} width={ANCHO} height={ALTO} />
         <Composition id="h131-mango-gamba-luca-palo" component={MangoGambaLucaPalo3D} durationInFrames={DUR_131} fps={FPS_131} width={ANCHO} height={ALTO} />
         <Still id="p131-mango-gamba-luca-palo" component={Portada131} width={ANCHO} height={ALTO} />
+        <Composition id="h132-hamburguesa-color" component={HamburguesaColor132} durationInFrames={DUR_132} fps={FPS_132} width={ANCHO} height={ALTO} />
+        <Still id="p132-hamburguesa-color" component={Portada132} width={ANCHO} height={ALTO} />
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
         <Still id="p130-quilombo-origen" component={Portada130} width={ANCHO} height={ALTO} />
         <Composition id="h129-pan-heladera" component={PanHeladera3D} durationInFrames={DUR_129} fps={FPS_129} width={ANCHO} height={ALTO} />

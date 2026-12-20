@@ -4714,7 +4714,7 @@
  {
   "slug": "131-mango-gamba-luca-palo",
   "tema": "¿Cuánto es un mango, una gamba, una luca y un palo? 1, 100, mil y un millón de pesos (Billiken, La Nación)",
-  "estado": "render",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -4740,6 +4740,38 @@
     "estado": "render",
     "cuando": "2026-12-19T12:57",
     "motivo": "reintento auto: apartado por render/control; se renderiza y controla de nuevo"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-20T06:45",
+    "motivo": "render sin Claude"
+   }
+  ]
+ },
+ {
+  "slug": "132-hamburguesa-color",
+  "tema": "¿Está lista la hamburguesa cuando ya no está rosada? No: el color miente, 71 °C en el centro (USDA FSIS)",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-20T06:46",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-20T06:46",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-20T06:52",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-20T06:56",
+    "motivo": "render sin Claude"
    }
   ]
  }

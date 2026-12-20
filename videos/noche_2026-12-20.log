@@ -1,0 +1,18 @@
+2026-12-20 06:40 Arranca la producción (19 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+2026-12-20 06:40 Render de 131-mango-gamba-luca-palo (sin Claude).
+2026-12-20 06:45 131-mango-gamba-luca-palo: listo (render sin Claude)
+Quedó un video, `132-hamburguesa-color`, en estado `render`. Ya no necesita a Claude: `producir.py` lo renderiza, lo controla y lo pasa a `listo` o `apartado`.
+- **Tema:** "Si ya no está rosada, igual podés intoxicarte". El color de la hamburguesa miente, así que hay que medir con termómetro: 71 °C para carne picada de vaca y 74 °C para pollo picado (USDA FSIS). Voz de 36,6 s. Hay que guardar la regla y comentar "¿Termómetro o color?".
+- **Chequeo:** el primer intento se rechazó porque la regla de 71 °C no estaba acotada a carne de vaca y faltaba el pollo picado. El segundo, con el guion corregido, salió aprobado.
+- **Imagen:** la hamburguesa se ve entera y el titular ya no se pisa, pero a la tabla le falta un borde a la derecha. No me quedan vueltas de revisión.
+- **Rescates:** no había ninguno posible. Los apartados 113 y 116 ya usaron su único intento, y 038, 042, 044, 051, 083 y 005 no fueron por chequeo rechazado.
+- **Un solo video:** hay 14 videos listos en la cola, así que no produje el segundo. Descarté antes el tema "punto muerto en bajada" porque no encontré fuente primaria.
+- **Seguidores:** el log lleva los números tal cual: 1288 al 2026-12-20, −0.3 por día y hace falta +337.5 por día. Usé el formato de error cotidiano de cocina con regla para guardar. Anoté la línea en `videos/produccion.log`.
+Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos · equivale a US$ 1.62 de API
+2026-12-20 06:52 Render de 132-hamburguesa-color (sin Claude).
+2026-12-20 06:56 132-hamburguesa-color: listo (render sin Claude)
+2026-12-20 06:56 Termina la producción (ok).
+2026-12-20 06:56 Arranca el carrusel (1 listos, meta 2).
+`serie-casa-3`: quedó listo. Es una recopilación de Mitos de casa con 4 reels publicados (084 florero, 092 pavimento y perro, 094 ducha, 096 heladera abierta). Tiene 7 placas, el control salió OK y la hoja no tiene textos pisados ni cortados. Usé solo afirmaciones verificadas de sus chequeos aprobados y anoté la línea en `videos/produccion.log`.
+Uso: 18 pasos · 30,374 tokens nuevos · 414,361 de caché · 4,150 escritos · equivale a US$ 0.20 de API
+2026-12-20 06:57 Termina el carrusel (ok; quedan 2 listos).
