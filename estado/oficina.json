@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T03:12",
+ "actualizado": "2026-12-21T03:30",
  "oficinas": [
   {
    "clave": "es",
@@ -103,24 +103,24 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-20T21:52",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-20T06:57",
+     "hace": "hace 20 h",
      "detalle": [
       "Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos · equivale a US$ 1.62 de API",
+      "- **Tema:** \"Si ya no está rosada, igual podés intoxicarte\". El color de la hamburguesa miente, así que hay que medir con termómetro: 71 °C para carne picada de vaca y 74 °C para pollo picado (USDA FSIS). Voz de 36,6 s. Hay que guardar la r",
+      "- **Chequeo:** el primer intento se rechazó porque la regla de 71 °C no estaba acotada a carne de vaca y faltaba el pollo picado. El segundo, con el guion corregido, salió aprobado.",
+      "- **Imagen:** la hamburguesa se ve entera y el titular ya no se pisa, pero a la tabla le falta un borde a la derecha. No me quedan vueltas de revisión.",
+      "- **Rescates:** no había ninguno posible. Los apartados 113 y 116 ya usaron su único intento, y 038, 042, 044, 051, 083 y 005 no fueron por chequeo rechazado.",
+      "- **Un solo video:** hay 14 videos listos en la cola, así que no produje el segundo. Descarté antes el tema \"punto muerto en bajada\" porque no encontré fuente primaria.",
+      "- **Seguidores:** el log lleva los números tal cual: 1288 al 2026-12-20, −0.3 por día y hace falta +337.5 por día. Usé el formato de error cotidiano de cocina con regla para guardar. Anoté la línea en `videos/produccion.log`.",
+      "Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos · equivale a US$ 1.62 de API",
+      "2026-12-20 06:52 Render de 132-hamburguesa-color (sin Claude).",
+      "2026-12-20 06:56 132-hamburguesa-color: listo (render sin Claude)",
       "2026-12-20 06:56 Termina la producción (ok).",
       "2026-12-20 06:56 Arranca el carrusel (1 listos, meta 2).",
       "`serie-casa-3`: quedó listo. Es una recopilación de Mitos de casa con 4 reels publicados (084 florero, 092 pavimento y perro, 094 ducha, 096 heladera abierta). Tiene 7 placas, el control salió OK y la hoja no tiene textos pisados ni cortado",
       "Uso: 18 pasos · 30,374 tokens nuevos · 414,361 de caché · 4,150 escritos · equivale a US$ 0.20 de API",
-      "2026-12-20 06:57 Termina el carrusel (ok; quedan 2 listos).",
-      "2026-12-20 21:51 Hay 19 videos listos (meta 10): no hace falta producir ahora.",
-      "2026-12-20 21:51 Arranca el carrusel (1 listos, meta 2).",
-      "`dos-litros-agua`: quedó listo. Es un carrusel de 9 placas sacado del reel publicado 081-dos-litros-agua, con la serie \"Mitos del cuerpo\". El control del render salió OK, y en la hoja de placas no hay textos pisados ni cortados.",
-      "- **Origen:** ningún reel con más compartidos estaba libre. Por eso elegí una regla práctica para guardar: el pis amarillo claro como señal de que tomás lo suficiente.",
-      "- **Datos:** salen todos del `chequeo.json` del reel, con las afirmaciones marcadas como verificadas. La creencia de los dos litros va presentada como \"te dijeron\".",
-      "- **Cola:** el carrusel figura como \"listo\". No publiqué nada: lo publica `carrusel.yml` a las 16:00.",
-      "- **Log:** anoté la línea en `videos/produccion.log`.",
-      "Uso: 22 pasos · 44,877 tokens nuevos · 638,209 de caché · 4,796 escritos · equivale a US$ 0.29 de API",
-      "2026-12-20 21:52 Termina el carrusel (ok; quedan 2 listos)."
+      "2026-12-20 06:57 Termina el carrusel (ok; quedan 2 listos)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -384,24 +384,23 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-20T21:52",
-     "hace": "hace 5 h",
+     "resumen": "1 listo(s) para las 16:00.",
+     "cuando": "2026-12-20T19:01",
+     "hace": "hace 8 h",
      "detalle": [
+      "2026-12-17 22:02 quemadura-manteca: listo control OK",
       "2026-12-18 19:37 serie-cocina-1: publicado https://www.instagram.com/p/DhG18MFiSfg/",
       "2026-12-19 12:08 serie-costumbres-1: listo control OK",
       "2026-12-19 18:48 quemadura-manteca: publicado https://www.instagram.com/p/DhJVG1ADZOi/",
       "2026-12-20 06:57 serie-casa-3: listo control OK",
-      "2026-12-20 19:01 serie-costumbres-1: publicado https://www.instagram.com/p/DhL7Xs3jP8X/",
-      "2026-12-20 21:52 dos-litros-agua: listo control OK"
+      "2026-12-20 19:01 serie-costumbres-1: publicado https://www.instagram.com/p/DhL7Xs3jP8X/"
      ],
      "tareas": [
-      "serie-casa-3",
-      "dos-litros-agua"
+      "serie-casa-3"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6791e873e9cc"
+     "firma": "10b66f0c49b3"
     },
     {
      "id": "comentarios",
@@ -457,25 +456,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "21/12: 1288 seguidores",
-     "cuando": "2026-12-21T02:21",
-     "hace": "hace 51 min",
+     "resumen": "20/12: 1288 seguidores",
+     "cuando": "2026-12-20T01:48",
+     "hace": "hace 25 h",
      "detalle": [
+      "17/12: 1289 seguidores",
       "18/12: 1289 seguidores",
       "19/12: 1289 seguidores",
-      "20/12: 1288 seguidores",
-      "21/12: 1288 seguidores"
+      "20/12: 1288 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.556 vistas · 7709 enviados · 3628 ♥",
-      "026-mediodia-hora-corrida: 161.600 vistas · 509 enviados · 2931 ♥",
-      "059-pibe-chango-guri: 87.839 vistas · 521 enviados · 5882 ♥",
-      "007-bts-13-anios: 30.893 vistas · 623 enviados · 3138 ♥",
+      "001-heladera: 167.549 vistas · 7709 enviados · 3628 ♥",
+      "026-mediodia-hora-corrida: 161.582 vistas · 508 enviados · 2932 ♥",
+      "059-pibe-chango-guri: 87.629 vistas · 520 enviados · 5866 ♥",
+      "007-bts-13-anios: 30.881 vistas · 623 enviados · 3135 ♥",
       "006-army-bomb: 8.744 vistas · 55 enviados · 580 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "59596d627fb5"
+     "firma": "0bc6fe3d9a5b"
     },
     {
      "id": "vigilante",
@@ -492,7 +491,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-21T03:12",
+     "cuando": "2026-12-21T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -907,25 +906,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "21/12: 7 seguidores",
-     "cuando": "2026-12-21T02:22",
-     "hace": "hace 50 min",
+     "resumen": "20/12: 7 seguidores",
+     "cuando": "2026-12-20T01:49",
+     "hace": "hace 25 h",
      "detalle": [
+      "17/12: 6 seguidores",
       "18/12: 6 seguidores",
       "19/12: 6 seguidores",
-      "20/12: 7 seguidores",
-      "21/12: 7 seguidores"
+      "20/12: 7 seguidores"
      ],
      "tareas": [
-      "en-001-phone-rice: 4.146 vistas · 22 enviados · 51 ♥",
+      "en-001-phone-rice: 4.146 vistas · 22 enviados · 52 ♥",
       "en-007-flip-steak: 3.388 vistas · 18 enviados · 36 ♥",
-      "en-009-ceiling-fan: 3.092 vistas · 2 enviados · 40 ♥",
+      "en-009-ceiling-fan: 3.091 vistas · 2 enviados · 40 ♥",
       "en-008-wash-chicken: 2.302 vistas · 4 enviados · 20 ♥",
       "en-006-five-second-rule: 2.258 vistas · 22 enviados · 52 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "0950b35c9d01"
+     "firma": "fbd1e3eb1dc6"
     },
     {
      "id": "vigilante",
@@ -942,7 +941,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-21T03:12",
+     "cuando": "2026-12-21T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
