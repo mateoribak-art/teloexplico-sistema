@@ -600,10 +600,20 @@
   "id": "12211720-es-chequeo",
   "creado": "2026-12-21T17:20",
   "empleado": "es/chequeo",
-  "firma": "427fa67d5cb3",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 133-hora-de-cena.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n133-hora-de-cena: chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo el pico de la cena). Corrección sugerida:\nRegistro:\n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.\n130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or\n131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac\n132-hamb",
-  "actualizado": "2026-12-21T17:20"
+  "firma": "427fa67d5cb3",
+  "actualizado": "2026-12-21T17:21",
+  "titulo": "El video 133 quedó apartado porque el chequeo lo volvió a frenar en el rescate; no hace falta que hagas nada",
+  "resumen": "La causa era que los textos cortos exageraban el dato: las 18 son el pico de ventas de la cena en restaurantes de Chile, no la hora en que \"venden más\" ni en que cenan los chilenos. Corregí el texto que acompaña al video, pero el nuevo chequeo frenó la portada (\"Chile cena a las 18\"); la cambié, sin chequearla ni probarla, y dejé el video apartado porque las reglas permiten un solo rescate. No se publica y la producción sigue con los otros videos. Quise sumar una regla para que no se repita, pero no tuve permiso para editar ese manual.",
+  "commit": "1b0c22db715f7c77947a255d85156376e773ffc3",
+  "archivos": [
+   "motor/src/videos/133-hora-de-cena/Video.tsx",
+   "videos/133-hora-de-cena/caption.txt",
+   "videos/133-hora-de-cena/chequeo.json",
+   "videos/133-hora-de-cena/nota.txt",
+   "videos/cola.json"
+  ]
  }
 ]
