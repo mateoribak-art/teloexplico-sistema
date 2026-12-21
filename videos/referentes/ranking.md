@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -10,6 +10,12 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **777.1x** @proyecto_atom (44803 seg.) · 463914 ♥ · ? s · 2026-10-26 · https://www.instagram.com/reel/De8JGsYNKG_/
   hoja: `videos/referentes/proyecto_atom/17941325961379581_hoja.jpg`
   caption: ¿Por qué el brazo se levanta solo después de empujar el marco de una puerta? 🚪  Haz el reto mientras ves el video: 30 segundos empujando y luego suelta. Es un efecto que un neurólogo describió en 1915
+- **666.1x** @elmundo_2.0 (10019 seg.) · 38298 ♥ · 45 s · 2026-12-20 · https://www.instagram.com/reel/DhL0akFohul/
+  hoja: `videos/referentes/elmundo_2.0/17979585477187885_hoja.jpg`
+  caption: Mañana a las 17:50 empieza el verano ☀️ y es el día con más luz de todo el año  En Buenos Aires: casi 14 horas y media de sol. En Ushuaia, más de 17 😳  Y no, no es porque estemos más cerca del Sol 🌍 E
+- **643.8x** @proyecto_atom (156166 seg.) · 29617 ♥ · ? s · 2026-12-15 · https://www.instagram.com/reel/Dg89aJIAxWK/
+  hoja: `videos/referentes/proyecto_atom/18125975789472172_hoja.jpg`
+  caption: ¿Afeitarte hace que te salga más barba? No: a los días sale más dura y oscura, pero no crece más ni más rápido.  Al cortarlo, el pelo queda con la punta plana y se ve más oscuro porque es nuevo. Lo qu
 - **623.9x** @proyecto_atom (136582 seg.) · 121968 ♥ · 74 s · 2026-11-26 · https://www.instagram.com/reel/DgNicbeThmO/
   hoja: `videos/referentes/proyecto_atom/18052962917820397_hoja.jpg`
   caption: ¿Estacionas en una cuesta y solo pones la P? Todo tu auto queda colgado de un pestillo del tamaño de tu dedo.  Por eso la palanca no quiere salir y suena «clac». Primero el freno de mano y recién desp
@@ -34,15 +40,24 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **222.1x** @proyecto_atom (140989 seg.) · 21988 ♥ · 67 s · 2026-12-01 · https://www.instagram.com/reel/DgbMPQbh65C/
   hoja: `videos/referentes/proyecto_atom/17898915915616077_hoja.jpg`
   caption: ¿Calientas tu auto cada mañana? 🚗 Le estás haciendo daño: con el motor frío echa gasolina de más, y esa gasolina le lava el aceite.  Con inyección bastan 30 segundos: lo que de verdad lo calienta es m
+- **181.2x** @proyecto_atom (156165 seg.) · 8335 ♥ · 51 s · 2026-12-20 · https://www.instagram.com/reel/DhL0hwFh2GJ/
+  hoja: `videos/referentes/proyecto_atom/18129383252302169_hoja.jpg`
+  caption: ¿Dónde esconderías una aguja para que nadie la encuentre? En este reto imaginario ganas 100 millones si aguanta 30 días.  Cómo esconder algo de satélites, drones y detectores de metal: bosque, playa y
 - **171.2x** @lohabiasoido (17251 seg.) · 105143 ♥ · 47 s · 2026-11-22 · https://www.instagram.com/reel/DgC3rFCmgRr/
   hoja: `videos/referentes/lohabiasoido/17968273623227244_hoja.jpg`
   caption: ¿Sabías que "tirar manteca al techo" fue literal? 🧈 Un millonario argentino, Macoco, lo hacía en el restaurante más elegante de París… y después pagaba la cuenta y los daños 😅 ¿Lo habías oído? Dejanos
 - **140.8x** @escuela.evo (6718 seg.) · 11264 ♥ · 94 s · 2026-10-22 · https://www.instagram.com/reel/DeyGX3oonkt/
   hoja: `videos/referentes/escuela.evo/18360081337220891_hoja.jpg`
   caption: Un jet privado con 16 dueños, y cada uno vuela como si fuera solo suyo.  Un jet ligero nuevo cuesta unos 14 millones de dólares, y los pilotos, el hangar y el seguro se pagan vueles o no.   Si vuelas 
+- **126.9x** @proyecto_atom (156165 seg.) · 5836 ♥ · 60 s · 2026-12-20 · https://www.instagram.com/reel/DhK2xsTBs3J/
+  hoja: `videos/referentes/proyecto_atom/18106933994559567_hoja.jpg`
+  caption: Superluna de diciembre 2026: la luna llena más grande del año se ve el 23 y en Nochebuena, apenas sale, sin telescopio.  Qué ver en el cielo: el 21 las siete cabritas, el 27 Júpiter, el 28 Marte y cad
 - **124.6x** @proyecto_atom (140989 seg.) · 12333 ♥ · 75 s · 2026-12-02 · https://www.instagram.com/reel/DgdGFF1Brix/
   hoja: `videos/referentes/proyecto_atom/18129806218677140_hoja.jpg`
   caption: Si vas en quinta a 30 «para ahorrar», estás martillando tu motor. 🔨  Con pocas vueltas y el acelerador pisado, cada explosión le cae al pistón como un golpe, y la bomba manda menos aceite justo cuando
+- **120.0x** @elmundo_2.0 (10019 seg.) · 6898 ♥ · 42 s · 2026-12-20 · https://www.instagram.com/reel/DhLmrYExq8T/
+  hoja: `videos/referentes/elmundo_2.0/17923683654535688_hoja.jpg`
+  caption: Tini y De Paul se casaron… pero para la ley siguen solteros 💍😳  Fue una ceremonia simbólica: sin registro civil y sin iglesia. La fiesta fue en un haras de Exaltación de la Cruz, a unos 80 km de Bueno
 - **115.5x** @escuela.evo (6718 seg.) · 9242 ♥ · 56 s · 2026-10-19 · https://www.instagram.com/reel/DerLxmoI4Kk/
   hoja: `videos/referentes/escuela.evo/17864046651692468_hoja.jpg`
   caption: En las tiendas Apple, todos los portátiles están inclinados 70 grados.   No es un descuido: así la pantalla queda un poco fuera de sitio, la arreglas y ya lo estás tocando.  Según un estudio de Joann 
@@ -64,6 +79,9 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **70.8x** @nandomovie (6583 seg.) · 45238 ♥ · 56 s · 2026-10-18 · https://www.instagram.com/reel/Denk3ZfRjWp/
   hoja: `videos/referentes/nandomovie/18207419986375246_hoja.jpg`
   caption: Tu pantalla no nota cuánto aprietas. Nota otra cosa.  Debajo del cristal hay una rejilla de hilos invisibles con una carga eléctrica diminuta en cada cruce. Tu cuerpo es hasta un 60 % agua con sales, 
+- **70.6x** @elmundo_2.0 (10019 seg.) · 4062 ♥ · 42 s · 2026-12-08 · https://www.instagram.com/reel/DgsRtkZsjOD/
+  hoja: `videos/referentes/elmundo_2.0/18138402073775425_hoja.jpg`
+  caption: El aguinaldo de diciembre vence el viernes 18… pero te lo pueden pagar hasta Nochebuena 🎄  La cuenta rápida: es la mitad del mejor sueldo bruto que cobraste entre julio y diciembre. Si tu mejor mes fu
 - **59.2x** @proyecto_atom (44803 seg.) · 35360 ♥ · ? s · 2026-10-23 · https://www.instagram.com/reel/De07TW4sbFt/
   hoja: `videos/referentes/proyecto_atom/18193733665399007_hoja.jpg`
   caption: ¿Por qué soñamos y por qué tenemos pesadillas? 🌙  Cada noche sueñas unas 5 veces: tu cerebro le quita el dolor a tu día y ensaya tus miedos. La pesadilla es ese ensayo cuando el miedo se pasa de la ra
@@ -109,6 +127,9 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **26.0x** @ense_de_ciencia (1785589 seg.) · 6774 ♥ · 31 s · 2026-12-07 · https://www.instagram.com/reel/DgoR0r1x1z-/
   hoja: `videos/referentes/ense_de_ciencia/18440835514197993_hoja.jpg`
   caption: Pintan de verde un riachuelo para descubrir por dónde viaja el agua bajo tierra y adónde llega.
+- **25.2x** @elgatoylacaja (363841 seg.) · 6015 ♥ · 51 s · 2026-11-06 · https://www.instagram.com/reel/DfZwMy3AQU1/
+  hoja: `videos/referentes/elgatoylacaja/18082306520569837_hoja.jpg`
+  caption: Lo más hipnotizante que vas a ver hoy es uno de nuestros momentos favoritos de cada proceso editorial: verlo hacerse realidad en la imprenta 😻⁠ ⁠ Conseguí La máquina ingobernable y muchos otros libros
 - **25.0x** @posta.explica (81643 seg.) · 30243 ♥ · 73 s · 2026-11-18 · https://www.instagram.com/reel/Df3NsmKDarI/
   hoja: `videos/referentes/posta.explica/18145591318613513_hoja.jpg`
   caption: Cambiás dos gomas y le pedís al gomero que las ponga adelante. Casi todos lo hacen… y es al revés. 🛞  Michelin y el Automóvil Club de España lo dicen igual: las dos nuevas van ATRÁS, aunque el auto se
@@ -118,6 +139,9 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **22.8x** @1action1reaction (205274 seg.) · 46029 ♥ · 155 s · 2026-10-13 · https://www.instagram.com/reel/Deb65d2gvhH/
   hoja: `videos/referentes/1action1reaction/18218738416346218_hoja.jpg`
   caption: Un mosquito choca con tu parabrisas: ¿quién recibe más fuerza?  Casi todo el mundo responde "el mosquito"… y se equivoca. Por la tercera ley de Newton, si el mosquito empuja el cristal, el cristal emp
+- **20.4x** @posta.explica (125792 seg.) · 34822 ♥ · 72 s · 2026-12-19 · https://www.instagram.com/reel/DhG_ZLiw1M0/
+  hoja: `videos/referentes/posta.explica/18136528411700130_hoja.jpg`
+  caption: Estacionar en paralelo no es un don: son 3 marcas 🚗  1️⃣ Ponete al lado del auto de adelante, a medio metro, con tu paragolpes de atrás alineado con el suyo. Marcha atrás y todo el volante hacia el co
 - **18.0x** @posta.explica (71853 seg.) · 63024 ♥ · 88 s · 2026-11-04 · https://www.instagram.com/reel/DfVGuyOGQf_/
   hoja: `videos/referentes/posta.explica/18415312570091810_hoja.jpg`
   caption: Si alguna vez pasaste corriente con cables, casi seguro pusiste la última pinza en el lugar equivocado. 🔋  El orden: rojo en la batería muerta, rojo en la buena, negro en la buena. Y la última, la neg
@@ -148,36 +172,12 @@ Actualizado 2026-12-15. Hoja de cuadros = `hoja`.
 - **11.8x** @lohabiasoido (17251 seg.) · 7252 ♥ · 34 s · 2026-11-22 · https://www.instagram.com/reel/DgD1YFNDbRQ/
   hoja: `videos/referentes/lohabiasoido/18120718768984298_hoja.jpg`
   caption: ¿Alguna vez quedaste en Pampa y la vía? 🚆 Es un lugar real de Buenos Aires… y llegar ahí era lo peor que te podía pasar después de las carreras 🐎💸 ¿Lo habías oído? Dejanos en los comentarios qué frase
+- **11.4x** @centro_nativo (19722 seg.) · 5029 ♥ · ? s · 2026-11-30 · https://www.instagram.com/reel/DgXoHvdKA-1/
+  hoja: `videos/referentes/centro_nativo/17956666773296697_hoja.jpg`
+  caption: … ¡no te asustes! 🐛🦋 Hojas mordidas = mariposas en camino.  Sus frutos naranjas los comen aves y mamíferos, que llevan sus semillas a otros lugares.   La FAUBA la recomienda como enredadera para jardi
 - **11.1x** @la_ciencia_dice (6406110 seg.) · 382132 ♥ · ? s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
   hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
   caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
-- **10.5x** @proyecto_atom (151654 seg.) · 921 ♥ · 57 s · 2026-12-10 · https://www.instagram.com/reel/DgyLxc3ppwb/
-  hoja: `videos/referentes/proyecto_atom/18132272071890886_hoja.jpg`
-  caption: ¿Cocinas tu pasta con el fuego prendido? Estás botando gas 🍝  Por más fuego que le pongas, el agua no pasa de 100 grados, y la pasta se cocina desde unos 80. Se hace así: hierve el agua, echa la pasta
-- **9.7x** @centro_nativo (18550 seg.) · 8603 ♥ · 40 s · 2026-11-30 · https://www.instagram.com/reel/DgXs8Aoq0bX/
-  hoja: `videos/referentes/centro_nativo/18115893323589452_hoja.jpg`
-  caption: solo uno es de acá!!!!🫡  Vive en las orillas de ríos y arroyos, desde el nivel del mar hasta los 2.900 m. De su madera también salen fósforos, remos y mates.  📍 Dónde verlo: en la Reserva Ecológica Co
-- **9.1x** @1action1reaction (205274 seg.) · 18358 ♥ · 73 s · 2026-10-14 · https://www.instagram.com/reel/Defkd5-lnVI/
-  hoja: `videos/referentes/1action1reaction/18125333212677900_hoja.jpg`
-  caption: Si las palomas vuelan dentro del camión… ¿pesa menos? 🕊️.  Un camión lleva trescientas palomas: cien kilos de pájaros. En la báscula, el conductor da un golpe a la caja y todas echan a volar. Parece q
-- **7.6x** @1action1reaction (203724 seg.) · 11418 ♥ · ? s · 2026-10-26 · https://www.instagram.com/reel/De9wQ_fDugA/
-  hoja: `videos/referentes/1action1reaction/17884372395528489_hoja.jpg`
-  caption: Ese bajón en el avión que te hace sentir que caes… casi siempre son unos pocos metros  La turbulencia no es un hueco en el cielo: los "pozos de aire" no existen. Es aire en movimiento, como un río: co
-- **7.5x** @porquetuperro (55889 seg.) · 45203 ♥ · 76 s · 2026-11-17 · https://www.instagram.com/reel/Df2cc46O1_3/
-  hoja: `videos/referentes/porquetuperro/18038904245854524_hoja.jpg`
-  caption: El perro más listo del mundo aprende una orden en menos de cinco repeticiones. Y eso tiene letra pequeña. 🧠🐾 Chaser se aprendió el nombre de 1.022 juguetes, Striker bajó una ventanilla a manivela en 1
-- **7.3x** @porquetuperro (35783 seg.) · 38098 ♥ · ? s · 2026-10-22 · https://www.instagram.com/reel/DezeHhBMzPv/
-  hoja: `videos/referentes/porquetuperro/17913651657508183_hoja.jpg`
-  caption: Tu perro puede volver agotado del parque y aun así no poder calmarse.  No es falta de ejercicio: es falta de trabajo para su cabeza. Un perro está hecho para buscar, oler y resolver, y si no puede, su
-- **7.3x** @la_ciencia_dice (6390192 seg.) · 288297 ♥ · 129 s · 2026-11-08 · https://www.instagram.com/reel/Dffs07au2Xl/
-  hoja: `videos/referentes/la_ciencia_dice/18172210669496919_hoja.jpg`
-  caption: Hay una conversación entre la barra y tus huesos que nunca escuchaste.  Animado y narrado por la_ciencia_dice Inspirado en muscle40plus_  Fuentes: - Huesos, ensayo LIFTMOR: Watson et al., Journal of B
-- **7.3x** @centro_nativo (19127 seg.) · 4761 ♥ · 59 s · 2026-11-15 · https://www.instagram.com/reel/DfxxyvxqM21/
+- **10.9x** @centro_nativo (19722 seg.) · 4777 ♥ · ? s · 2026-11-15 · https://www.instagram.com/reel/DfxxyvxqM21/
   hoja: `videos/referentes/centro_nativo/18112554464270764_hoja.jpg`
   caption: ¿Vivís en zona oeste? Estos árboles son nativos de tu región💛  Anacahuita, sen de campo, espinillo, espina de bañado y ombú: son las nativas que la Provincia eligió para plantar en la cuenca del río R
-- **7.2x** @la_ciencia_dice (6406110 seg.) · 247496 ♥ · 94 s · 2026-12-09 · https://www.instagram.com/reel/Dgu5qSIAmuH/
-  hoja: `videos/referentes/la_ciencia_dice/18148388779596165_hoja.jpg`
-  caption: Esta semana vas a ver morir pedazos de un asteroide.
-- **7.1x** @proyecto_atom (151654 seg.) · 624 ♥ · 82 s · 2026-12-15 · https://www.instagram.com/reel/Dg89aJIAxWK/
-  hoja: `videos/referentes/proyecto_atom/18125975789472172_hoja.jpg`
-  caption: ¿Afeitarte hace que te salga más barba? No: a los días sale más dura y oscura, pero no crece más ni más rápido.  Al cortarlo, el pelo queda con la punta plana y se ve más oscuro porque es nuevo. Lo qu
