@@ -142,7 +142,7 @@ export const HoraCena3D: React.FC = () => {
 
 const TOMA_PORTADA: Toma[] = [{ f: 0, pos: [0, 2.6, 21], mira: MIRA, fov: 36 }];
 export const Portada133: React.FC = () => (
-  <Portada arriba="cenás a las nueve" grande="¿ES NORMAL?" sello="CHILE CENA A LAS 18" colorSello={C.azul} numero={133}>
+  <Portada arriba="cenás a las nueve" grande="¿ES NORMAL?" sello="CENA EN CHILE: PICO 18 H" colorSello={C.azul} numero={133}>
     <Estudio fondo={false}>
       <Camara tomas={TOMA_PORTADA} deriva={0} />
       <HoraCena e={estadoPortadaHoraCena()} />

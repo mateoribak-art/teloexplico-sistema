@@ -1,58 +1,52 @@
 {
   "veredicto": "rechazado",
-  "motivo": "Todas las cifras coinciden con la fuente (Fudo, publicada el 28/07/2026, datos de junio de 2026), y las frases reescritas del guion ('único de esos cinco países donde el momento de más ventas del día es a la noche') ya están bien. Un solo problema, en la primera línea del caption: 'En Chile, los restaurantes venden más a las seis'. Leída sin contexto dice que Chile vende más a las 18 que a cualquier otra hora, y según la fuente en el resto de los países (Chile incluido) el momento más alto del día es el almuerzo; 18 h es solo el pico de la cena. Es la línea que más se lee, así que el matiz se pierde. Corrección mínima: 'En Chile, el pico de ventas de la cena en los restaurantes es a las seis.' El resto no necesita cambios.",
+  "motivo": "Las cifras coinciden con Fudo (reabierto el 21/12/2026) y el guion, la regla guardable y el caption (incluida la línea 1, ya corregida) están bien. Falla el sello de la portada en Video.tsx: 'CHILE CENA A LAS 18'. Presenta como hábito de todo el país lo que es el pico de ventas de la cena en restaurantes de una sola plataforma en un mes, sin matiz, y contradice la frase 'No es lo que hacés vos en tu casa'. El blog de Fudo usa esa misma frase como resumen, pero sus datos son de ventas y no de hábitos; además, en muchos hogares chilenos la once reemplaza a la cena (Emol, 25/11/2026). Corrección mínima en Portada133: sello='RESTAURANTES DE CHILE: PICO A LAS 18' (o más corto: 'CHILE: PICO DE VENTAS 18 H'), y volver a renderizar la portada. Sugerencia opcional, no bloqueante: en el cierre, 'Guardalo: pico en restaurantes, Chile 18 · Argentina 21'.",
   "afirmaciones": [
     {
-      "texto": "Fudo, junio de 2026: más de 30 millones de ventas en más de 30.000 restaurantes",
-      "fuente": "https://blog.fu.do/a-que-hora-come-latam-el-reloj-gastronomico-de-la-region ('más de 30 millones de ventas', 'más de 30.000 restaurantes', 'registradas en junio de 2026')",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Pico de cena: Chile 18, Brasil 19, Colombia 19, México 20, Argentina 21",
-      "fuente": "Tabla del mismo artículo de Fudo (México figura solo en la tabla, no en el texto)",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Somos el único de esos cinco países donde el momento de más ventas del día es a la noche (guion y caption)",
-      "fuente": "Fudo: 'Argentina es el único país de la región cuyo pico de ventas más alto del día es la cena... En el resto, el momento más alto sigue siendo el almuerzo.' La frase acota a los cinco países del análisis.",
-      "estado": "verificada",
-      "matiz_ok": true
-    },
-    {
-      "texto": "Caption, línea 1: 'En Chile, los restaurantes venden más a las seis.'",
-      "fuente": "Fudo: el 18 h de Chile es el pico de la cena; el pico más alto del día en Chile es el almuerzo.",
+      "texto": "Portada (Video.tsx): 'CHILE CENA A LAS 18'",
+      "fuente": "https://blog.fu.do/a-que-hora-come-latam-el-reloj-gastronomico-de-la-region (dice 'Chile cena a las 18', pero sobre ventas en restaurantes de su plataforma); https://www.emol.com/noticias/Tendencias/2026/11/25/1218155/habitos-consumo-alimentos-chilenos-comida.html (uno de cada cuatro hogares reemplaza la cena por la once)",
       "estado": "dudosa",
       "matiz_ok": false
     },
     {
-      "texto": "En los restaurantes de Chile, el momento de más ventas de la cena es a las seis de la tarde (guion)",
-      "fuente": "Fudo, tabla de pico de cena",
+      "texto": "Fudo, junio de 2026: más de 30 millones de ventas en más de 30.000 restaurantes de Argentina, Brasil, Chile, Colombia y México (caption, guion y pantalla 'Fudo · junio 2026 · 30.000 restaurantes')",
+      "fuente": "https://blog.fu.do/a-que-hora-come-latam-el-reloj-gastronomico-de-la-region (publicado el 28/07/2026)",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Tres horas más tarde que Chile (21 h vs 18 h)",
-      "fuente": "Cálculo sobre la tabla de Fudo",
+      "texto": "Pico de cena en restaurantes: Chile 18, Brasil 19, Colombia 19, México 20, Argentina 21 (título, frases 2 a 4, regla guardable, caption y chips)",
+      "fuente": "Tabla del mismo artículo de Fudo",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Son ventas de una sola plataforma, en un mes (junio); no mide lo que se cena en casa",
-      "fuente": "Fudo: datos de sus propios registros de ventas, 'No es una encuesta ni una estimación', junio de 2026",
+      "texto": "Argentina es el único de los cinco países donde el momento de más ventas del día es a la noche (guion, caption y chip)",
+      "fuente": "Fudo: en los otros cuatro el pico más alto del día es el almuerzo",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "Regla guardable: Chile 18, Argentina 21 (pico de cena en restaurantes)",
-      "fuente": "Fudo, tabla",
+      "texto": "Tres horas más tarde que Chile (frase 6 y chip)",
+      "fuente": "Fudo: el pico de cena de Chile es tres horas antes que el de Argentina",
       "estado": "verificada",
       "matiz_ok": true
     },
     {
-      "texto": "'Cenás a las nueve de la noche y te parece lo más normal' / 'el que dice que cenar a las diez es temprano'",
-      "fuente": "Recurso retórico, no es afirmación fáctica",
+      "texto": "Son ventas de una sola plataforma en un mes; no mide a qué hora se cena en casa (frase 7, caption y chip 'Ventas de restaurantes')",
+      "fuente": "Fudo: datos de ventas propias registradas en junio de 2026, no es una encuesta",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cierre en pantalla: 'Guardalo: cena Chile 18 · Argentina 21'",
+      "fuente": "Fudo, tabla de pico de cena; el contexto de restaurantes lo dan la voz y las pantallas anteriores",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Gancho y remates: 'Cenás a las nueve y te parece normal', '¿ES NORMAL?', 'el que dice que cenar a las diez es temprano'",
+      "fuente": "Recurso retórico, no es una afirmación fáctica",
       "estado": "verificada",
       "matiz_ok": true
     }
