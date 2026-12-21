@@ -1,0 +1,15 @@
+{
+ "origen": ["081-dos-litros-agua"],
+ "serie": "mitos del cuerpo",
+ "placas": [
+  {"tipo": "tapa", "arriba": "¿Tomás dos litros sí o sí?", "grande": "no hay cifra", "promesa": "deslizá y guardalo", "dibujo": [{"objeto": "Vaso", "x": 540, "y": 1180, "s": 0.7}]},
+  {"tipo": "paso", "etiqueta": "// el mito", "titulo": "Te dijeron que hay que tomar dos litros sí o sí", "cuerpo": "No hay una cifra mágica igual para todos.", "fuente": "NHS"},
+  {"tipo": "paso", "etiqueta": "// el número", "titulo": "Ingesta adecuada de agua total para mujeres adultas sanas", "dato": "2,7 litros", "colorDato": "azul", "cuerpo": "Para los hombres: 3,7 litros. Calculada con lo que toma la gente en promedio.", "fuente": "National Academies 2004"},
+  {"tipo": "paso", "etiqueta": "// ojo", "titulo": "Ese número cuenta todo, no solo el agua", "cuerpo": "Agua, té, café, mate y también la que viene en la comida.", "fuente": "National Academies 2004"},
+  {"tipo": "paso", "etiqueta": "// la comida", "titulo": "Más o menos esta parte viene de lo que comés", "dato": "20 %", "colorDato": "verde", "cuerpo": "No son dos litros de botella.", "fuente": "National Academies 2004"},
+  {"tipo": "paso", "etiqueta": "// cómo saberlo", "titulo": "Fijate el color del pis", "cuerpo": "Amarillo claro, vas bien. Si es oscuro, tomá más.", "fuente": "NHS"},
+  {"tipo": "paso", "etiqueta": "// cuándo más", "titulo": "Con calor, ejercicio o enfermedad necesitás más", "cuerpo": "Y si sos mayor, la sed puede avisar tarde.", "fuente": "NHS"},
+  {"tipo": "resumen", "titulo": "El agua, en 4 reglas", "items": [[false, "Dos litros sí o sí para todos"], [true, "Cuenta el mate, el té y la comida"], [true, "Pis amarillo claro: vas bien"], [true, "Calor o ejercicio: tomá más"]]},
+  {"tipo": "cierre", "texto": "Mandáselo a ese que anda con el botellón a todos lados", "serie": "mitos del cuerpo"}
+ ]
+}

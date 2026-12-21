@@ -16,3 +16,13 @@ Uso: 26 pasos · 20,309 tokens nuevos · 2,063,456 de caché · 5,472 escritos �
 `serie-casa-3`: quedó listo. Es una recopilación de Mitos de casa con 4 reels publicados (084 florero, 092 pavimento y perro, 094 ducha, 096 heladera abierta). Tiene 7 placas, el control salió OK y la hoja no tiene textos pisados ni cortados. Usé solo afirmaciones verificadas de sus chequeos aprobados y anoté la línea en `videos/produccion.log`.
 Uso: 18 pasos · 30,374 tokens nuevos · 414,361 de caché · 4,150 escritos · equivale a US$ 0.20 de API
 2026-12-20 06:57 Termina el carrusel (ok; quedan 2 listos).
+2026-12-20 21:51 Hay 19 videos listos (meta 10): no hace falta producir ahora.
+2026-12-20 21:51 Arranca el carrusel (1 listos, meta 2).
+`dos-litros-agua`: quedó listo. Es un carrusel de 9 placas sacado del reel publicado 081-dos-litros-agua, con la serie "Mitos del cuerpo". El control del render salió OK, y en la hoja de placas no hay textos pisados ni cortados.
+
+- **Origen:** ningún reel con más compartidos estaba libre. Por eso elegí una regla práctica para guardar: el pis amarillo claro como señal de que tomás lo suficiente.
+- **Datos:** salen todos del `chequeo.json` del reel, con las afirmaciones marcadas como verificadas. La creencia de los dos litros va presentada como "te dijeron".
+- **Cola:** el carrusel figura como "listo". No publiqué nada: lo publica `carrusel.yml` a las 16:00.
+- **Log:** anoté la línea en `videos/produccion.log`.
+Uso: 22 pasos · 44,877 tokens nuevos · 638,209 de caché · 4,796 escritos · equivale a US$ 0.29 de API
+2026-12-20 21:52 Termina el carrusel (ok; quedan 2 listos).
