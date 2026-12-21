@@ -1,0 +1,9 @@
+2026-12-21 08:04 Arranca la producción (23 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+Resumen:
+- **Incompleto:** `en-109-lightning-twice` ("Your dad was wrong #8: el rayo nunca cae dos veces"). Quedó en `produccion` porque no pude revisar los cuadros. `tlx cuadros` abortó: `motor/.bundle-cuadros` quedó a medias tras mi primer intento y no puedo borrarla. El chequeo de datos pasó (NWS y NOAA), la voz está lista (30,4 s) y el caption está listo. `Video.tsx` está registrado en `Root.tsx`. `tlx tsc` marca solo un error, el de `133-hora-de-cena`, que no es mío. Los pasos para cerrarlo están en `videos/en/produccion.log`.
+- **Apartados:** ninguno estaba apartado por chequeo rechazado, así que no hubo nada que rescatar. En el log anoté los seguidores tal cual: 7 al 2026-12-21, +0.1 por día, hacen falta +99.3 por día. Descarté la idea "A/C vs ventanillas" porque las fuentes se contradicen.
+- **Efecto en otro video:** `133-hora-de-cena` (español, sin voz) rompía el bundle de Remotion. Comenté sus 2 líneas en `Root.tsx` (marcadas `TMP-133`) y dejé el aviso en su `nota.txt`; hay que descomentarlas cuando tenga voz.
+Uso: 57 pasos · 116,073 tokens nuevos · 3,108,878 de caché · 19,588 escritos · equivale a US$ 1.12 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-109-lightning-twice; cat > chequeo.json <<'EOF'\n{\n  \"veredic
+2026-12-21 08:07 Termina la producción (ok).

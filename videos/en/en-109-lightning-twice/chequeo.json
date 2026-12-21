@@ -1,0 +1,16 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones verificables coinciden con NWS (weather.gov/safety/lightning-myths) y NOAA (noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know), leídas directamente. Cifra del guion (23/año) = NWS; el caption aclara que NOAA dice ~25, así que ambas cifras están bien atribuidas. Las afirmaciones de seguridad están todas verificadas. Ninguna falsa, ninguna dudosa/probable presentada como segura. Nota menor: 'tree' y 'hilltop' como ejemplos no aparecen literalmente en las fuentes; son casos de la categoría 'tall, isolated object' que sí figura.",
+  "afirmaciones": [
+    {"texto": "Lightning never strikes the same place twice (creencia, presentada como mito)", "fuente": "NWS Lightning Myths: 'Lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object.'", "estado": "verificada (el mito es falso, correctamente tratado)", "matiz_ok": true},
+    {"texto": "That belief can get you hurt.", "fuente": "NWS: 'Seek proper shelter immediately if you hear thunder'; NOAA: thunder = amenaza inmediata", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Your dad swore by it.", "fuente": "Recurso narrativo/humor, no afirmación fáctica", "estado": "verificada (no aplica)", "matiz_ok": true},
+    {"texto": "The Empire State Building gets hit about twenty-three times a year.", "fuente": "NWS: 'hit an average of 23 times a year'; NOAA dice ~25 (caption lo aclara)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Tall, pointy, and alone: those spots get hit again and again.", "fuente": "NWS y NOAA: tall, pointy/isolated objects struck repeatedly", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The same tower, tree, or hilltop can take hit after hit.", "fuente": "NWS/NOAA (categoría tall isolated object); ejemplos específicos por inferencia, redactado con 'can'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "That doesn't make anywhere else safe. If you can hear thunder, lightning is close enough to hit you.", "fuente": "NOAA: 'If you can hear thunder, lightning is close enough to pose an immediate threat'", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Hear thunder, go inside right away.", "fuente": "NWS: 'Seek proper shelter immediately if you hear thunder'; NOAA igual", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: The NWS says lightning often strikes the same place repeatedly... Empire State hit an average of 23 times a year (NOAA says about 25).", "fuente": "weather.gov/safety/lightning-myths y noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: If you can hear thunder, lightning is close enough to be an immediate threat. Go inside right away.", "fuente": "NOAA y NWS (ídem)", "estado": "verificada", "matiz_ok": true}
+  ]
+}

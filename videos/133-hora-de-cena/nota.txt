@@ -1,0 +1,2 @@
+Apartado por chequeo rechazado 2 veces. Rescate posible: caption primera línea "En Chile, el pico de ventas de la cena en los restaurantes es a las seis" (Fudo: el pico del día en Chile es el almuerzo). Guion ya corregido y Video.tsx/HoraCena.tsx listos; falta voz y render.
+AVISO 21/12 (corrida en inglés): sin voz, el import de 133 rompía el bundle de Remotion (tlx cuadros/render de todos los videos). Comenté sus 2 líneas en motor/src/Root.tsx (import y Composition/Still, marcadas TMP-133). Al rescatarlo: generar la voz y DESCOMENTAR esas líneas.

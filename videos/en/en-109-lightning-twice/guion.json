@@ -1,0 +1,28 @@
+{
+  "titulo": "Your dad was wrong #8: lightning never strikes the same place twice",
+  "serie": "papa",
+  "fondo": "oscuro",
+  "receta": "afirmacion en 2da persona con costo + creencia del papa + ejemplo grande (Empire State) + regla guardable + pregunta de una palabra",
+  "pilar": "clima_accion",
+  "adaptado_de": "010-rayo-mismo-lugar (solo la escena 3D Torre3D; guion y datos nuevos, solo NWS/NOAA)",
+  "destinatario": "se lo manda alguien a su papa (o a un amigo) que se queda afuera mirando la tormenta porque 'un rayo no cae dos veces', para decirle que si escucha un trueno entre",
+  "interaccion": {
+    "guardar": "Hear thunder? Go inside right away. Tall, pointy, isolated things get hit again and again.",
+    "comentar": "Did your dad say this one? Yes or no?"
+  },
+  "fuentes": [
+    "National Weather Service, Lightning Myths (weather.gov/safety/lightning-myths): 'Lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object.' The Empire State Building is hit an average of 23 times a year. 'Seek proper shelter immediately if you hear thunder.'",
+    "NOAA, 5 striking facts versus myths about lightning: lightning can, and often does, strike the same place repeatedly, especially a tall and isolated object; the Empire State Building is hit about 25 times per year; if you can hear thunder, lightning is close enough to be an immediate threat"
+  ],
+  "frases": [
+    {"texto": "You think lightning never strikes the same place twice. That belief can get you hurt.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Your dad swore by it.", "estilo": "Playful, mimicking dad."},
+    {"texto": "But the Empire State Building gets hit about twenty-three times a year.", "estilo": "Clear, a beat of surprise."},
+    {"texto": "Tall, pointy, and alone: those spots get hit again and again.", "estilo": "Clear and simple, building curiosity."},
+    {"texto": "The same tower, tree, or hilltop can take hit after hit.", "estilo": "Clear and steady."},
+    {"texto": "Heads up: that doesn't make anywhere else safe. If you can hear thunder, lightning is close enough to hit you.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: hear thunder, go inside right away.", "estilo": "Clear, steady, helpful."},
+    {"texto": "Did your dad say this one? Yes or no?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the dad who watches storms from the yard.", "estilo": "Playful and funny."}
+  ]
+}
