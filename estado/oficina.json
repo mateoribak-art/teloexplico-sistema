@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:57",
+ "actualizado": "2026-12-21T17:20",
  "oficinas": [
   {
    "clave": "es",
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:04",
-     "hace": "hace 8 h",
+     "hace": "hace 9 h",
      "detalle": [
       "Uso: 8 pasos · 4,145 tokens nuevos · 653,156 de caché · 1,905 escritos · equivale a US$ 1.05 de API",
       "2026-12-21 08:01 Arranca la producción (19 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -144,7 +144,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-21T16:57",
-     "hace": "recién",
+     "hace": "hace 23 min",
      "detalle": [
       "15/12 04:55 Termina Vera (ok).",
       "21/12 16:55 Arranca Vera (referentes).",
@@ -422,7 +422,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-21T03:58",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "16/12 05:09 Termina la respuesta de comentarios (ok).",
       "17/12 03:55 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -494,7 +494,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 133-hora-de-cena — chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo e",
-     "cuando": "2026-12-21T16:57",
+     "cuando": "2026-12-21T17:20",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 133-hora-de-cena — chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo e"
@@ -638,7 +638,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:07",
-     "hace": "hace 8 h",
+     "hace": "hace 9 h",
      "detalle": [
       "Uso: 57 pasos · 116,073 tokens nuevos · 3,108,878 de caché · 19,588 escritos · equivale a US$ 1.12 de API",
       "2026-12-21 08:04 Arranca la producción (23 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -952,7 +952,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-21T16:57",
+     "cuando": "2026-12-21T17:20",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -964,18 +964,6 @@
   }
  ],
  "arreglos": [
-  {
-   "id": "11271703-es-chequeo",
-   "creado": "2026-11-27T17:03",
-   "empleado": "es/chequeo",
-   "estado": "explicado",
-   "auto": true,
-   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 083-luz-prendida-apagada.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n083-luz-prendida-apagada: descartada: sin fuente primaria accesible (energy.gov 404), tema de plata\nRegistro:\n077-apellidos-gonzalez: aprobado — Todas las cifras y la atribución coinciden con las fuentes: La Nación (6/8/2022) y Aire de Santa Fe reproducen el informe 'Distribución geog\n078-piedra-papel-tijera: aprobado — La version actual ya no incluye la secuencia de cambio del que pierde (piedra->papel->tijera), que era el unico punto no verificable por con\n079-leer-poca-luz: aprobado — Se leyó el texto primario de ambas fuentes. Harvard Health (5 truths about protecting your eyes, 12/02/2021): 'Dim lighting will not damage \n080-finde-largo-diciembre: aprobado — Todas las afirmaciones fácticas están verificadas con fuente primaria (Resolución 164/2025 de Jefatura de Gabinete, argentina.gob.ar, Ley 27\n081-dos-litros-agua: aprobado — Segundo chequeo independiente con fuentes web. Todas las afirmaciones de salud quedan verificadas y el guion y el caption ya incluyen los ma\n082-microondas-vitaminas: aprobado — Todas las afirmaciones de salud y nutrición están verificadas contra las dos páginas de Harvard Health (leídas en harvardhealth.org): la not\n083-brindis-copas: aprobado — Todas las afirmaciones tienen sustento en",
-   "firma": "ad28e2c1b430",
-   "actualizado": "2026-11-27T17:03",
-   "titulo": "Bea frenó el video de la luz prendida/apagada y está bien que lo haya hecho; no cambié nada.",
-   "resumen": "El video 083-luz-prendida-apagada no tenía una fuente primaria accesible: la página de energy.gov daba 404, y el tema toca el gasto de plata. Bea lo descartó y quedó \"apartado\" en la cola. Ya hay otro video, 083-brindis-copas, aprobado y en estado \"listo\", que ocupa su lugar y sigue su camino normal. Si más adelante se quiere rescatar el tema de la luz, hace falta otra fuente confiable que se pueda abrir. Por ahora no hace falta hacer nada."
-  },
   {
    "id": "11280022-en-animador",
    "creado": "2026-11-28T00:23",
@@ -1219,6 +1207,16 @@
     "videos/en/en-108-solstice-sunset/chequeo.json",
     "videos/en/produccion.log"
    ]
+  },
+  {
+   "id": "12211720-es-chequeo",
+   "creado": "2026-12-21T17:20",
+   "empleado": "es/chequeo",
+   "firma": "427fa67d5cb3",
+   "estado": "pedido",
+   "auto": true,
+   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 133-hora-de-cena.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n133-hora-de-cena: chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo el pico de la cena). Corrección sugerida:\nRegistro:\n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.\n130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or\n131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac\n132-hamb",
+   "actualizado": "2026-12-21T17:20"
   }
  ]
 }
