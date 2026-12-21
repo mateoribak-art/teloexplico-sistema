@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:03",
+ "actualizado": "2026-12-21T19:35",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 18,
-   "dias": 9.0,
-   "proximo": "097-persianas-verano",
-   "publicados": 111,
+   "listos": 17,
+   "dias": 8.5,
+   "proximo": "098-feriados-se-mueven",
+   "publicados": 112,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "097-persianas-verano",
+     "link": "https://www.instagram.com/reel/DhOjsUNIRR_/",
+     "cuando": "2026-12-21T22:32"
+    },
     {
      "slug": "114-papa-noel-coca-cola",
      "link": "https://www.instagram.com/reel/DhNzsZ8hR-l/",
@@ -35,11 +40,6 @@
      "slug": "106-perro-pirotecnia",
      "link": "https://www.instagram.com/reel/DhJaKCloAtT/",
      "cuando": "2026-12-19T22:32"
-    },
-    {
-     "slug": "105-comida-afuera-dos-horas",
-     "link": "https://www.instagram.com/reel/DhIqCjvBUkk/",
-     "cuando": "2026-12-19T15:32"
     }
    ],
    "linea": [
@@ -49,13 +49,6 @@
      "estado": "render",
      "cuando": "2026-12-21T18:55",
      "motivo": "escenas 3D listas"
-    },
-    {
-     "slug": "097-persianas-verano",
-     "tema": "Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)",
-     "estado": "listo",
-     "cuando": "2026-12-02T10:28",
-     "motivo": "render sin Claude"
     },
     {
      "slug": "098-feriados-se-mueven",
@@ -76,6 +69,13 @@
      "tema": "¿Cuántas veces más ves a tu viejo? Un varón de 60 años vive en promedio 19,5 años más (INDEC, 2019): la cuenta en encuentros",
      "estado": "listo",
      "cuando": "2026-12-03T14:51",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "102-pizza-corte-justo",
+     "tema": "¿Cortar la pizza torcida es injusto? Teorema de la pizza: ocho porciones con ángulos iguales desde cualquier punto, cada uno come la mitad (Upton 1967, Carter y Wagon 1994)",
+     "estado": "listo",
+     "cuando": "2026-12-04T02:24",
      "motivo": "render sin Claude"
     },
     {
@@ -118,7 +118,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:04",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "Uso: 8 pasos · 4,145 tokens nuevos · 653,156 de caché · 1,905 escritos · equivale a US$ 1.05 de API",
       "2026-12-21 08:01 Arranca la producción (19 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -183,7 +183,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. TEMA ELEGIDO: empieza el verano (solsticio hoy 17:50) con un ángulo distinto al del 099: por qué el día más largo no es el más caluroso (el pico",
      "cuando": "2026-12-21T18:55",
-     "hace": "hace 8 min",
+     "hace": "hace 40 min",
      "detalle": [
       "19/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/solsticio): nada verificable fechado de hoy (resultados de México, 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/viento (sin fuente de hoy; ya cubiertos 005/024/018/004); (b) solsticio de verano 21/12 -> ya hecho (099-dia-mas-largo), sin dato nuevo del SHN 2026; (c) calor del sábado ~32 °C (pronóstico genérico; ya cubierto 019/048/049/100). Sigue la cola normal.",
       "20/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/tendencias): nada verificable fechado de hoy (resultados de 2025, México o sin año; lo único de 2026 es la alerta de Tucumán del 13-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) alerta Tucumán 13-dic -> regional y de hace más de 3 días; (c) solsticio 21/12 -> ya hecho (099-dia-mas-largo). Sigue la cola normal.",
@@ -219,10 +219,10 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "El técnico lo arregló solo: El video 133 quedó apartado porque el chequeo lo volvió a frenar en el rescate; no hace falta que hagas nada. Se confirma en su próximo turno.",
-     "cuando": "2026-12-21T12:33",
-     "hace": "hace 6 h",
+     "estado": "aviso",
+     "resumen": "Frenó 1 video(s): 133-hora-de-cena.",
+     "cuando": "2026-12-21T19:32",
+     "hace": "hace 3 min",
      "detalle": [
       "127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y",
       "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está",
@@ -236,7 +236,7 @@
      "tareas": [
       "133-hora-de-cena: rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
      ],
-     "arreglo": null,
+     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
      "solo": false,
      "firma": "427fa67d5cb3"
     },
@@ -256,8 +256,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-21T12:33",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -280,8 +280,8 @@
      },
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-21T12:33",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [
       "134-verano-no-arranca-pico"
@@ -305,14 +305,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "18 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-21T12:33",
-     "hace": "hace 6 h",
+     "resumen": "17 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-21T19:32",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d243a5a5cb99"
+     "firma": "34d9853d2652"
     },
     {
      "id": "publicador",
@@ -329,27 +329,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 114-papa-noel-coca-cola.",
-     "cuando": "2026-12-21T12:34",
-     "hace": "hace 6 h",
+     "resumen": "Último: 097-persianas-verano.",
+     "cuando": "2026-12-21T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "20/12 19:32 110-pan-dulce-italia publicado: https://www.instagram.com/reel/DhL-53DAena/",
-      "20/12 19:33 110-pan-dulce-italia publicado en Facebook: https://www.facebook.com/reel/4226025450906062/",
-      "20/12 19:33 110-pan-dulce-italia en la bandeja de TikTok",
-      "20/12 19:33 110-pan-dulce-italia https://youtube.com/shorts/JK4D1HZ7O4Y | privacidad: public",
-      "20/12 19:33 110-pan-dulce-italia paquete para TikTok/YouTube enviado",
       "21/12 12:33 114-papa-noel-coca-cola publicado: https://www.instagram.com/reel/DhNzsZ8hR-l/",
       "21/12 12:34 114-papa-noel-coca-cola publicado en Facebook: https://www.facebook.com/reel/1735994321191291/",
       "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
       "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
-      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado"
+      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
+      "21/12 19:32 097-persianas-verano publicado: https://www.instagram.com/reel/DhOjsUNIRR_/",
+      "21/12 19:33 097-persianas-verano publicado en Facebook: https://www.facebook.com/reel/1046577318500146/",
+      "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
+      "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
+      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 097-persianas-verano — Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)"
+      "Próximo: 098-feriados-se-mueven — ¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "0e88f694c989"
+     "firma": "dcc7598270ea"
     },
     {
      "id": "redes",
@@ -367,17 +367,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:33",
+     "hace": "hace 2 min",
      "detalle": [
-      "20/12 12:34 108-bebida-fria-sal https://youtube.com/shorts/wl-izgeiUxQ | privacidad: public",
-      "20/12 12:34 108-bebida-fria-sal paquete para TikTok/YouTube enviado",
-      "20/12 19:33 110-pan-dulce-italia en la bandeja de TikTok",
       "20/12 19:33 110-pan-dulce-italia https://youtube.com/shorts/JK4D1HZ7O4Y | privacidad: public",
       "20/12 19:33 110-pan-dulce-italia paquete para TikTok/YouTube enviado",
       "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
       "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
-      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado"
+      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
+      "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
+      "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
+      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -473,7 +473,7 @@
      "estado": "ok",
      "resumen": "21/12: 1288 seguidores",
      "cuando": "2026-12-21T02:21",
-     "hace": "hace 16 h",
+     "hace": "hace 17 h",
      "detalle": [
       "18/12: 1289 seguidores",
       "19/12: 1289 seguidores",
@@ -506,7 +506,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo",
-     "cuando": "2026-12-21T19:03",
+     "cuando": "2026-12-21T19:35",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
@@ -548,13 +548,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 22,
-   "dias": 11.0,
-   "proximo": "en-069-eight-glasses",
-   "publicados": 88,
+   "listos": 21,
+   "dias": 10.5,
+   "proximo": "en-071-car-seat-coat",
+   "publicados": 89,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-069-eight-glasses",
+     "link": "https://www.instagram.com/reel/DhOj7IxNzDT/",
+     "cuando": "2026-12-21T22:34"
+    },
     {
      "slug": "en-100-sub-hoagie-hero",
      "link": "https://www.instagram.com/reel/DhNz_I0sgRo/",
@@ -574,11 +579,6 @@
      "slug": "en-068-raw-dough",
      "link": "https://www.instagram.com/reel/DhJaYjABAbM/",
      "cuando": "2026-12-19T22:34"
-    },
-    {
-     "slug": "en-104-carrots-eyes",
-     "link": "https://www.instagram.com/reel/DhIqZ8FgCiy/",
-     "cuando": "2026-12-19T15:35"
     }
    ],
    "linea": [
@@ -595,13 +595,6 @@
      "estado": "render",
      "cuando": "2026-12-21T19:02",
      "motivo": "escenas 3D listas"
-    },
-    {
-     "slug": "en-069-eight-glasses",
-     "tema": "Do you need eight glasses of water a day? (NASEM; own; body)",
-     "estado": "listo",
-     "cuando": "2026-11-30T20:06",
-     "motivo": "render sin Claude"
     },
     {
      "slug": "en-071-car-seat-coat",
@@ -622,6 +615,13 @@
      "tema": "What do you call it: pop, soda, or coke? (regional words; own)",
      "estado": "listo",
      "cuando": "2026-12-02T11:07",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-075-tire-pressure-cold",
+     "tema": "Why does your tire pressure light come on when it gets cold? 1 psi per 10 F (AAA, NHTSA; own; ciencia)",
+     "estado": "listo",
+     "cuando": "2026-12-03T00:24",
      "motivo": "render sin Claude"
     },
     {
@@ -657,7 +657,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:07",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "Uso: 57 pasos · 116,073 tokens nuevos · 3,108,878 de caché · 19,588 escritos · equivale a US$ 1.12 de API",
       "2026-12-21 08:04 Arranca la producción (23 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -694,7 +694,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar: TEMA ELEGIDO = tormenta de viajes de Navidad (weather.com 21/12: demoras importantes posibles el miércoles 23 en el centro y este), án",
      "cuando": "2026-12-21T19:02",
-     "hace": "hace 1 min",
+     "hace": "hace 33 min",
      "detalle": [
       "21/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 21/12/2026) solo devolvió notas de dic. 2025 a feb. 2026; sin boletín fechado de hoy. Sin tema nuevo (solsticio ya publicado, en-108). Se produce propio: en-109-lightning-twice.",
       "20/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 20/12, tendencias) solo devolvió páginas del NWS sin fecha, notas de 2025/ene. 2026 y titulares del 4–16/12. Descartados: (1) tormenta invernal / White Christmas: sin boletín oficial fechado de hoy; (2) titulares (Dow, Fed, Congreso, AOC): negocios/política; (3) solsticio (21/12): ya producido (en-108), no se duplica. Sin tema nuevo.",
@@ -728,8 +728,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-21T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:34",
+     "hace": "hace 1 min",
      "detalle": [
       "en-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact",
       "en-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res",
@@ -761,8 +761,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-21T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -785,8 +785,8 @@
      },
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-21T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [
       "en-110-flight-canceled"
@@ -810,14 +810,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-21T12:35",
-     "hace": "hace 6 h",
+     "resumen": "21 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-21T19:34",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ab71e2a72c2c"
+     "firma": "0f3611c724c9"
     },
     {
      "id": "publicador",
@@ -834,27 +834,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-100-sub-hoagie-hero.",
-     "cuando": "2026-12-21T12:36",
-     "hace": "hace 6 h",
+     "resumen": "Último: en-069-eight-glasses.",
+     "cuando": "2026-12-21T19:35",
+     "hace": "recién",
      "detalle": [
-      "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
-      "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado",
-      "20/12 19:34 en-074-poinsettia publicado: https://www.instagram.com/reel/DhL_Gy8iwxR/",
-      "20/12 19:35 en-074-poinsettia publicado en Facebook: https://www.facebook.com/reel/2360782428044489/",
       "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
       "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
       "21/12 12:35 en-100-sub-hoagie-hero publicado: https://www.instagram.com/reel/DhNz_I0sgRo/",
       "21/12 12:36 en-100-sub-hoagie-hero publicado en Facebook: https://www.facebook.com/reel/2663840004029928/",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
-      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado"
+      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
+      "21/12 19:34 en-069-eight-glasses publicado: https://www.instagram.com/reel/DhOj7IxNzDT/",
+      "21/12 19:35 en-069-eight-glasses publicado en Facebook: https://www.facebook.com/reel/1221256863809124/",
+      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
+      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-069-eight-glasses — Do you need eight glasses of water a day? (NASEM; own; body)"
+      "Próximo: en-071-car-seat-coat — Puffy coat in a car seat: AAP says no (own; kid safety)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "8c15c260680b"
+     "firma": "6a73fe808e82"
     },
     {
      "id": "redes",
@@ -872,17 +872,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T12:36",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-21T19:35",
+     "hace": "recién",
      "detalle": [
-      "19/12 19:36 en-068-raw-dough en la bandeja de TikTok",
-      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado",
       "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
       "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado",
       "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
       "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
-      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado"
+      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
+      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
+      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -943,7 +943,7 @@
      "estado": "ok",
      "resumen": "21/12: 7 seguidores",
      "cuando": "2026-12-21T02:22",
-     "hace": "hace 16 h",
+     "hace": "hace 17 h",
      "detalle": [
       "18/12: 6 seguidores",
       "19/12: 6 seguidores",
@@ -976,7 +976,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-21T19:03",
+     "cuando": "2026-12-21T19:35",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
