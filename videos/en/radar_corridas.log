@@ -300,3 +300,19 @@ Decidí no producir ningún video hoy. No encontré ningún tema del momento que
 Anoté los tres descartes en `videos/en/radar.log`.
 Uso: 8 pasos · 20,723 tokens nuevos · 120,073 de caché · 979 escritos · equivale a US$ 0.13 de API
 2026-12-20 14:53 Termina el radar (ok).
+2026-12-21 18:55 Arranca el radar.
+Terminé: `en-110-flight-canceled` quedó en estado `render`, para que lo renderice `producir.py`.
+
+- **Tema:** la tormenta que puede demorar vuelos el miércoles 23, con lo que te deben si te cancelan el vuelo (voucher o reembolso, según el Departamento de Transporte).
+- **Chequeo de datos:** aprobado en el segundo intento; faltaba aclarar que las 3 horas en pista valen solo para vuelos domésticos. La página de reembolsos del DOT dio error 403 al abrirla, así que esos datos se confirmaron con búsqueda web y la norma (14 CFR).
+- **Urgencia:** conviene que salga antes del miércoles 23, porque se apoya en el pronóstico del 21/12.
+
+Dos pendientes que vi de paso y no toqué:
+- **`en-109-lightning-twice`:** seguía incompleto porque no se podían revisar los cuadros. Esa herramienta ya funciona, así que se puede cerrar.
+- **`133-hora-de-cena`:** no tiene voz, sigue comentado en `Root.tsx` y es el único error de `tlx tsc`.
+
+**Decisión:** produje `en-110-flight-canceled` (vuelo cancelado en Navidad: voucher o reembolso) con prioridad de actualidad.
+Uso: 69 pasos · 128,651 tokens nuevos · 2,316,909 de caché · 27,083 escritos · equivale a US$ 1.38 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-110-flight-canceled; python3 -I - <<'E'\nimport json\nR=\"DOT,
+2026-12-21 19:02 Termina el radar (ok).

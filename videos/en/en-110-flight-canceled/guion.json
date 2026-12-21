@@ -1,0 +1,29 @@
+{
+  "titulo": "Flight canceled? That voucher could cost you your refund",
+  "serie": null,
+  "fondo": "oscuro",
+  "receta": "afirmacion en 2da persona con costo + actualidad (tormenta de Navidad) + regla guardable + pregunta de una palabra",
+  "pilar": "plata_hogar",
+  "destinatario": "se lo manda alguien a un familiar que vuela a casa para Navidad, para decirle que no acepte el voucher sin pensarlo si le cancelan el vuelo",
+  "interaccion": {
+    "guardar": "Canceled and you won't fly? Don't accept the voucher or new flight: you're owed a refund. Tarmac: water and snack by 2 hours, way off by 3 (domestic).",
+    "comentar": "Ever had a flight canceled? Yes or no?"
+  },
+  "fuentes": [
+    "U.S. Department of Transportation, Refunds (transportation.gov/individuals/aviation-consumer-protection/refunds): refund if the airline cancels or significantly changes a flight and the passenger does not accept the change or alternative; domestic significant change = 3 hours or more",
+    "U.S. Department of Transportation, Tarmac Delays (transportation.gov/individuals/aviation-consumer-protection/tarmac-delays): snack and drinking water within 2 hours; chance to deplane before 3 hours on domestic flights, with safety, security and air traffic control exceptions",
+    "weather.com, Christmas travel forecast, 2026-12-21: significant flight delays possible in the central and eastern U.S. on Wednesday Dec 23"
+  ],
+  "frases": [
+    {"texto": "Flight canceled? That voucher could cost you real money.", "estilo": "Dry and punchy, urgent."},
+    {"texto": "A big storm is headed into Christmas travel.", "estilo": "Clear, a little tense."},
+    {"texto": "Accept a credit or a new flight, and your refund is usually gone.", "estilo": "Clear and serious."},
+    {"texto": "Say no to both, and you're owed your money back, even for weather.", "estilo": "Confident, a beat of surprise."},
+    {"texto": "Same if your domestic flight moves three hours or more.", "estilo": "Clear and steady."},
+    {"texto": "Domestic flight stuck on the tarmac? Water and a snack by two hours, a way off by three.", "estilo": "Clear, counting it off."},
+    {"texto": "Heads up: safety or air traffic control can stretch that.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: want your money? Don't hit accept.", "estilo": "Clear, helpful."},
+    {"texto": "Ever had a flight canceled? Yes or no?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to whoever's flying home for Christmas.", "estilo": "Warm and playful."}
+  ]
+}

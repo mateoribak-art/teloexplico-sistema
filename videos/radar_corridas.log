@@ -369,3 +369,17 @@ Uso: 10 pasos · 34,345 tokens nuevos · 184,565 de caché · 1,557 escritos · 
 Decisión: hoy no hay tema de actualidad que cumpla los criterios. Las búsquedas no devolvieron nada verificable fechado el 20/12/2026: casi todo era de 2025, de México o sin año. Descarté las alertas de tormenta y calor, la alerta de Tucumán del 13/12 (regional y de hace más de 3 días) y el solsticio (ya está en 099). Lo anoté en `videos/radar.log` y la cola sigue normal.
 Uso: 11 pasos · 36,063 tokens nuevos · 235,381 de caché · 1,577 escritos · equivale a US$ 0.21 de API
 2026-12-20 14:53 Termina el radar (ok).
+2026-12-21 18:47 Arranca el radar.
+Produje el video `134-verano-no-arranca-pico` y quedó en estado `render`: el día más largo del año no es el más caluroso, y en Buenos Aires el pico llega en enero.
+
+- **Chequeo:** aprobado. Las máximas promedio son 29 °C en diciembre y 30 °C en enero (normales 1991-2020, estación Buenos Aires Observatorio). La cifra se verificó en el archivo de normales de la OMM que guarda NOAA, porque el PDF del SMN era demasiado pesado para abrirlo.
+- **Voz y escenas:** 32,5 s de voz, con escenas 3D, caption y portada definidos. El render, la portada y el control corren al terminar este turno.
+- **Sin revisar en imagen:** después de los últimos cuadros subí un poco el cartel "sale menos" y cambié el sello de la portada a "VERANO".
+- **Error ajeno:** `tlx tsc` sigue fallando solo por el video 133 (apartado), al que le falta el archivo de tiempos de la voz.
+- **Publicación:** el guion dice "arrancó el verano", que es cierto desde hoy a las 17:50.
+
+**Decisión:** hay tema de actualidad (empezó el verano, pero lo peor del calor todavía no llegó) y lo produje con prioridad como `134-verano-no-arranca-pico`.
+Uso: 75 pasos · 135,837 tokens nuevos · 2,129,672 de caché · 27,547 escritos · equivale a US$ 1.43 de API
+Permisos negados (1):
+  Bash: {"command": "mktemp -d"}
+2026-12-21 18:55 Termina el radar (ok).

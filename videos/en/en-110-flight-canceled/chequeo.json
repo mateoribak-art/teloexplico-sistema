@@ -1,0 +1,94 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segunda pasada: las frases 6 y 7 quedaron corregidas. Todas las afirmaciones del guion y del caption están verificadas, con el matiz que corresponde, y ninguna es falsa. La tormenta es un pronóstico al 21/12.",
+  "afirmaciones": [
+    {
+      "texto": "Frase 1: Flight canceled? That voucher could cost you real money.",
+      "fuente": "14 CFR 260.6, https://www.law.cornell.edu/cfr/text/14/260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 2: A big storm is headed into Christmas travel.",
+      "fuente": "https://weather.com/2026/12/21/travel/christmas-travel-forecast-storm (vía WebSearch); https://www.accuweather.com/en/travel/1000s-of-flight-delays-cancellations-expected-as-christmas-storm-hits-eastern-us-hubs/1977939",
+      "estado": "verificada",
+      "matiz_ok": true,
+      "nota": "Es un pronóstico al 21/12; revisar si se publica más tarde."
+    },
+    {
+      "texto": "Frase 3: Accept a credit or a new flight, and your refund is usually gone.",
+      "fuente": "14 CFR 260.6, https://www.law.cornell.edu/cfr/text/14/260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 4: Say no to both, and you're owed your money back, even for weather.",
+      "fuente": "DOT, https://www.transportation.gov/individuals/aviation-consumer-protection/refunds (vía WebSearch; WebFetch da 403); 14 CFR 260.6",
+      "estado": "verificada",
+      "matiz_ok": true,
+      "nota": "DOT: el derecho al reembolso por cancelación vale sin importar el motivo."
+    },
+    {
+      "texto": "Frase 5: Same if your domestic flight moves three hours or more.",
+      "fuente": "DOT, regla final de reembolsos, https://www.federalregister.gov/documents/2024/04/26/2024-07177/refunds-and-other-consumer-protections (vía WebSearch)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 6: Domestic flight stuck on the tarmac? Water and a snack by two hours, a way off by three.",
+      "fuente": "14 CFR 259.4(c), https://www.law.cornell.edu/cfr/text/14/259.4; DOT, https://www.transportation.gov/individuals/aviation-consumer-protection/tarmac-delays (vía WebSearch)",
+      "estado": "verificada",
+      "matiz_ok": true,
+      "nota": "Las cifras coinciden y la frase ya aclara que se trata de vuelos domésticos."
+    },
+    {
+      "texto": "Frase 7: Heads up: safety or air traffic control can stretch that.",
+      "fuente": "14 CFR 259.4(c), https://www.law.cornell.edu/cfr/text/14/259.4",
+      "estado": "verificada",
+      "matiz_ok": true,
+      "nota": "Coincide con las excepciones al plazo para bajar (seguridad y aviso del control de tráfico aéreo)."
+    },
+    {
+      "texto": "Frase 8: Save this: want your money? Don't hit accept.",
+      "fuente": "14 CFR 260.6, https://www.law.cornell.edu/cfr/text/14/260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Flight canceled this Christmas week? Accepting that voucher could cost you your cash refund.",
+      "fuente": "14 CFR 260.6, https://www.law.cornell.edu/cfr/text/14/260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: DOT says that if your flight is canceled or significantly changed (domestic: 3 hours or more) and you don't accept the new flight or other compensation, you're owed a refund, whatever the reason.",
+      "fuente": "DOT, página Refunds (vía WebSearch); regla final 2024 en Federal Register; 14 CFR 260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Stuck on the tarmac on a domestic flight: water and a snack within 2 hours, and a chance to get off before 3.",
+      "fuente": "14 CFR 259.4(c); DOT, página Tarmac Delays (vía WebSearch)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: safety, security and air traffic control can stretch that, and if you take the new flight, there's no refund.",
+      "fuente": "14 CFR 259.4(c) y 260.6, law.cornell.edu",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Save this: want your money back? Don't hit accept.",
+      "fuente": "14 CFR 260.6, https://www.law.cornell.edu/cfr/text/14/260.6",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: U.S. DOT ('Refunds' y 'Tarmac Delays'); weather.com, Dec. 21 travel forecast.",
+      "fuente": "Las tres páginas aparecen en los resultados de WebSearch (URLs arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

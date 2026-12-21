@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "No hay afirmaciones falsas ni dudosas. Las cifras coinciden con la planilla de normales OMM 1991-2020 de la estación Buenos Aires Observatorio (87585, Villa Ortúzar), archivada por NOAA NCEI: máxima media diciembre 29,0 °C y enero 30,1 °C. El PDF de normales del repositorio del SMN no se pudo abrir por tamaño. Condición de publicación: el solsticio de 2026 es el 21/12 a las 17:50 (hora argentina), así que 'Arrancó el verano' requiere publicar después de esa hora.",
+  "afirmaciones": [
+    {
+      "texto": "Si creés que ya llegó lo peor del calor, preparate.",
+      "fuente": "Normales OMM 1991-2020, Buenos Aires Observatorio (NOAA NCEI): https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/5.5/data/0-data/Region-3-WMO-Normals-9120/Argentina/CSV/BUENOS_AIRES_OBSERVATORIO_87585.csv (enero supera a diciembre en promedio; no es un pronóstico de este año)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Arrancó el verano con el día más largo del año.",
+      "fuente": "Calendario astronómico del Servicio de Hidrografía Naval, citado por prensa (solsticio 21/12/2026 17:50 ART): https://www.noticiasnqn.com.ar/noticias/2026/12/13/364516-el-verano-ya-tiene-fecha-de-llegada-cuando-sera-el-dia-mas-largo-del-ano-en-argentina",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pero el suelo, y sobre todo el agua, tardan en calentarse.",
+      "fuente": "EarthSky: https://earthsky.org/?p=151 ; Wikipedia, Seasonal lag: https://en.wikipedia.org/wiki/Seasonal_lag",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Como una olla: la ponés al máximo y no hierve al toque.",
+      "fuente": "Analogía cotidiana de inercia térmica; Wikipedia, Seasonal lag (inercia térmica): https://en.wikipedia.org/wiki/Seasonal_lag",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Los días ya se acortan, pero sigue entrando más calor del que sale.",
+      "fuente": "Astronomy.com (balance de energía tras el solsticio, explicado para el hemisferio norte): https://astronomy.com/science/temperature-extremes-and-solstices ; el acortamiento de los días empieza después del solsticio del 21/12",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Por eso en Buenos Aires el mes más caluroso es enero, no diciembre.",
+      "fuente": "Normales OMM 1991-2020, Buenos Aires Observatorio 87585 (NOAA NCEI): media enero 24,9 °C y diciembre 23,6 °C; máxima media 30,1 y 29,0 °C. https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/5.5/data/0-data/Region-3-WMO-Normals-9120/Argentina/CSV/BUENOS_AIRES_OBSERVATORIO_87585.csv",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La máxima promedio pasa de veintinueve a treinta grados.",
+      "fuente": "Normales OMM 1991-2020, Buenos Aires Observatorio 87585, Villa Ortúzar (NOAA NCEI): diciembre 29,0 °C, enero 30,1 °C. https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/5.5/data/0-data/Region-3-WMO-Normals-9120/Argentina/CSV/BUENOS_AIRES_OBSERVATORIO_87585.csv",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El pico llega semanas después del día más largo.",
+      "fuente": "Wikipedia, Seasonal lag: https://en.wikipedia.org/wiki/Seasonal_lag ; Astronomy.com: https://astronomy.com/science/temperature-extremes-and-solstices",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "regla_guardable: El pico de calor llega semanas después del día más largo: en Buenos Aires el mes más caluroso es enero.",
+      "fuente": "Wikipedia, Seasonal lag: https://en.wikipedia.org/wiki/Seasonal_lag ; normales OMM 1991-2020 (NOAA NCEI), estación 87585",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
