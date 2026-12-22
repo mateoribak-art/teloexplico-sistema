@@ -193,6 +193,7 @@ import { DURACION as DUR_EN097,FPS as FPS_EN097, PremiumEn097, PortadaEn097 } fr
 import { DURACION as DUR_EN108, FPS as FPS_EN108, SolsticeEn108, PortadaEn108 } from "./videos/en-108-solstice-sunset/Video";
 import { DURACION as DUR_EN109, FPS as FPS_EN109, LightningTwiceEn109, PortadaEn109 } from "./videos/en-109-lightning-twice/Video";
 import { DURACION as DUR_EN110, FPS as FPS_EN110, FlightCanceledEn110, PortadaEn110 } from "./videos/en-110-flight-canceled/Video";
+import { DURACION as DUR_EN111, FPS as FPS_EN111, StuckInSnowEn111, PortadaEn111 } from "./videos/en-111-stuck-in-snow/Video";
 import { DURACION as DUR_EN098,FPS as FPS_EN098,GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
@@ -605,6 +606,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-109-lightning-twice" component={PortadaEn109} width={ANCHO} height={ALTO} />
         <Composition id="hen-110-flight-canceled" component={FlightCanceledEn110} durationInFrames={DUR_EN110} fps={FPS_EN110} width={ANCHO} height={ALTO} />
         <Still id="pen-110-flight-canceled" component={PortadaEn110} width={ANCHO} height={ALTO} />
+        <Composition id="hen-111-stuck-in-snow" component={StuckInSnowEn111} durationInFrames={DUR_EN111} fps={FPS_EN111} width={ANCHO} height={ALTO} />
+        <Still id="pen-111-stuck-in-snow" component={PortadaEn111} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

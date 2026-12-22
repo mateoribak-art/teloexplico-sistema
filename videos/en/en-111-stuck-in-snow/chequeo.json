@@ -1,0 +1,17 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad coinciden con NWS, Ready.gov o CDC; la única cifra (unos 10 minutos por hora) es la de NWS. No hay afirmaciones falsas ni dudosas. La tormenta de la semana de Navidad 2026 es real (weather.com 22/12/2026, MPR News, Fox Weather): nieve y viento en las Planicies centrales y el Alto Medio Oeste, no en todo EE. UU.; las piezas no dicen dónde ni cuánto. Observación menor no bloqueante: la frase de la luz interior omite 'at night', que NWS sí dice y el caption incluye.",
+  "afirmaciones": [
+    {"texto": "Christmas week snowstorm / Stuck in the snow this Christmas week? (hay tormenta de nieve esta semana)", "fuente": "https://weather.com/2026/12/22/travel/christmas-travel-forecast-storm ; https://www.mprnews.org/story/2026/12/22/winter-storm-warnings-tuesday-night-through-thursday-morning", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Your first instinct could get you lost. / You see lights up ahead, so you think, I'll just walk.", "fuente": "NWS, https://www.weather.gov/safety/winter-during (al dejar el vehículo uno se desorienta rápido). La escena de las luces es un ejemplo hipotético, no un dato.", "estado": "verificada", "matiz_ok": true},
+    {"texto": "But in blowing snow, you can lose your sense of direction fast.", "fuente": "NWS, https://www.weather.gov/safety/winter-during", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The National Weather Service says that if you leave your vehicle, you'll quickly become disoriented in wind-driven snow and cold.", "fuente": "NWS, https://www.weather.gov/safety/winter-during (texto casi literal)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "So stay with the car. / Stay with the car.", "fuente": "NWS, https://www.weather.gov/safety/winter-during ; https://www.ready.gov/winter-weather", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Run the engine/motor about 10 minutes each hour (for heat). / engine 10 min per hour", "fuente": "NWS, https://www.weather.gov/safety/winter-during", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Window cracked a little / open the window a little.", "fuente": "NWS, https://www.weather.gov/safety/winter-during (mientras el motor está en marcha, contra el monóxido)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Keep the tailpipe clear / clear snow from the exhaust pipe so carbon monoxide doesn't get you.", "fuente": "NWS, https://www.weather.gov/safety/winter-during ; CDC, https://www.cdc.gov/natural-disasters/psa-toolkit/clear-snow-from-tailpipes.html", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Turn on the inside light while it's running, so rescuers can see you. / Turn on the dome light at night when the engine is running so rescuers can spot you.", "fuente": "NWS, https://www.weather.gov/safety/winter-during ('at night when running the engine'; el guion omite 'at night', sin riesgo)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "The safest move is not getting stuck at all. Ready.gov says to stay off roads if at all possible.", "fuente": "Ready.gov, https://www.ready.gov/winter-weather", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Before you drive, pack a blanket, a flashlight, water and snacks.", "fuente": "Ready.gov, https://www.ready.gov/winter-weather (kit de emergencia del auto)", "estado": "verificada", "matiz_ok": true}
+  ]
+}
