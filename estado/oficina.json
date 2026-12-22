@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1291,
-   "listos": 19,
-   "dias": 9.5,
+   "listos": 18,
+   "dias": 9.0,
    "proximo": "098-feriados-se-mueven",
-   "publicados": 112,
+   "publicados": 113,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "134-verano-no-arranca-pico",
+     "link": "https://www.instagram.com/reel/DhQYgzNTzy5/",
+     "cuando": "2026-12-22T15:33"
+    },
     {
      "slug": "097-persianas-verano",
      "link": "https://www.instagram.com/reel/DhOjsUNIRR_/",
@@ -35,11 +40,6 @@
      "slug": "108-bebida-fria-sal",
      "link": "https://www.instagram.com/reel/DhLO5UoBlEZ/",
      "cuando": "2026-12-20T15:33"
-    },
-    {
-     "slug": "106-perro-pirotecnia",
-     "link": "https://www.instagram.com/reel/DhJaKCloAtT/",
-     "cuando": "2026-12-19T22:32"
     }
    ],
    "linea": [
@@ -79,18 +79,18 @@
      "motivo": "rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
     },
     {
-     "slug": "129-pan-heladera",
-     "tema": "¿Guardar el pan en la heladera lo conserva? No: se pone duro más rápido (retrogradación del almidón); freezer para el resto",
-     "estado": "publicado",
-     "cuando": "2026-12-18T12:33",
-     "motivo": "https://www.instagram.com/reel/DhGFRiVtPd6/"
-    },
-    {
      "slug": "130-quilombo-origen",
      "tema": "¿De dónde viene 'quilombo'? Del kimbundu (Angola) kilombo: campamento/refugio; en el Río de la Plata pasó a significar lío (Billiken, DLE)",
      "estado": "publicado",
      "cuando": "2026-12-17T12:33",
      "motivo": "https://www.instagram.com/reel/DhDgd-EzmLz/"
+    },
+    {
+     "slug": "134-verano-no-arranca-pico",
+     "tema": "Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)",
+     "estado": "publicado",
+     "cuando": "2026-12-22T12:33",
+     "motivo": "https://www.instagram.com/reel/DhQYgzNTzy5/"
     }
    ],
    "empleados": [
@@ -216,8 +216,8 @@
      },
      "estado": "aviso",
      "resumen": "Frenó 1 video(s): 133-hora-de-cena.",
-     "cuando": "2026-12-22T08:02",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-22T12:33",
+     "hace": "hace 1 h",
      "detalle": [
       "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está",
       "129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.",
@@ -251,8 +251,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-22T08:02",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-22T12:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -274,14 +274,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-22 08:02.",
-     "cuando": "2026-12-22T08:02",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-22 12:33.",
+     "cuando": "2026-12-22T12:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "dd91cf3190a7"
+     "firma": "6616c56c83d6"
     },
     {
      "id": "control",
@@ -298,14 +298,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-22T08:02",
-     "hace": "hace 6 h",
+     "resumen": "18 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-22T12:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "caf299d5329d"
+     "firma": "d243a5a5cb99"
     },
     {
      "id": "publicador",
@@ -321,28 +321,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (22/12).",
-     "cuando": "2026-12-21T19:33",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: 134-verano-no-arranca-pico.",
+     "cuando": "2026-12-22T12:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "21/12 12:33 114-papa-noel-coca-cola publicado: https://www.instagram.com/reel/DhNzsZ8hR-l/",
-      "21/12 12:34 114-papa-noel-coca-cola publicado en Facebook: https://www.facebook.com/reel/1735994321191291/",
-      "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
-      "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
-      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
       "21/12 19:32 097-persianas-verano publicado: https://www.instagram.com/reel/DhOjsUNIRR_/",
       "21/12 19:33 097-persianas-verano publicado en Facebook: https://www.facebook.com/reel/1046577318500146/",
       "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
       "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
-      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
+      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado",
+      "22/12 12:33 134-verano-no-arranca-pico publicado: https://www.instagram.com/reel/DhQYgzNTzy5/",
+      "22/12 12:33 134-verano-no-arranca-pico publicado en Facebook: https://www.facebook.com/reel/1500640522272016/",
+      "22/12 12:34 134-verano-no-arranca-pico en la bandeja de TikTok",
+      "22/12 12:34 134-verano-no-arranca-pico https://youtube.com/shorts/p2vIV6SgUCc | privacidad: public",
+      "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 098-feriados-se-mueven — ¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "23edb29b97f6"
+     "firma": "cab78defefd2"
     },
     {
      "id": "redes",
@@ -360,17 +360,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T19:33",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-22T12:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "20/12 19:33 110-pan-dulce-italia https://youtube.com/shorts/JK4D1HZ7O4Y | privacidad: public",
-      "20/12 19:33 110-pan-dulce-italia paquete para TikTok/YouTube enviado",
-      "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
       "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
       "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
       "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
       "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
-      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
+      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado",
+      "22/12 12:34 134-verano-no-arranca-pico en la bandeja de TikTok",
+      "22/12 12:34 134-verano-no-arranca-pico https://youtube.com/shorts/p2vIV6SgUCc | privacidad: public",
+      "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -497,18 +497,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (22/12).",
+     "estado": "aviso",
+     "resumen": "Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo",
      "cuando": "2026-12-22T14:30",
      "hace": "recién",
      "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (22/12).",
       "⚠️ Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
      ],
      "tareas": [],
      "arreglo": null,
-     "solo": false,
-     "firma": "84ad9dc76cfa"
+     "solo": true,
+     "firma": "e489489b8ff9"
     },
     {
      "id": "planb",
@@ -542,13 +541,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 23,
-   "dias": 11.5,
+   "listos": 22,
+   "dias": 11.0,
    "proximo": "en-071-car-seat-coat",
-   "publicados": 89,
+   "publicados": 90,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-110-flight-canceled",
+     "link": "https://www.instagram.com/reel/DhQYva4vvE4/",
+     "cuando": "2026-12-22T15:35"
+    },
     {
      "slug": "en-069-eight-glasses",
      "link": "https://www.instagram.com/reel/DhOj7IxNzDT/",
@@ -568,11 +572,6 @@
      "slug": "en-108-solstice-sunset",
      "link": "https://www.instagram.com/reel/DhLPJkfz2lM/",
      "cuando": "2026-12-20T15:35"
-    },
-    {
-     "slug": "en-068-raw-dough",
-     "link": "https://www.instagram.com/reel/DhJaYjABAbM/",
-     "cuando": "2026-12-19T22:34"
     }
    ],
    "linea": [
@@ -605,18 +604,18 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-107-shaving-thicker",
-     "tema": "Your dad was wrong #7: does shaving make hair grow back thicker? (adapted from 074)",
-     "estado": "publicado",
-     "cuando": "2026-12-18T12:35",
-     "motivo": "https://www.instagram.com/reel/DhGFkDVIFTw/"
-    },
-    {
      "slug": "en-108-solstice-sunset",
      "tema": "Shortest day isn't the earliest sunset (winter solstice Dec 21)",
      "estado": "publicado",
      "cuando": "2026-12-20T12:35",
      "motivo": "https://www.instagram.com/reel/DhLPJkfz2lM/"
+    },
+    {
+     "slug": "en-110-flight-canceled",
+     "tema": "Flight canceled or delayed this Christmas week? Refund vs voucher and tarmac rules (DOT)",
+     "estado": "publicado",
+     "cuando": "2026-12-22T12:35",
+     "motivo": "https://www.instagram.com/reel/DhQYva4vvE4/"
     }
    ],
    "empleados": [
@@ -707,8 +706,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-22T08:30",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-22T12:35",
+     "hace": "hace 1 h",
      "detalle": [
       "en-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact",
       "en-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res",
@@ -740,8 +739,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-22T08:30",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-22T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -763,14 +762,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-22 08:30.",
-     "cuando": "2026-12-22T08:30",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-22 12:35.",
+     "cuando": "2026-12-22T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "e413d566d9a8"
+     "firma": "5ac6a61d6181"
     },
     {
      "id": "control",
@@ -787,14 +786,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "23 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-22T08:30",
-     "hace": "hace 6 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-22T12:35",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1fec0e34c917"
+     "firma": "ab71e2a72c2c"
     },
     {
      "id": "publicador",
@@ -810,28 +809,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (22/12).",
-     "cuando": "2026-12-21T19:35",
-     "hace": "hace 18 h",
+     "estado": "ok",
+     "resumen": "Último: en-110-flight-canceled.",
+     "cuando": "2026-12-22T12:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
-      "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
-      "21/12 12:35 en-100-sub-hoagie-hero publicado: https://www.instagram.com/reel/DhNz_I0sgRo/",
-      "21/12 12:36 en-100-sub-hoagie-hero publicado en Facebook: https://www.facebook.com/reel/2663840004029928/",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
       "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
       "21/12 19:34 en-069-eight-glasses publicado: https://www.instagram.com/reel/DhOj7IxNzDT/",
       "21/12 19:35 en-069-eight-glasses publicado en Facebook: https://www.facebook.com/reel/1221256863809124/",
       "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
-      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
+      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado",
+      "22/12 12:35 en-110-flight-canceled publicado: https://www.instagram.com/reel/DhQYva4vvE4/",
+      "22/12 12:36 en-110-flight-canceled publicado en Facebook: https://www.facebook.com/reel/1512182694200665/",
+      "22/12 12:36 en-110-flight-canceled en la bandeja de TikTok",
+      "22/12 12:36 en-110-flight-canceled paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-071-car-seat-coat — Puffy coat in a car seat: AAP says no (own; kid safety)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "8712a0798b00"
+     "firma": "482c0cbd7342"
     },
     {
      "id": "redes",
@@ -849,17 +848,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T19:35",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-22T12:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
-      "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado",
       "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
       "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
       "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
       "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
-      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
+      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado",
+      "22/12 12:36 en-110-flight-canceled en la bandeja de TikTok",
+      "22/12 12:36 en-110-flight-canceled paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -951,17 +950,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 12:30 (22/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-22T14:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 12:30 (22/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "26a08957f9cd"
+     "firma": "3e900f50565c"
     }
    ]
   }
