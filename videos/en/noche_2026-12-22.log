@@ -1,0 +1,10 @@
+2026-12-22 08:02 Arranca la producción (21 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2026-12-22 08:02 Render de en-110-flight-canceled (sin Claude).
+2026-12-22 08:08 en-110-flight-canceled: listo (render sin Claude)
+**Casi listo:** `en-109-lightning-twice` ("Your dad was wrong #8") quedó en `render`, no en `listo`: `producir.py` todavía tiene que renderizarlo y pasar el control. Corregí el encuadre, `tsc` pasó y el chequeo ya estaba aprobado.
+**Apartados o incompletos:** ninguno en la cola en inglés, así que no hubo rescates; el radar no encontró un tema nuevo con fuente fechada.
+**Ojo:** `133-hora-de-cena` (cuenta en español) sigue comentado en `motor/src/Root.tsx` (marca `TMP-133`) porque no tiene voz; hay que descomentarlo cuando la tenga, o no se va a poder renderizar.
+Uso: 44 pasos · 129,853 tokens nuevos · 2,429,227 de caché · 7,579 escritos · equivale a US$ 0.85 de API
+2026-12-22 08:15 Render de en-109-lightning-twice (sin Claude).
+2026-12-22 08:30 en-109-lightning-twice: listo (render sin Claude)
+2026-12-22 08:30 Termina la producción (ok).

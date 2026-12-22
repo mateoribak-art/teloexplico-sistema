@@ -63,13 +63,13 @@ const estado = (frame: number): EstadoTorre => ({
   llano: k(frame, E.ojo + 20, E.ojo + 32) * (1 - k(frame, E.guardar, E.guardar + 10)),
 });
 
-const ANCHO_PLANO = 34;
+const ANCHO_PLANO = 38;
 const TOMAS: Toma[] = [
   { f: 0, pos: [0, 2.9, 14.5], mira: [0, 2.4, 0], fov: ANCHO_PLANO },
   { f: E.papa, pos: [-0.6, 2.9, 12.6], mira: [-0.7, 2.4, 0], fov: ANCHO_PLANO },
   { f: E.empire + 6, pos: [-1.0, 3.2, 11.5], mira: [-1.5, 2.9, 0], fov: 32 },
   { f: E.alto + 6, pos: [-0.5, 3.2, 12.0], mira: [-0.8, 3.0, 0], fov: ANCHO_PLANO },
-  { f: E.mismo, pos: [0.4, 3.0, 12.6], mira: [0.1, 2.6, 0], fov: ANCHO_PLANO },
+  { f: E.mismo, pos: [0.1, 3.0, 13.4], mira: [0, 2.6, 0], fov: ANCHO_PLANO },
   { f: E.ojo + 6, pos: [0.0, 2.2, 11.0], mira: [0.0, 1.6, 0], fov: 32 },
   { f: E.guardar, pos: [0, 2.9, 14.5], mira: [0, 2.4, 0], fov: ANCHO_PLANO },
   { f: DURACION, pos: [0, 2.9, 14.5], mira: [0, 2.4, 0], fov: ANCHO_PLANO },

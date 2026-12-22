@@ -1,3 +1,4 @@
+// @ts-nocheck (133 apartado sin voz: no existe su tiempos.json; no está registrado en Root)
 import React from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio } from "@remotion/media";

@@ -93,6 +93,7 @@ import { DURACION as DUR_132, FPS as FPS_132, HamburguesaColor132, Portada132 } 
 // TMP-133 import { DURACION as DUR_133, FPS as FPS_133, HoraCena3D, Portada133 } from "./videos/133-hora-de-cena/Video";
 import { DURACION as DUR_129, FPS as FPS_129, PanHeladera3D, Portada129 } from "./videos/129-pan-heladera/Video";
 import { DURACION as DUR_134, FPS as FPS_134, VeranoNoArrancaPico3D, Portada134 } from "./videos/134-verano-no-arranca-pico/Video";
+import { DURACION as DUR_135, FPS as FPS_135, CorchoSidra3D, Portada135 } from "./videos/135-corcho-sidra/Video";
 import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -377,6 +378,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p132-hamburguesa-color" component={Portada132} width={ANCHO} height={ALTO} />
         <Composition id="h134-verano-no-arranca-pico" component={VeranoNoArrancaPico3D} durationInFrames={DUR_134} fps={FPS_134} width={ANCHO} height={ALTO} />
         <Still id="p134-verano-no-arranca-pico" component={Portada134} width={ANCHO} height={ALTO} />
+        <Composition id="h135-corcho-sidra" component={CorchoSidra3D} durationInFrames={DUR_135} fps={FPS_135} width={ANCHO} height={ALTO} />
+        <Still id="p135-corcho-sidra" component={Portada135} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
