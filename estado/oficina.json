@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:46",
+ "actualizado": "2026-12-21T21:30",
  "oficinas": [
   {
    "clave": "es",
@@ -7,20 +7,15 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1288,
-   "listos": 17,
-   "dias": 8.5,
-   "proximo": "098-feriados-se-mueven",
-   "publicados": 112,
+   "listos": 18,
+   "dias": 9.0,
+   "proximo": "097-persianas-verano",
+   "publicados": 111,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "097-persianas-verano",
-     "link": "https://www.instagram.com/reel/DhOjsUNIRR_/",
-     "cuando": "2026-12-21T22:32"
-    },
     {
      "slug": "114-papa-noel-coca-cola",
      "link": "https://www.instagram.com/reel/DhNzsZ8hR-l/",
@@ -40,15 +35,20 @@
      "slug": "106-perro-pirotecnia",
      "link": "https://www.instagram.com/reel/DhJaKCloAtT/",
      "cuando": "2026-12-19T22:32"
+    },
+    {
+     "slug": "105-comida-afuera-dos-horas",
+     "link": "https://www.instagram.com/reel/DhIqCjvBUkk/",
+     "cuando": "2026-12-19T15:32"
     }
    ],
    "linea": [
     {
-     "slug": "134-verano-no-arranca-pico",
-     "tema": "Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)",
-     "estado": "render",
-     "cuando": "2026-12-21T18:55",
-     "motivo": "escenas 3D listas"
+     "slug": "097-persianas-verano",
+     "tema": "Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)",
+     "estado": "listo",
+     "cuando": "2026-12-02T10:28",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "098-feriados-se-mueven",
@@ -72,18 +72,11 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "102-pizza-corte-justo",
-     "tema": "¿Cortar la pizza torcida es injusto? Teorema de la pizza: ocho porciones con ángulos iguales desde cualquier punto, cada uno come la mitad (Upton 1967, Carter y Wagon 1994)",
-     "estado": "listo",
-     "cuando": "2026-12-04T02:24",
-     "motivo": "render sin Claude"
-    },
-    {
      "slug": "133-hora-de-cena",
      "tema": "¿A qué hora se cena? Pico de cena en restaurantes: Chile 18, Argentina 21 (Fudo, junio 2026)",
      "estado": "apartado",
-     "cuando": "2026-12-21T17:21",
-     "motivo": "rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
+     "cuando": "2026-12-21T08:03",
+     "motivo": "chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo el pico de la cena). Corrección sugerida:"
     },
     {
      "slug": "129-pan-heladera",
@@ -118,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:04",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "Uso: 8 pasos · 4,145 tokens nuevos · 653,156 de caché · 1,905 escritos · equivale a US$ 1.05 de API",
       "2026-12-21 08:01 Arranca la producción (19 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -129,9 +122,7 @@
       "Uso: 8 pasos · 4,145 tokens nuevos · 653,156 de caché · 1,905 escritos · equivale a US$ 1.05 de API",
       "2026-12-21 08:04 Termina la producción (ok)."
      ],
-     "tareas": [
-      "134-verano-no-arranca-pico — Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -152,14 +143,14 @@
      },
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
-     "cuando": "2026-12-21T16:57",
-     "hace": "hace 3 h",
+     "cuando": "2026-12-15T04:55",
+     "hace": "hace 6 días",
      "detalle": [
-      "15/12 04:55 Termina Vera (ok).",
-      "21/12 16:55 Arranca Vera (referentes).",
-      "21/12 16:55 Reels bajados (código 0).",
-      "21/12 00:00 Vera: 11 reels nuevos mirados (atom aguja y superluna, posta estacionar y cremallera, 1action1reaction x3, la_ciencia_dice huesos, elmundo_2.0 x3). Total 72. Lección: la fecha manda; elmundo_2.0 hizo 666x anunciando el día anterior la hora exacta del verano. 5 ideas nuevas (3 con vencimiento); sumadas elmundo_2.0 y elgatoylacaja.",
-      "21/12 16:57 Termina Vera (ok)."
+      "11/12 00:47 Termina Vera (ok).",
+      "15/12 04:54 Arranca Vera (referentes).",
+      "15/12 04:54 Reels bajados (código 0).",
+      "15/12 00:00 Vera: 6 reels nuevos mirados (33 bajados; atom pasta 15,7 M y barba, posta señas de ruta, la_ciencia_dice Gemínidas, centro_nativo x2). Total 61. Lección: el molde \"mito + medidor con número + dos objetos lado a lado\" de atom ya llegó a la cocina (pasta con fuego apagado), y posta gana con \"costumbre vs ley\" en lista; lo local (barrio en el cartel, \"contanos\") sigue rindiendo. 4 ideas nuevas; sin cuentas nuevas.",
+      "15/12 04:55 Termina Vera (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -181,13 +172,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. TEMA ELEGIDO: empieza el verano (solsticio hoy 17:50) con un ángulo distinto al del 099: por qué el día más largo no es el más caluroso (el pico",
-     "cuando": "2026-12-21T18:55",
-     "hace": "hace 1 h",
+     "resumen": "Revisión radar. Dos búsquedas web (alertas SMN y clima/tendencias): nada verificable fechado de hoy (resultados de 2025, México o sin año; lo único de 2026 es l",
+     "cuando": "2026-12-20T14:53",
+     "hace": "hace 30 h",
      "detalle": [
+      "18/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y tendencias): nada verificable fechado de hoy (alertas de 2025/feb 2026 y Perfil 1-dic; tendencias solo economía/política). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) Presupuesto 2027, inflación CABA, dólar, Senado/rectores, Mercosur -> política/economía, no encajan; (c) Colapinto/fútbol -> deportes, sin \"¿por qué?\". Sigue la cola normal.",
       "19/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/solsticio): nada verificable fechado de hoy (resultados de México, 2025 o sin año). SIN tema nuevo. Descartados: (a) alertas de tormenta/viento (sin fuente de hoy; ya cubiertos 005/024/018/004); (b) solsticio de verano 21/12 -> ya hecho (099-dia-mas-largo), sin dato nuevo del SHN 2026; (c) calor del sábado ~32 °C (pronóstico genérico; ya cubierto 019/048/049/100). Sigue la cola normal.",
-      "20/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/tendencias): nada verificable fechado de hoy (resultados de 2025, México o sin año; lo único de 2026 es la alerta de Tucumán del 13-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) alerta Tucumán 13-dic -> regional y de hace más de 3 días; (c) solsticio 21/12 -> ya hecho (099-dia-mas-largo). Sigue la cola normal.",
-      "21/12 00:00 | Revisión radar. TEMA ELEGIDO: empieza el verano (solsticio hoy 17:50) con un ángulo distinto al del 099: por qué el día más largo no es el más caluroso (el pico llega semanas después; en Buenos Aires es enero). Lo vive todo el país, tiene \"por qué\", se chequea (SMN, NWS) y tiene pregunta para comentar. Descartados: (a) alerta naranja por tormentas (tormenta/granizo/rayo ya cubiertos); (b) paro de la CGT y peso argentino -> política; (c) casamiento Tini y De Paul -> chisme. Slug: 134-verano-no-arranca-pico (--actualidad)."
+      "20/12 00:00 | Revisión radar. Dos búsquedas web (alertas SMN y clima/tendencias): nada verificable fechado de hoy (resultados de 2025, México o sin año; lo único de 2026 es la alerta de Tucumán del 13-dic). SIN tema nuevo. Descartados: (a) alertas de tormenta/calor (sin fuente de hoy; ya cubiertos 005/024/018/004/019/048/049/100); (b) alerta Tucumán 13-dic -> regional y de hace más de 3 días; (c) solsticio 21/12 -> ya hecho (099-dia-mas-largo). Sigue la cola normal."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -198,12 +189,11 @@
       "🔥 043-feriados-visita — ¿Qué días son feriado por la visita y dónde? 9 nacional, 10 CABA y Córdoba, 11 Buenos Aires (DNU 1103/2026)",
       "🔥 044-misa-fabrica-aviones — La misa en Córdoba es en la Fábrica Argentina de Aviones: qué es ese lugar (fundada 1927, Pulqui I 1947)",
       "🔥 051-leonidas-grano-arena — Lluvia de estrellas Leónidas: la estrella fugaz no es una estrella ni una roca gigante, es polvo de cometa del tamaño de un grano de arena que se enciende por la velocidad",
-      "🔥 053-cadenas-parana — Día de la Soberanía: por qué el 20/11 cruzaron el río Paraná con cadenas gigantes (Vuelta de Obligado, 1845)",
-      "🔥 134-verano-no-arranca-pico — Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)"
+      "🔥 053-cadenas-parana — Día de la Soberanía: por qué el 20/11 cruzaron el río Paraná con cadenas gigantes (Vuelta de Obligado, 1845)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "e2ec4371cd0f"
+     "firma": "32468cce2664"
     },
     {
      "id": "chequeo",
@@ -221,20 +211,20 @@
      },
      "estado": "aviso",
      "resumen": "Frenó 1 video(s): 133-hora-de-cena.",
-     "cuando": "2026-12-21T19:32",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:33",
+     "hace": "hace 8 h",
      "detalle": [
+      "126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las ",
       "127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y",
       "128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está",
       "129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.",
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
       "131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac",
       "132-hamburguesa-color: aprobado — Segunda revisión. Se corrigió el problema del primer rechazo: guion, caption y regla_guardable ahora acotan a 'carne picada de vaca' (71 °C ",
-      "133-hora-de-cena: rechazado — Las cifras coinciden con Fudo (reabierto el 21/12/2026) y el guion, la regla guardable y el caption (incluida la línea 1, ya corregida) está",
-      "134-verano-no-arranca-pico: aprobado — No hay afirmaciones falsas ni dudosas. Las cifras coinciden con la planilla de normales OMM 1991-2020 de la estación Buenos Aires Observator"
+      "133-hora-de-cena: rechazado — Todas las cifras coinciden con la fuente (Fudo, publicada el 28/07/2026, datos de junio de 2026), y las frases reescritas del guion ('único "
      ],
      "tareas": [
-      "133-hora-de-cena: rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
+      "133-hora-de-cena: chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo el pico de la cena). Corrección sugerida:"
      ],
      "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
      "solo": false,
@@ -256,8 +246,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-21T19:32",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:33",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -278,17 +268,15 @@
        "cuenta": "es"
       }
      },
-     "estado": "trabajando",
-     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-21T19:32",
-     "hace": "hace 1 h",
+     "estado": "ok",
+     "resumen": "Último video terminado: 2026-12-21 12:33.",
+     "cuando": "2026-12-21T12:33",
+     "hace": "hace 8 h",
      "detalle": [],
-     "tareas": [
-      "134-verano-no-arranca-pico"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "26b16992f9f3"
+     "firma": "3a912c6db452"
     },
     {
      "id": "control",
@@ -305,14 +293,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "17 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-21T19:32",
-     "hace": "hace 1 h",
+     "resumen": "18 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-21T12:33",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "34d9853d2652"
+     "firma": "d243a5a5cb99"
     },
     {
      "id": "publicador",
@@ -328,28 +316,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 097-persianas-verano.",
-     "cuando": "2026-12-21T19:33",
-     "hace": "hace 1 h",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (21/12).",
+     "cuando": "2026-12-21T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "20/12 19:32 110-pan-dulce-italia publicado: https://www.instagram.com/reel/DhL-53DAena/",
+      "20/12 19:33 110-pan-dulce-italia publicado en Facebook: https://www.facebook.com/reel/4226025450906062/",
+      "20/12 19:33 110-pan-dulce-italia en la bandeja de TikTok",
+      "20/12 19:33 110-pan-dulce-italia https://youtube.com/shorts/JK4D1HZ7O4Y | privacidad: public",
+      "20/12 19:33 110-pan-dulce-italia paquete para TikTok/YouTube enviado",
       "21/12 12:33 114-papa-noel-coca-cola publicado: https://www.instagram.com/reel/DhNzsZ8hR-l/",
       "21/12 12:34 114-papa-noel-coca-cola publicado en Facebook: https://www.facebook.com/reel/1735994321191291/",
       "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
       "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
-      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
-      "21/12 19:32 097-persianas-verano publicado: https://www.instagram.com/reel/DhOjsUNIRR_/",
-      "21/12 19:33 097-persianas-verano publicado en Facebook: https://www.facebook.com/reel/1046577318500146/",
-      "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
-      "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
-      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
+      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: 098-feriados-se-mueven — ¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)"
+      "Próximo: 097-persianas-verano — Persianas cerradas de día y ventanas abiertas de noche en verano (DOE, PNNL)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "dcc7598270ea"
+     "firma": "9340b674b390"
     },
     {
      "id": "redes",
@@ -367,17 +355,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T19:33",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "20/12 12:34 108-bebida-fria-sal https://youtube.com/shorts/wl-izgeiUxQ | privacidad: public",
+      "20/12 12:34 108-bebida-fria-sal paquete para TikTok/YouTube enviado",
+      "20/12 19:33 110-pan-dulce-italia en la bandeja de TikTok",
       "20/12 19:33 110-pan-dulce-italia https://youtube.com/shorts/JK4D1HZ7O4Y | privacidad: public",
       "20/12 19:33 110-pan-dulce-italia paquete para TikTok/YouTube enviado",
       "21/12 12:34 114-papa-noel-coca-cola en la bandeja de TikTok",
       "21/12 12:34 114-papa-noel-coca-cola https://youtube.com/shorts/pFzsHwK2aTI | privacidad: public",
-      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado",
-      "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
-      "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
-      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado"
+      "21/12 12:34 114-papa-noel-coca-cola paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -400,7 +388,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-20T21:52",
-     "hace": "hace 22 h",
+     "hace": "hace 23 h",
      "detalle": [
       "2026-12-18 19:37 serie-cocina-1: publicado https://www.instagram.com/p/DhG18MFiSfg/",
       "2026-12-19 12:08 serie-costumbres-1: listo control OK",
@@ -434,7 +422,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-21T03:58",
-     "hace": "hace 16 h",
+     "hace": "hace 17 h",
      "detalle": [
       "16/12 05:09 Termina la respuesta de comentarios (ok).",
       "17/12 03:55 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -473,7 +461,7 @@
      "estado": "ok",
      "resumen": "21/12: 1288 seguidores",
      "cuando": "2026-12-21T02:21",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "18/12: 1289 seguidores",
       "19/12: 1289 seguidores",
@@ -504,17 +492,18 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo",
-     "cuando": "2026-12-21T20:46",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (21/12).",
+     "cuando": "2026-12-21T21:30",
      "hace": "recién",
      "detalle": [
-      "⚠️ Video apartado: 133-hora-de-cena — rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
+      "❗ No salió la publicación del turno de las 19:30 (21/12).",
+      "⚠️ Video apartado: 133-hora-de-cena — chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo e"
      ],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "e489489b8ff9"
+     "solo": false,
+     "firma": "6fba38414d99"
     },
     {
      "id": "planb",
@@ -548,18 +537,13 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 21,
-   "dias": 10.5,
-   "proximo": "en-071-car-seat-coat",
-   "publicados": 89,
+   "listos": 22,
+   "dias": 11.0,
+   "proximo": "en-069-eight-glasses",
+   "publicados": 88,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-069-eight-glasses",
-     "link": "https://www.instagram.com/reel/DhOj7IxNzDT/",
-     "cuando": "2026-12-21T22:34"
-    },
     {
      "slug": "en-100-sub-hoagie-hero",
      "link": "https://www.instagram.com/reel/DhNz_I0sgRo/",
@@ -579,6 +563,11 @@
      "slug": "en-068-raw-dough",
      "link": "https://www.instagram.com/reel/DhJaYjABAbM/",
      "cuando": "2026-12-19T22:34"
+    },
+    {
+     "slug": "en-104-carrots-eyes",
+     "link": "https://www.instagram.com/reel/DhIqZ8FgCiy/",
+     "cuando": "2026-12-19T15:35"
     }
    ],
    "linea": [
@@ -590,11 +579,11 @@
      "motivo": ""
     },
     {
-     "slug": "en-110-flight-canceled",
-     "tema": "Flight canceled or delayed this Christmas week? Refund vs voucher and tarmac rules (DOT)",
-     "estado": "render",
-     "cuando": "2026-12-21T19:02",
-     "motivo": "escenas 3D listas"
+     "slug": "en-069-eight-glasses",
+     "tema": "Do you need eight glasses of water a day? (NASEM; own; body)",
+     "estado": "listo",
+     "cuando": "2026-11-30T20:06",
+     "motivo": "render sin Claude"
     },
     {
      "slug": "en-071-car-seat-coat",
@@ -615,13 +604,6 @@
      "tema": "What do you call it: pop, soda, or coke? (regional words; own)",
      "estado": "listo",
      "cuando": "2026-12-02T11:07",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "en-075-tire-pressure-cold",
-     "tema": "Why does your tire pressure light come on when it gets cold? 1 psi per 10 F (AAA, NHTSA; own; ciencia)",
-     "estado": "listo",
-     "cuando": "2026-12-03T00:24",
      "motivo": "render sin Claude"
     },
     {
@@ -657,7 +639,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-21T08:07",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "Uso: 57 pasos · 116,073 tokens nuevos · 3,108,878 de caché · 19,588 escritos · equivale a US$ 1.12 de API",
       "2026-12-21 08:04 Arranca la producción (23 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -670,9 +652,7 @@
       "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-109-lightning-twice; cat > chequeo.json <<'EOF'\\n{\\n  \\\"veredic",
       "2026-12-21 08:07 Termina la producción (ok)."
      ],
-     "tareas": [
-      "en-110-flight-canceled — Flight canceled or delayed this Christmas week? Refund vs voucher and tarmac rules (DOT)"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
      "firma": "8b534caf15af"
@@ -692,25 +672,24 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar: TEMA ELEGIDO = tormenta de viajes de Navidad (weather.com 21/12: demoras importantes posibles el miércoles 23 en el centro y este), án",
-     "cuando": "2026-12-21T19:02",
-     "hace": "hace 1 h",
+     "resumen": "Pasada del radar: la búsqueda (NWS tormenta invernal 20/12, tendencias) solo devolvió páginas del NWS sin fecha, notas de 2025/ene. 2026 y titulares del 4–16/12",
+     "cuando": "2026-12-20T14:53",
+     "hace": "hace 30 h",
      "detalle": [
+      "19/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 19/12, tendencias) solo devolvió notas de 2025, páginas del NWS sin fecha y titulares sin fecha clara. Descartados: (1) tormenta invernal: sin boletín fechado; (2) titulares (Nvidia, Fed, presupuesto, protestas): política/negocios/delito; (3) solsticio (21/12): ya producido (en-108), no se duplica. Sin tema nuevo.",
       "21/12 00:00 Pasada del radar: la búsqueda (NWS winter storm warning 21/12/2026) solo devolvió notas de dic. 2025 a feb. 2026; sin boletín fechado de hoy. Sin tema nuevo (solsticio ya publicado, en-108). Se produce propio: en-109-lightning-twice.",
-      "20/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 20/12, tendencias) solo devolvió páginas del NWS sin fecha, notas de 2025/ene. 2026 y titulares del 4–16/12. Descartados: (1) tormenta invernal / White Christmas: sin boletín oficial fechado de hoy; (2) titulares (Dow, Fed, Congreso, AOC): negocios/política; (3) solsticio (21/12): ya producido (en-108), no se duplica. Sin tema nuevo.",
-      "21/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = tormenta de viajes de Navidad (weather.com 21/12: demoras importantes posibles el miércoles 23 en el centro y este), ángulo plata: vuelo cancelado, voucher vs reembolso (DOT). Guardar: no aceptar si querés la plata + pista 2 h / 3 h; comentar: \"Ever had a flight canceled? Yes or no?\". Descartados: Ursidas (pico 22/12 con luna casi llena, poco para ver) y titulares del día (política, muerte de Frankie Valli, ciberataque). Slug: en-110-flight-canceled."
+      "20/12 00:00 Pasada del radar: la búsqueda (NWS tormenta invernal 20/12, tendencias) solo devolvió páginas del NWS sin fecha, notas de 2025/ene. 2026 y titulares del 4–16/12. Descartados: (1) tormenta invernal / White Christmas: sin boletín oficial fechado de hoy; (2) titulares (Dow, Fed, Congreso, AOC): negocios/política; (3) solsticio (21/12): ya producido (en-108), no se duplica. Sin tema nuevo."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
       "🔥 en-030-violent-games — Do violent video games make you violent? (APA 2020; GTA 6 just launched)",
       "🔥 en-031-gta-vice-city — GTA 6: Vice City = Miami? Which place did you spot? (adapted from 055)",
       "🔥 en-098-geminids — Geminid meteor shower peak Dec 13-14: how to watch (NASA)",
-      "🔥 en-108-solstice-sunset — Shortest day isn't the earliest sunset (winter solstice Dec 21)",
-      "🔥 en-110-flight-canceled — Flight canceled or delayed this Christmas week? Refund vs voucher and tarmac rules (DOT)"
+      "🔥 en-108-solstice-sunset — Shortest day isn't the earliest sunset (winter solstice Dec 21)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "8b4149d26431"
+     "firma": "5895ed65c036"
     },
     {
      "id": "chequeo",
@@ -728,17 +707,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-21T19:34",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:35",
+     "hace": "hace 8 h",
      "detalle": [
+      "en-102-sneakers-tennis: aprobado — Todas las afirmaciones fácticas coinciden con las fuentes citadas y llevan el matiz que corresponde. Las cifras (45.5% sneaker, 41.34% tenni",
       "en-103-oil-change: aprobado — Todas las cifras (3,000 / 7,500 / 10,000 millas) coinciden con Consumer Reports y estan en millas. La atribucion a Consumer Reports es exact",
       "en-104-carrots-eyes: aprobado — Todas las afirmaciones de salud (zanahorias/vitamina A, no corrigen la vista, grasa mejora absorción, visión borrosa va al médico) están res",
       "en-105-firefly-bug: aprobado — Segunda revision con busqueda web. Todas las cifras coinciden con las fuentes: Harvard Dialect Survey q.65 (firefly 30.43%, lightning bug 29",
       "en-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en H",
       "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT",
       "en-108-solstice-sunset: aprobado — Tercera pasada (independiente, con busqueda web): aprobado. Caption corregido a 'by up to half a minute' (USNO, respaldado). Solsticio lun 2",
-      "en-109-lightning-twice: aprobado — Todas las afirmaciones verificables coinciden con NWS (weather.gov/safety/lightning-myths) y NOAA (noaa.gov/stories/5-striking-facts-versus-",
-      "en-110-flight-canceled: aprobado — Segunda pasada: las frases 6 y 7 quedaron corregidas. Todas las afirmaciones del guion y del caption están verificadas, con el matiz que cor"
+      "en-109-lightning-twice: aprobado — Todas las afirmaciones verificables coinciden con NWS (weather.gov/safety/lightning-myths) y NOAA (noaa.gov/stories/5-striking-facts-versus-"
      ],
      "tareas": [],
      "arreglo": null,
@@ -761,8 +740,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-21T19:34",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -783,17 +762,15 @@
        "cuenta": "en"
       }
      },
-     "estado": "trabajando",
-     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-21T19:34",
-     "hace": "hace 1 h",
+     "estado": "ok",
+     "resumen": "Último video terminado: 2026-12-21 12:35.",
+     "cuando": "2026-12-21T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
-     "tareas": [
-      "en-110-flight-canceled"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d622e976d504"
+     "firma": "2eeddddb8ba9"
     },
     {
      "id": "control",
@@ -810,14 +787,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "21 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-21T19:34",
-     "hace": "hace 1 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-21T12:35",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0f3611c724c9"
+     "firma": "ab71e2a72c2c"
     },
     {
      "id": "publicador",
@@ -833,28 +810,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-069-eight-glasses.",
-     "cuando": "2026-12-21T19:35",
-     "hace": "hace 1 h",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (21/12).",
+     "cuando": "2026-12-21T12:36",
+     "hace": "hace 8 h",
      "detalle": [
+      "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
+      "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado",
+      "20/12 19:34 en-074-poinsettia publicado: https://www.instagram.com/reel/DhL_Gy8iwxR/",
+      "20/12 19:35 en-074-poinsettia publicado en Facebook: https://www.facebook.com/reel/2360782428044489/",
       "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
       "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
       "21/12 12:35 en-100-sub-hoagie-hero publicado: https://www.instagram.com/reel/DhNz_I0sgRo/",
       "21/12 12:36 en-100-sub-hoagie-hero publicado en Facebook: https://www.facebook.com/reel/2663840004029928/",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
-      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
-      "21/12 19:34 en-069-eight-glasses publicado: https://www.instagram.com/reel/DhOj7IxNzDT/",
-      "21/12 19:35 en-069-eight-glasses publicado en Facebook: https://www.facebook.com/reel/1221256863809124/",
-      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
-      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
+      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
-      "Próximo: en-071-car-seat-coat — Puffy coat in a car seat: AAP says no (own; kid safety)"
+      "Próximo: en-069-eight-glasses — Do you need eight glasses of water a day? (NASEM; own; body)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "6a73fe808e82"
+     "firma": "03ec421c8e6e"
     },
     {
      "id": "redes",
@@ -872,17 +849,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-21T19:35",
-     "hace": "hace 1 h",
+     "cuando": "2026-12-21T12:36",
+     "hace": "hace 8 h",
      "detalle": [
+      "19/12 19:36 en-068-raw-dough en la bandeja de TikTok",
+      "19/12 19:36 en-068-raw-dough paquete para TikTok/YouTube enviado",
       "20/12 12:36 en-108-solstice-sunset en la bandeja de TikTok",
       "20/12 12:36 en-108-solstice-sunset paquete para TikTok/YouTube enviado",
       "20/12 19:35 en-074-poinsettia en la bandeja de TikTok",
       "20/12 19:35 en-074-poinsettia paquete para TikTok/YouTube enviado",
       "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
-      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
-      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
-      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado"
+      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -907,20 +884,20 @@
      },
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
-     "cuando": "2026-12-21T20:46",
-     "hace": "recién",
+     "cuando": "2026-12-17T18:28",
+     "hace": "hace 4 días",
      "detalle": [
+      "26/11 22:09 Termina la respuesta de comentarios (ok).",
+      "01/12 04:54 Hay 1 comentarios nuevos: arranca la respuesta.",
+      "01/12 00:00 Resumen: respondí 1, salteé 0, alerté 0.",
+      "01/12 04:55 Termina la respuesta de comentarios (ok).",
       "01/12 04:54 Termina la respuesta de comentarios (ok).",
       "17/12 18:27 Hay 1 comentarios nuevos: arranca la respuesta.",
       "17/12 00:00 Resumen: respondí 1, salteé 0, alerté 0.",
-      "17/12 18:28 Termina la respuesta de comentarios (ok).",
-      "21/12 20:46 Hay 1 comentarios nuevos: arranca la respuesta.",
-      "21/12 00:00 Resumen: respondí 1, salteé 0, alerté 0.",
-      "21/12 00:00 Termina la respuesta de comentarios (ok).",
-      "21/12 20:46 Termina la respuesta de comentarios (ok)."
+      "17/12 18:28 Termina la respuesta de comentarios (ok)."
      ],
      "tareas": [
-      "6 respondido",
+      "5 respondido",
       "2 salteado"
      ],
      "arreglo": null,
@@ -943,7 +920,7 @@
      "estado": "ok",
      "resumen": "21/12: 7 seguidores",
      "cuando": "2026-12-21T02:22",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "18/12: 6 seguidores",
       "19/12: 6 seguidores",
@@ -974,20 +951,34 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-21T20:46",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (21/12).",
+     "cuando": "2026-12-21T21:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (21/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "3c101002995e"
     }
    ]
   }
  ],
  "arreglos": [
+  {
+   "id": "11271703-es-chequeo",
+   "creado": "2026-11-27T17:03",
+   "empleado": "es/chequeo",
+   "estado": "explicado",
+   "auto": true,
+   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 083-luz-prendida-apagada.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n083-luz-prendida-apagada: descartada: sin fuente primaria accesible (energy.gov 404), tema de plata\nRegistro:\n077-apellidos-gonzalez: aprobado — Todas las cifras y la atribución coinciden con las fuentes: La Nación (6/8/2022) y Aire de Santa Fe reproducen el informe 'Distribución geog\n078-piedra-papel-tijera: aprobado — La version actual ya no incluye la secuencia de cambio del que pierde (piedra->papel->tijera), que era el unico punto no verificable por con\n079-leer-poca-luz: aprobado — Se leyó el texto primario de ambas fuentes. Harvard Health (5 truths about protecting your eyes, 12/02/2021): 'Dim lighting will not damage \n080-finde-largo-diciembre: aprobado — Todas las afirmaciones fácticas están verificadas con fuente primaria (Resolución 164/2025 de Jefatura de Gabinete, argentina.gob.ar, Ley 27\n081-dos-litros-agua: aprobado — Segundo chequeo independiente con fuentes web. Todas las afirmaciones de salud quedan verificadas y el guion y el caption ya incluyen los ma\n082-microondas-vitaminas: aprobado — Todas las afirmaciones de salud y nutrición están verificadas contra las dos páginas de Harvard Health (leídas en harvardhealth.org): la not\n083-brindis-copas: aprobado — Todas las afirmaciones tienen sustento en",
+   "firma": "ad28e2c1b430",
+   "actualizado": "2026-11-27T17:03",
+   "titulo": "Bea frenó el video de la luz prendida/apagada y está bien que lo haya hecho; no cambié nada.",
+   "resumen": "El video 083-luz-prendida-apagada no tenía una fuente primaria accesible: la página de energy.gov daba 404, y el tema toca el gasto de plata. Bea lo descartó y quedó \"apartado\" en la cola. Ya hay otro video, 083-brindis-copas, aprobado y en estado \"listo\", que ocupa su lugar y sigue su camino normal. Si más adelante se quiere rescatar el tema de la luz, hace falta otra fuente confiable que se pueda abrir. Por ahora no hace falta hacer nada."
+  },
   {
    "id": "11280022-en-animador",
    "creado": "2026-11-28T00:23",
@@ -1230,26 +1221,6 @@
     "videos/en/cola.json",
     "videos/en/en-108-solstice-sunset/chequeo.json",
     "videos/en/produccion.log"
-   ]
-  },
-  {
-   "id": "12211720-es-chequeo",
-   "creado": "2026-12-21T17:20",
-   "empleado": "es/chequeo",
-   "estado": "aplicado",
-   "auto": true,
-   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Bea (Chequeo de datos) está en \"aviso\": Frenó 1 video(s): 133-hora-de-cena.\nLo que sugiere la oficina: Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.\nTareas:\n133-hora-de-cena: chequeo rechazado 2 veces: caption decía 'Chile vende más a las seis' (su pico del día es el almuerzo; las 18 son solo el pico de la cena). Corrección sugerida:\nRegistro:\n126-atorrante-origen: aprobado — Es una curiosidad de etimología sin salud, seguridad ni plata. No hay cifras. Las tres versiones coinciden con Billiken (8/1/2023), que las \n127-facturas-vigilante: aprobado — No hay cifras, salud, seguridad ni plata. La huelga de panaderos de enero de 1888 en Buenos Aires y la Sociedad Cosmopolita de Resistencia y\n128-me-cayo-la-ficha: aprobado — Todas las afirmaciones fácticas están respaldadas por Billiken (fichas/cospeles, orden de uso, ENTel sin monedas) y el origen del dicho está\n129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.\n130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or\n131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac\n132-hamb",
-   "firma": "427fa67d5cb3",
-   "actualizado": "2026-12-21T17:21",
-   "titulo": "El video 133 quedó apartado porque el chequeo lo volvió a frenar en el rescate; no hace falta que hagas nada",
-   "resumen": "La causa era que los textos cortos exageraban el dato: las 18 son el pico de ventas de la cena en restaurantes de Chile, no la hora en que \"venden más\" ni en que cenan los chilenos. Corregí el texto que acompaña al video, pero el nuevo chequeo frenó la portada (\"Chile cena a las 18\"); la cambié, sin chequearla ni probarla, y dejé el video apartado porque las reglas permiten un solo rescate. No se publica y la producción sigue con los otros videos. Quise sumar una regla para que no se repita, pero no tuve permiso para editar ese manual.",
-   "commit": "1b0c22db715f7c77947a255d85156376e773ffc3",
-   "archivos": [
-    "motor/src/videos/133-hora-de-cena/Video.tsx",
-    "videos/133-hora-de-cena/caption.txt",
-    "videos/133-hora-de-cena/chequeo.json",
-    "videos/133-hora-de-cena/nota.txt",
-    "videos/cola.json"
    ]
   }
  ]
