@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud y seguridad del guion y del caption estan verificadas con fuentes primarias de EE. UU. (FDA, con apoyo de USDA FSIS). La cifra de 160 °F coincide con la fuente y no hay afirmaciones dudosas ni falsas. Nota no bloqueante: la pagina de FDA sobre helado casero aconseja ademas partir de una base cocida incluso con huevos pasteurizados ('for optimal safety'); las otras dos paginas de FDA aceptan los huevos pasteurizados como alternativa.",
+  "afirmaciones": [
+    {
+      "texto": "You're trusting bourbon to protect you from raw eggs. That's a gamble. / Does the bourbon make raw-egg eggnog safe? Don't count on it",
+      "fuente": "FDA, Test Your Safety Knowledge About Ready-to-Cook Foods: https://www.fda.gov/food/buy-store-serve-safe-food/test-your-safety-knowledge-about-ready-cook-foods",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Raw, unpasteurized eggs can carry salmonella. (guion y caption)",
+      "fuente": "FDA, Test Your Safety Knowledge About Ready-to-Cook Foods ('some might carry the bacterium Salmonella'): https://www.fda.gov/food/buy-store-serve-safe-food/test-your-safety-knowledge-about-ready-cook-foods",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "You can't count on the alcohol in your glass to kill all of it. / The FDA says you can't count on the alcohol in the drink to kill all of the bacteria.",
+      "fuente": "FDA, Test Your Safety Knowledge About Ready-to-Cook Foods ('don't count on the alcohol in the drink to kill all of the bacteria'): https://www.fda.gov/food/buy-store-serve-safe-food/test-your-safety-knowledge-about-ready-cook-foods",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The fix? Buy pasteurized eggs.",
+      "fuente": "FDA, What You Need to Know About Egg Safety: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety ; FDA, ready-to-cook foods (pasteurized egg products can be used in eggnog)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Or cook the egg mixture to 160 °F and check it with a thermometer. (guion y caption)",
+      "fuente": "FDA, egg safety (dishes containing eggs should be cooked to 160 °F, use a food thermometer): https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety ; USDA FSIS, Shell Eggs from Farm to Table: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Store-bought eggnog is usually/typically pasteurized already. Check the label. (guion y caption)",
+      "fuente": "FDA, Enjoying Homemade Ice Cream Without the Risk of Salmonella Infection ('commercially manufactured ... eggnog are typically made with pasteurized eggs'): https://www.fda.gov/food/buy-store-serve-safe-food/enjoying-homemade-ice-cream-without-risk-salmonella-infection ; sobre la etiqueta, FDA ready-to-cook foods",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: pasteurized eggs, or 160 °F. / Screenshot this: homemade eggnog = pasteurized eggs, or cook the egg mixture to 160°F (use a thermometer).",
+      "fuente": "FDA, egg safety: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Young kids, older adults, pregnant people and anyone with a weakened immune system face a higher risk. (caption)",
+      "fuente": "FDA, egg safety: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety ; FoodSafety.gov, People at Risk: https://www.foodsafety.gov/people-at-risk",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

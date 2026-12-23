@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "No hay afirmaciones falsas ni datos de salud, seguridad o plata. Los puntos menos firmes (por qué se come en Navidad y las recetas sin mayonesa) van presentados como tales. El origen piamontés se da por verificado con fuentes secundarias coincidentes (no se halló fuente primaria; algunos sitios italianos mencionan que otras regiones disputan la paternidad). La frase 1 ahora dice 'En Nochebuena' y ya no depende de publicar el 23/12.",
+  "afirmaciones": [
+    {
+      "texto": "Título: ¿El vitel toné es francés? Viene del italiano: vitello tonnato, un plato del Piamonte",
+      "fuente": "https://en.wikipedia.org/wiki/Vitello_tonnato ; https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Regla guardable: Vitel toné = vitello tonnato: italiano, del Piamonte, no francés. (Caption: 'Para la mesa: vitel toné = vitello tonnato, del Piamonte' y 'Tu vitel toné no es francés')",
+      "fuente": "https://en.wikipedia.org/wiki/Vitello_tonnato ; https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Nochebuena vas a comer vitel toné creyendo que es francés. /Suena a París, con acento y todo. (gancho retórico; el dato implícito es que no es francés pese a como suena)",
+      "fuente": "https://bichosdecampo.com/vitel-tone-un-clasico-navideno-que-la-va-de-frances-pero-que-viene-del-piamonte (visto por título y fragmento de búsqueda) ; https://www.iprofesional.com/recreo/329651-menu-navideno-esta-es-la-receta-ideal-para-preparar-vitel-tone",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En italiano se llama vitello tonnato: ternera atunada.",
+      "fuente": "https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad ; https://viapais.com.ar/gourmet/receta-facil-para-hacer-vitel-tone-en-navidad/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Es un plato del Piamonte, en el norte de Italia.",
+      "fuente": "https://en.wikipedia.org/wiki/Vitello_tonnato ; https://tg24.sky.it/lifestyle/ricette/vitello-tonnato-ricetta-originale",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Acá llegó con los inmigrantes italianos.",
+      "fuente": "https://en.wikipedia.org/wiki/Vitello_tonnato ; https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Y por qué en Navidad? La explicación más repetida: va frío, y acá las fiestas caen en pleno calor.",
+      "fuente": "https://www.cronista.com/clase/gourmet/la-verdadera-historia-del-vitel-tone-el-plato-despreciado-en-su-tierra-que-aman-los-argentinos-en-navidad",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ojo: dicen que las recetas viejas ni siquiera llevaban mayonesa. (Caption: 'se cuenta que las recetas viejas no llevaban mayonesa')",
+      "fuente": "https://blog.giallozafferano.it/renatabriano/ricetta-vitello-tonnato-alla-maniera-antica-senza-maionese/ ; https://www.gustoblog.it/2024/07/31/come-fare-il-vitello-tonnato-la-ricetta-originale-del-piatto-delizioso ; https://www.conclusion.com.ar/?p=1373980",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption, Fuentes: Wikipedia (Vitello tonnato), El Cronista, Bichos de Campo, Conclusión.",
+      "fuente": "Las cuatro notas existen y aparecen en la búsqueda; Wikipedia y El Cronista se leyeron, Bichos de Campo dio HTTP 403 y Conclusión se vio solo por resultados de búsqueda",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

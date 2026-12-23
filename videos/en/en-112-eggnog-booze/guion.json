@@ -1,0 +1,29 @@
+{
+  "titulo": "Your dad was wrong #9: does the booze make raw-egg eggnog safe?",
+  "serie": "papa",
+  "fondo": "oscuro",
+  "receta": "mito de cocina con fecha (Nochebuena) + creencia del papa + termometro + regla guardable + pregunta de una palabra",
+  "pilar": "cocina",
+  "destinatario": "se lo manda alguien a su tio o su papa que prepara eggnog con huevo crudo, para decirle que el bourbon no lo vuelve seguro",
+  "interaccion": {
+    "guardar": "Homemade eggnog: use pasteurized eggs, or cook the egg base to 160 F.",
+    "comentar": "Your eggnog: spiked or plain?"
+  },
+  "fuentes": [
+    "FDA, Test Your Safety Knowledge About Ready-to-Cook Foods (fda.gov/food/buy-store-serve-safe-food/test-your-safety-knowledge-about-ready-cook-foods): raw, unpasteurized eggs might carry Salmonella and should not be eaten raw in eggnog; 'don't count on the alcohol in the drink to kill all of the bacteria'; pasteurized egg products can be used in eggnog",
+    "FDA, What You Need to Know About Egg Safety (fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety): recipes with raw or undercooked eggs should use pasteurized eggs; dishes containing eggs should be cooked to 160 F, use a food thermometer",
+    "FDA, Enjoying Homemade Ice Cream Without the Risk of Salmonella Infection: commercial eggnog is typically made with pasteurized eggs or egg products, or the final product is pasteurized"
+  ],
+  "frases": [
+    {"texto": "You're trusting bourbon to protect you from raw eggs. That's a gamble.", "estilo": "Dry and punchy, with a half smile."},
+    {"texto": "Your dad swears the booze kills everything.", "estilo": "Playful, mimicking dad."},
+    {"texto": "But raw, unpasteurized eggs can carry salmonella.", "estilo": "Clear, building curiosity."},
+    {"texto": "And you can't count on the alcohol in your glass to kill all of it.", "estilo": "Clear, a beat of surprise."},
+    {"texto": "The fix? Buy pasteurized eggs.", "estilo": "Clear and helpful."},
+    {"texto": "Or cook the egg mixture to one hundred sixty degrees, and check it with a thermometer.", "estilo": "Clear and steady."},
+    {"texto": "Heads up: store-bought eggnog is usually pasteurized already. Check the label.", "estilo": "Calm, honest caveat."},
+    {"texto": "Save this: pasteurized eggs, or one hundred sixty degrees.", "estilo": "Clear, steady, helpful."},
+    {"texto": "Your eggnog: spiked or plain?", "estilo": "Playful, inviting."},
+    {"texto": "Send this to the uncle who makes the eggnog every Christmas.", "estilo": "Playful and funny."}
+  ]
+}

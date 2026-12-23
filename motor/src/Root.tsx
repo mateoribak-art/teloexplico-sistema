@@ -94,6 +94,7 @@ import { DURACION as DUR_132, FPS as FPS_132, HamburguesaColor132, Portada132 } 
 import { DURACION as DUR_129, FPS as FPS_129, PanHeladera3D, Portada129 } from "./videos/129-pan-heladera/Video";
 import { DURACION as DUR_134, FPS as FPS_134, VeranoNoArrancaPico3D, Portada134 } from "./videos/134-verano-no-arranca-pico/Video";
 import { DURACION as DUR_135, FPS as FPS_135, CorchoSidra3D, Portada135 } from "./videos/135-corcho-sidra/Video";
+import { DURACION as DUR_136, FPS as FPS_136, VitelTone3D, Portada136 } from "./videos/136-vitel-tone/Video";
 import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -194,6 +195,7 @@ import { DURACION as DUR_EN108, FPS as FPS_EN108, SolsticeEn108, PortadaEn108 } 
 import { DURACION as DUR_EN109, FPS as FPS_EN109, LightningTwiceEn109, PortadaEn109 } from "./videos/en-109-lightning-twice/Video";
 import { DURACION as DUR_EN110, FPS as FPS_EN110, FlightCanceledEn110, PortadaEn110 } from "./videos/en-110-flight-canceled/Video";
 import { DURACION as DUR_EN111, FPS as FPS_EN111, StuckInSnowEn111, PortadaEn111 } from "./videos/en-111-stuck-in-snow/Video";
+import { DURACION as DUR_EN112, FPS as FPS_EN112, EggnogBoozeEn112, PortadaEn112 } from "./videos/en-112-eggnog-booze/Video";
 import { DURACION as DUR_EN098,FPS as FPS_EN098,GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
@@ -381,6 +383,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p134-verano-no-arranca-pico" component={Portada134} width={ANCHO} height={ALTO} />
         <Composition id="h135-corcho-sidra" component={CorchoSidra3D} durationInFrames={DUR_135} fps={FPS_135} width={ANCHO} height={ALTO} />
         <Still id="p135-corcho-sidra" component={Portada135} width={ANCHO} height={ALTO} />
+        <Composition id="h136-vitel-tone" component={VitelTone3D} durationInFrames={DUR_136} fps={FPS_136} width={ANCHO} height={ALTO} />
+        <Still id="p136-vitel-tone" component={Portada136} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
@@ -608,6 +612,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-110-flight-canceled" component={PortadaEn110} width={ANCHO} height={ALTO} />
         <Composition id="hen-111-stuck-in-snow" component={StuckInSnowEn111} durationInFrames={DUR_EN111} fps={FPS_EN111} width={ANCHO} height={ALTO} />
         <Still id="pen-111-stuck-in-snow" component={PortadaEn111} width={ANCHO} height={ALTO} />
+        <Composition id="hen-112-eggnog-booze" component={EggnogBoozeEn112} durationInFrames={DUR_EN112} fps={FPS_EN112} width={ANCHO} height={ALTO} />
+        <Still id="pen-112-eggnog-booze" component={PortadaEn112} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />
