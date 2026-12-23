@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:30",
+ "actualizado": "2026-12-22T21:31",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1291,
-   "listos": 18,
-   "dias": 9.0,
+   "listos": 13,
+   "dias": 6.5,
    "proximo": "098-feriados-se-mueven",
    "publicados": 113,
    "pausa": false,
@@ -70,6 +70,41 @@
      "estado": "listo",
      "cuando": "2026-12-04T02:24",
      "motivo": "render sin Claude"
+    },
+    {
+     "slug": "104-pileta-peso",
+     "tema": "¿Cuánto pesa el agua de una pileta de lona de 3 metros? Un litro es un kilo: casi cuatro toneladas (escala doméstica)",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta 104-pileta-peso.mp4"
+    },
+    {
+     "slug": "109-celular-al-sol",
+     "tema": "Celular al sol o en el auto: Apple, 0 a 35 grados de aire; no dejarlo en auto estacionado",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta 109-celular-al-sol.mp4"
+    },
+    {
+     "slug": "111-bateria-auto-parado",
+     "tema": "Batería del auto parado en vacaciones: manejalo 20 a 30 minutos de corrido, no solo prenderlo (RAC, Nationwide)",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta 111-bateria-auto-parado.mp4"
+    },
+    {
+     "slug": "112-corte-luz-desenchufar",
+     "tema": "Cuando se corta la luz: desenchufar los electrodomésticos y esperar unos minutos antes de reconectar (CADIEEL, enero 2026)",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta 112-corte-luz-desenchufar.mp4"
+    },
+    {
+     "slug": "120-filtro-aire",
+     "tema": "Filtro del aire acondicionado: revisarlo cada mes antes del verano (ENERGY STAR: un filtro sucio frena el aire y gasta energía)",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta 120-filtro-aire.mp4"
     },
     {
      "slug": "133-hora-de-cena",
@@ -297,15 +332,21 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "18 videos listos, ninguno apartado en las últimas 48 h.",
+     "estado": "aviso",
+     "resumen": "Apartó 5 video(s) en las últimas 48 h.",
      "cuando": "2026-12-22T12:33",
      "hace": "hace 8 h",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "104-pileta-peso: falta 104-pileta-peso.mp4",
+      "109-celular-al-sol: falta 109-celular-al-sol.mp4",
+      "111-bateria-auto-parado: falta 111-bateria-auto-parado.mp4",
+      "112-corte-luz-desenchufar: falta 112-corte-luz-desenchufar.mp4",
+      "120-filtro-aire: falta 120-filtro-aire.mp4"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "d243a5a5cb99"
+     "firma": "25433d374c57"
     },
     {
      "id": "publicador",
@@ -323,19 +364,19 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 19:30 (22/12).",
-     "cuando": "2026-12-22T12:34",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-22T21:31",
+     "hace": "recién",
      "detalle": [
-      "21/12 19:32 097-persianas-verano publicado: https://www.instagram.com/reel/DhOjsUNIRR_/",
-      "21/12 19:33 097-persianas-verano publicado en Facebook: https://www.facebook.com/reel/1046577318500146/",
-      "21/12 19:33 097-persianas-verano en la bandeja de TikTok",
-      "21/12 19:33 097-persianas-verano https://youtube.com/shorts/5y-gpGiXWI0 | privacidad: public",
-      "21/12 19:33 097-persianas-verano paquete para TikTok/YouTube enviado",
       "22/12 12:33 134-verano-no-arranca-pico publicado: https://www.instagram.com/reel/DhQYgzNTzy5/",
       "22/12 12:33 134-verano-no-arranca-pico publicado en Facebook: https://www.facebook.com/reel/1500640522272016/",
       "22/12 12:34 134-verano-no-arranca-pico en la bandeja de TikTok",
       "22/12 12:34 134-verano-no-arranca-pico https://youtube.com/shorts/p2vIV6SgUCc | privacidad: public",
-      "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado"
+      "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado",
+      "22/12 21:31 104-pileta-peso apartado: falta 104-pileta-peso.mp4",
+      "22/12 21:31 109-celular-al-sol apartado: falta 109-celular-al-sol.mp4",
+      "22/12 21:31 111-bateria-auto-parado apartado: falta 111-bateria-auto-parado.mp4",
+      "22/12 21:31 112-corte-luz-desenchufar apartado: falta 112-corte-luz-desenchufar.mp4",
+      "22/12 21:31 120-filtro-aire apartado: falta 120-filtro-aire.mp4"
      ],
      "tareas": [
       "Próximo: 098-feriados-se-mueven — ¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)"
@@ -499,10 +540,16 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 19:30 (22/12).",
-     "cuando": "2026-12-22T21:30",
+     "cuando": "2026-12-22T21:31",
      "hace": "recién",
      "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (22/12)."
+      "❗ No salió la publicación del turno de las 19:30 (22/12).",
+      "⚠️ Video apartado: 104-pileta-peso — falta 104-pileta-peso.mp4",
+      "⚠️ Video apartado: 109-celular-al-sol — falta 109-celular-al-sol.mp4",
+      "⚠️ Video apartado: 111-bateria-auto-parado — falta 111-bateria-auto-parado.mp4",
+      "⚠️ Video apartado: 112-corte-luz-desenchufar — falta 112-corte-luz-desenchufar.mp4",
+      "⚠️ Video apartado: 120-filtro-aire — falta 120-filtro-aire.mp4",
+      "⚠️ Hubo avisos que no se pudieron mandar (¿sin internet?)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -541,9 +588,9 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 22,
-   "dias": 11.0,
-   "proximo": "en-071-car-seat-coat",
+   "listos": 17,
+   "dias": 8.5,
+   "proximo": "en-077-burn-butter",
    "publicados": 90,
    "pausa": false,
    "pendientes": [],
@@ -576,32 +623,67 @@
    ],
    "linea": [
     {
+     "slug": "en-077-burn-butter",
+     "tema": "Burn first aid: butter no, cool running water (Mayo Clinic; adapted from 093)",
+     "estado": "listo",
+     "cuando": "2026-12-03T18:42",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-078-charge-overnight",
+     "tema": "Is charging your iPhone overnight bad? (Apple Support; adapted from 060)",
+     "estado": "listo",
+     "cuando": "2026-12-03T15:06",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-079-fireplace-ashes",
+     "tema": "Fireplace ashes: metal container, outside, 10 ft, wait days (USFA; own; casa)",
+     "estado": "listo",
+     "cuando": "2026-12-04T08:21",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "en-080-bogo-half-off",
+     "tema": "Buy one get one half off is 25% off, not 50% (arithmetic; own; mate)",
+     "estado": "listo",
+     "cuando": "2026-12-04T02:40",
+     "motivo": "render sin Claude"
+    },
+    {
      "slug": "en-071-car-seat-coat",
      "tema": "Puffy coat in a car seat: AAP says no (own; kid safety)",
-     "estado": "listo",
-     "cuando": "2026-12-01T03:51",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta en-071-car-seat-coat.mp4"
     },
     {
      "slug": "en-072-dryer-lint",
      "tema": "Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)",
-     "estado": "listo",
-     "cuando": "2026-12-01T19:16",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta en-072-dryer-lint.mp4"
     },
     {
      "slug": "en-073-soda-pop-coke",
      "tema": "What do you call it: pop, soda, or coke? (regional words; own)",
-     "estado": "listo",
-     "cuando": "2026-12-02T11:07",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta en-073-soda-pop-coke.mp4"
     },
     {
      "slug": "en-075-tire-pressure-cold",
      "tema": "Why does your tire pressure light come on when it gets cold? 1 psi per 10 F (AAA, NHTSA; own; ciencia)",
-     "estado": "listo",
-     "cuando": "2026-12-03T00:24",
-     "motivo": "render sin Claude"
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta en-075-tire-pressure-cold.mp4"
+    },
+    {
+     "slug": "en-076-best-by-date",
+     "tema": "Is 'best by' an expiration date? (USDA FSIS: quality, not safety; infant formula exception)",
+     "estado": "apartado",
+     "cuando": "2026-12-22T21:31",
+     "motivo": "falta en-076-best-by-date.mp4"
     },
     {
      "slug": "en-108-solstice-sunset",
@@ -785,15 +867,21 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "estado": "aviso",
+     "resumen": "Apartó 5 video(s) en las últimas 48 h.",
      "cuando": "2026-12-22T12:35",
      "hace": "hace 8 h",
      "detalle": [],
-     "tareas": [],
-     "arreglo": null,
+     "tareas": [
+      "en-071-car-seat-coat: falta en-071-car-seat-coat.mp4",
+      "en-072-dryer-lint: falta en-072-dryer-lint.mp4",
+      "en-073-soda-pop-coke: falta en-073-soda-pop-coke.mp4",
+      "en-075-tire-pressure-cold: falta en-075-tire-pressure-cold.mp4",
+      "en-076-best-by-date: falta en-076-best-by-date.mp4"
+     ],
+     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
      "solo": false,
-     "firma": "ab71e2a72c2c"
+     "firma": "5c11971f2510"
     },
     {
      "id": "publicador",
@@ -811,22 +899,22 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 19:30 (22/12).",
-     "cuando": "2026-12-22T12:36",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-22T21:31",
+     "hace": "recién",
      "detalle": [
-      "21/12 12:36 en-100-sub-hoagie-hero en la bandeja de TikTok",
-      "21/12 12:36 en-100-sub-hoagie-hero paquete para TikTok/YouTube enviado",
-      "21/12 19:34 en-069-eight-glasses publicado: https://www.instagram.com/reel/DhOj7IxNzDT/",
-      "21/12 19:35 en-069-eight-glasses publicado en Facebook: https://www.facebook.com/reel/1221256863809124/",
-      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
       "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado",
       "22/12 12:35 en-110-flight-canceled publicado: https://www.instagram.com/reel/DhQYva4vvE4/",
       "22/12 12:36 en-110-flight-canceled publicado en Facebook: https://www.facebook.com/reel/1512182694200665/",
       "22/12 12:36 en-110-flight-canceled en la bandeja de TikTok",
-      "22/12 12:36 en-110-flight-canceled paquete para TikTok/YouTube enviado"
+      "22/12 12:36 en-110-flight-canceled paquete para TikTok/YouTube enviado",
+      "22/12 21:31 en-071-car-seat-coat apartado: falta en-071-car-seat-coat.mp4",
+      "22/12 21:31 en-072-dryer-lint apartado: falta en-072-dryer-lint.mp4",
+      "22/12 21:31 en-073-soda-pop-coke apartado: falta en-073-soda-pop-coke.mp4",
+      "22/12 21:31 en-075-tire-pressure-cold apartado: falta en-075-tire-pressure-cold.mp4",
+      "22/12 21:31 en-076-best-by-date apartado: falta en-076-best-by-date.mp4"
      ],
      "tareas": [
-      "Próximo: en-071-car-seat-coat — Puffy coat in a car seat: AAP says no (own; kid safety)"
+      "Próximo: en-077-burn-butter — Burn first aid: butter no, cool running water (Mayo Clinic; adapted from 093)"
      ],
      "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
@@ -952,10 +1040,15 @@
      },
      "estado": "falla",
      "resumen": "No salió la publicación del turno de las 19:30 (22/12).",
-     "cuando": "2026-12-22T21:30",
+     "cuando": "2026-12-22T21:31",
      "hace": "recién",
      "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (22/12)."
+      "❗ No salió la publicación del turno de las 19:30 (22/12).",
+      "⚠️ Video apartado: en-071-car-seat-coat — falta en-071-car-seat-coat.mp4",
+      "⚠️ Video apartado: en-072-dryer-lint — falta en-072-dryer-lint.mp4",
+      "⚠️ Video apartado: en-073-soda-pop-coke — falta en-073-soda-pop-coke.mp4",
+      "⚠️ Video apartado: en-075-tire-pressure-cold — falta en-075-tire-pressure-cold.mp4",
+      "⚠️ Video apartado: en-076-best-by-date — falta en-076-best-by-date.mp4"
      ],
      "tareas": [],
      "arreglo": null,
