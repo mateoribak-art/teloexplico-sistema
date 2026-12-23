@@ -1,5 +1,14 @@
 [
  {
+  "id": "10311729-en-chequeo",
+  "creado": "2026-10-31T17:29",
+  "estado": "fallo",
+  "firma": null,
+  "titulo": "Claude no pudo trabajar ahora",
+  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
+  "actualizado": "2026-10-31T17:29"
+ },
+ {
   "id": "10312113-en-chequeo",
   "creado": "2026-10-31T21:13",
   "estado": "fallo",
@@ -599,23 +608,22 @@
   ]
  },
  {
-  "id": "12230355-es-control",
-  "creado": "2026-12-23T03:55",
-  "empleado": "es/control",
-  "firma": "a41e897d942d",
-  "estado": "pedido",
-  "auto": true,
-  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 4 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n109-celular-al-sol: falta 109-celular-al-sol.mp4\n111-bateria-auto-parado: falta 111-bateria-auto-parado.mp4\n112-corte-luz-desenchufar: falta 112-corte-luz-desenchufar.mp4\n120-filtro-aire: falta 120-filtro-aire.mp4\n",
-  "actualizado": "2026-12-23T03:55"
- },
- {
   "id": "12230355-en-control",
   "creado": "2026-12-23T03:55",
   "empleado": "en/control",
-  "firma": "f6b9c842282d",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 4 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-072-dryer-lint: falta en-072-dryer-lint.mp4\nen-073-soda-pop-coke: falta en-073-soda-pop-coke.mp4\nen-075-tire-pressure-cold: falta en-075-tire-pressure-cold.mp4\nen-076-best-by-date: falta en-076-best-by-date.mp4\n",
-  "actualizado": "2026-12-23T03:55"
+  "firma": "5c11971f2510",
+  "actualizado": "2026-12-23T03:56",
+  "titulo": "Se habían apartado por error 4 videos en inglés (y 4 en español); ya volvieron a la cola y corregí la causa.",
+  "resumen": "El 22/12 a las 21:31 la notebook, con problemas de conexión, entró a publicar, no tenía los videos (se hicieron en la nube) y los apartó por \"falta el .mp4\".\nAhora, si falta un video, lo baja; si no hay conexión, no lo aparta; y como respaldo no publica si antes no pudo sincronizar.\nLos 8 quedaron en \"listo\" para salir en sus turnos. No pude probar el código ni mirar que los archivos estén guardados en GitHub; si alguno faltara, se va a apartar de nuevo al intentar publicarlo.",
+  "commit": "91c9fc151f2b437558facacff942ff688a0f86e9",
+  "archivos": [
+   "herramientas/publicador.py",
+   "herramientas/turno_local.py",
+   "videos/cola.json",
+   "videos/en/cola.json"
+  ]
  }
 ]
