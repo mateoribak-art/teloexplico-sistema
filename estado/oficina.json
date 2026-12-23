@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:04",
+ "actualizado": "2026-12-23T19:40",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1291,
-   "listos": 17,
-   "dias": 8.5,
+   "listos": 16,
+   "dias": 8.0,
    "proximo": "098-feriados-se-mueven",
-   "publicados": 115,
+   "publicados": 116,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "111-bateria-auto-parado",
+     "link": "https://www.instagram.com/reel/DhTtb4gIsbL/",
+     "cuando": "2026-12-23T22:33"
+    },
     {
      "slug": "109-celular-al-sol",
      "link": "https://www.instagram.com/reel/DhS9OKtNUPN/",
@@ -35,11 +40,6 @@
      "slug": "097-persianas-verano",
      "link": "https://www.instagram.com/reel/DhOjsUNIRR_/",
      "cuando": "2026-12-21T22:32"
-    },
-    {
-     "slug": "114-papa-noel-coca-cola",
-     "link": "https://www.instagram.com/reel/DhNzsZ8hR-l/",
-     "cuando": "2026-12-21T15:33"
     }
    ],
    "linea": [
@@ -208,8 +208,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-23T12:32",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:33",
+     "hace": "hace 7 min",
      "detalle": [
       "129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.",
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
@@ -241,8 +241,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-23T12:32",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:33",
+     "hace": "hace 7 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -264,14 +264,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-23 12:32.",
-     "cuando": "2026-12-23T12:32",
-     "hace": "hace 6 h",
+     "resumen": "Último video terminado: 2026-12-23 19:33.",
+     "cuando": "2026-12-23T19:33",
+     "hace": "hace 7 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "a79723882ce8"
+     "firma": "7beda24b7267"
     },
     {
      "id": "control",
@@ -288,14 +288,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "17 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-23T12:32",
-     "hace": "hace 6 h",
+     "resumen": "16 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-23T19:33",
+     "hace": "hace 7 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "34d9853d2652"
+     "firma": "23b2edd4d257"
     },
     {
      "id": "publicador",
@@ -312,27 +312,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 109-celular-al-sol.",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "resumen": "Último: 111-bateria-auto-parado.",
+     "cuando": "2026-12-23T19:35",
+     "hace": "hace 5 min",
      "detalle": [
-      "22/12 21:31 104-pileta-peso apartado: falta 104-pileta-peso.mp4",
-      "22/12 21:31 109-celular-al-sol apartado: falta 109-celular-al-sol.mp4",
-      "22/12 21:31 111-bateria-auto-parado apartado: falta 111-bateria-auto-parado.mp4",
-      "22/12 21:31 112-corte-luz-desenchufar apartado: falta 112-corte-luz-desenchufar.mp4",
-      "22/12 21:31 120-filtro-aire apartado: falta 120-filtro-aire.mp4",
       "23/12 12:32 109-celular-al-sol publicado: https://www.instagram.com/reel/DhS9OKtNUPN/",
       "23/12 12:33 109-celular-al-sol publicado en Facebook: https://www.facebook.com/reel/1528473125832343/",
       "23/12 12:33 109-celular-al-sol en la bandeja de TikTok",
       "23/12 12:34 109-celular-al-sol https://youtube.com/shorts/L3TFVfLv84Y | privacidad: public",
-      "23/12 12:34 109-celular-al-sol paquete para TikTok/YouTube enviado"
+      "23/12 12:34 109-celular-al-sol paquete para TikTok/YouTube enviado",
+      "23/12 19:33 111-bateria-auto-parado publicado: https://www.instagram.com/reel/DhTtb4gIsbL/",
+      "23/12 19:34 111-bateria-auto-parado publicado en Facebook: https://www.facebook.com/reel/1424632152858410/",
+      "23/12 19:35 111-bateria-auto-parado en la bandeja de TikTok",
+      "23/12 19:35 111-bateria-auto-parado https://youtube.com/shorts/o7t2T5VqTcM | privacidad: public",
+      "23/12 19:35 111-bateria-auto-parado paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 098-feriados-se-mueven — ¿Qué feriados se mueven? Los cuatro trasladables y la regla del lunes (Ley 27.399)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "72296687266b"
+     "firma": "a9eaf9bf5f37"
     },
     {
      "id": "redes",
@@ -350,17 +350,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:35",
+     "hace": "hace 5 min",
      "detalle": [
-      "22/12 12:34 134-verano-no-arranca-pico https://youtube.com/shorts/p2vIV6SgUCc | privacidad: public",
-      "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado",
-      "22/12 19:34 104-pileta-peso en la bandeja de TikTok",
       "22/12 19:34 104-pileta-peso https://youtube.com/shorts/-r5iidCgMfo | privacidad: public",
       "22/12 19:34 104-pileta-peso paquete para TikTok/YouTube enviado",
       "23/12 12:33 109-celular-al-sol en la bandeja de TikTok",
       "23/12 12:34 109-celular-al-sol https://youtube.com/shorts/L3TFVfLv84Y | privacidad: public",
-      "23/12 12:34 109-celular-al-sol paquete para TikTok/YouTube enviado"
+      "23/12 12:34 109-celular-al-sol paquete para TikTok/YouTube enviado",
+      "23/12 19:35 111-bateria-auto-parado en la bandeja de TikTok",
+      "23/12 19:35 111-bateria-auto-parado https://youtube.com/shorts/o7t2T5VqTcM | privacidad: public",
+      "23/12 19:35 111-bateria-auto-parado paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -417,7 +417,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-22T19:20",
-     "hace": "hace 23 h",
+     "hace": "hace 24 h",
      "detalle": [
       "17/12 03:56 Termina la respuesta de comentarios (ok).",
       "21/12 03:58 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -489,7 +489,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-23T19:04",
+     "cuando": "2026-12-23T19:40",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -529,13 +529,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 22,
-   "dias": 11.0,
+   "listos": 21,
+   "dias": 10.5,
    "proximo": "en-072-dryer-lint",
-   "publicados": 92,
+   "publicados": 93,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-099-tv-close",
+     "link": "https://www.instagram.com/reel/DhTtvOqAaHH/",
+     "cuando": "2026-12-23T22:36"
+    },
     {
      "slug": "en-111-stuck-in-snow",
      "link": "https://www.instagram.com/reel/DhS9evBTtMx/",
@@ -555,11 +560,6 @@
      "slug": "en-069-eight-glasses",
      "link": "https://www.instagram.com/reel/DhOj7IxNzDT/",
      "cuando": "2026-12-21T22:34"
-    },
-    {
-     "slug": "en-100-sub-hoagie-hero",
-     "link": "https://www.instagram.com/reel/DhNz_I0sgRo/",
-     "cuando": "2026-12-21T15:35"
     }
    ],
    "linea": [
@@ -631,7 +631,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-23T08:23",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "Uso: 73 pasos · 142,485 tokens nuevos · 2,743,453 de caché · 25,914 escritos · equivale a US$ 1.33 de API",
       "2026-12-23 07:59 Arranca la producción (21 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -708,8 +708,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:36",
+     "hace": "hace 4 min",
      "detalle": [
       "en-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en H",
       "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT",
@@ -741,8 +741,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:36",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -765,8 +765,8 @@
      },
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:36",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [
       "en-113-moon-illusion"
@@ -790,14 +790,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-23T12:34",
-     "hace": "hace 6 h",
+     "resumen": "21 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-23T19:36",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ab71e2a72c2c"
+     "firma": "0f3611c724c9"
     },
     {
      "id": "publicador",
@@ -814,27 +814,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-111-stuck-in-snow.",
-     "cuando": "2026-12-23T12:35",
-     "hace": "hace 6 h",
+     "resumen": "Último: en-099-tv-close.",
+     "cuando": "2026-12-23T19:40",
+     "hace": "recién",
      "detalle": [
-      "22/12 19:41 en-071-car-seat-coat paquete para TikTok/YouTube enviado",
-      "22/12 21:31 en-071-car-seat-coat apartado: falta en-071-car-seat-coat.mp4",
-      "22/12 21:31 en-072-dryer-lint apartado: falta en-072-dryer-lint.mp4",
-      "22/12 21:31 en-073-soda-pop-coke apartado: falta en-073-soda-pop-coke.mp4",
       "22/12 21:31 en-075-tire-pressure-cold apartado: falta en-075-tire-pressure-cold.mp4",
       "22/12 21:31 en-076-best-by-date apartado: falta en-076-best-by-date.mp4",
       "23/12 12:34 en-111-stuck-in-snow publicado: https://www.instagram.com/reel/DhS9evBTtMx/",
       "23/12 12:35 en-111-stuck-in-snow publicado en Facebook: https://www.facebook.com/reel/2965388553842544/",
       "23/12 12:35 en-111-stuck-in-snow en la bandeja de TikTok",
-      "23/12 12:35 en-111-stuck-in-snow paquete para TikTok/YouTube enviado"
+      "23/12 12:35 en-111-stuck-in-snow paquete para TikTok/YouTube enviado",
+      "23/12 19:36 en-099-tv-close publicado: https://www.instagram.com/reel/DhTtvOqAaHH/",
+      "23/12 19:37 en-099-tv-close publicado en Facebook: https://www.facebook.com/reel/3041848199512021/",
+      "23/12 19:37 en-099-tv-close en la bandeja de TikTok",
+      "23/12 19:40 en-099-tv-close paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-072-dryer-lint — Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "820388493a51"
+     "firma": "dd291ec394cf"
     },
     {
      "id": "redes",
@@ -852,17 +852,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-23T12:35",
-     "hace": "hace 6 h",
+     "cuando": "2026-12-23T19:40",
+     "hace": "recién",
      "detalle": [
-      "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
-      "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado",
       "22/12 12:36 en-110-flight-canceled en la bandeja de TikTok",
       "22/12 12:36 en-110-flight-canceled paquete para TikTok/YouTube enviado",
       "22/12 19:37 en-071-car-seat-coat en la bandeja de TikTok",
       "22/12 19:41 en-071-car-seat-coat paquete para TikTok/YouTube enviado",
       "23/12 12:35 en-111-stuck-in-snow en la bandeja de TikTok",
-      "23/12 12:35 en-111-stuck-in-snow paquete para TikTok/YouTube enviado"
+      "23/12 12:35 en-111-stuck-in-snow paquete para TikTok/YouTube enviado",
+      "23/12 19:37 en-099-tv-close en la bandeja de TikTok",
+      "23/12 19:40 en-099-tv-close paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -956,7 +956,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-23T19:04",
+     "cuando": "2026-12-23T19:40",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
