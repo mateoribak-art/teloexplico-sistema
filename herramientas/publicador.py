@@ -40,15 +40,19 @@ def fin():
 
 
 def bajar_video(slug):
-    """En la nube los videos no están en el repo: se bajan del Release "videos" (si no está, el control lo marca)."""
+    """Los videos no están en el repo: si falta, se baja del Release "videos" (nube y notebook: la notebook no tiene los
+    que se hicieron en la nube). Devuelve False si no se pudo consultar el Release (sin internet, sin sesión): ahí no se
+    sabe si el video está. Si el Release contesta que no lo tiene, devuelve True y el control lo marca."""
     destino = cuenta.carpeta(slug)
-    if os.path.exists(os.path.join(destino, f'{slug}.mp4')) or not os.environ.get('TLX_NUBE'):
-        return
+    if os.path.exists(os.path.join(destino, f'{slug}.mp4')):
+        return True
+    import sincronizar  # noqa: F401  (en la notebook deja gh con la cuenta dueña del repo)
     os.makedirs(destino, exist_ok=True)
     r = subprocess.run(['gh', 'release', 'download', 'videos', '--pattern', f'{slug}.mp4', '--dir', destino],
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+                       cwd=RAIZ, capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode != 0:
         log(f'{slug}: no se pudo bajar el video del Release: {(r.stdout + r.stderr).strip()[-200:]}')
+    return r.returncode == 0 or 'no assets match' in r.stderr
 
 
 TURNOS = C['turnos']  # hora local de la cuenta: 12:30 y 19:30 de Argentina; 11:30 y 19:00 de Nueva York
@@ -107,7 +111,10 @@ def main(probar=False):
             avisar('❌ No se publicó nada', 'No hay videos listos en la cola para este turno.', 'alta' if cuenta.CUENTA == 'es' else 'baja')
             return fin()
         slug = v['slug']
-        bajar_video(slug)
+        if not bajar_video(slug):
+            # 22/12: sin conexión, la notebook apartó 8 videos buenos por "falta .mp4". No se aparta: se reintenta después
+            avisar('⚠️ No se pudo bajar el video', f'{slug}: no se pudo leer el Release. Se reintenta en el próximo intento.')
+            return fin()
         if probar:  # prueba: control + subida a Instagram sin publicar; no toca la cola ni las otras redes
             print('control:', controlar(slug) or 'OK')
             r = subprocess.run([PY, '-I', 'publicar.py', slug, '--probar'], cwd=os.path.dirname(os.path.abspath(__file__)),

@@ -30,12 +30,13 @@ def correr(args, cuenta, minutos):
             salida.seek(0)
             texto = salida.read().decode('utf-8', errors='replace')
         escribir(f'[{cuenta}] {" ".join(args)} -> código {r.returncode} {texto.strip()[-300:]}')
+        return r.returncode
     except subprocess.TimeoutExpired:
         escribir(f'[{cuenta}] {" ".join(args)} -> cortado a los {minutos} min')
 
 
 def sincronizar(msg):
-    correr(['sincronizar.py', msg], 'es', 15)
+    return correr(['sincronizar.py', msg], 'es', 15)
 
 
 if __name__ == '__main__':
@@ -68,7 +69,9 @@ if __name__ == '__main__':
     elif modo == 'respaldo-publicar':
         # red de seguridad con la nube activa: trae el estado y publica SOLO si el turno sigue sin cubrir
         # (publicador.py mira publicados.json: si la nube ya publicó, no hace nada)
-        sincronizar('Notebook: respaldo antes de publicar')
+        # 22/12: si no se pudo sincronizar, publicados.json puede estar viejo y se publicaría doble
+        if sincronizar('Notebook: respaldo antes de publicar') != 0:
+            sys.exit(escribir('respaldo: no se pudo sincronizar, no se publica'))
         correr(['publicador.py'], 'es', 25)
         correr(['publicador.py'], 'en', 25)
         sincronizar('Notebook: respaldo publicación')
