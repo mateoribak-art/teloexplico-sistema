@@ -748,5 +748,27 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-cuerpo-2",
+  "estado": "listo",
+  "origen": [
+   "039-sol-nublado",
+   "069-chicle-siete-anios",
+   "074-afeitar-pelo-grueso",
+   "079-leer-poca-luz"
+  ],
+  "historial": [
+   {
+    "estado": "apartado",
+    "cuando": "2026-12-22T22:47",
+    "motivo": "números que no están en el chequeo de los reels de origen: 1 (etiqueta)"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-22T22:47",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]

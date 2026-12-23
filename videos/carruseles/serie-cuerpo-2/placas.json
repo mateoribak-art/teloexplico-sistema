@@ -1,0 +1,20 @@
+{
+ "origen": ["039-sol-nublado", "069-chicle-siete-anios", "074-afeitar-pelo-grueso", "079-leer-poca-luz"],
+ "serie": "mitos del cuerpo",
+ "placas": [
+  {"tipo": "tapa", "arriba": "¿nublado y sin protector?", "grande": "ojo ahí", "promesa": "4 mitos del cuerpo",
+   "dibujo": [{"objeto": "Sol", "x": 370, "y": 1100, "s": 0.7}, {"objeto": "Nube", "x": 650, "y": 1180, "s": 0.7}]},
+  {"tipo": "paso", "etiqueta": "// las nubes", "titulo": "Los rayos UV pueden ser altos aunque esté nublado", "dato": "UV 3+", "colorDato": "rojo", "cuerpo": "Con índice 3 o más: sombra, ropa y protector. No hace falta todos los días.", "fuente": "OMS · CDC"},
+  {"tipo": "paso", "etiqueta": "// el chicle", "titulo": "Tragarte un chicle no lo deja siete años adentro", "dato": "40 horas", "colorDato": "azul", "cuerpo": "Sale entero, unas 40 horas después. La base no se digiere.", "fuente": "Cleveland Clinic"},
+  {"tipo": "paso", "etiqueta": "// ojo con esto", "titulo": "Tragar mucho chicle puede tapar el intestino", "cuerpo": "Es raro. Si después de tragar mucho hay dolor de panza o vómitos, andá al médico.", "fuente": "Cleveland Clinic · KidsHealth"},
+  {"tipo": "paso", "etiqueta": "// afeitarse", "titulo": "Afeitarte no hace que el pelo salga más grueso", "cuerpo": "Tampoco más oscuro ni más rápido. Se nota más áspero porque queda cortado parejo.", "fuente": "Cleveland Clinic"},
+  {"tipo": "paso", "etiqueta": "// leer a oscuras", "titulo": "Leer con poca luz cansa, pero no daña la vista", "cuerpo": "Prendé una luz para estar más cómodo. Si la vista te molesta seguido, consultá a un oftalmólogo.", "fuente": "Harvard Health · Prevent Blindness"},
+  {"tipo": "resumen", "titulo": "4 mitos, en limpio", "items": [
+    [true, "Nublado con UV 3 o más: protegete"],
+    [false, "El chicle tarda siete años en salir"],
+    [false, "Afeitarte engrosa el pelo"],
+    [false, "Leer con poca luz te arruina la vista"]
+  ]},
+  {"tipo": "cierre", "texto": "Mandáselo a ese que te apaga la luz y después te dice que te vas a quedar ciego", "serie": "mitos del cuerpo"}
+ ]
+}
