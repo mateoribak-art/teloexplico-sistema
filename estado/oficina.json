@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:48",
+ "actualizado": "2026-12-23T17:56",
  "oficinas": [
   {
    "clave": "es",
@@ -72,13 +72,6 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "133-hora-de-cena",
-     "tema": "¿A qué hora se cena? Pico de cena en restaurantes: Chile 18, Argentina 21 (Fudo, junio 2026)",
-     "estado": "apartado",
-     "cuando": "2026-12-21T17:21",
-     "motivo": "rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
-    },
-    {
      "slug": "130-quilombo-origen",
      "tema": "¿De dónde viene 'quilombo'? Del kimbundu (Angola) kilombo: campamento/refugio; en el Río de la Plata pasó a significar lío (Billiken, DLE)",
      "estado": "publicado",
@@ -111,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-23T07:59",
-     "hace": "hace 8 h",
+     "hace": "hace 9 h",
      "detalle": [
       "Uso: 20 pasos · 13,778 tokens nuevos · 1,283,113 de caché · 3,084 escritos · equivale a US$ 1.55 de API",
       "2026-12-23 07:40 Arranca la producción (17 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -145,7 +138,7 @@
      "estado": "ok",
      "resumen": "Guía de referentes al día.",
      "cuando": "2026-12-21T16:57",
-     "hace": "hace 47 h",
+     "hace": "hace 2 días",
      "detalle": [
       "15/12 04:55 Termina Vera (ok).",
       "21/12 16:55 Arranca Vera (referentes).",
@@ -175,7 +168,7 @@
      "estado": "ok",
      "resumen": "Revisión radar (segunda pasada, tarde). SIN tema nuevo; ya hay actualidad navideña en la cola (135-corcho-sidra y 136-vitel-tone, listos). Descartados: (a) aler",
      "cuando": "2026-12-23T16:42",
-     "hace": "hace 6 min",
+     "hace": "hace 1 h",
      "detalle": [
       "22/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay un video de actualidad de hoy en la cola (135-corcho-sidra, listo). Descartados: (a) alerta amarilla del SMN en CABA por tormentas y granizo esta noche (La Nación 22-dic) -> granizo, rayo y olor a lluvia ya cubiertos (005/024/070/018/004), sin ángulo nuevo con giro; (b) usuarios sin luz en el AMBA (titular en La Nación) -> apagón ya cubierto (036/112); (c) cadena nacional, Presupuesto, recesión y juicio por Maradona -> política o delito, no encajan.",
       "23/12 00:00 | Revisión radar. TEMA ELEGIDO: Nochebuena, el vitel toné no es francés (vitello tonnato, Piamonte), con debate sí/no para la mesa. Descartados: (a) lluvias/tormentas de Nochebuena (notas sin fecha confiable; tormenta/granizo ya cubiertos 005/024/018/004); (b) precios de la cena navideña (plata sin fuente oficial). Slug: 136-vitel-tone (--actualidad).",
@@ -213,10 +206,10 @@
        "cuenta": "es"
       }
      },
-     "estado": "aviso",
-     "resumen": "Frenó 1 video(s): 133-hora-de-cena.",
+     "estado": "ok",
+     "resumen": "Aprobó 7 de los últimos 8 guiones.",
      "cuando": "2026-12-23T12:32",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "129-pan-heladera: aprobado — Todas las afirmaciones fácticas están verificadas contra el registro del estudio (Aguirre et al., Starch/Stärke 63(9):587-593, 2011, DOI 10.",
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
@@ -227,12 +220,10 @@
       "135-corcho-sidra: aprobado — Las afirmaciones de seguridad y las cifras tienen respaldo de la American Academy of Ophthalmology (AAO) y están formuladas con el alcance q",
       "136-vitel-tone: aprobado — No hay afirmaciones falsas ni datos de salud, seguridad o plata. Los puntos menos firmes (por qué se come en Navidad y las recetas sin mayon"
      ],
-     "tareas": [
-      "133-hora-de-cena: rescate usado (21/12): el chequeo frenó la portada 'Chile cena a las 18'; no reintentar solo"
-     ],
-     "arreglo": "Está bien que frene lo dudoso. Si querés rescatarlo, dejale un pedido a la jefa con otro ángulo.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "427fa67d5cb3"
+     "firma": "a95dff729c70"
     },
     {
      "id": "voz",
@@ -251,7 +242,7 @@
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
      "cuando": "2026-12-23T12:32",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -275,7 +266,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2026-12-23 12:32.",
      "cuando": "2026-12-23T12:32",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -299,7 +290,7 @@
      "estado": "ok",
      "resumen": "17 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-23T12:32",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -323,7 +314,7 @@
      "estado": "ok",
      "resumen": "Último: 109-celular-al-sol.",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "22/12 21:31 104-pileta-peso apartado: falta 104-pileta-peso.mp4",
       "22/12 21:31 109-celular-al-sol apartado: falta 109-celular-al-sol.mp4",
@@ -360,7 +351,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "22/12 12:34 134-verano-no-arranca-pico https://youtube.com/shorts/p2vIV6SgUCc | privacidad: public",
       "22/12 12:34 134-verano-no-arranca-pico paquete para TikTok/YouTube enviado",
@@ -392,7 +383,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-22T22:47",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "2026-12-21 22:05 serie-casa-3: publicado https://www.instagram.com/p/DhO1PL8DOhl/",
       "2026-12-21 23:54 mediodia-hora-corrida: listo control OK",
@@ -426,7 +417,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-22T19:20",
-     "hace": "hace 21 h",
+     "hace": "hace 22 h",
      "detalle": [
       "17/12 03:56 Termina la respuesta de comentarios (ok).",
       "21/12 03:58 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -465,7 +456,7 @@
      "estado": "ok",
      "resumen": "23/12: 1291 seguidores",
      "cuando": "2026-12-23T02:51",
-     "hace": "hace 13 h",
+     "hace": "hace 15 h",
      "detalle": [
       "20/12: 1288 seguidores",
       "21/12: 1288 seguidores",
@@ -498,7 +489,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-23T16:48",
+     "cuando": "2026-12-23T17:56",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -640,7 +631,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-23T08:23",
-     "hace": "hace 8 h",
+     "hace": "hace 9 h",
      "detalle": [
       "Uso: 73 pasos · 142,485 tokens nuevos · 2,743,453 de caché · 25,914 escritos · equivale a US$ 1.33 de API",
       "2026-12-23 07:59 Arranca la producción (21 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -680,7 +671,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar: TEMA ELEGIDO = superluna de hoy (23/12, NASA \"What's Up\" de diciembre) con la ilusión de la Luna: se vive esta semana, tiene un \"¿por ",
      "cuando": "2026-12-23T16:47",
-     "hace": "hace 1 min",
+     "hace": "hace 1 h",
      "detalle": [
       "22/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = tormenta de la semana de Navidad (22-24/12: nieve y viento en las Planicies y el Alto Medio Oeste, lluvia en el Este; AP, Washington Post, weather.com), ángulo \"tu auto se traba en la nieve: ¿te quedás o salís caminando?\". Guardar: quedarse, motor 10 min por hora, ventanilla apenas abierta, caño libre, kit (NWS, Ready.gov). Comentar: \"Would you stay, or would you walk? One word.\" No repite en-110 (vuelos) ni en-083 (caño de escape). Sin víctimas reportadas en lo consultado. Slug: en-111-stuck-in-snow.",
       "23/12 00:00 Pasada del radar: TEMA ELEGIDO = Nochebuena y el eggnog casero con huevo crudo (\"el alcohol no lo vuelve seguro\", FDA), con fecha y con formato de mito de cocina (Your dad was wrong #9). Guardar: huevos pasteurizados o base a 160 °F; comentar: \"Spiked or plain?\". Descartados: tormenta de Nochebuena (lluvia/viento/nieve; ya cubierto con en-111 y en-089), mercados/política. Slug: en-112-eggnog-booze.",
@@ -718,7 +709,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "en-106-dim-light-reading: aprobado — Segundo chequeo. Las afirmaciones centrales (luz tenue cansa pero no daña; lampara apuntada a la pagina) estan verificadas textualmente en H",
       "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT",
@@ -751,7 +742,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -775,7 +766,7 @@
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [
       "en-113-moon-illusion"
@@ -801,7 +792,7 @@
      "estado": "ok",
      "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-23T12:34",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -825,7 +816,7 @@
      "estado": "ok",
      "resumen": "Último: en-111-stuck-in-snow.",
      "cuando": "2026-12-23T12:35",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "22/12 19:41 en-071-car-seat-coat paquete para TikTok/YouTube enviado",
       "22/12 21:31 en-071-car-seat-coat apartado: falta en-071-car-seat-coat.mp4",
@@ -862,7 +853,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-23T12:35",
-     "hace": "hace 4 h",
+     "hace": "hace 5 h",
      "detalle": [
       "21/12 19:35 en-069-eight-glasses en la bandeja de TikTok",
       "21/12 19:35 en-069-eight-glasses paquete para TikTok/YouTube enviado",
@@ -897,7 +888,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-21T20:46",
-     "hace": "hace 44 h",
+     "hace": "hace 45 h",
      "detalle": [
       "01/12 04:54 Termina la respuesta de comentarios (ok).",
       "17/12 18:27 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -932,7 +923,7 @@
      "estado": "ok",
      "resumen": "23/12: 7 seguidores",
      "cuando": "2026-12-23T02:52",
-     "hace": "hace 13 h",
+     "hace": "hace 15 h",
      "detalle": [
       "20/12: 7 seguidores",
       "21/12: 7 seguidores",
@@ -965,7 +956,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-23T16:48",
+     "cuando": "2026-12-23T17:56",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
