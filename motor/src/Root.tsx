@@ -197,6 +197,7 @@ import { DURACION as DUR_EN110, FPS as FPS_EN110, FlightCanceledEn110, PortadaEn
 import { DURACION as DUR_EN111, FPS as FPS_EN111, StuckInSnowEn111, PortadaEn111 } from "./videos/en-111-stuck-in-snow/Video";
 import { DURACION as DUR_EN112, FPS as FPS_EN112, EggnogBoozeEn112, PortadaEn112 } from "./videos/en-112-eggnog-booze/Video";
 import { DURACION as DUR_EN098,FPS as FPS_EN098,GeminidsEn098, PortadaEn098 } from "./videos/en-098-geminids/Video";
+import { DURACION as DUR_EN113, FPS as FPS_EN113, MoonIllusionEn113, PortadaEn113 } from "./videos/en-113-moon-illusion/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -614,6 +615,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-111-stuck-in-snow" component={PortadaEn111} width={ANCHO} height={ALTO} />
         <Composition id="hen-112-eggnog-booze" component={EggnogBoozeEn112} durationInFrames={DUR_EN112} fps={FPS_EN112} width={ANCHO} height={ALTO} />
         <Still id="pen-112-eggnog-booze" component={PortadaEn112} width={ANCHO} height={ALTO} />
+        <Composition id="hen-113-moon-illusion" component={MoonIllusionEn113} durationInFrames={DUR_EN113} fps={FPS_EN113} width={ANCHO} height={ALTO} />
+        <Still id="pen-113-moon-illusion" component={PortadaEn113} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

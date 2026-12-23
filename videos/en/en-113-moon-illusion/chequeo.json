@@ -1,0 +1,48 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas de las frases y del caption están verificadas con NASA Science; ninguna es dudosa ni falsa. Fecha revisada: la luna llena es el 23/12/2026 a las 8:28 p.m. EST (01:28 UTC del 24). Los textos no dicen 'tonight' ni dan una hora, así que siguen valiendo si se publica el 24/12: la luna todavía se ve casi llena y sale después del atardecer.",
+  "afirmaciones": [
+    {
+      "texto": "That huge moon over the rooftops? Your eyes are fooling you. / Your brain is doing most of the work (caption)",
+      "fuente": "NASA Science, The Moon Illusion: https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/ (el efecto lo produce el procesamiento visual del cerebro; 'eyes' es una forma coloquial de decirlo)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Christmas-week supermoon (título y caption): la superluna es el 23/12/2026",
+      "fuente": "NASA Science, What's Up December 2026: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/ ; hora 01:28 UTC del 24/12 (8:28 p.m. EST del 23) según U.S. Naval Observatory, citado en resultados de búsqueda de prensa (no se abrió la página del USNO)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sure, it's a supermoon, but that extra size is subtle. / A supermoon can look a little bigger and brighter than an average full Moon, but NASA calls the difference subtle.",
+      "fuente": "NASA Science, What's Up December 2026: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So take one photo when it's low, and another when it's high. Same zoom, same width. / Photos taken with the same zoom show the same width, low or high.",
+      "fuente": "NASA Science, The Moon Illusion: https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Your brain blows up the low one, and scientists still debate why. / Scientists still don't have a rock-solid explanation.",
+      "fuente": "NASA Science, The Moon Illusion: https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "It's not just the trees. Astronauts in orbit see it too. / Even astronauts in orbit see the illusion.",
+      "fuente": "NASA Science, The Moon Illusion: https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Arm straight out, index fingernail next to the moon. Check it low, then high. About the same fit.",
+      "fuente": "NASA Science, The Moon Illusion: https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

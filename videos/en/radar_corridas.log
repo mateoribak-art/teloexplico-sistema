@@ -322,3 +322,9 @@ Uso: 62 pasos · 104,970 tokens nuevos · 1,607,405 de caché · 21,692 escritos
 Permisos negados (1):
   Bash: {"command": "./herramientas/tlx cola estado en-111-stuck-in-snow render \"escenas 3D listas; publicar cuanto antes (tormenta del 23-24/12)\""}
 2026-12-22 17:05 Termina el radar (ok).
+2026-12-23 16:42 Arranca el radar.
+Decidí producir `en-113-moon-illusion` (la superluna de hoy y por qué la Luna se ve enorme): pasó el chequeo con fuentes de NASA y quedó en `render`, pendiente de que `producir.py` lo renderice y controle, y conviene que salga hoy o mañana (24/12).
+Uso: 61 pasos · 105,897 tokens nuevos · 1,793,597 de caché · 21,137 escritos · equivale a US$ 1.04 de API
+Permisos negados (1):
+  Bash: {"command": "curl -sL -o /tmp/nasa_moon_illusion_en113.html https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big
+2026-12-23 16:47 Termina el radar (ok).
