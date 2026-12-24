@@ -1,14 +1,5 @@
 [
  {
-  "id": "10311729-en-chequeo",
-  "creado": "2026-10-31T17:29",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-31T17:29"
- },
- {
   "id": "10312113-en-chequeo",
   "creado": "2026-10-31T21:13",
   "estado": "fallo",
@@ -625,5 +616,15 @@
    "videos/cola.json",
    "videos/en/cola.json"
   ]
+ },
+ {
+  "id": "12241449-es-control",
+  "creado": "2026-12-24T14:49",
+  "empleado": "es/control",
+  "firma": "819ca40fd239",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n135-corcho-sidra: tema de actualidad vencido (más de 48 h)\n",
+  "actualizado": "2026-12-24T14:49"
  }
 ]
