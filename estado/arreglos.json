@@ -619,12 +619,19 @@
  },
  {
   "id": "12241449-es-control",
-  "creado": "2026-12-24T14:49",
+  "creado": "2026-12-24T14:50",
   "empleado": "es/control",
-  "firma": "819ca40fd239",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n135-corcho-sidra: tema de actualidad vencido (más de 48 h)\n",
-  "actualizado": "2026-12-24T14:49"
+  "firma": "819ca40fd239",
+  "actualizado": "2026-12-24T14:50",
+  "titulo": "El video de la sidra para Nochebuena venció justo hoy; lo volví a la cola para que salga esta noche.",
+  "resumen": "Se apartó a las 12:31 porque los temas del momento vencen a las 48 h y a este no le habían puesto fecha propia; le puse hasta hoy a las 23:59 y debería salir en el turno de las 19:30.\nAl del vitel toné le di hasta mañana a la noche, para que no le pase lo mismo.\nSumé en el código la opción de cargar la fecha y un recordatorio (sin probar al agregar un video); no pude cambiar las instrucciones del radar porque me negaron el permiso.",
+  "commit": "5d178079e022ea7060dec3a0b0d12ecadd52a1e2",
+  "archivos": [
+   "herramientas/cola.py",
+   "videos/cola.json"
+  ]
  }
 ]

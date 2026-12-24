@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:49",
+ "actualizado": "2026-12-24T14:50",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1291,
-   "listos": 15,
-   "dias": 7.5,
+   "listos": 16,
+   "dias": 8.0,
    "proximo": "098-feriados-se-mueven",
    "publicados": 117,
    "pausa": false,
@@ -70,13 +70,6 @@
      "estado": "listo",
      "cuando": "2026-12-04T02:24",
      "motivo": "render sin Claude"
-    },
-    {
-     "slug": "135-corcho-sidra",
-     "tema": "Nochebuena: cómo abrir la sidra o el champán sin que el corcho lastime a nadie (American Academy of Ophthalmology)",
-     "estado": "apartado",
-     "cuando": "2026-12-24T12:31",
-     "motivo": "tema de actualidad vencido (más de 48 h)"
     },
     {
      "slug": "130-quilombo-origen",
@@ -216,8 +209,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-24T12:33",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-24T14:50",
+     "hace": "recién",
      "detalle": [
       "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
       "131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac",
@@ -249,8 +242,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-24T12:33",
-     "hace": "hace 2 h",
+     "cuando": "2026-12-24T14:50",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -272,14 +265,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-24 12:33.",
-     "cuando": "2026-12-24T12:33",
-     "hace": "hace 2 h",
+     "resumen": "Último video terminado: 2026-12-24 14:50.",
+     "cuando": "2026-12-24T14:50",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "ca6d3976ae71"
+     "firma": "a45f65742372"
     },
     {
      "id": "control",
@@ -295,17 +288,15 @@
        "cuenta": "es"
       }
      },
-     "estado": "aviso",
-     "resumen": "Apartó 1 video(s) en las últimas 48 h.",
-     "cuando": "2026-12-24T12:33",
-     "hace": "hace 2 h",
+     "estado": "ok",
+     "resumen": "16 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-24T14:50",
+     "hace": "recién",
      "detalle": [],
-     "tareas": [
-      "135-corcho-sidra: tema de actualidad vencido (más de 48 h)"
-     ],
-     "arreglo": "Revisalo: si está bien, pasalo a listo; si no, queda apartado.",
+     "tareas": [],
+     "arreglo": null,
      "solo": false,
-     "firma": "819ca40fd239"
+     "firma": "23b2edd4d257"
     },
     {
      "id": "publicador",
@@ -497,17 +488,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: 135-corcho-sidra — tema de actualidad vencido (más de 48 h)",
-     "cuando": "2026-12-24T14:49",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2026-12-24T14:50",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: 135-corcho-sidra — tema de actualidad vencido (más de 48 h)"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "9c47e7f3aae2"
+     "solo": false,
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -956,7 +945,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-24T14:49",
+     "cuando": "2026-12-24T14:50",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -1219,13 +1208,20 @@
   },
   {
    "id": "12241449-es-control",
-   "creado": "2026-12-24T14:49",
+   "creado": "2026-12-24T14:50",
    "empleado": "es/control",
-   "firma": "819ca40fd239",
-   "estado": "pedido",
+   "estado": "aplicado",
    "auto": true,
    "problema": "En la oficina de Buenos Aires (@teloexplico.ar), Ramiro (Control de calidad) está en \"aviso\": Apartó 1 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\n135-corcho-sidra: tema de actualidad vencido (más de 48 h)\n",
-   "actualizado": "2026-12-24T14:49"
+   "firma": "819ca40fd239",
+   "actualizado": "2026-12-24T14:50",
+   "titulo": "El video de la sidra para Nochebuena venció justo hoy; lo volví a la cola para que salga esta noche.",
+   "resumen": "Se apartó a las 12:31 porque los temas del momento vencen a las 48 h y a este no le habían puesto fecha propia; le puse hasta hoy a las 23:59 y debería salir en el turno de las 19:30.\nAl del vitel toné le di hasta mañana a la noche, para que no le pase lo mismo.\nSumé en el código la opción de cargar la fecha y un recordatorio (sin probar al agregar un video); no pude cambiar las instrucciones del radar porque me negaron el permiso.",
+   "commit": "5d178079e022ea7060dec3a0b0d12ecadd52a1e2",
+   "archivos": [
+    "herramientas/cola.py",
+    "videos/cola.json"
+   ]
   }
  ]
 }
