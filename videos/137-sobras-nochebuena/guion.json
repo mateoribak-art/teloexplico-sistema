@@ -1,0 +1,29 @@
+{
+  "titulo": "Las sobras de Nochebuena no llegan a Año Nuevo",
+  "serie": "cocina",
+  "fondo": "oscuro",
+  "receta": "6 El que lo hace mal + 22 fecha + capa de datos (almanaque de sobras y termómetro); un solo acento",
+  "pilar": "cocina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "se lo manda una hija a su viejo que en Año Nuevo todavía pica el vitel toné de Navidad, para decirle que lo tire o que lo freezee a tiempo",
+  "regla_guardable": "Sobras: a la heladera antes de dos horas (una si hace más de treinta y dos grados), tres días como mucho y recalentar a setenta y cuatro grados.",
+  "pregunta_comentarios": "¿Hasta qué día comés sobras en tu casa?",
+  "fuentes": [
+    "Ministerio de Salud de la Nación (argentina.gob.ar/salud/fiestassaludables): sobras en la heladera, máximo tres días",
+    "USDA FSIS, Leftovers and Food Safety: sobras en la heladera 3 a 4 días, en el freezer 3 a 4 meses (calidad), recalentar a 165 °F (74 °C), refrigerar dentro de las 2 horas",
+    "CDC: refrigerar dentro de las 2 horas, o de 1 hora si hace más de 90 °F (32 °C)",
+    "USDA FSIS: la refrigeración frena el crecimiento de bacterias pero no las mata; las bacterias que enferman en general no cambian el olor, el sabor ni el aspecto"
+  ],
+  "frases": [
+    {"texto": "Las sobras de Nochebuena no llegan a Año Nuevo, aunque huelan bien.", "estilo": "Seco y directo, con media sonrisa."},
+    {"texto": "Las bacterias que enferman no siempre cambian el olor.", "estilo": "Intriga, ritmo marcado."},
+    {"texto": "El frío de la heladera las frena, pero no las mata.", "estilo": "Claro, explicando."},
+    {"texto": "La regla es tres días, y se terminó.", "estilo": "Golpe seco y contundente."},
+    {"texto": "Lo que cocinaste el jueves, hasta el domingo como mucho.", "estilo": "Práctico, marcando los días."},
+    {"texto": "Al recalentar, setenta y cuatro grados por dentro: tibio no alcanza.", "estilo": "Informativo, ritmo marcado."},
+    {"texto": "¿No llegás? Al freezer: mantiene la calidad tres o cuatro meses.", "estilo": "Práctico, ágil."},
+    {"texto": "Ojo: a la heladera antes de dos horas; con mucho calor, antes de una.", "estilo": "Advertencia amable."},
+    {"texto": "¿Hasta qué día comés sobras en tu casa?", "estilo": "Cercano, invitando."},
+    {"texto": "Mandáselo al que en Año Nuevo saca el vitel toné de Navidad.", "estilo": "Cómplice, con humor."}
+  ]
+}

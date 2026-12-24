@@ -1,0 +1,29 @@
+{
+  "titulo": "Your dad was wrong about leaving the Christmas ham out",
+  "serie": "papa",
+  "fondo": "oscuro",
+  "receta": "6 El que lo hace mal + 22 fecha + capa de datos (almanaque de sobras y termometro); un solo acento",
+  "pilar": "cocina",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "a daughter sends it to the dad who leaves the ham out to pick at until midnight, to tell him to put it in the fridge",
+  "regla_guardable": "Leftovers: fridge within 2 hours, eat or freeze in 3 to 4 days, reheat to 165 F.",
+  "pregunta_comentarios": "Does food sit out overnight at your house? Yes or no?",
+  "fuentes": [
+    "USDA FSIS, Leftovers and Food Safety: refrigerate within 2 hours; use within 3 to 4 days or freeze; reheat to 165 F",
+    "USDA FSIS, Danger Zone (40 F - 140 F): bacteria can double in as little as 20 minutes",
+    "USDA FSIS: pathogenic bacteria generally do not affect the taste, smell or appearance of food",
+    "USDA FSIS / CDC: reheating does not make food safe if it was left out too long (some toxins survive heat)"
+  ],
+  "frases": [
+    {"texto": "Leave that Christmas ham out tonight, and tomorrow's sandwich can make you sick.", "estilo": "Dry and direct, with a half smile."},
+    {"texto": "Dad says it's fine, because it still smells great.", "estilo": "Playful, imitating a confident dad."},
+    {"texto": "But germs that make you sick usually don't change the smell.", "estilo": "Intrigue, steady pace."},
+    {"texto": "At room temperature, some can double in just twenty minutes.", "estilo": "Clear, a little surprised."},
+    {"texto": "So the USDA says two hours, then into the fridge.", "estilo": "Punchy and firm."},
+    {"texto": "Cooked Christmas Eve? Eat it or freeze it by Monday.", "estilo": "Practical, counting the days."},
+    {"texto": "Reheat leftovers to one sixty-five, not just warm.", "estilo": "Informative, brisk."},
+    {"texto": "Heads up: reheating can't rescue food that sat out all night.", "estilo": "Friendly warning."},
+    {"texto": "Does food sit out overnight at your house? Yes or no?", "estilo": "Warm, inviting."},
+    {"texto": "Send this to the dad who's still picking at midnight.", "estilo": "Cheeky, with humor."}
+  ]
+}

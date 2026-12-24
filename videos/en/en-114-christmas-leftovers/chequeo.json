@@ -1,0 +1,120 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad alimentaria están verificadas con fuentes del USDA/FSIS, las cifras y los °F coinciden y no hay ninguna falsa presentada como cierta. La idea falsa del titulo (el jamón puede quedar afuera) aparece como el error del padre, según el formato de la serie 'Your dad was wrong'. Los fetch directos a fsis.usda.gov devolvieron 403: el texto se confirmó con extractos del buscador, no leyendo las páginas completas.",
+  "afirmaciones": [
+    {
+      "texto": "titulo: Your dad was wrong: the Christmas ham can sit out all night (presentada como el error del padre; lo correcto es que no puede)",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety): descartar lo que estuvo más de 2 horas afuera",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Leave that Christmas ham out tonight, and tomorrow's sandwich can make you sick.",
+      "fuente": "USDA, Meat and Poultry Hotline (https://www.usda.gov/about-usda/news/blog/usdas-meat-and-poultry-hotline-keeps-you-food-safe-summer); FSIS, Danger Zone (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Dad says it's fine, because it still smells great. / But germs that make you sick usually don't change the smell. (caption: smell, taste or look; Smelling fine doesn't mean it's safe)",
+      "fuente": "USDA FSIS, Refrigeration & Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration): las bacterias patógenas en general no cambian sabor, olor ni aspecto",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "At room temperature, some can double in just twenty minutes.",
+      "fuente": "USDA FSIS, comunicado 'USDA Provides Food Safety Tips to Keep Foodborne Illness Out of the Classroom' (https://www.fsis.usda.gov/news-events/news-press-releases/usda-provides-food-safety-tips-keep-foodborne-illness-out-classroom): a temperatura ambiente las bacterias pueden duplicarse cada 20 minutos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "caption: Between 40 and 140 °F, some bacteria can double in as little as 20 minutes (USDA).",
+      "fuente": "USDA FSIS, Danger Zone (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So the USDA says two hours, then into the fridge. (regla_guardable y caption: fridge within 2 hours)",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cooked Christmas Eve? Eat it or freeze it by Monday.",
+      "fuente": "USDA FSIS, Hams and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/hams-and-food-safety) y Leftovers and Food Safety: 3 a 4 días (jueves 24/12/2026 + 4 días = lunes 28, el límite del rango)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "regla_guardable y caption: eat or freeze in 3 to 4 days",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Reheat leftovers to one sixty-five, not just warm. (regla_guardable y caption: 165 °F)",
+      "fuente": "USDA FSIS, Keep Food Safe! Food Safety Basics (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe); Hams and Food Safety: jamón cocido sobrante a 165 °F",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: reheating can't rescue food that sat out all night. (caption: food that sat out too long)",
+      "fuente": "USDA, Meat and Poultry Hotline (https://www.usda.gov/about-usda/news/blog/usdas-meat-and-poultry-hotline-keeps-you-food-safe-summer): cocinar no elimina las toxinas formadas; University of Nebraska (https://food.unl.edu/article/will-reheating-food-make-it-safe-if-you-forget-refrigerate-it)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "caption: it's 1 hour if it's hotter than 90 °F",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, titular: Ham out tonight? It can make you SICK / portada: ham out all night? tomorrow it can make you SICK",
+      "fuente": "USDA, Meat and Poultry Hotline (https://www.usda.gov/about-usda/news/blog/usdas-meat-and-poultry-hotline-keeps-you-food-safe-summer); USDA FSIS, Danger Zone (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chip: Smells fine ≠ safe",
+      "fuente": "USDA FSIS, Refrigeration & Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chips: Some germs ×2 in as little as 20 min",
+      "fuente": "USDA FSIS, Danger Zone (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chip: Fridge within 2 HOURS",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chip y calendario: Leftovers: 3 to 4 days (comida cocinada el jue 24: verde del 24 al lun 28, tachado 29-31; el 28 es el límite del rango en heladera)",
+      "fuente": "USDA FSIS, Leftovers and Food Safety (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chips: Reheat to 165 °F / Just warm ✕",
+      "fuente": "USDA FSIS, Keep Food Safe! Food Safety Basics (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, chips: Out all night? Toss it / Reheating won't rescue it",
+      "fuente": "USDA, Meat and Poultry Hotline (https://www.usda.gov/about-usda/news/blog/usdas-meat-and-poultry-hotline-keeps-you-food-safe-summer)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "en pantalla, cierre: Save: 2 hours · 3-4 days · 165 °F",
+      "fuente": "USDA FSIS, Leftovers and Food Safety y Keep Food Safe! Food Safety Basics (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
