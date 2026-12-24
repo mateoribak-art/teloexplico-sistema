@@ -8,7 +8,8 @@ Cada cuenta tiene su cola (TLX_CUENTA=en: videos/en/cola.json, ver cuenta.py).
 Uso:
   python -I cola.py                      muestra la cola
   python -I cola.py estado <slug> <estado> [motivo]
-  python -I cola.py agregar <slug> "<tema>" [--actualidad]   (--actualidad: pasa adelante, vence a las 48 h, avisa al celular)
+  python -I cola.py agregar <slug> "<tema>" [--actualidad] [--vence=AAAA-MM-DD]
+      (--actualidad: pasa adelante, vence a las 48 h, avisa al celular; --vence: tema de una fecha, vale hasta ese día)
 """
 import json, os, sys, datetime
 
@@ -55,7 +56,7 @@ def cambiar_estado(slug, estado, motivo=''):
 VIGENCIA_ACTUALIDAD_H = 48  # un tema del momento que no salió en 48 h ya no rinde
 
 
-def agregar(slug, tema, estado='idea', actualidad=False):
+def agregar(slug, tema, estado='idea', actualidad=False, vence=None):
     if cuenta.de_slug(slug) != cuenta.CUENTA:
         sys.exit(f'{slug} no es de la cuenta {cuenta.CUENTA} (los de inglés empiezan con "en-" y van con TLX_CUENTA=en)')
     cola = cargar()
@@ -66,8 +67,12 @@ def agregar(slug, tema, estado='idea', actualidad=False):
     if actualidad:
         v['prioridad'] = 'actualidad'
         v['creado'] = ahora()
+    if vence:  # el día entero (24/12: el de la sidra, para Nochebuena, venció ese mismo mediodía)
+        v['vence'] = datetime.date.fromisoformat(vence).isoformat() + 'T23:59'
     cola.append(v)
     guardar(cola)
+    if actualidad and not vence:
+        print(f'{slug}: vence en {VIGENCIA_ACTUALIDAD_H} h. Si es de una fecha (Nochebuena, un feriado), poné "vence" en cola.json con el último día en que sirve.')
 
 
 def vencido(v):
@@ -139,7 +144,8 @@ if __name__ == '__main__':
     elif a[0] == 'estado':
         cambiar_estado(a[1], a[2], ' '.join(a[3:]))
     elif a[0] == 'agregar':
-        agregar(a[1], a[2], actualidad='--actualidad' in a)
+        agregar(a[1], a[2], actualidad='--actualidad' in a,
+                vence=next((x.split('=', 1)[1] for x in a if x.startswith('--vence=')), None))
         if '--actualidad' in a:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             from avisar import avisar
