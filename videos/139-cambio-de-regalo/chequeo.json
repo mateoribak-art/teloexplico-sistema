@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Segundo chequeo de guion.json y caption.txt: las afirmaciones fácticas están verificadas y con su matiz. Se corrigieron la frase de CABA (compra en un local de la Ciudad, desde la compra) y la regla_guardable; el caption suma no perecederos, comprobante y excepciones del arrepentimiento. No se detectó reforma ni derogación a diciembre 2026 de los arts. 11 y 34 de la Ley 24.240 ni de la Ley CABA 3.281 (no se revisó el texto completo de la Ley Hojarasca nacional).",
+  "afirmaciones": [
+    {
+      "texto": "Guion y caption: Ese regalo que no te quedó: no siempre están obligados a cambiártelo.",
+      "fuente": "Defensa del Consumidor de Mendoza: https://www.mendoza.gov.ar/prensa/defensa-del-consumidor-es-obligacion-del-comercio-admitir-cambios-o-devoluciones-de-productos/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: comprado en un local y sin falla, la ley nacional no obliga a cambiarlo.",
+      "fuente": "Defensa del Consumidor de Mendoza (misma URL); Ley 24.240 en InfoLEG: https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: si en el ticket o en un cartel se ofreció cambio, tienen que cumplir.",
+      "fuente": "Ley 24.240, arts. 7, 8, 10 bis y 19 (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm ; Defensa del Consumidor de Mendoza",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion: Y comprado en un local de la Ciudad de Buenos Aires, hay treinta días desde la compra.",
+      "fuente": "Ley CABA 3.281, art. 3: https://www.cedom.gob.ar/legislacion/normas/leyes/RepoLeyes/ley3281.html ; https://juristeca.jusbaires.gob.ar/compilacion-normativa-juristeca/ley-3281/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: en CABA, 30 días corridos desde la compra para productos no perecederos, con factura o comprobante, en los mismos días y horarios en que venden (Ley 3.281).",
+      "fuente": "Ley CABA 3.281, arts. 1 y 3 (CEDOM y Juristeca, URLs anteriores). La Ley 7011 (B.O. 10/12/2026) no la menciona ni trae artículo derogatorio: https://boletinoficial.buenosaires.gob.ar/normativaba/norma/890667",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: por internet, quien compró tiene diez días corridos desde que llega para arrepentirse; hay excepciones, como los productos hechos a medida.",
+      "fuente": "Ley 24.240, art. 34 (InfoLEG); excepciones del art. 1116 del Código Civil y Comercial, recogidas en https://urgente24.com/zona-/cambio-regalos-navidad-cuantos-dias-hay-y-que-puede-exigir-el-cliente-n639243",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: producto nuevo con falla, seis meses de garantía legal.",
+      "fuente": "Ley 24.240, art. 11 (InfoLEG): https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion: Antes de ir, pedile el ticket al que te lo regaló.",
+      "fuente": "Consejo práctico, respaldado por Ley CABA 3.281, art. 3 (factura o comprobante).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: en otras provincias y ciudades puede haber normas propias.",
+      "fuente": "Ejemplo: Ley 14.374 de la Provincia de Buenos Aires sobre días y horarios de cambio, citada en https://urgente24.com/zona-/cambio-regalos-navidad-cuantos-dias-hay-y-que-puede-exigir-el-cliente-n639243",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "regla_guardable: Local, sin falla: la ley nacional no obliga. Comprado en CABA: 30 días desde la compra, con ticket (no perecederos). Internet: quien compró, 10 días desde que llega. Nuevo con falla: 6 meses de garantía. Cambio prometido en ticket o cartel: tienen que cumplir.",
+      "fuente": "Ley 24.240, arts. 7, 8, 11 y 34 (InfoLEG); Ley CABA 3.281, art. 3; Defensa del Consumidor de Mendoza.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

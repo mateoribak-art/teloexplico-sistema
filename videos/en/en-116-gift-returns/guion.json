@@ -1,0 +1,26 @@
+{
+  "titulo": "Does the store have to take your gift back?",
+  "destinatario": "someone who got a gift in the wrong size sends it to the person who bought it, to ask for the gift receipt",
+  "interaccion": "guardar y comentar",
+  "regla_guardable": "Gift returns: get the gift receipt, check the deadline, keep tags and box, bring ID.",
+  "pregunta_comentarios": "Ever had a return refused? Yes or no?",
+  "pilar": "plata_hogar",
+  "receta": "actualidad: day after Christmas returns + the law",
+  "fondo": "oscuro",
+  "fuentes": [
+    "Washington State Attorney General, Tips for hassle-free gift returns: https://www.atg.wa.gov/all-consuming-blog/tips-hassle-free-gift-returns",
+    "FTC, What to know about holiday gift returns: https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns",
+    "New York Department of State, holiday returns alert (Dec 24, 2025): https://dos.ny.gov/node/83976"
+  ],
+  "frases": [
+    { "texto": "That sweater that doesn't fit? You could be stuck with it.", "estilo": "Direct, with a little alarm." },
+    { "texto": "Returns mostly run on store policy, and there's usually a deadline.", "estilo": "Clear and brisk." },
+    { "texto": "No federal law makes them take back a gift just because it's the wrong size.", "estilo": "Dry and punchy, revealing." },
+    { "texto": "So today, get the gift receipt, and check the deadline.", "estilo": "Upbeat, useful tip." },
+    { "texto": "Keep the tags and the box. Bring your I.D.", "estilo": "Quick checklist rhythm." },
+    { "texto": "No receipt? Expect store credit, often at the lowest sale price.", "estilo": "Knowing, slightly wry." },
+    { "texto": "Heads up: in New York, a store with no posted policy has to accept unused, undamaged items for thirty days, with proof of purchase.", "estilo": "Clear and careful." },
+    { "texto": "Ever had a return refused? Yes or no?", "estilo": "Curious and friendly." },
+    { "texto": "Send this to whoever bought the wrong size.", "estilo": "Playful, with a half smile." }
+  ]
+}
