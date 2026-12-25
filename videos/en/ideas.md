@@ -75,6 +75,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-028-turkey-sleepy] Does turkey make you sleepy? (tryptophan myth) — cerca de Thanksgiving
 
 ## Temas de EE. UU. — serie: casa (Home myths)
+- [usada → en-115-wrapping-paper-fire] Don't burn wrapping paper, boxes or the tree in the fireplace (CPSC, Fairfax County; Christmas morning; serie papa)
 - [usada → en-085-pre-rinse-dishes] Do you need to rinse dishes before the dishwasher? Scrape, don't rinse (Virginia Tech Extension, ENERGY STAR; own)
 - [usada → en-072-dryer-lint] Dryer lint filter: clean every load, vent once a year (USFA 34 % failure to clean; NFPA, CPSC)
 - [usada → en-059-generator-garage] Portable generator: outside only, 20 feet from the house, never in the garage even with the door open (CPSC; own)

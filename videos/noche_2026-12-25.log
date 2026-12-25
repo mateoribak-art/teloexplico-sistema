@@ -1,0 +1,12 @@
+2026-12-25 07:57 Arranca la producción (15 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+**Listo para render:** `138-uvas-doce-chicos` (las doce uvas con chicos en la mesa, vence el 31/12); pasó el chequeo de datos al primer intento y queda el render y control automáticos.
+**Apartados:** no rescaté ninguno, porque `113`, `116` y `133` ya usaron su único intento y el resto no se apartó por el chequeo.
+**Segundo video:** no produje otro, porque la cola ya tiene más de 10 listos; no quedó nada incompleto.
+Uso: 68 pasos · 148,719 tokens nuevos · 2,922,704 de caché · 26,171 escritos · equivale a US$ 1.48 de API
+Permisos negados (3):
+  Bash: {"command": "grep -r -n -E \"actualidad|vencido|def proximo_listo|publicar_desde|fecha_publi|horas=48|48\" herramientas --include=cola.py"}
+  Bash: {"command": "grep -r -n -E \"actualidad|vencid|def proximo_listo|publicar_desde|desde\" herramientas"}
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/138-uvas-doce-chicos; ls -la; cat guion.json caption.txt; cat *.md ch
+2026-12-25 08:04 Render de 138-uvas-doce-chicos (sin Claude).
+2026-12-25 08:12 138-uvas-doce-chicos: listo (render sin Claude)
+2026-12-25 08:12 Termina la producción (ok).

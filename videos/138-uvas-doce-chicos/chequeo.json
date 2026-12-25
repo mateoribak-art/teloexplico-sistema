@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Las afirmaciones de seguridad están respaldadas por HSE (Irlanda), NHS (Reino Unido) y/o Lumsden y Cooper, Archives of Disease in Childhood 2016. No hay afirmaciones falsas, dudosas ni probables presentadas como hecho. El paper se consultó a través de la cobertura de CBS News y del resumen del buscador (PubMed y el portal de Aberdeen no dejaron leerlo).",
+  "afirmaciones": [
+    {
+      "texto": "Si en tu mesa hay un chico, no le des las doce uvas enteras. (frase 1 y primera línea del caption)",
+      "fuente": "HSE https://www2.hse.ie/babies-children/child-safety/choking-strangulation-suffocation/food-choking-risks/ ; NHS https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La uva es lisa, blanda y redonda; en una garganta chiquita puede quedar como un tapón y no dejar pasar el aire. (frases 2-3 y caption)",
+      "fuente": "Lumsden y Cooper 2016 https://pubmed.ncbi.nlm.nih.gov/27998886/ , citado en https://www.cbsnews.com/news/choking-on-grapes-can-kill-children-doctors-report/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y a las doce, entre el brindis y los abrazos, es fácil no estar mirando.",
+      "fuente": "La necesidad de supervisar siempre está en HSE (URL anterior). Que a las doce sea fácil distraerse es una apreciación del guion, no un dato comprobable, y no tiene fuente primaria.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cortala en cuatro, a lo largo, y sin semillas. (frase 5, titulo, regla_guardable, caption)",
+      "fuente": "NHS: en cuartos (URL anterior); HSE: a lo largo, en trozos chicos y sin semillas (URL anterior); Lumsden y Cooper: mitades o, idealmente, cuartos",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Hacelo hasta los cinco años, como mínimo. (frase 6, regla_guardable, caption)",
+      "fuente": "Lumsden y Cooper 2016: 5 años o menos (https://www.cbsnews.com/news/choking-on-grapes-can-kill-children-doctors-report/). La AAP usa menores de 4 (https://www.nationwidechildrens.org/newsroom/news-releases/2010/02/american-academy-of-pediatrics-releases-new-policy-statement-on-choking), así que cinco es el criterio más prudente.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Que la coman sentados, sin correr, y con un grande al lado. (frase 7, regla_guardable, caption)",
+      "fuente": "HSE https://www2.hse.ie/babies-children/child-safety/choking-strangulation-suffocation/food-choking-risks/ ; NHS (sentados y supervisados)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cortada no es a prueba de todo / cortarlas baja el riesgo, no lo elimina. Hay que mirarlos igual. (frase 8 y caption)",
+      "fuente": "NHS: el atragantamiento puede ocurrir con cualquier alimento; HSE: supervisar siempre las comidas (URLs anteriores)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: NHS (Reino Unido), HSE (Irlanda) y Archives of Disease in Childhood (2016). (caption)",
+      "fuente": "Las tres existen y tratan el tema. El artículo es de diciembre de 2016 (online).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

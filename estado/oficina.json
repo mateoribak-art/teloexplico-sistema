@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:45",
+ "actualizado": "2026-12-25T08:28",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1292,
-   "listos": 15,
-   "dias": 7.5,
+   "listos": 16,
+   "dias": 8.0,
    "proximo": "098-feriados-se-mueven",
    "publicados": 118,
    "pausa": false,
@@ -103,23 +103,22 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-24T22:54",
-     "hace": "hace 5 h",
+     "cuando": "2026-12-25T08:12",
+     "hace": "hace 16 min",
      "detalle": [
-      "Uso: 68 pasos · 164,952 tokens nuevos · 2,778,850 de caché · 30,107 escritos · equivale a US$ 1.57 de API",
-      "2026-12-24 07:48 Arranca la producción (16 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
-      "**Quedó:** `137-sobras-nochebuena` (\"Tus sobras NO llegan a Año Nuevo\") está en estado `render`, todavía no en `listo`: el render y el control corren al terminar este turno. Chequeo aprobado al segundo intento y voz de 36,9 s.",
-      "**Apartados e incompletos:** ninguno nuevo; no rescaté ninguno porque los rechazados por el chequeo ya habían usado su único intento.",
-      "**Segundo video:** no lo produje, ya hay más de 10 listos en la cola.",
-      "Uso: 68 pasos · 164,952 tokens nuevos · 2,778,850 de caché · 30,107 escritos · equivale a US$ 1.57 de API",
-      "2026-12-24 07:55 Render de 137-sobras-nochebuena (sin Claude).",
-      "2026-12-24 08:04 137-sobras-nochebuena: listo (render sin Claude)",
-      "2026-12-24 08:04 Termina la producción (ok).",
-      "2026-12-24 22:53 Hay 15 videos listos (meta 10): no hace falta producir ahora.",
-      "2026-12-24 22:53 Arranca el carrusel (1 listos, meta 2).",
-      "`pochoclo-pororo`: **listo** (9 placas, a partir del reel 121 sobre pochoclo y pororó; control OK y hoja final revisada).",
-      "Uso: 31 pasos · 53,348 tokens nuevos · 647,561 de caché · 5,777 escritos · equivale a US$ 0.34 de API",
-      "2026-12-24 22:54 Termina el carrusel (ok; quedan 2 listos)."
+      "Uso: 68 pasos · 148,719 tokens nuevos · 2,922,704 de caché · 26,171 escritos · equivale a US$ 1.48 de API",
+      "2026-12-25 07:57 Arranca la producción (15 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
+      "**Listo para render:** `138-uvas-doce-chicos` (las doce uvas con chicos en la mesa, vence el 31/12); pasó el chequeo de datos al primer intento y queda el render y control automáticos.",
+      "**Apartados:** no rescaté ninguno, porque `113`, `116` y `133` ya usaron su único intento y el resto no se apartó por el chequeo.",
+      "**Segundo video:** no produje otro, porque la cola ya tiene más de 10 listos; no quedó nada incompleto.",
+      "Uso: 68 pasos · 148,719 tokens nuevos · 2,922,704 de caché · 26,171 escritos · equivale a US$ 1.48 de API",
+      "Permisos negados (3):",
+      "  Bash: {\"command\": \"grep -r -n -E \\\"actualidad|vencido|def proximo_listo|publicar_desde|fecha_publi|horas=48|48\\\" herramientas --include=cola.py\"}",
+      "  Bash: {\"command\": \"grep -r -n -E \\\"actualidad|vencid|def proximo_listo|publicar_desde|desde\\\" herramientas\"}",
+      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/138-uvas-doce-chicos; ls -la; cat guion.json caption.txt; cat *.md ch",
+      "2026-12-25 08:04 Render de 138-uvas-doce-chicos (sin Claude).",
+      "2026-12-25 08:12 138-uvas-doce-chicos: listo (render sin Claude)",
+      "2026-12-25 08:12 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -171,13 +170,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar (segunda pasada). SIN tema nuevo; ya hay tres videos navideños de actualidad en la cola (135, 136 y 137, listos). Descartados: (a) alerta roja/na",
-     "cuando": "2026-12-24T16:38",
-     "hace": "hace 12 h",
+     "resumen": "Revisión radar. TEMA ELEGIDO: Año Nuevo, las doce uvas con chicos en la mesa (seguridad con regla para guardar + pregunta; NHS, HSE, Arch Dis Child 2016). Desca",
+     "cuando": "2026-12-25T00:00",
+     "hace": "hace 8 h",
      "detalle": [
-      "23/12 00:00 | Revisión radar (segunda pasada, tarde). SIN tema nuevo; ya hay actualidad navideña en la cola (135-corcho-sidra y 136-vitel-tone, listos). Descartados: (a) alertas SMN naranja/amarilla por tormentas y granizo en 11 provincias (Canal26/El Economista 23-dic) -> granizo, rayo, refresca y olor a lluvia ya cubiertos (005/024/018/070/004), sin ángulo nuevo con giro; (b) calor de Nochebuena en AMBA, 24 a 30 °C (Infobae 23-dic) -> calor y comida afuera ya cubiertos (019/048/049/100/105/134); (c) Noche de los shoppings (La Nación) y dólar/pobreza -> compras/economía, sin \"¿por qué?\" con giro.",
       "24/12 00:00 | Revisión radar. TEMA ELEGIDO: las sobras de Nochebuena no llegan a Año Nuevo (error de cocina con regla para guardar + pregunta; Ministerio de Salud, CDC, USDA). Descartados: alertas SMN de hoy (sin fuente fechada de hoy; tormenta/granizo ya cubiertos 005/024/018/004). Slug: 137-sobras-nochebuena (--actualidad).",
-      "24/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay tres videos navideños de actualidad en la cola (135, 136 y 137, listos). Descartados: (a) alerta roja/naranja del SMN por calor extremo en Salta, Jujuy y el norte (La Gaceta, C5N 24-dic) -> calor, golpe de calor y ola de calor ya cubiertos (019/048/049/100), sin giro nuevo; (b) tormentas con granizo en Nochebuena en varias provincias -> granizo, rayo y olor a lluvia ya cubiertos (005/024/070/018/004); (c) qué ver en TV y horarios de subte -> espectáculos/servicios, sin \"¿por qué?\"."
+      "24/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay tres videos navideños de actualidad en la cola (135, 136 y 137, listos). Descartados: (a) alerta roja/naranja del SMN por calor extremo en Salta, Jujuy y el norte (La Gaceta, C5N 24-dic) -> calor, golpe de calor y ola de calor ya cubiertos (019/048/049/100), sin giro nuevo; (b) tormentas con granizo en Nochebuena en varias provincias -> granizo, rayo y olor a lluvia ya cubiertos (005/024/070/018/004); (c) qué ver en TV y horarios de subte -> espectáculos/servicios, sin \"¿por qué?\".",
+      "25/12 00:00 | Revisión radar. TEMA ELEGIDO: Año Nuevo, las doce uvas con chicos en la mesa (seguridad con regla para guardar + pregunta; NHS, HSE, Arch Dis Child 2016). Descartados: (a) alertas SMN por calor y tormentas en gran parte del país -> ya cubiertos (019/048/100/024/070/004); (b) Día de los Inocentes (28/12) -> origen religioso, no encaja. Slug: 138-uvas-doce-chicos (--actualidad --vence=2026-12-31)."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -192,11 +191,12 @@
       "🔥 134-verano-no-arranca-pico — Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)",
       "🔥 135-corcho-sidra — Nochebuena: cómo abrir la sidra o el champán sin que el corcho lastime a nadie (American Academy of Ophthalmology)",
       "🔥 136-vitel-tone — ¿El vitel toné es francés? Es el vitello tonnato del Piamonte: llegó con los inmigrantes italianos",
-      "🔥 137-sobras-nochebuena — Las sobras de Nochebuena no llegan a Año Nuevo: 3 a 4 días en la heladera y recalentar a 74 grados (USDA FSIS)"
+      "🔥 137-sobras-nochebuena — Las sobras de Nochebuena no llegan a Año Nuevo: 3 a 4 días en la heladera y recalentar a 74 grados (USDA FSIS)",
+      "🔥 138-uvas-doce-chicos — Las 12 uvas de Año Nuevo con chicos: cortadas en cuatro a lo largo, sentados y mirándolos (NHS, HSE)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "07504df1a383"
+     "firma": "b10da1bc3e40"
     },
     {
      "id": "chequeo",
@@ -214,17 +214,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 7 de los últimos 8 guiones.",
-     "cuando": "2026-12-24T19:32",
-     "hace": "hace 9 h",
+     "cuando": "2026-12-25T08:12",
+     "hace": "hace 16 min",
      "detalle": [
-      "130-quilombo-origen: aprobado — Tercera revisión con búsqueda web. El origen africano está respaldado por la RAE (origen africano, sin nombrar lengua) y por Billiken. El or",
       "131-mango-gamba-luca-palo: aprobado — Los cuatro valores (mango=1, gamba=100, luca=1000, palo=1.000.000) están verificados en dos fuentes (La Nación y Billiken). La única afirmac",
       "132-hamburguesa-color: aprobado — Segunda revisión. Se corrigió el problema del primer rechazo: guion, caption y regla_guardable ahora acotan a 'carne picada de vaca' (71 °C ",
       "133-hora-de-cena: rechazado — Las cifras coinciden con Fudo (reabierto el 21/12/2026) y el guion, la regla guardable y el caption (incluida la línea 1, ya corregida) está",
       "134-verano-no-arranca-pico: aprobado — No hay afirmaciones falsas ni dudosas. Las cifras coinciden con la planilla de normales OMM 1991-2020 de la estación Buenos Aires Observator",
       "135-corcho-sidra: aprobado — Las afirmaciones de seguridad y las cifras tienen respaldo de la American Academy of Ophthalmology (AAO) y están formuladas con el alcance q",
       "136-vitel-tone: aprobado — No hay afirmaciones falsas ni datos de salud, seguridad o plata. Los puntos menos firmes (por qué se come en Navidad y las recetas sin mayon",
-      "137-sobras-nochebuena: aprobado — Segundo chequeo: se corrigió la excepción de 1 hora con calor y se pasó a 3 días (hasta el domingo). Todas las afirmaciones están verificada"
+      "137-sobras-nochebuena: aprobado — Segundo chequeo: se corrigió la excepción de 1 hora con calor y se pasó a 3 días (hasta el domingo). Todas las afirmaciones están verificada",
+      "138-uvas-doce-chicos: aprobado — Las afirmaciones de seguridad están respaldadas por HSE (Irlanda), NHS (Reino Unido) y/o Lumsden y Cooper, Archives of Disease in Childhood "
      ],
      "tareas": [],
      "arreglo": null,
@@ -247,8 +247,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-24T19:32",
-     "hace": "hace 9 h",
+     "cuando": "2026-12-25T08:12",
+     "hace": "hace 16 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -270,14 +270,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-24 19:32.",
-     "cuando": "2026-12-24T19:32",
-     "hace": "hace 9 h",
+     "resumen": "Último video terminado: 2026-12-25 08:12.",
+     "cuando": "2026-12-25T08:12",
+     "hace": "hace 16 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "b900dbfc7989"
+     "firma": "b4520f9392ea"
     },
     {
      "id": "control",
@@ -294,14 +294,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "15 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-24T19:32",
-     "hace": "hace 9 h",
+     "resumen": "16 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-25T08:12",
+     "hace": "hace 16 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "66a55489ad81"
+     "firma": "23b2edd4d257"
     },
     {
      "id": "publicador",
@@ -320,7 +320,7 @@
      "estado": "ok",
      "resumen": "Último: 112-corte-luz-desenchufar.",
      "cuando": "2026-12-24T19:33",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "24/12 12:33 117-obelisco-31-dias publicado: https://www.instagram.com/reel/DhViDaWKosw/",
       "24/12 12:34 117-obelisco-31-dias publicado en Facebook: https://www.facebook.com/reel/1726152425770246/",
@@ -357,7 +357,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-24T19:33",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "23/12 19:35 111-bateria-auto-parado https://youtube.com/shorts/o7t2T5VqTcM | privacidad: public",
       "23/12 19:35 111-bateria-auto-parado paquete para TikTok/YouTube enviado",
@@ -389,7 +389,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-24T22:54",
-     "hace": "hace 5 h",
+     "hace": "hace 9 h",
      "detalle": [
       "2026-12-22 22:47 serie-cuerpo-2: listo control OK",
       "2026-12-23 20:37 mediodia-hora-corrida: publicado https://www.instagram.com/p/DhT0wG1offl/",
@@ -462,7 +462,7 @@
      "estado": "ok",
      "resumen": "25/12: 1292 seguidores",
      "cuando": "2026-12-25T02:49",
-     "hace": "hace 1 h",
+     "hace": "hace 5 h",
      "detalle": [
       "22/12: 1291 seguidores",
       "23/12: 1291 seguidores",
@@ -495,7 +495,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-25T04:45",
+     "cuando": "2026-12-25T08:28",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -535,8 +535,8 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 21,
-   "dias": 10.5,
+   "listos": 22,
+   "dias": 11.0,
    "proximo": "en-072-dryer-lint",
    "publicados": 95,
    "pausa": false,
@@ -629,20 +629,20 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-24T08:23",
-     "hace": "hace 20 h",
+     "cuando": "2026-12-25T08:28",
+     "hace": "recién",
      "detalle": [
-      "Uso: 4 pasos · 2,517 tokens nuevos · 336,352 de caché · 1,248 escritos · equivale a US$ 1.49 de API",
-      "2026-12-24 08:04 Arranca la producción (21 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
-      "2026-12-24 08:04 Render de en-113-moon-illusion (sin Claude).",
-      "2026-12-24 08:08 en-113-moon-illusion: listo (render sin Claude)",
-      "**Listo para render:** `en-114-christmas-leftovers` (jamón de Navidad que queda afuera toda la noche, \"Your dad was wrong #10\"), con chequeo aprobado; lo renderiza `producir.py` y conviene publicarlo el 24 o 25/12.",
-      "**Apartados o incompletos:** ninguno; no había videos rechazados por chequeo para rescatar.",
-      "**Salvedad:** `fsis.usda.gov` dio 403, así que los datos se confirmaron con extractos del buscador y no con las páginas completas.",
-      "Uso: 4 pasos · 2,517 tokens nuevos · 336,352 de caché · 1,248 escritos · equivale a US$ 1.49 de API",
-      "2026-12-24 08:14 Render de en-114-christmas-leftovers (sin Claude).",
-      "2026-12-24 08:23 en-114-christmas-leftovers: listo (render sin Claude)",
-      "2026-12-24 08:23 Termina la producción (ok)."
+      "Uso: 66 pasos · 128,240 tokens nuevos · 2,580,279 de caché · 23,113 escritos · equivale a US$ 1.32 de API",
+      "2026-12-25 08:12 Arranca la producción (21 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
+      "**Listo para render:** `en-115-wrapping-paper-fire` (no quemar el papel de regalo en la chimenea), con chequeo aprobado, voz, tipos y cuadros bien; falta que `producir.py` lo renderice y pase el control, y conviene publicarlo hoy 25/12.",
+      "**Apartados o incompletos:** ninguno; no había videos rechazados por el chequeo para rescatar.",
+      "**A tener en cuenta:** la primera voz salió mal (solo se reconocieron 14 de 97 palabras) y la regeneré; los seguidores (7 al 25/12, +0.1/día, hacen falta +165.5/día) quedaron en `videos/en/produccion.log`.",
+      "Uso: 66 pasos · 128,240 tokens nuevos · 2,580,279 de caché · 23,113 escritos · equivale a US$ 1.32 de API",
+      "Permisos negados (1):",
+      "  Bash: {\"command\": \"d=/home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/bc465eb7-6e4a-4bcc-a604-cbcf714dfaf0/tool-resul",
+      "2026-12-25 08:20 Render de en-115-wrapping-paper-fire (sin Claude).",
+      "2026-12-25 08:28 en-115-wrapping-paper-fire: listo (render sin Claude)",
+      "2026-12-25 08:28 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -664,13 +664,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar (~14:40 NY): sin tema nuevo. Descartados: (1) tormenta de Nochebuena (lluvia, inundaciones, nieve, viajes; NBC, NPR): ya cubierta con e",
-     "cuando": "2026-12-24T16:38",
-     "hace": "hace 12 h",
+     "resumen": "Pasada del radar (~08:12 NY): TEMA ELEGIDO = mañana de Navidad y el papel de regalo que va a la chimenea (CPSC, Fairfax County Fire and Rescue; serie Your dad w",
+     "cuando": "2026-12-25T00:00",
+     "hace": "hace 8 h",
      "detalle": [
-      "23/12 00:00 Segunda pasada del radar: TEMA ELEGIDO = superluna de hoy (23/12, NASA \"What's Up\" de diciembre) con la ilusión de la Luna: se vive esta semana, tiene un \"¿por qué se ve enorme?\" con giro (en fotos mide lo mismo), guardar: prueba de la uña; comentar: \"Did it look bigger to you? Yes or no?\". Descartados: tormenta de Nochebuena (ya cubierta con en-111 y en-089), titulares del día (política, muertes de famosos, huelgas). Slug: en-113-moon-illusion.",
       "24/12 00:00 Pasada del radar: TEMA ELEGIDO = Nochebuena y la comida que queda afuera toda la noche (regla de 2 horas; adaptado de 137-sobras-nochebuena, serie Your dad was wrong). Se vive hoy, con regla para guardar y pregunta de sí o no. Descartada la tormenta de Nochebuena (lluvia, viento, nieve; con daños y muertes reportadas, y ya cubierta con en-089, en-110, en-111). Slug: en-114-christmas-leftovers.",
-      "24/12 00:00 Segunda pasada del radar (~14:40 NY): sin tema nuevo. Descartados: (1) tormenta de Nochebuena (lluvia, inundaciones, nieve, viajes; NBC, NPR): ya cubierta con en-089, en-110 y en-111; (2) NORAD rastrea a Santa: vence esta noche, es dato curioso sin ángulo de guardar y la pregunta sería forzada (no se buscaron fuentes); (3) titulares del día (muerte de Clint Eastwood, política, mercados): famosos, política, negocios. Además en-112, en-113 y en-114 (🔥) siguen en listo. Para la próxima pasada: devoluciones de regalos después de Navidad."
+      "24/12 00:00 Segunda pasada del radar (~14:40 NY): sin tema nuevo. Descartados: (1) tormenta de Nochebuena (lluvia, inundaciones, nieve, viajes; NBC, NPR): ya cubierta con en-089, en-110 y en-111; (2) NORAD rastrea a Santa: vence esta noche, es dato curioso sin ángulo de guardar y la pregunta sería forzada (no se buscaron fuentes); (3) titulares del día (muerte de Clint Eastwood, política, mercados): famosos, política, negocios. Además en-112, en-113 y en-114 (🔥) siguen en listo. Para la próxima pasada: devoluciones de regalos después de Navidad.",
+      "25/12 00:00 Pasada del radar (~08:12 NY): TEMA ELEGIDO = mañana de Navidad y el papel de regalo que va a la chimenea (CPSC, Fairfax County Fire and Rescue; serie Your dad was wrong). Se vive hoy, con regla para guardar y pregunta de sí o no. La búsqueda del clima de Navidad solo dio pronósticos previos y notas viejas (descartado). Slug: en-115-wrapping-paper-fire. Pendiente: devoluciones de regalos."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -682,11 +682,12 @@
       "🔥 en-111-stuck-in-snow — Stuck in your car in a snowstorm: stay or walk for help? (NWS; Christmas week storm)",
       "🔥 en-112-eggnog-booze — Your dad was wrong: does the booze make raw-egg eggnog safe? (FDA)",
       "🔥 en-113-moon-illusion — Christmas supermoon: why does the Moon look huge near the horizon? (NASA; finger test)",
-      "🔥 en-114-christmas-leftovers — Your dad was wrong: Christmas ham left out overnight (USDA 2-hour rule; adapted from 137)"
+      "🔥 en-114-christmas-leftovers — Your dad was wrong: Christmas ham left out overnight (USDA 2-hour rule; adapted from 137)",
+      "🔥 en-115-wrapping-paper-fire — Don't burn wrapping paper in the fireplace (CPSC; Christmas morning; Your dad was wrong)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "93531e138d85"
+     "firma": "74ef4542136a"
     },
     {
      "id": "chequeo",
@@ -704,17 +705,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-24T19:34",
-     "hace": "hace 9 h",
+     "cuando": "2026-12-25T08:28",
+     "hace": "recién",
      "detalle": [
-      "en-107-shaving-thicker: aprobado — Segunda pasada con busqueda web. Las dos objeciones previas estan resueltas: (1) el caption ahora dice que Cleveland Clinic afirma que AFEIT",
       "en-108-solstice-sunset: aprobado — Tercera pasada (independiente, con busqueda web): aprobado. Caption corregido a 'by up to half a minute' (USNO, respaldado). Solsticio lun 2",
       "en-109-lightning-twice: aprobado — Todas las afirmaciones verificables coinciden con NWS (weather.gov/safety/lightning-myths) y NOAA (noaa.gov/stories/5-striking-facts-versus-",
       "en-110-flight-canceled: aprobado — Segunda pasada: las frases 6 y 7 quedaron corregidas. Todas las afirmaciones del guion y del caption están verificadas, con el matiz que cor",
       "en-111-stuck-in-snow: aprobado — Todas las afirmaciones de seguridad coinciden con NWS, Ready.gov o CDC; la única cifra (unos 10 minutos por hora) es la de NWS. No hay afirm",
       "en-112-eggnog-booze: aprobado — Todas las afirmaciones de salud y seguridad del guion y del caption estan verificadas con fuentes primarias de EE. UU. (FDA, con apoyo de US",
       "en-113-moon-illusion: aprobado — Todas las afirmaciones fácticas de las frases y del caption están verificadas con NASA Science; ninguna es dudosa ni falsa. Fecha revisada: ",
-      "en-114-christmas-leftovers: aprobado — Todas las afirmaciones de seguridad alimentaria están verificadas con fuentes del USDA/FSIS, las cifras y los °F coinciden y no hay ninguna "
+      "en-114-christmas-leftovers: aprobado — Todas las afirmaciones de seguridad alimentaria están verificadas con fuentes del USDA/FSIS, las cifras y los °F coinciden y no hay ninguna ",
+      "en-115-wrapping-paper-fire: aprobado — Todas las afirmaciones de seguridad (frases, caption y textos en pantalla) están verificadas con fuentes oficiales de EE. UU. (CPSC 611 y Fa"
      ],
      "tareas": [],
      "arreglo": null,
@@ -737,8 +738,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-24T19:34",
-     "hace": "hace 9 h",
+     "cuando": "2026-12-25T08:28",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -760,14 +761,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-24 19:34.",
-     "cuando": "2026-12-24T19:34",
-     "hace": "hace 9 h",
+     "resumen": "Último video terminado: 2026-12-25 08:28.",
+     "cuando": "2026-12-25T08:28",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "24f849778459"
+     "firma": "cdb77476723a"
     },
     {
      "id": "control",
@@ -784,14 +785,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "21 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-24T19:34",
-     "hace": "hace 9 h",
+     "resumen": "22 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-25T08:28",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "0f3611c724c9"
+     "firma": "ab71e2a72c2c"
     },
     {
      "id": "publicador",
@@ -810,7 +811,7 @@
      "estado": "ok",
      "resumen": "Último: en-112-eggnog-booze.",
      "cuando": "2026-12-24T19:35",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "23/12 19:37 en-099-tv-close en la bandeja de TikTok",
       "23/12 19:40 en-099-tv-close paquete para TikTok/YouTube enviado",
@@ -847,7 +848,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-24T19:35",
-     "hace": "hace 9 h",
+     "hace": "hace 12 h",
      "detalle": [
       "23/12 12:35 en-111-stuck-in-snow en la bandeja de TikTok",
       "23/12 12:35 en-111-stuck-in-snow paquete para TikTok/YouTube enviado",
@@ -917,7 +918,7 @@
      "estado": "ok",
      "resumen": "25/12: 7 seguidores",
      "cuando": "2026-12-25T02:50",
-     "hace": "hace 1 h",
+     "hace": "hace 5 h",
      "detalle": [
       "22/12: 7 seguidores",
       "23/12: 7 seguidores",
@@ -950,7 +951,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-25T04:45",
+     "cuando": "2026-12-25T08:28",
      "hace": "recién",
      "detalle": [],
      "tareas": [],

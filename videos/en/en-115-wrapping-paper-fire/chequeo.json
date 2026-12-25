@@ -1,0 +1,22 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de seguridad (frases, caption y textos en pantalla) están verificadas con fuentes oficiales de EE. UU. (CPSC 611 y Fairfax County Fire and Rescue, leídos directamente, sin depender de extractos). Ninguna probable, dudosa ni falsa; no hay cifras. 'Dad says...' y 'tu papá estaba equivocado' son recursos retóricos. Observación no bloqueante: CPSC dice que un flash fire 'may result'; el rótulo 'Flash fire: ignites suddenly' se toma como nombre y descripción del peligro, y la voz lo matiza con 'can'.",
+  "afirmaciones": [
+    {"texto": "Toss that wrapping paper in the fireplace, and you could set your roof on fire.", "fuente": "Fairfax County Fire and Rescue: https://www.fairfaxcounty.gov/fire-ems/sites/fire-ems/files/Assets/Documents/PDF/fireplace_and_ashes_safety_tips.pdf ('Do not burn trash or gift wrap in the fireplace... Flying paper embers could also ignite the roof.')", "estado": "verificada", "matiz_ok": true},
+    {"texto": "But wrapping paper can ignite suddenly and burn intensely.", "fuente": "CPSC publication 611: https://cpsc.gov/s3fs-public/611.pdf ('A flash fire may result as wrappings ignite suddenly and burn intensely.')", "estado": "verificada", "matiz_ok": true},
+    {"texto": "And burning paper can send embers up the chimney, onto your shingles.", "fuente": "Fairfax County Fire and Rescue, fireplace_and_ashes_safety_tips.pdf ('Flying paper embers could also ignite the roof'). Apoyo: Los Angeles Fire Department citado por NBC Los Angeles: https://www.nbclosangeles.com/news/local/dont-burn-that-holiday-gift-wrap/2102925/ (extracto del buscador)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "So the rule is simple: never burn it.", "fuente": "CPSC 611 ('Do not burn papers in the fireplace.'); USFA: https://www.usfa.fema.gov/downloads/pdf/publications/holiday-fire-safety-at-home-handout.pdf (extracto del buscador)", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Right after presents, clear it away from the tree and the fireplace.", "fuente": "CPSC 611 ('Remove all wrapping papers from tree and fireplace areas immediately after presents are opened.')", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Heads up: the boxes and the tree don't go in there either.", "fuente": "Fairfax County Fire and Rescue: https://www.fairfaxcounty.gov/fire-ems/fire-safe-holiday-season ('Don't use your fireplace as a disposal site for wrapping paper, boxes, or your tree.')", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Burning the wrapping paper in the fireplace? Your dad was wrong. It can set your roof on fire.", "fuente": "Fairfax County Fire and Rescue, fireplace_and_ashes_safety_tips.pdf", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Wrapping paper can ignite suddenly and burn intensely (CPSC), and burning paper can send embers up the chimney onto your roof (Fairfax County Fire and Rescue).", "fuente": "CPSC 611 y Fairfax fireplace_and_ashes_safety_tips.pdf; las atribuciones son correctas", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: never burn wrapping paper, boxes or the tree in the fireplace.", "fuente": "https://www.fairfaxcounty.gov/fire-ems/fire-safe-holiday-season ; CPSC 611", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: right after presents, clear the paper away from the tree and the fireplace.", "fuente": "CPSC 611", "estado": "verificada", "matiz_ok": true},
+    {"texto": "Caption: Sources: CPSC (holiday decoration safety); Fairfax County Fire and Rescue.", "fuente": "Ambos documentos existen y sostienen lo atribuido", "estado": "verificada", "matiz_ok": true},
+    {"texto": "En pantalla: It can set your roof on FIRE", "fuente": "Fairfax fireplace_and_ashes_safety_tips.pdf", "estado": "verificada", "matiz_ok": true},
+    {"texto": "En pantalla: Flash fire: ignites suddenly", "fuente": "CPSC 611", "estado": "verificada", "matiz_ok": true},
+    {"texto": "En pantalla: Embers can reach your roof", "fuente": "Fairfax fireplace_and_ashes_safety_tips.pdf", "estado": "verificada", "matiz_ok": true},
+    {"texto": "En pantalla: NEVER burn: paper · boxes · tree", "fuente": "https://www.fairfaxcounty.gov/fire-ems/fire-safe-holiday-season ; CPSC 611", "estado": "verificada", "matiz_ok": true},
+    {"texto": "En pantalla: Clear it right after presents", "fuente": "CPSC 611", "estado": "verificada", "matiz_ok": true}
+  ]
+}
