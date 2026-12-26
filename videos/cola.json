@@ -5068,7 +5068,7 @@
  {
   "slug": "139-cambio-de-regalo",
   "tema": "¿Están obligados a cambiarte el regalo de Navidad? Ley nacional, CABA 30 días, internet 10 días, falla 6 meses",
-  "estado": "render",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -5084,10 +5084,45 @@
     "estado": "render",
     "cuando": "2026-12-25T16:31",
     "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-26T07:35",
+    "motivo": "render sin Claude"
    }
   ],
   "prioridad": "actualidad",
   "creado": "2026-12-25T16:26",
+  "vence": "2026-12-31T23:59"
+ },
+ {
+  "slug": "140-estrellita-mil-grados",
+  "tema": "Año Nuevo: la estrellita que le das a un nene quema a unos mil grados (CPSC); usadas al balde con agua",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-26T07:36",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2026-12-26T07:36",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-26T07:42",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-26T07:46",
+    "motivo": "render sin Claude"
+   }
+  ],
+  "prioridad": "actualidad",
+  "creado": "2026-12-26T07:36",
   "vence": "2026-12-31T23:59"
  }
 ]

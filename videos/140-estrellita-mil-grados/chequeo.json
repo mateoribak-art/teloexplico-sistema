@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de salud y seguridad del título, las frases, la regla guardable y el caption se verificaron abriendo las fuentes. No hay afirmaciones probables, dudosas ni falsas.",
+  "afirmaciones": [
+    {
+      "texto": "La estrellita quema a unos mil grados (título, frase 1 y primera línea del caption)",
+      "fuente": "CPSC, Fireworks: unos 2.000 °F (unos 1.090 °C). https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Según la CPSC, arde a unos 1.100 °C (caption)",
+      "fuente": "CPSC: 'about 2,000 degrees Fahrenheit' equivale a 1.093 °C. https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El agua hierve a cien",
+      "fuente": "USGS: agua pura al nivel del mar hierve a 100 °C. https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Alcanza para derretir algunos metales",
+      "fuente": "CPSC: 'hot enough to melt some metals'. https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Adentro tiene un alambre que sigue caliente aunque ya no tire chispas (frase 3 y caption)",
+      "fuente": "MetroHealth: 'Even after the sparkle is gone, the metal stick stays hot and can cause burns'. https://www.metrohealth.org/en/besimplywell/content/fireworks-safety-what-every-family-should-know-before-the-fourth-of-july/ ; New York State DHSES: la varilla puede retener calor después de apagarse. https://www.dhses.ny.gov/sparkler-safety-tips",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Los chicos chiquitos no las tienen que agarrar ni manejar, ni una (frase 4, regla guardable y caption)",
+      "fuente": "CPSC: 'Never allow young children to play with or ignite fireworks, including sparklers'. https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Las usadas, a un balde con agua, no al piso (título, frase 5, regla guardable y caption)",
+      "fuente": "New York State DHSES: 'Soak all used and unused sparklers in water and then throw them away in a metal container'. https://www.dhses.ny.gov/sparkler-safety-tips",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si alguien se quema, 20 minutos de agua corriente fresca (frase 6, regla guardable y caption)",
+      "fuente": "NHS, Burns and scalds. https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Nada de manteca (frase 6 y caption)",
+      "fuente": "NHS: 'do not put any creams, oils or butter on burns or scalds'. https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

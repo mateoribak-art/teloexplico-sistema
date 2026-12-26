@@ -58,6 +58,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-086-microwave-tub] 062-pote-microondas · Margarine/yogurt tub in the microwave? (Clemson HGIC: not unless labeled microwave-safe) — serie: casa
 
 ## Temas de EE. UU. — serie: cocina (Kitchen myths)
+- [usada → en-117-champagne-cork] Popping champagne: chill to 45 °F, don't shake, towel, aim away, twist the bottle (AAO; New Year's Eve; serie papa; adaptado de 135-corcho-sidra)
 - [usada → en-114-christmas-leftovers] 137-sobras-nochebuena adaptado: Christmas ham left out overnight (USDA 2 h, 3–4 days, 165 °F; serie papa)
 - [usada → en-096-moldy-cheese] Moldy cheese: hard cheese cut 1 inch around and below; soft/shredded toss (USDA FSIS via LSU/Clemson; own)
 - [usada → en-084-burger-color] Burger color is not doneness: 160 / 165 / 145 °F with a thermometer (USDA FSIS; own)

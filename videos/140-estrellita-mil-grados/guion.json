@@ -1,0 +1,28 @@
+{
+  "titulo": "La estrellita quema a unos mil grados: usadas al balde con agua",
+  "fondo": "oscuro",
+  "receta": "16 + 22 (fecha: Año Nuevo)",
+  "pilar": "casa",
+  "destinatario": "se lo manda una madre al tío que reparte estrellitas a los chicos para decirle que no se las dé a los más chiquitos",
+  "regla_guardable": "Estrellitas: nunca en manos de chicos chiquitos; las usadas, a un balde con agua; quemadura, 20 minutos de agua corriente fresca.",
+  "interaccion": {
+    "guardar": "Los chiquitos no las tocan, las usadas al balde con agua, quemadura 20 minutos de agua corriente fresca.",
+    "comentar": "¿En tu casa prenden estrellitas: sí o no?"
+  },
+  "fuentes": [
+    "CPSC (Comisión de Seguridad de Productos de EE. UU.), Fireworks Safety: las bengalas arden a unos 2.000 °F, suficiente para derretir algunos metales; los chicos chiquitos nunca deben manejarlas. https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+    "New York State DHSES, Sparkling Device Safety: el alambre sigue caliente después de apagarse; descartarlo en agua. https://www.dhses.ny.gov/sparkler-safety-tips",
+    "NHS, Burns and scalds: agua corriente fresca durante 20 minutos; no usar manteca. https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+  ],
+  "frases": [
+    {"texto": "Esa estrellita que le das a un nene quema a unos mil grados.", "estilo": "Firme y directo, voz plena, sin dramatizar."},
+    {"texto": "El agua hierve a cien. Esto alcanza para derretir algunos metales.", "estilo": "Sorprendido, con ritmo."},
+    {"texto": "Y adentro tiene un alambre que sigue caliente aunque ya no tire chispas.", "estilo": "Explicando claro, con pausa antes del final."},
+    {"texto": "Por eso los chicos chiquitos no las tienen que agarrar. Ni una.", "estilo": "Seco y contundente."},
+    {"texto": "Las usadas, directo a un balde con agua. No al piso.", "estilo": "Práctico, claro."},
+    {"texto": "Y si alguien se quema, veinte minutos de agua corriente fresca. Nada de manteca.", "estilo": "Claro y tranquilo, como un consejo."},
+    {"texto": "Guardalo para la noche del treinta y uno.", "estilo": "Cercano."},
+    {"texto": "¿En tu casa prenden estrellitas, sí o no?", "estilo": "Pregunta con curiosidad."},
+    {"texto": "Mandáselo al que reparte estrellitas a los chicos.", "estilo": "Cómplice, con media sonrisa."}
+  ]
+}
