@@ -1,0 +1,27 @@
+{
+  "titulo": "Why is it called a nor'easter?",
+  "serie": "clima",
+  "fondo": "oscuro",
+  "receta": "7 el acusado equivocado + 10 mito con zoom adentro (mapa real de la costa Este, tormenta girando)",
+  "pilar": "clima_accion",
+  "interaccion": ["guardar", "comentar"],
+  "destinatario": "someone on the East Coast sends it to whoever thinks this storm is coming down from Canada, to tell them to look south",
+  "regla_guardable": "Before the storm: charge your phone, bring in loose outdoor stuff, never drive into floodwater.",
+  "pregunta_comentarios": "Rain or snow where you are?",
+  "fuentes": [
+    "National Weather Service, What is a Nor'easter?: https://www.weather.gov/safety/winter-noreaster",
+    "NOAA NESDIS, What is a Nor'easter?: https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-noreaster",
+    "FOX Weather, forecast for the Dec 27-29 coastal storm (updated 12/25/2026): https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
+  ],
+  "frases": [
+    {"texto": "You're looking the wrong way: this week's nor'easter isn't rolling down from the north.", "estilo": "Direct and clear, with a half smile."},
+    {"texto": "These storms usually form off the East Coast, somewhere between Georgia and New Jersey.", "estilo": "Curious, brisk pace."},
+    {"texto": "Then they usually travel northeast, up the coast.", "estilo": "Friendly, good pace."},
+    {"texto": "So why the name? The storm spins counterclockwise.", "estilo": "Curious, then punchy."},
+    {"texto": "So along the coast, ahead of it, the wind usually blows in from the northeast.", "estilo": "Explaining, clear."},
+    {"texto": "It's named for its wind, not for where it comes from.", "estilo": "Dry and punchy."},
+    {"texto": "Before it hits: charge your phone, bring in loose stuff, and never drive into floodwater.", "estilo": "Practical, friendly."},
+    {"texto": "Is it rain or snow where you are?", "estilo": "Warm, curious."},
+    {"texto": "Send this to whoever thinks it's coming from Canada.", "estilo": "Cheeky, with humor."}
+  ]
+}

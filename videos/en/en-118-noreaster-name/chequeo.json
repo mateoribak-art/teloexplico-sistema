@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones están verificadas; ninguna es dudosa ni falsa. Hay un nor'easter previsto del 27 al 29/12/2026 (Weather.com, FOX Weather). No se encontraron víctimas reportadas de esta tormenta, que al 26/12 todavía no empezó, y el guion no menciona víctimas.",
+  "afirmaciones": [
+    {
+      "texto": "Guion y caption: this week's nor'easter isn't rolling down from the north (la baja se organiza en el Sudeste y sube por la costa)",
+      "fuente": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast ; https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast ; https://www.severe-weather.eu/global-weather/powerful-noreaster-bomb-cyclone-northeast-mid-atlantic-snow-storm-brooke-december-2026-mk/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: these storms usually form off the East Coast, between Georgia and New Jersey (el NWS precisa hasta 100 millas al este u oeste de la costa; 'usually' cubre el matiz)",
+      "fuente": "https://www.weather.gov/safety/winter-noreaster ; https://courses.ems.psu.edu/earth107/node/1055",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: then they usually travel northeast, up the coast",
+      "fuente": "https://www.weather.gov/safety/winter-noreaster",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion: the storm spins counterclockwise",
+      "fuente": "https://courses.ems.psu.edu/earth107/node/1055 ; https://www.weather.gov/lmk/basic-fronts",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion: along the coast, ahead of it, the wind usually blows in from the northeast",
+      "fuente": "https://www.weather.gov/safety/winter-noreaster ; https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption: named for its wind (coastal winds typically from the northeast, National Weather Service), not for where it comes from",
+      "fuente": "https://www.weather.gov/safety/winter-noreaster",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption (seguridad): charge your phone before the storm",
+      "fuente": "CDC: https://www.cdc.gov/natural-disasters/psa-toolkit/charge-your-phone.html (texto visto en el resultado de búsqueda)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption (seguridad): bring in loose outdoor stuff",
+      "fuente": "https://www.weather.gov/safety/wind-before",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion y caption (seguridad): never drive into floodwater",
+      "fuente": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: forecasts can change fast; check your local National Weather Service office",
+      "fuente": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast (el pronóstico ya cambió: no esperan ciclogénesis explosiva)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: National Weather Service, NOAA",
+      "fuente": "https://www.weather.gov/safety/winter-noreaster ; https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-noreaster",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

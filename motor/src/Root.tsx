@@ -206,6 +206,7 @@ import { DURACION as DUR_EN114, FPS as FPS_EN114, ChristmasHamEn114, PortadaEn11
 import { DURACION as DUR_EN115, FPS as FPS_EN115, WrappingPaperEn115, PortadaEn115 } from "./videos/en-115-wrapping-paper-fire/Video";
 import { DURACION as DUR_EN116, FPS as FPS_EN116, GiftReturnsEn116, PortadaEn116 } from "./videos/en-116-gift-returns/Video";
 import { DURACION as DUR_EN117, FPS as FPS_EN117, ChampagneCorkEn117, PortadaEn117 } from "./videos/en-117-champagne-cork/Video";
+import { DURACION as DUR_EN118, FPS as FPS_EN118, NoreasterNameEn118, PortadaEn118 } from "./videos/en-118-noreaster-name/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -641,6 +642,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-116-gift-returns" component={PortadaEn116} width={ANCHO} height={ALTO} />
         <Composition id="hen-117-champagne-cork" component={ChampagneCorkEn117} durationInFrames={DUR_EN117} fps={FPS_EN117} width={ANCHO} height={ALTO} />
         <Still id="pen-117-champagne-cork" component={PortadaEn117} width={ANCHO} height={ALTO} />
+        <Composition id="hen-118-noreaster-name" component={NoreasterNameEn118} durationInFrames={DUR_EN118} fps={FPS_EN118} width={ANCHO} height={ALTO} />
+        <Still id="pen-118-noreaster-name" component={PortadaEn118} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />
