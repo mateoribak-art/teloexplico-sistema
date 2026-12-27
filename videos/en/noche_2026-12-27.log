@@ -1,0 +1,12 @@
+2026-12-27 07:56 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2026-12-27 07:56 Render de en-118-noreaster-name (sin Claude).
+2026-12-27 08:17 en-118-noreaster-name: listo (render sin Claude)
+`en-119-coffee-sober` ("el café no te saca la borrachera", para Año Nuevo, vence el 31/12) quedó en estado `render`, todavía no `listo`: chequeo aprobado, voz y escenas 3D hechas, y falta que `producir.py` lo renderice y pase el control.
+No quedó nada apartado ni incompleto, y no había videos con chequeo rechazado para rescatar; el único apartado es `en-113-moon-illusion`, porque el tema venció.
+La voz dura 28,7 s, algo menos que los 30–45 s que pide el guion; anoté en `produccion.log` los 7 seguidores, el ritmo de +0,0 por día y los +248,2 que harían falta.
+Uso: 76 pasos · 148,842 tokens nuevos · 2,493,930 de caché · 26,226 escritos · equivale a US$ 1.28 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-119-coffee-sober; python3 -I - <<'E'\nimport json\nN=\"NIAAA, T
+2026-12-27 08:24 Render de en-119-coffee-sober (sin Claude).
+2026-12-27 08:29 en-119-coffee-sober: listo (render sin Claude)
+2026-12-27 08:29 Termina la producción (ok).

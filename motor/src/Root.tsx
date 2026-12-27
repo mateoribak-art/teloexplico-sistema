@@ -99,7 +99,8 @@ import { DURACION as DUR_137, FPS as FPS_137, Sobras3D, Portada137 } from "./vid
 import { DURACION as DUR_138, FPS as FPS_138, UvasDoce3D, Portada138 } from "./videos/138-uvas-doce-chicos/Video";
 import { DURACION as DUR_139, FPS as FPS_139, CambioRegalo3D, Portada139 } from "./videos/139-cambio-de-regalo/Video";
 import { DURACION as DUR_140, FPS as FPS_140, Estrellita3D, Portada140 } from "./videos/140-estrellita-mil-grados/Video";
-import { DURACION as DUR_123, FPS as FPS_123, HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
+import { DURACION as DUR_141, FPS as FPS_141, Cabalas3D, Portada141 } from "./videos/141-cabalas-lentejas-valija/Video";
+import { DURACION as DUR_123, FPS as FPS_123,HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
 import { DURACION as DUR_107,FPS as FPS_107, AguinaldoMitad3D, Portada107 } from "./videos/107-aguinaldo-mitad/Video";
@@ -207,6 +208,7 @@ import { DURACION as DUR_EN115, FPS as FPS_EN115, WrappingPaperEn115, PortadaEn1
 import { DURACION as DUR_EN116, FPS as FPS_EN116, GiftReturnsEn116, PortadaEn116 } from "./videos/en-116-gift-returns/Video";
 import { DURACION as DUR_EN117, FPS as FPS_EN117, ChampagneCorkEn117, PortadaEn117 } from "./videos/en-117-champagne-cork/Video";
 import { DURACION as DUR_EN118, FPS as FPS_EN118, NoreasterNameEn118, PortadaEn118 } from "./videos/en-118-noreaster-name/Video";
+import { DURACION as DUR_EN119, FPS as FPS_EN119, CoffeeSoberEn119, PortadaEn119 } from "./videos/en-119-coffee-sober/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -403,6 +405,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p139-cambio-de-regalo" component={Portada139} width={ANCHO} height={ALTO} />
         <Composition id="h140-estrellita-mil-grados" component={Estrellita3D} durationInFrames={DUR_140} fps={FPS_140} width={ANCHO} height={ALTO} />
         <Still id="p140-estrellita-mil-grados" component={Portada140} width={ANCHO} height={ALTO} />
+        <Composition id="h141-cabalas-lentejas-valija" component={Cabalas3D} durationInFrames={DUR_141} fps={FPS_141} width={ANCHO} height={ALTO} />
+        <Still id="p141-cabalas-lentejas-valija" component={Portada141} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
@@ -644,6 +648,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-117-champagne-cork" component={PortadaEn117} width={ANCHO} height={ALTO} />
         <Composition id="hen-118-noreaster-name" component={NoreasterNameEn118} durationInFrames={DUR_EN118} fps={FPS_EN118} width={ANCHO} height={ALTO} />
         <Still id="pen-118-noreaster-name" component={PortadaEn118} width={ANCHO} height={ALTO} />
+        <Composition id="hen-119-coffee-sober" component={CoffeeSoberEn119} durationInFrames={DUR_EN119} fps={FPS_EN119} width={ANCHO} height={ALTO} />
+        <Still id="pen-119-coffee-sober" component={PortadaEn119} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />
