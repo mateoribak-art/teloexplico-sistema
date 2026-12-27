@@ -1,0 +1,10 @@
+{"origen": ["008-aire-en-17"], "serie": "mitos de casa", "placas": [
+ {"tipo": "tapa", "arriba": "¿Ponés el aire en 17 para que enfríe más rápido?", "grande": "es un verso", "promesa": "deslizá y guardalo", "dibujo": [{"objeto": "Sol", "x": 540, "y": 1150, "s": 0.75}]},
+ {"tipo": "paso", "etiqueta": "// por qué importa", "titulo": "Bajarlo de más se paga en el consumo", "dato": "8%", "colorDato": "rojo", "cuerpo": "Cada grado por debajo de 24 suma como un 8% de consumo.", "fuente": "Secretaría de Energía"},
+ {"tipo": "paso", "etiqueta": "// la verdad", "titulo": "En 17 no enfría más rápido que en 24", "cuerpo": "Ni un segundo. El equipo enfría al mismo ritmo.", "fuente": "Secretaría de Energía"},
+ {"tipo": "paso", "etiqueta": "// cómo funciona", "titulo": "El termostato no es el acelerador, es el destino", "cuerpo": "Le decís hasta qué temperatura tiene que llegar, no a qué velocidad.", "dibujo": [{"objeto": "Termometro", "x": 540, "y": 1180, "s": 0.65, "valor": 0.35}], "fuente": "Fuentes de climatización"},
+ {"tipo": "paso", "etiqueta": "// lo que cambia", "titulo": "Solo cambia cuánto tiempo trabaja", "cuerpo": "En 17 el compresor sigue a full mucho más, buscando un frío que ni querías.", "fuente": "Fuentes de climatización"},
+ {"tipo": "paso", "etiqueta": "// ojo", "titulo": "Ventana abierta o sol: no llega a ningún número", "cuerpo": "Ahí sí hay un problema, pero no es el termostato. Cerrá y tapá el sol.", "fuente": "ENRE · Secretaría de Energía"},
+ {"tipo": "resumen", "titulo": "El aire, sin versos", "items": [[true, "Ponelo en 24"], [true, "Puertas y ventanas cerradas"], [false, "Ponerlo en 17 para que enfríe más rápido"]]},
+ {"tipo": "cierre", "texto": "Mandáselo a ese que pone el aire en 17 para que enfríe más rápido", "serie": "mitos de casa"}
+]}
