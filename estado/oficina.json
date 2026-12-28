@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-28T03:06",
+ "actualizado": "2026-12-28T03:30",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1289,
+   "seguidores": 1291,
    "listos": 10,
    "dias": 5.0,
    "proximo": "100-ola-de-calor",
@@ -117,8 +117,8 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-27T22:45",
-     "hace": "hace 4 h",
+     "cuando": "2026-12-27T07:56",
+     "hace": "hace 19 h",
      "detalle": [
       "Uso: 60 pasos · 123,938 tokens nuevos · 1,732,121 de caché · 25,294 escritos · equivale a US$ 1.20 de API",
       "2026-12-27 07:38 Arranca la producción (11 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -128,13 +128,7 @@
       "Uso: 60 pasos · 123,938 tokens nuevos · 1,732,121 de caché · 25,294 escritos · equivale a US$ 1.20 de API",
       "2026-12-27 07:45 Render de 141-cabalas-lentejas-valija (sin Claude).",
       "2026-12-27 07:56 141-cabalas-lentejas-valija: listo (render sin Claude)",
-      "2026-12-27 07:56 Termina la producción (ok).",
-      "2026-12-27 22:44 Hay 10 videos listos (meta 10): no hace falta producir ahora.",
-      "2026-12-27 22:44 Arranca el carrusel (1 listos, meta 2).",
-      "Armé el carrusel sobre la edad de los perros (8 placas), a partir del reel 119: era el de más compartidos (7) que encontré sin carrusel. Pasó el control, revisé la hoja sin ver textos pisados ni cortados, y dejé la línea en `videos/producci",
-      "`perro-siete-anios`: **listo**.",
-      "Uso: 23 pasos · 51,425 tokens nuevos · 628,455 de caché · 4,591 escritos · equivale a US$ 0.31 de API",
-      "2026-12-27 22:45 Termina el carrusel (ok; quedan 2 listos)."
+      "2026-12-27 07:56 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -409,24 +403,23 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-27T22:45",
-     "hace": "hace 4 h",
+     "resumen": "1 listo(s) para las 16:00.",
+     "cuando": "2026-12-27T19:43",
+     "hace": "hace 7 h",
      "detalle": [
+      "2026-12-25 20:15 persianas-verano: publicado https://www.instagram.com/p/DhY731ajHdG/",
       "2026-12-25 22:55 sandia-vino: listo control OK",
       "2026-12-25 22:55 sandia-vino: listo control OK",
       "2026-12-26 19:37 pochoclo-pororo: publicado https://www.instagram.com/p/DhbcSqsDk57/",
       "2026-12-26 22:03 aire-en-17: listo control OK",
-      "2026-12-27 19:43 sandia-vino: publicado https://www.instagram.com/p/DheByhZGk43/",
-      "2026-12-27 22:45 perro-siete-anios: listo control OK"
+      "2026-12-27 19:43 sandia-vino: publicado https://www.instagram.com/p/DheByhZGk43/"
      ],
      "tareas": [
-      "aire-en-17",
-      "perro-siete-anios"
+      "aire-en-17"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6791e873e9cc"
+     "firma": "10b66f0c49b3"
     },
     {
      "id": "comentarios",
@@ -482,25 +475,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "28/12: 1289 seguidores",
-     "cuando": "2026-12-28T03:05",
-     "hace": "hace 1 min",
+     "resumen": "27/12: 1291 seguidores",
+     "cuando": "2026-12-27T02:32",
+     "hace": "hace 24 h",
      "detalle": [
+      "24/12: 1291 seguidores",
       "25/12: 1292 seguidores",
       "26/12: 1290 seguidores",
-      "27/12: 1291 seguidores",
-      "28/12: 1289 seguidores"
+      "27/12: 1291 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.591 vistas · 7712 enviados · 3626 ♥",
-      "026-mediodia-hora-corrida: 161.712 vistas · 509 enviados · 2934 ♥",
-      "059-pibe-chango-guri: 88.829 vistas · 527 enviados · 5936 ♥",
-      "007-bts-13-anios: 30.922 vistas · 623 enviados · 3143 ♥",
+      "001-heladera: 167.578 vistas · 7710 enviados · 3626 ♥",
+      "026-mediodia-hora-corrida: 161.708 vistas · 509 enviados · 2934 ♥",
+      "059-pibe-chango-guri: 88.667 vistas · 527 enviados · 5927 ♥",
+      "007-bts-13-anios: 30.922 vistas · 623 enviados · 3144 ♥",
       "006-army-bomb: 8.744 vistas · 55 enviados · 580 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "dfae37921752"
+     "firma": "e814da442a26"
     },
     {
      "id": "vigilante",
@@ -517,7 +510,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-28T03:06",
+     "cuando": "2026-12-28T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -556,7 +549,7 @@
    "usuario": "letmeexplain.us",
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 8,
+   "seguidores": 7,
    "listos": 19,
    "dias": 9.5,
    "proximo": "en-072-dryer-lint",
@@ -659,7 +652,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-27T08:29",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "Uso: 76 pasos · 148,842 tokens nuevos · 2,493,930 de caché · 26,226 escritos · equivale a US$ 1.28 de API",
       "2026-12-27 07:56 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -956,14 +949,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28/12: 8 seguidores",
-     "cuando": "2026-12-28T03:06",
-     "hace": "recién",
+     "resumen": "27/12: 7 seguidores",
+     "cuando": "2026-12-27T02:33",
+     "hace": "hace 24 h",
      "detalle": [
+      "24/12: 7 seguidores",
       "25/12: 7 seguidores",
       "26/12: 7 seguidores",
-      "27/12: 7 seguidores",
-      "28/12: 8 seguidores"
+      "27/12: 7 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 51 ♥",
@@ -974,7 +967,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "40043aa24ac3"
+     "firma": "9425b462519b"
     },
     {
      "id": "vigilante",
@@ -991,7 +984,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-28T03:06",
+     "cuando": "2026-12-28T03:30",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
