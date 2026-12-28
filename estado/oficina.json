@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:58",
+ "actualizado": "2026-12-27T21:30",
  "oficinas": [
   {
    "clave": "es",
@@ -7,20 +7,15 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1291,
-   "listos": 10,
-   "dias": 5.0,
+   "listos": 11,
+   "dias": 5.5,
    "proximo": "100-ola-de-calor",
-   "publicados": 124,
+   "publicados": 123,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
-    {
-     "slug": "101-domingos-con-tu-viejo",
-     "link": "https://www.instagram.com/reel/DheA0xJTOph/",
-     "cuando": "2026-12-27T22:35"
-    },
     {
      "slug": "098-feriados-se-mueven",
      "link": "https://www.instagram.com/reel/DhdQaD0NHeG/",
@@ -40,6 +35,11 @@
      "slug": "128-me-cayo-la-ficha",
      "link": "https://www.instagram.com/reel/DhY2-ViPSxs/",
      "cuando": "2026-12-25T22:33"
+    },
+    {
+     "slug": "127-facturas-vigilante",
+     "link": "https://www.instagram.com/reel/DhYG2T0Bkz7/",
+     "cuando": "2026-12-25T15:33"
     }
    ],
    "linea": [
@@ -48,6 +48,13 @@
      "tema": "¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)",
      "estado": "listo",
      "cuando": "2026-12-03T09:11",
+     "motivo": "render sin Claude"
+    },
+    {
+     "slug": "101-domingos-con-tu-viejo",
+     "tema": "¿Cuántas veces más ves a tu viejo? Un varón de 60 años vive en promedio 19,5 años más (INDEC, 2019): la cuenta en encuentros",
+     "estado": "listo",
+     "cuando": "2026-12-03T14:51",
      "motivo": "render sin Claude"
     },
     {
@@ -62,13 +69,6 @@
      "tema": "¿Cuántas veces hay que doblar una hoja para llegar a la Luna? 42 dobleces en la cuenta; el récord real es 12 (Gallivan, 2002)",
      "estado": "listo",
      "cuando": "2026-12-03T18:26",
-     "motivo": "render sin Claude"
-    },
-    {
-     "slug": "115-seis-siete",
-     "tema": "¿Qué significa el 6-7 que dicen los pibes? Canción de Skrilla (dic 2024), clips de LaMelo Ball, palabra del año Dictionary.com 2025: no significa nada",
-     "estado": "listo",
-     "cuando": "2026-12-06T19:40",
      "motivo": "render sin Claude"
     },
     {
@@ -118,7 +118,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-27T07:56",
-     "hace": "hace 12 h",
+     "hace": "hace 13 h",
      "detalle": [
       "Uso: 60 pasos · 123,938 tokens nuevos · 1,732,121 de caché · 25,294 escritos · equivale a US$ 1.20 de API",
       "2026-12-27 07:38 Arranca la producción (11 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -180,13 +180,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar (segunda pasada). SIN tema nuevo; ya hay actualidad de fin de año en la cola (139, 140 y 141, listos). Dos búsquedas web (alerta SMN y tendencias",
-     "cuando": "2026-12-27T15:33",
-     "hace": "hace 4 h",
+     "resumen": "Revisión radar. TEMA ELEGIDO: cábalas de Año Nuevo (lentejas y valija): fecha cercana + pregunta que todos contestan. Descartado: alerta amarilla por tormentas ",
+     "cuando": "2026-12-27T00:00",
+     "hace": "hace 21 h",
      "detalle": [
+      "26/12 00:00 | Revisión radar. TEMA ELEGIDO: Año Nuevo, las estrellitas en manos de chicos (queman a unos mil grados; regla para guardar + pregunta; CPSC, NY DHSES, NHS). Descartados: (a) alertas SMN por calor extremo en el norte y tormentas (La Nación 26-dic) -> ya cubiertos (019/048/100/024/070/004); (b) encuesta sobre el rumbo del país -> política. Slug: 140-estrellita-mil-grados (--actualidad --vence=2026-12-31).",
       "26/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay actualidad de fin de año en la cola (138, 139 y 140, listos). Dos búsquedas web (alertas SMN y tendencias). Descartados: (a) crecida del río Uruguay con evacuados en Concordia e inundaciones en Chaco -> emergencia regional con afectados, sin giro propio verificado; (b) alertas SMN -> sin aviso confirmado de hoy y clima ya cubierto (019/048/100/024/070/004); (c) discurso de Milei, caso $LIBRA, pirotecnia con un muerto -> política o tragedia.",
-      "27/12 00:00 | Revisión radar. TEMA ELEGIDO: cábalas de Año Nuevo (lentejas y valija): fecha cercana + pregunta que todos contestan. Descartado: alerta amarilla por tormentas (clima ya cubierto). Slug: 141-cabalas-lentejas-valija (--actualidad --vence=2026-12-31).",
-      "27/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay actualidad de fin de año en la cola (139, 140 y 141, listos). Dos búsquedas web (alerta SMN y tendencias). Descartados: (a) tormentas fuertes este domingo en varias provincias -> sin aviso del SMN confirmado y clima ya cubierto (005/024/070/018/004); (b) tregua forzosa a trabajadores de aviación por las fiestas -> conflicto gremial, sin \"¿por qué?\" con giro; (c) mensaje presidencial y balances políticos del año -> política. Sigue la cola normal."
+      "27/12 00:00 | Revisión radar. TEMA ELEGIDO: cábalas de Año Nuevo (lentejas y valija): fecha cercana + pregunta que todos contestan. Descartado: alerta amarilla por tormentas (clima ya cubierto). Slug: 141-cabalas-lentejas-valija (--actualidad --vence=2026-12-31)."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -209,7 +209,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "35269de0a0fe"
+     "firma": "26bc34b03577"
     },
     {
      "id": "chequeo",
@@ -227,8 +227,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-27T19:35",
-     "hace": "hace 23 min",
+     "cuando": "2026-12-27T12:32",
+     "hace": "hace 8 h",
      "detalle": [
       "134-verano-no-arranca-pico: aprobado — No hay afirmaciones falsas ni dudosas. Las cifras coinciden con la planilla de normales OMM 1991-2020 de la estación Buenos Aires Observator",
       "135-corcho-sidra: aprobado — Las afirmaciones de seguridad y las cifras tienen respaldo de la American Academy of Ophthalmology (AAO) y están formuladas con el alcance q",
@@ -260,8 +260,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-27T19:35",
-     "hace": "hace 23 min",
+     "cuando": "2026-12-27T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -283,14 +283,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-27 19:35.",
-     "cuando": "2026-12-27T19:35",
-     "hace": "hace 23 min",
+     "resumen": "Último video terminado: 2026-12-27 12:32.",
+     "cuando": "2026-12-27T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "77a657bb44ae"
+     "firma": "74fc21688f09"
     },
     {
      "id": "control",
@@ -308,8 +308,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 2 video(s) en las últimas 48 h.",
-     "cuando": "2026-12-27T19:35",
-     "hace": "hace 23 min",
+     "cuando": "2026-12-27T12:32",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [
       "136-vitel-tone: se pasó su fecha",
@@ -333,28 +333,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: 101-domingos-con-tu-viejo.",
-     "cuando": "2026-12-27T19:37",
-     "hace": "hace 21 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (27/12).",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "26/12 19:33 138-uvas-doce-chicos publicado: https://www.instagram.com/reel/DhbbuRrxYtL/",
+      "26/12 19:33 138-uvas-doce-chicos publicado en Facebook: https://www.facebook.com/reel/1194574546308413/",
+      "26/12 19:33 138-uvas-doce-chicos en la bandeja de TikTok",
+      "26/12 19:34 138-uvas-doce-chicos https://youtube.com/shorts/LeGbYPrtSBE | privacidad: public",
+      "26/12 19:34 138-uvas-doce-chicos paquete para TikTok/YouTube enviado",
       "27/12 12:32 098-feriados-se-mueven publicado: https://www.instagram.com/reel/DhdQaD0NHeG/",
       "27/12 12:33 098-feriados-se-mueven publicado en Facebook: https://www.facebook.com/reel/3115647238774903/",
       "27/12 12:33 098-feriados-se-mueven en la bandeja de TikTok",
       "27/12 12:33 098-feriados-se-mueven https://youtube.com/shorts/QHX2ES_Pe2E | privacidad: public",
-      "27/12 12:34 098-feriados-se-mueven paquete para TikTok/YouTube enviado",
-      "27/12 19:35 101-domingos-con-tu-viejo publicado: https://www.instagram.com/reel/DheA0xJTOph/",
-      "27/12 19:36 101-domingos-con-tu-viejo publicado en Facebook: https://www.facebook.com/reel/1887485778938081/",
-      "27/12 19:36 101-domingos-con-tu-viejo en la bandeja de TikTok",
-      "27/12 19:37 101-domingos-con-tu-viejo https://youtube.com/shorts/0UnzRDcnxVs | privacidad: public",
-      "27/12 19:37 101-domingos-con-tu-viejo paquete para TikTok/YouTube enviado"
+      "27/12 12:34 098-feriados-se-mueven paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 100-ola-de-calor — ¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "701ea5827afa"
+     "firma": "5eb7f148a349"
     },
     {
      "id": "redes",
@@ -372,17 +372,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-27T19:37",
-     "hace": "hace 21 min",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "26/12 12:33 120-filtro-aire https://youtube.com/shorts/1bj4f1Nci4U | privacidad: public",
+      "26/12 12:33 120-filtro-aire paquete para TikTok/YouTube enviado",
+      "26/12 19:33 138-uvas-doce-chicos en la bandeja de TikTok",
       "26/12 19:34 138-uvas-doce-chicos https://youtube.com/shorts/LeGbYPrtSBE | privacidad: public",
       "26/12 19:34 138-uvas-doce-chicos paquete para TikTok/YouTube enviado",
       "27/12 12:33 098-feriados-se-mueven en la bandeja de TikTok",
       "27/12 12:33 098-feriados-se-mueven https://youtube.com/shorts/QHX2ES_Pe2E | privacidad: public",
-      "27/12 12:34 098-feriados-se-mueven paquete para TikTok/YouTube enviado",
-      "27/12 19:36 101-domingos-con-tu-viejo en la bandeja de TikTok",
-      "27/12 19:37 101-domingos-con-tu-viejo https://youtube.com/shorts/0UnzRDcnxVs | privacidad: public",
-      "27/12 19:37 101-domingos-con-tu-viejo paquete para TikTok/YouTube enviado"
+      "27/12 12:34 098-feriados-se-mueven paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -403,23 +403,24 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "1 listo(s) para las 16:00.",
-     "cuando": "2026-12-27T19:43",
-     "hace": "hace 15 min",
+     "resumen": "2 listo(s) para las 16:00.",
+     "cuando": "2026-12-26T22:03",
+     "hace": "hace 23 h",
      "detalle": [
+      "2026-12-24 22:54 pochoclo-pororo: listo control OK",
       "2026-12-25 20:15 persianas-verano: publicado https://www.instagram.com/p/DhY731ajHdG/",
       "2026-12-25 22:55 sandia-vino: listo control OK",
       "2026-12-25 22:55 sandia-vino: listo control OK",
       "2026-12-26 19:37 pochoclo-pororo: publicado https://www.instagram.com/p/DhbcSqsDk57/",
-      "2026-12-26 22:03 aire-en-17: listo control OK",
-      "2026-12-27 19:43 sandia-vino: publicado https://www.instagram.com/p/DheByhZGk43/"
+      "2026-12-26 22:03 aire-en-17: listo control OK"
      ],
      "tareas": [
+      "sandia-vino",
       "aire-en-17"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "10b66f0c49b3"
+     "firma": "6791e873e9cc"
     },
     {
      "id": "comentarios",
@@ -477,7 +478,7 @@
      "estado": "ok",
      "resumen": "27/12: 1291 seguidores",
      "cuando": "2026-12-27T02:32",
-     "hace": "hace 17 h",
+     "hace": "hace 18 h",
      "detalle": [
       "24/12: 1291 seguidores",
       "25/12: 1292 seguidores",
@@ -508,15 +509,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-27T19:58",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (27/12).",
+     "cuando": "2026-12-27T21:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (27/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "cf3a22f5d39c"
+     "firma": "26e8d99a06dd"
     },
     {
      "id": "planb",
@@ -550,18 +553,13 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 7,
-   "listos": 19,
-   "dias": 9.5,
+   "listos": 20,
+   "dias": 10.0,
    "proximo": "en-072-dryer-lint",
-   "publicados": 101,
+   "publicados": 100,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
-    {
-     "slug": "en-118-noreaster-name",
-     "link": "https://www.instagram.com/reel/DheBIySsUNB/",
-     "cuando": "2026-12-27T22:38"
-    },
     {
      "slug": "en-117-champagne-cork",
      "link": "https://www.instagram.com/reel/DhdQpoQR64C/",
@@ -581,16 +579,14 @@
      "slug": "en-114-christmas-leftovers",
      "link": "https://www.instagram.com/reel/DhY3NYShZJk/",
      "cuando": "2026-12-25T22:35"
+    },
+    {
+     "slug": "en-075-tire-pressure-cold",
+     "link": "https://www.instagram.com/reel/DhYHMERJoBy/",
+     "cuando": "2026-12-25T15:35"
     }
    ],
    "linea": [
-    {
-     "slug": "en-120-sparkler-heat",
-     "tema": "Your dad was wrong: sparklers are not safe for little kids (CPSC: about 2,000 F; New Year's Eve)",
-     "estado": "render",
-     "cuando": "2026-12-27T15:38",
-     "motivo": "escenas 3D listas"
-    },
     {
      "slug": "en-072-dryer-lint",
      "tema": "Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)",
@@ -620,18 +616,18 @@
      "motivo": "render sin Claude"
     },
     {
+     "slug": "en-116-gift-returns",
+     "tema": "Does the store have to take your gift back? Returns after Christmas",
+     "estado": "publicado",
+     "cuando": "2026-12-26T19:35",
+     "motivo": "https://www.instagram.com/reel/Dhbb9U9hPPp/"
+    },
+    {
      "slug": "en-117-champagne-cork",
      "tema": "New Year's Eve: opening champagne like your dad can hurt an eye (AAO steps: chill, towel, 45 degrees, away from people)",
      "estado": "publicado",
      "cuando": "2026-12-27T12:34",
      "motivo": "https://www.instagram.com/reel/DhdQpoQR64C/"
-    },
-    {
-     "slug": "en-118-noreaster-name",
-     "tema": "Why is it called a nor'easter if the storm comes up from the south? (NWS; storm Sunday night to Tuesday)",
-     "estado": "publicado",
-     "cuando": "2026-12-27T19:38",
-     "motivo": "https://www.instagram.com/reel/DheBIySsUNB/"
     }
    ],
    "empleados": [
@@ -652,7 +648,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-27T08:29",
-     "hace": "hace 11 h",
+     "hace": "hace 13 h",
      "detalle": [
       "Uso: 76 pasos · 148,842 tokens nuevos · 2,493,930 de caché · 26,226 escritos · equivale a US$ 1.28 de API",
       "2026-12-27 07:56 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -668,9 +664,7 @@
       "2026-12-27 08:29 en-119-coffee-sober: listo (render sin Claude)",
       "2026-12-27 08:29 Termina la producción (ok)."
      ],
-     "tareas": [
-      "en-120-sparkler-heat — Your dad was wrong: sparklers are not safe for little kids (CPSC: about 2,000 F; New Year's Eve)"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
      "firma": "8b534caf15af"
@@ -690,13 +684,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Segunda pasada del radar (~13:35 NY): TEMA ELEGIDO = Año Nuevo y la estrellita (sparkler) que se le da a un chico: arde a unos 2,000 F (CPSC; serie Your dad was",
-     "cuando": "2026-12-27T15:38",
-     "hace": "hace 4 h",
+     "resumen": "Pasada del radar (~06:20 NY): TEMA ELEGIDO = Año Nuevo y el mito de que el café (o una ducha fría) te saca la borrachera (NIAAA; serie Your dad was wrong). Fech",
+     "cuando": "2026-12-27T00:00",
+     "hace": "hace 21 h",
      "detalle": [
+      "26/12 00:00 Pasada del radar (~06:00 NY): TEMA ELEGIDO = brindis de Año Nuevo y el corcho del champán (American Academy of Ophthalmology; serie Your dad was wrong, adaptado de 135-corcho-sidra). Fecha cercana, con pasos para guardar y pregunta de sí o no. Descartados: tormenta de Nochebuena y el frío posterior (con muertes reportadas y ya cubierta con en-089, en-110, en-111); fuegos artificiales (las fuentes encontradas eran sobre todo del año pasado). Slug: en-117-champagne-cork.",
       "26/12 00:00 Segunda pasada del radar (~13:20 NY): TEMA ELEGIDO = nor'easter del 27 al 29/12 en la costa Este, ángulo \"no viene del norte: se llama así por el viento\" (NWS, NOAA). Se vive esta semana, sin víctimas reportadas de esta tormenta (todavía no empezó). No se afirma \"bomb cyclone\" porque los pronósticos no coinciden. Guardar: 3 pasos antes de que llegue; comentar: \"Rain or snow where you are?\". Descartados: Cuba (política), caso de Florida (delito), Mariah Carey (entretenimiento). Slug: en-118-noreaster-name.",
-      "27/12 00:00 Pasada del radar (~06:20 NY): TEMA ELEGIDO = Año Nuevo y el mito de que el café (o una ducha fría) te saca la borrachera (NIAAA; serie Your dad was wrong). Fecha cercana, con regla para guardar y pregunta de una palabra. La búsqueda de noticias y clima de hoy solo dio resultados de dic. 2025 (descartados). Slug: en-119-coffee-sober.",
-      "27/12 00:00 Segunda pasada del radar (~13:35 NY): TEMA ELEGIDO = Año Nuevo y la estrellita (sparkler) que se le da a un chico: arde a unos 2,000 F (CPSC; serie Your dad was wrong, adaptado de 140-estrellita-mil-grados). Fecha cercana, con regla para guardar y pregunta de sí o no. Descartados: tormenta del Este del lunes (ya cubierta con en-118); Cuba y política; accidentes de Georgia (víctimas). Slug: en-120-sparkler-heat."
+      "27/12 00:00 Pasada del radar (~06:20 NY): TEMA ELEGIDO = Año Nuevo y el mito de que el café (o una ducha fría) te saca la borrachera (NIAAA; serie Your dad was wrong). Fecha cercana, con regla para guardar y pregunta de una palabra. La búsqueda de noticias y clima de hoy solo dio resultados de dic. 2025 (descartados). Slug: en-119-coffee-sober."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -713,12 +707,11 @@
       "🔥 en-116-gift-returns — Does the store have to take your gift back? Returns after Christmas",
       "🔥 en-117-champagne-cork — New Year's Eve: opening champagne like your dad can hurt an eye (AAO steps: chill, towel, 45 degrees, away from people)",
       "🔥 en-118-noreaster-name — Why is it called a nor'easter if the storm comes up from the south? (NWS; storm Sunday night to Tuesday)",
-      "🔥 en-119-coffee-sober — Your dad was wrong: coffee does not sober you up (NIAAA; New Year's Eve)",
-      "🔥 en-120-sparkler-heat — Your dad was wrong: sparklers are not safe for little kids (CPSC: about 2,000 F; New Year's Eve)"
+      "🔥 en-119-coffee-sober — Your dad was wrong: coffee does not sober you up (NIAAA; New Year's Eve)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "415b872da149"
+     "firma": "c35f3b3bab89"
     },
     {
      "id": "chequeo",
@@ -736,17 +729,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-27T19:38",
-     "hace": "hace 20 min",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [
+      "en-112-eggnog-booze: aprobado — Todas las afirmaciones de salud y seguridad del guion y del caption estan verificadas con fuentes primarias de EE. UU. (FDA, con apoyo de US",
       "en-113-moon-illusion: aprobado — Todas las afirmaciones fácticas de las frases y del caption están verificadas con NASA Science; ninguna es dudosa ni falsa. Fecha revisada: ",
       "en-114-christmas-leftovers: aprobado — Todas las afirmaciones de seguridad alimentaria están verificadas con fuentes del USDA/FSIS, las cifras y los °F coinciden y no hay ninguna ",
       "en-115-wrapping-paper-fire: aprobado — Todas las afirmaciones de seguridad (frases, caption y textos en pantalla) están verificadas con fuentes oficiales de EE. UU. (CPSC 611 y Fa",
       "en-116-gift-returns: aprobado — Se corrigió la frase 2 del guion ('there's usually a deadline'), que ahora coincide con la fuente. Los dos textos en pantalla finales tambié",
       "en-117-champagne-cork: aprobado — Todas las afirmaciones de salud y seguridad de las frases, la regla guardable y el caption coinciden con la guía de la American Academy of O",
       "en-118-noreaster-name: aprobado — Todas las afirmaciones están verificadas; ninguna es dudosa ni falsa. Hay un nor'easter previsto del 27 al 29/12/2026 (Weather.com, FOX Weat",
-      "en-119-coffee-sober: aprobado — Las afirmaciones de salud y seguridad están verificadas con fuentes de EE. UU. (NIAAA, CDC, APA). No hay probables, dudosas ni falsas. 'Coul",
-      "en-120-sparkler-heat: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (CPSC, New York State DHSES, Mayo Clinic, MedlinePlus, Red Cro"
+      "en-119-coffee-sober: aprobado — Las afirmaciones de salud y seguridad están verificadas con fuentes de EE. UU. (NIAAA, CDC, APA). No hay probables, dudosas ni falsas. 'Coul"
      ],
      "tareas": [],
      "arreglo": null,
@@ -769,8 +762,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-27T19:38",
-     "hace": "hace 20 min",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -791,17 +784,15 @@
        "cuenta": "en"
       }
      },
-     "estado": "trabajando",
-     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2026-12-27T19:38",
-     "hace": "hace 20 min",
+     "estado": "ok",
+     "resumen": "Último video terminado: 2026-12-27 12:34.",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
-     "tareas": [
-      "en-120-sparkler-heat"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "d622e976d504"
+     "firma": "33326da7bcd3"
     },
     {
      "id": "control",
@@ -818,14 +809,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-27T19:38",
-     "hace": "hace 20 min",
+     "resumen": "20 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-27T12:34",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "549b31ab00ba"
+     "firma": "389b43574dc6"
     },
     {
      "id": "publicador",
@@ -841,28 +832,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último: en-118-noreaster-name.",
-     "cuando": "2026-12-27T19:39",
-     "hace": "hace 19 min",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (27/12).",
+     "cuando": "2026-12-27T12:35",
+     "hace": "hace 8 h",
      "detalle": [
+      "26/12 12:35 en-115-wrapping-paper-fire en la bandeja de TikTok",
+      "26/12 12:35 en-115-wrapping-paper-fire paquete para TikTok/YouTube enviado",
+      "26/12 19:35 en-116-gift-returns publicado: https://www.instagram.com/reel/Dhbb9U9hPPp/",
+      "26/12 19:35 en-116-gift-returns publicado en Facebook: https://www.facebook.com/reel/1201352439012390/",
       "26/12 19:36 en-116-gift-returns en la bandeja de TikTok",
       "26/12 19:36 en-116-gift-returns paquete para TikTok/YouTube enviado",
       "27/12 12:34 en-117-champagne-cork publicado: https://www.instagram.com/reel/DhdQpoQR64C/",
       "27/12 12:35 en-117-champagne-cork publicado en Facebook: https://www.facebook.com/reel/1194694866851841/",
       "27/12 12:35 en-117-champagne-cork en la bandeja de TikTok",
-      "27/12 12:35 en-117-champagne-cork paquete para TikTok/YouTube enviado",
-      "27/12 19:38 en-118-noreaster-name publicado: https://www.instagram.com/reel/DheBIySsUNB/",
-      "27/12 19:39 en-118-noreaster-name publicado en Facebook: https://www.facebook.com/reel/1192334960216677/",
-      "27/12 19:39 en-118-noreaster-name en la bandeja de TikTok",
-      "27/12 19:39 en-118-noreaster-name paquete para TikTok/YouTube enviado"
+      "27/12 12:35 en-117-champagne-cork paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-072-dryer-lint — Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)"
      ],
-     "arreglo": null,
+     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
      "solo": false,
-     "firma": "d019ea73a72f"
+     "firma": "711129a320b8"
     },
     {
      "id": "redes",
@@ -880,17 +871,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-27T19:39",
-     "hace": "hace 19 min",
+     "cuando": "2026-12-27T12:35",
+     "hace": "hace 8 h",
      "detalle": [
+      "25/12 19:36 en-114-christmas-leftovers en la bandeja de TikTok",
+      "25/12 19:36 en-114-christmas-leftovers paquete para TikTok/YouTube enviado",
       "26/12 12:35 en-115-wrapping-paper-fire en la bandeja de TikTok",
       "26/12 12:35 en-115-wrapping-paper-fire paquete para TikTok/YouTube enviado",
       "26/12 19:36 en-116-gift-returns en la bandeja de TikTok",
       "26/12 19:36 en-116-gift-returns paquete para TikTok/YouTube enviado",
       "27/12 12:35 en-117-champagne-cork en la bandeja de TikTok",
-      "27/12 12:35 en-117-champagne-cork paquete para TikTok/YouTube enviado",
-      "27/12 19:39 en-118-noreaster-name en la bandeja de TikTok",
-      "27/12 19:39 en-118-noreaster-name paquete para TikTok/YouTube enviado"
+      "27/12 12:35 en-117-champagne-cork paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -916,7 +907,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-21T20:46",
-     "hace": "hace 5 días",
+     "hace": "hace 6 días",
      "detalle": [
       "01/12 04:54 Termina la respuesta de comentarios (ok).",
       "17/12 18:27 Hay 1 comentarios nuevos: arranca la respuesta.",
@@ -951,7 +942,7 @@
      "estado": "ok",
      "resumen": "27/12: 7 seguidores",
      "cuando": "2026-12-27T02:33",
-     "hace": "hace 17 h",
+     "hace": "hace 18 h",
      "detalle": [
       "24/12: 7 seguidores",
       "25/12: 7 seguidores",
@@ -982,15 +973,17 @@
        "modo": "vigilar"
       }
      },
-     "estado": "ok",
-     "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-27T19:58",
+     "estado": "falla",
+     "resumen": "No salió la publicación del turno de las 19:30 (27/12).",
+     "cuando": "2026-12-27T21:30",
      "hace": "recién",
-     "detalle": [],
+     "detalle": [
+      "❗ No salió la publicación del turno de las 19:30 (27/12)."
+     ],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "3e900f50565c"
+     "firma": "e22592a82bea"
     }
    ]
   }
