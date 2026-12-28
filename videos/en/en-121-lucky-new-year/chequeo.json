@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones del guion y del caption tienen respaldo y se presentan como tradición o dicho. No hay ninguna falsa ni dudosa. La primera frase, reformulada, coincide con lo que documenta NC State Extension (comer el plato si querés plata en el año nuevo) y va atribuida a la abuela.",
+  "afirmaciones": [
+    {
+      "texto": "If you want money in the new year, grandma says don't skip this plate on January first. (guion)",
+      "fuente": "NC State Extension, Brunswick County: los adultos insistían en que los collards eran dólares y que si querías plata en el año nuevo, había que comerlos. https://brunswick.ces.ncsu.edu/news/start-the-new-year-with-tradition-local-food/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Want money in the new year? Grandma says don't skip this plate on January 1. Black-eyed peas or pork and sauerkraut? (caption)",
+      "fuente": "NC State Extension, Brunswick County (URL de arriba) para collards y porotos; Billy Penn para cerdo y chucrut como plato de la suerte: https://billypenn.com/2015/12/31/pork-and-sauerkraut-on-new-years-day-why-the-pa-dutch-believe-its-your-luckiest-meal-of-the-year/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In much of the South, it's black-eyed peas for coins, and collard greens for paper money. (guion y caption)",
+      "fuente": "Food Network, citando al historiador Adrian Miller (lo llama tradición sureña): https://www.foodnetwork.com/fn-dish/holidays/why-do-you-eat-black-eyed-peas-collard-greens-new-years ; NC State Extension, Lenoir County: https://lenoir.ces.ncsu.edu/2022/01/greens-rings-pork-and-black-eyed-peas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cornbread? That's the gold. (guion; caption: cornbread for gold)",
+      "fuente": "Food Network, citando a Adrian Miller: 'cornbread represents gold'. https://www.foodnetwork.com/fn-dish/holidays/why-do-you-eat-black-eyed-peas-collard-greens-new-years (la página de NC State no le asigna significado al cornbread)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "But ask a Pennsylvania Dutch family, and it's pork and sauerkraut. (guion y caption)",
+      "fuente": "Billy Penn, con el historiador gastronómico William Woys Weaver: https://billypenn.com/2015/12/31/pork-and-sauerkraut-on-new-years-day-why-the-pa-dutch-believe-its-your-luckiest-meal-of-the-year/ ; Visit Pennsylvania confirma la tradición en el estado (habla de raíces germánicas, no nombra a los Pennsylvania Dutch): https://www.visitpa.com/article/pork-sauerkraut-new-years-tradition-pennsylvania",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Why pig? The saying goes, a pig roots forward, so you move forward too. (guion y caption)",
+      "fuente": "Billy Penn (Weaver: 'the pig roots forward', símbolo de progreso) y Visit Pennsylvania (el cerdo avanza al buscar comida). Mismas URL de arriba.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: it's a tradition, not a forecast. Dinner won't change your bank account. (guion y caption)",
+      "fuente": "Sin estudio específico (es una negación de sentido común). Las fuentes consultadas presentan el efecto como símbolo, creencia o tradición, no como causa real: Food Network, NC State Extension, Billy Penn.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save the list for January 1: black-eyed peas, collards, cornbread. Or pork and sauerkraut. (caption)",
+      "fuente": "Food Network, NC State Extension, Billy Penn, Visit Pennsylvania (URL de arriba).",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: Food Network (food historian Adrian Miller), NC State Extension, Billy Penn, Visit Pennsylvania. (caption)",
+      "fuente": "Las cuatro páginas se abrieron y dicen lo que se les atribuye; Food Network cita a Adrian Miller.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

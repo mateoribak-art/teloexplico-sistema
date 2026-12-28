@@ -1,0 +1,26 @@
+{
+  "titulo": "El hielo que enfrió las botellas no va al vaso",
+  "fondo": "oscuro",
+  "receta": "16 (mal en rojo, bien en verde) + 22 (fecha: fin de año)",
+  "pilar": "cocina",
+  "destinatario": "se lo manda una persona a su cuñado, el que mete la mano en la conservadora para sacar hielo, para decirle que ese hielo no va al vaso",
+  "regla_guardable": "Una bolsa de hielo para enfriar y otra, cerrada, para el vaso; se sirve con cuchara, nunca con la mano",
+  "interaccion": "guardar (una bolsa para enfriar, otra cerrada para el vaso, con cuchara) + comentar (¿En tu casa sacan hielo de la bacha: sí o no?)",
+  "fuentes": [
+    "Centre for Food Safety de Hong Kong: el recipiente del hielo comestible no se usa para enfriar latas o botellas; no servirlo con la mano",
+    "FDA Food Code 3-303.11 (adoptado por ejemplo en Washington, WAC 246-215-03324): el hielo que enfrió envases por fuera no puede usarse como alimento",
+    "Gaglio y otros, Food Microbiology 67, 2017: supervivencia de bacterias del hielo en bebidas"
+  ],
+  "frases": [
+    {"texto": "Si tu hielo sale de la bacha, te podés estar tomando la mugre de las botellas.", "estilo": "Directo y con energía, como avisándole a un amigo."},
+    {"texto": "Antes de llegar, pasaron por cajas, góndolas y muchas manos.", "estilo": "Ágil, enumerando."},
+    {"texto": "Ahí el hielo se derrite y les va lavando la superficie.", "estilo": "Claro, explicando."},
+    {"texto": "Sumale cada mano que revuelve buscando una lata.", "estilo": "Con media sonrisa."},
+    {"texto": "¿Y el alcohol? Ayuda, pero no mata todas las bacterias del hielo.", "estilo": "Seco y contundente."},
+    {"texto": "En Estados Unidos, las reglas para bares prohíben servir ese hielo.", "estilo": "Firme, dato."},
+    {"texto": "La regla: una bolsa para enfriar y otra, cerrada, para el vaso.", "estilo": "Claro y pausado, para anotar."},
+    {"texto": "Y se sirve con cuchara, nunca con la mano.", "estilo": "Práctico."},
+    {"texto": "¿En tu casa sacan hielo de la bacha: sí o no?", "estilo": "Cómplice, preguntando."},
+    {"texto": "Mandáselo al que mete la mano en la conservadora.", "estilo": "Cómplice, con humor."}
+  ]
+}

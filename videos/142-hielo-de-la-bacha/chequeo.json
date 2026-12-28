@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Ninguna afirmación dudosa ni falsa. Las de salud y seguridad tienen respaldo, sin cifras en juego, y el posible daño se presenta como posibilidad ('podés', 'puede'). Límites: la ruta cajas-góndolas-manos es una descripción general de la distribución (el estudio citado midió latas, no botellas ni el recorrido); 'las reglas para bares' se refiere al Food Code, un modelo que cada estado adopta; el estudio de Gaglio se leyó solo por resumen (AGRIS), no el texto completo.",
+  "afirmaciones": [
+    {
+      "texto": "Título: El hielo que enfrió las botellas no va al vaso",
+      "fuente": "WAC 246-215-03324 (FDA Food Code 3-303.11): https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20246%20%20TITLE/WAC%20246%20-215%20%20CHAPTER/WAC%20246%20-215%20-03324.htm ; Centre for Food Safety HK: https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_133_01.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si tu hielo sale de la bacha, te podés estar tomando la mugre de las botellas. / Caption: Tu fernet puede estar tomando la mugre de las botellas",
+      "fuente": "FDA Food Code 3-303.11 vía WAC 246-215-03324 (prohíbe usar ese hielo como alimento); Monllor y otros, Hig. Sanid. Ambient. 17(4), 2017, bacterias en la superficie de latas de comercios: https://saludpublica.ugr.es/sites/dpto/spublica/public/inline-files/bc5a30e74919b26_Hig.Sanid_.Ambient.17.%284%29.1547-1552.%282017%29.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Antes de llegar, pasaron por cajas, góndolas y muchas manos.",
+      "fuente": "Descripción general de la distribución comercial. Monllor y otros 2017 halló bacterias (incluido Staphylococcus, presuntivo) en latas tomadas de comercios; no estudió botellas ni trazó el recorrido (misma URL de arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Ahí el hielo se derrite y les va lavando la superficie. / Caption: El hielo que enfría botellas y latas toca su superficie, se derrite",
+      "fuente": "Proceso físico directo; el contacto con la superficie exterior de los envases es el fundamento de la regla WAC 246-215-03324 (FDA Food Code 3-303.11)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sumale cada mano que revuelve buscando una lata. / Caption: recibe cada mano que revuelve",
+      "fuente": "Centre for Food Safety HK (no servir ni tocar el hielo con las manos desnudas, evitar contaminación cruzada): https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_133_01.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "¿Y el alcohol? Ayuda, pero no mata todas las bacterias del hielo. / Caption: El alcohol ayuda, pero no lo limpia todo",
+      "fuente": "Gaglio y otros, Food Microbiology 67, 2017 (resumen: comportamiento según la especie y, en general, reducción del riesgo): https://agris.fao.org/search/en/records/65dfb52e63b8185d9cae2dde ; JAMA 253(21):3141-3143, 1985, ningún enteropatógeno se eliminó por completo, ni en tequila (visto en resultado de búsqueda): https://scilit.com/publications/107c90fc5cde771004bff001591f160b",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: en un estudio de 2017, la supervivencia de las bacterias del hielo en las bebidas dependió de la especie",
+      "fuente": "Gaglio y otros, Food Microbiology 67, 2017, doi 10.1016/j.fm.2017.04.020: https://agris.fao.org/search/en/records/65dfb52e63b8185d9cae2dde",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Estados Unidos, las reglas para bares prohíben servir ese hielo. (también en el caption)",
+      "fuente": "FDA Food Code 3-303.11, adoptado en WAC 246-215-03324 (URL de arriba); el Food Code es un modelo que adoptan estados y localidades: https://www.fda.gov/food/fda-food-code/food-code-2022 ; adopción por estado: https://www.fda.gov/food/fda-food-code/adoption-fda-food-code-state-and-territorial-agencies-responsible-oversight-restaurants-andor-retail",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "La regla: una bolsa para enfriar y otra, cerrada, para el vaso. (regla_guardable y caption)",
+      "fuente": "Blog de foodsafety.gov archivado (bolsa de hielo aparte para las bebidas; visto en resultado de búsqueda): https://webarchive.library.unt.edu/web/20120913075159/http://www.foodsafety.gov/blog/blog_12.html ; Ohio State University Extension: https://livesmartohio.osu.edu/?p=7200 ; Centre for Food Safety HK (el recipiente del hielo comestible no se usa para enfriar envases)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Y se sirve con cuchara, nunca con la mano. (regla_guardable y caption)",
+      "fuente": "Centre for Food Safety HK: servir con utensilios limpios, no con las manos desnudas: https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_133_01.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Ese hielo no va al vaso",
+      "fuente": "WAC 246-215-03324 (FDA Food Code 3-303.11) y Centre for Food Safety HK",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
