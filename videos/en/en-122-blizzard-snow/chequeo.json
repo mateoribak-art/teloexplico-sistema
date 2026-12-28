@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones de las frases y del caption están verificadas con el National Weather Service (glosario, weather.gov y alertas activas en api.weather.gov al 28/12/2026 23:26 UTC). No hay afirmaciones probables, dudosas ni falsas. 35 mph, 1/4 de milla y 3 horas coinciden con la fuente y no hay cifras convertidas. Observaciones que no bloquean: (1) las alertas de la Sierra rigen del 29/12/2026 al 2/1/2027, así que 'this week' solo vale si se publica dentro de ese período; (2) el caption dice '3 things' y después de los dos puntos enumera viento y nieve/visibilidad, porque la tercera (duración) queda antes: es un tema de redacción, no un error de dato; (3) la línea 'Save this' es un resumen que omite 'often' y 'falling or blowing snow', matices que el mismo caption da más arriba.",
+  "afirmaciones": [
+    {
+      "texto": "Frase 1: no deep snow means no blizzard (mito); 'That can strand you.' Título y primera línea del caption: a blizzard is not about how many inches fall",
+      "fuente": "NWS Glossary https://forecast.weather.gov/glossary.php?word=blizzard ; NWS Des Moines (ground blizzard sin nieve cayendo) https://www.weather.gov/dmx/wintersafety",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 2: Strong wind can lift old snow right up to your windshield.",
+      "fuente": "NWS Glossary, Blowing Snow: nieve ya acumulada que el viento fuerte levanta y que reduce la visibilidad en superficie https://forecast.weather.gov/glossary.php?word=blowing+snow ; https://www.weather.gov/safety/winter-snow ('right up to your windshield' es una imagen; la fuente no da una altura)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 3: Suddenly the road disappears, and not one new flake has to fall.",
+      "fuente": "NWS Des Moines: ground blizzard reduce la visibilidad sin nieve cayendo https://www.weather.gov/dmx/wintersafety ; NWS Grand Forks, ground blizzard del 26/1/2014 con visibilidad casi nula https://www.weather.gov/fgf/2014_01_26_BlizzardSummary",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frases 4 y 5: The Weather Service looks for wind or frequent gusts of 35 mph, visibility often under a quarter mile, for three hours or more.",
+      "fuente": "NWS https://www.weather.gov/safety/winter-snow ; https://forecast.weather.gov/glossary.php?word=blizzard",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 5: Inches aren't on the list.",
+      "fuente": "NWS Glossary: los criterios no incluyen acumulación mínima https://forecast.weather.gov/glossary.php?word=blizzard",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 6 y caption: this week's Sierra blizzard warnings do bring huge snow; the Sierra Nevada storm is forecast to bring feet of new snow.",
+      "fuente": "NWS Sacramento, Reno y Hanford, Blizzard Warnings emitidas el 28/12/2026 (2 a 5 ft por debajo de 7,000 ft, 6 a 9 ft por encima, hasta 10-11 ft en picos) https://api.weather.gov/alerts/active?event=Blizzard%20Warning ; ABC7 https://abc7news.com/post/blizzard-warning-lake-tahoe-area-could-see-10-feet-snow-forecasters-warn-new-years-travel/20201185/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 6 y caption (seguridad): Stay off those roads / Under a blizzard warning, stay off the road, and check weather.gov for your area.",
+      "fuente": "NWS Reno, alerta activa: 'Do not attempt to travel!' https://api.weather.gov/alerts/active?event=Blizzard%20Warning ; NWS Hanford: viajar solo por emergencias",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: The NWS looks for conditions expected for 3 hours or longer: sustained wind or frequent gusts of 35 mph or more, and falling or blowing snow that often cuts visibility below 1/4 mile.",
+      "fuente": "NWS https://forecast.weather.gov/glossary.php?word=blizzard ; https://www.weather.gov/safety/winter-snow",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: wind can make a blizzard with snow that's already on the ground; that's called a ground blizzard.",
+      "fuente": "NWS Des Moines https://www.weather.gov/dmx/wintersafety ; NWS Glossary (Ground Blizzard) https://forecast.weather.gov/glossary.php?word=blizzard",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Save this: 35 mph + 1/4 mile + 3 hours = blizzard.",
+      "fuente": "NWS https://www.weather.gov/safety/winter-snow",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: National Weather Service (glossary and winter safety); ABC7 San Francisco (Sierra warning, Dec 28).",
+      "fuente": "Las tres URL se abrieron y respaldan lo atribuido; la nota de ABC7 es del 28/12/2026",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

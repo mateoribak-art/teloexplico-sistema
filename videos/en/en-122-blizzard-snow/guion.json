@@ -1,0 +1,25 @@
+{
+  "titulo": "Your dad was wrong: a blizzard is not about how much snow falls",
+  "fondo": "oscuro",
+  "receta": "El acusado equivocado",
+  "destinatario": "You send it to the friend who says 'it's only a few inches' and drives anyway, so they check the wind first",
+  "interaccion": {
+    "guardar": "Blizzard = 35 mph wind or gusts + visibility often under 1/4 mile + 3 hours",
+    "comentar": "Ever been in a whiteout? Yes or no?"
+  },
+  "fuentes": [
+    "https://forecast.weather.gov/glossary.php?word=blizzard",
+    "https://www.weather.gov/safety/winter-snow",
+    "https://abc7news.com/post/blizzard-warning-lake-tahoe-area-could-see-10-feet-snow-forecasters-warn-new-years-travel/20201185/"
+  ],
+  "frases": [
+    {"texto": "Your dad says no deep snow means no blizzard. That can strand you.", "estilo": "Direct and punchy, a warning with a half smile."},
+    {"texto": "Watch the ground. Strong wind can lift old snow right up to your windshield.", "estilo": "Curious, vivid, building."},
+    {"texto": "Suddenly the road disappears, and not one new flake has to fall.", "estilo": "Surprised, with a clear pause before the end."},
+    {"texto": "The Weather Service looks for wind or frequent gusts of thirty-five miles an hour,", "estilo": "Clear and confident."},
+    {"texto": "visibility often under a quarter mile, for three hours or more. Inches aren't on the list.", "estilo": "Crisp, counting them off, dry finish."},
+    {"texto": "Heads up: this week's Sierra blizzard warnings also mean huge snow. Stay off those roads.", "estilo": "Serious and caring, not dramatic."},
+    {"texto": "Ever been in a whiteout? Yes or no?", "estilo": "Friendly, inviting an answer."},
+    {"texto": "Send this to the friend who says it's only a few inches.", "estilo": "Playful and warm."}
+  ]
+}
