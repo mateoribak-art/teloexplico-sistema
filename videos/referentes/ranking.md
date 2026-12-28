@@ -1,5 +1,5 @@
 # Reels de la competencia que le ganaron a su propia mediana
-Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
+Actualizado 2026-12-28. Hoja de cuadros = `hoja`.
 
 - **3203.7x** @proyecto_atom (122888 seg.) · 613512 ♥ · 64 s · 2026-11-18 · https://www.instagram.com/reel/Df5UV_Xj82M/
   hoja: `videos/referentes/proyecto_atom/18134970514744430_hoja.jpg`
@@ -115,6 +115,9 @@ Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
 - **32.2x** @porquetuperro (35783 seg.) · 167598 ♥ · ? s · 2026-10-21 · https://www.instagram.com/reel/Dewi37dsneI/
   hoja: `videos/referentes/porquetuperro/18012679325992671_hoja.jpg`
   caption: Tu perro no tira de la correa por terco ni por mandar: tira porque cada vez que tira, tú avanzas.  Para él vamos lentísimos y lo bueno está siempre delante, así que tirar le funciona y lo repite.  Pru
+- **31.4x** @proyecto_atom (158739 seg.) · 4256 ♥ · 58 s · 2026-12-23 · https://www.instagram.com/reel/DhSlFFgzkc7/
+  hoja: `videos/referentes/proyecto_atom/17996450417858958_hoja.jpg`
+  caption: Si mides menos de 1,63, Papá Noel te necesita en su taller: este año probó con gente alta y duró diez minutos.  Cómo se salva la Navidad: con los bajitos, que caben en todo. Y el jefe guarda un secret
 - **30.2x** @centro_nativo (18550 seg.) · 26876 ♥ · 35 s · 2026-11-14 · https://www.instagram.com/reel/DftRLNGNxWO/
   hoja: `videos/referentes/centro_nativo/18117350426143326_hoja.jpg`
   caption: Este árbol argentino fabrica su propio algodón 🌸  Cuando el fruto del palo borracho se abre, suelta el kapok: una fibra hueca, 80 % aire y 6 veces más liviana que el algodón. Por eso se usó para salva
@@ -124,6 +127,9 @@ Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
 - **28.9x** @centro_nativo (18550 seg.) · 25727 ♥ · 36 s · 2026-11-13 · https://www.instagram.com/reel/Dfrp9FdKbUK/
   hoja: `videos/referentes/centro_nativo/18014050827000089_hoja.jpg`
   caption: Si un picaflor visita tu jardín, para los guaraníes significa algo hermoso 🕊️ El picaflor común pesa 4 gramos, aletea hasta 50 veces por segundo, vuela hacia atrás y hace su nido con tela de araña. Pa
+- **28.8x** @centro_nativo (20267 seg.) · 9293 ♥ · ? s · 2026-11-30 · https://www.instagram.com/reel/DgXs8Aoq0bX/
+  hoja: `videos/referentes/centro_nativo/18115893323589452_hoja.jpg`
+  caption: solo uno es de acá!!!!🫡  Vive en las orillas de ríos y arroyos, desde el nivel del mar hasta los 2.900 m. De su madera también salen fósforos, remos y mates.  📍 Dónde verlo: en la Reserva Ecológica Co
 - **26.0x** @ense_de_ciencia (1785589 seg.) · 6774 ♥ · 31 s · 2026-12-07 · https://www.instagram.com/reel/DgoR0r1x1z-/
   hoja: `videos/referentes/ense_de_ciencia/18440835514197993_hoja.jpg`
   caption: Pintan de verde un riachuelo para descubrir por dónde viaja el agua bajo tierra y adónde llega.
@@ -145,6 +151,9 @@ Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
 - **18.0x** @posta.explica (71853 seg.) · 63024 ♥ · 88 s · 2026-11-04 · https://www.instagram.com/reel/DfVGuyOGQf_/
   hoja: `videos/referentes/posta.explica/18415312570091810_hoja.jpg`
   caption: Si alguna vez pasaste corriente con cables, casi seguro pusiste la última pinza en el lugar equivocado. 🔋  El orden: rojo en la batería muerta, rojo en la buena, negro en la buena. Y la última, la neg
+- **16.1x** @centro_nativo (20267 seg.) · 5204 ♥ · ? s · 2026-11-30 · https://www.instagram.com/reel/DgXoHvdKA-1/
+  hoja: `videos/referentes/centro_nativo/17956666773296697_hoja.jpg`
+  caption: … ¡no te asustes! 🐛🦋 Hojas mordidas = mariposas en camino.  Sus frutos naranjas los comen aves y mamíferos, que llevan sus semillas a otros lugares.   La FAUBA la recomienda como enredadera para jardi
 - **15.9x** @1action1reaction (205274 seg.) · 31974 ♥ · 93 s · 2026-10-13 · https://www.instagram.com/reel/Dec67I5knCK/
   hoja: `videos/referentes/1action1reaction/18105052493183084_hoja.jpg`
   caption: Los pingüinos se turnan para no congelarse.  En pleno invierno antártico, los pingüinos emperador pasan casi cuatro meses de pie, sin comer y con el huevo sobre las patas, a −40 °C y con vientos de má
@@ -154,30 +163,21 @@ Actualizado 2026-12-21. Hoja de cuadros = `hoja`.
 - **15.1x** @posta.explica (71853 seg.) · 52888 ♥ · 74 s · 2026-11-14 · https://www.instagram.com/reel/DfvLStDiJ6c/
   hoja: `videos/referentes/posta.explica/18127739776901383_hoja.jpg`
   caption: "¡Yo venía por la derecha!" Sí, pero estabas doblando. 🚗↪️  La Ley de Tránsito (art. 41) dice que se le cede el paso al que CRUZA desde la derecha. Y el inciso g, punto 3, es claro: pierde la priorida
+- **15.1x** @posta.explica (137776 seg.) · 27929 ♥ · 83 s · 2026-12-25 · https://www.instagram.com/reel/DhY9hgVpRq4/
+  hoja: `videos/referentes/posta.explica/18177620764407186_hoja.jpg`
+  caption: Parte 4 🏍️ Te pasa una moto en la ruta y estira la pierna. No se le acalambró: te está diciendo "gracias". La mano derecha no la puede soltar porque ahí tiene el acelerador.  Las otras 4 señas que tod
 - **14.8x** @posta.explica (75607 seg.) · 51957 ♥ · 67 s · 2026-10-30 · https://www.instagram.com/reel/DfIpd6uOxkk/
   hoja: `videos/referentes/posta.explica/18135421504673944_hoja.jpg`
   caption: Frenás justo en la cámara, pasás a 80 y después volvés a acelerar. Hay un radar al que ese truco no le sirve: no te mide en un punto, te mide el reloj. ⏱️  Son dos cámaras separadas por varios kilómet
+- **14.1x** @lohabiasoido (19296 seg.) · 9802 ♥ · ? s · 2026-12-03 · https://www.instagram.com/reel/DgfM1DYMu48/
+  hoja: `videos/referentes/lohabiasoido/17918767245490309_hoja.jpg`
+  caption: En Argentina decimos "no hay tu tía" cuando algo no tiene remedio… pero tu tía no tiene nada que ver 👵 La frase viene de un ungüento para los ojos que se llamaba "atutía" 🧪 ¿Lo habías oído? Si querés 
 - **14.0x** @posta.explica (36353 seg.) · 44594 ♥ · 80 s · 2026-10-15 · https://www.instagram.com/reel/DehMjliCo4o/
   hoja: `videos/referentes/posta.explica/18179149906442733_hoja.jpg`
   caption: El vivo que se mete al final de la fila tiene razón. 🚗  Cuando se cierra un carril, usar los dos hasta el final y entrar de a uno (el famoso cierre en cremallera) puede achicar la fila hasta un 40%. L
+- **13.8x** @centro_nativo (20267 seg.) · 4467 ♥ · 39 s · 2026-11-30 · https://www.instagram.com/reel/DgXor_cqI7W/
+  hoja: `videos/referentes/centro_nativo/17892017409688319_hoja.jpg`
+  caption: El chañar tiene corteza verdosa que se cae en placas, y sus raíces tienen yemas: de ellas brotan chañares nuevos y así forma isletas.  El arrope de chañar lo consumen sobre todo comunidades wichí. ¿Lo
 - **13.4x** @1bit1pixel (326597 seg.) · 157080 ♥ · 134 s · 2026-10-10 · https://www.instagram.com/reel/DeVNQOVjIez/
   hoja: `videos/referentes/1bit1pixel/18090138710290240_hoja.jpg`
   caption: Un granjero tiene que cruzar un río con un zorro, una gallina y un costal de maíz, pero en su barca solo cabe una cosa. ¿Cómo lo hace?  Si el zorro se queda solo con la gallina, se la come. Si la gall
-- **13.3x** @1action1reaction (205448 seg.) · 46629 ♥ · 103 s · 2026-10-08 · https://www.instagram.com/reel/DeP3Qn2FKDc/
-  hoja: `videos/referentes/1action1reaction/17870472105647587_hoja.jpg`
-  caption: Esta hormiga cierra la boca a 230 km/h… y sale volando 🐜.  La hormiga de mandíbula trampa abre las mandíbulas 180° y las cierra en 0,13 milésimas de segundo, hasta a 230 km/h.  Lo hace como una balles
-- **13.2x** @lohabiasoido (17251 seg.) · 8086 ♥ · 39 s · 2026-12-03 · https://www.instagram.com/reel/DgfM1DYMu48/
-  hoja: `videos/referentes/lohabiasoido/17918767245490309_hoja.jpg`
-  caption: En Argentina decimos "no hay tu tía" cuando algo no tiene remedio… pero tu tía no tiene nada que ver 👵 La frase viene de un ungüento para los ojos que se llamaba "atutía" 🧪 ¿Lo habías oído? Si querés 
-- **11.8x** @lohabiasoido (17251 seg.) · 7252 ♥ · 34 s · 2026-11-22 · https://www.instagram.com/reel/DgD1YFNDbRQ/
-  hoja: `videos/referentes/lohabiasoido/18120718768984298_hoja.jpg`
-  caption: ¿Alguna vez quedaste en Pampa y la vía? 🚆 Es un lugar real de Buenos Aires… y llegar ahí era lo peor que te podía pasar después de las carreras 🐎💸 ¿Lo habías oído? Dejanos en los comentarios qué frase
-- **11.4x** @centro_nativo (19722 seg.) · 5029 ♥ · ? s · 2026-11-30 · https://www.instagram.com/reel/DgXoHvdKA-1/
-  hoja: `videos/referentes/centro_nativo/17956666773296697_hoja.jpg`
-  caption: … ¡no te asustes! 🐛🦋 Hojas mordidas = mariposas en camino.  Sus frutos naranjas los comen aves y mamíferos, que llevan sus semillas a otros lugares.   La FAUBA la recomienda como enredadera para jardi
-- **11.1x** @la_ciencia_dice (6406110 seg.) · 382132 ♥ · ? s · 2026-10-29 · https://www.instagram.com/reel/DfD0BpUtFNv/
-  hoja: `videos/referentes/la_ciencia_dice/17980057028923057_hoja.jpg`
-  caption: Vista desde adentro, la Amazonia es apenas un río que serpentea entre los árboles. Pero basta con alejarse un poco para entender que cada rincón es solo un fragmento de algo que no entra en la mirada,
-- **10.9x** @centro_nativo (19722 seg.) · 4777 ♥ · ? s · 2026-11-15 · https://www.instagram.com/reel/DfxxyvxqM21/
-  hoja: `videos/referentes/centro_nativo/18112554464270764_hoja.jpg`
-  caption: ¿Vivís en zona oeste? Estos árboles son nativos de tu región💛  Anacahuita, sen de campo, espinillo, espina de bañado y ombú: son las nativas que la Provincia eligió para plantar en la cuenca del río R
