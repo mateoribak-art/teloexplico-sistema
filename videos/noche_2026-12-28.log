@@ -6,3 +6,15 @@ Uso: 66 pasos · 172,556 tokens nuevos · 3,206,919 de caché · 29,053 escritos
 2026-12-28 09:15 Render de 142-hielo-de-la-bacha (sin Claude).
 2026-12-28 09:23 142-hielo-de-la-bacha: listo (render sin Claude)
 2026-12-28 09:23 Termina la producción (ok).
+2026-12-28 21:19 Arranca la producción (9 listos en la cola, meta 10).
+**Listo para render:** `143-el-calor-la-calor`, con el render y el control automáticos todavía pendientes. Dura 28,8 s de voz, algo menos que los 30 a 45 s de la guía, y el chequeo aprobó al segundo intento, tras sacar "vulgar". No pude abrir rae.es (error 403), así que conviene confirmar la entrada antes de que se publique: https://www.rae.es/dpd/calor.
+**Apartados e incompletos:** ninguno nuevo; no había rechazados por chequeo sin su intento de rescate.
+**Sin segundo video:** hay 9 listos y con este quedan 10 cuando termine el render.
+Uso: 75 pasos · 152,841 tokens nuevos · 2,896,639 de caché · 28,055 escritos · equivale a US$ 1.72 de API
+Permisos negados (3):
+  Bash: {"command": "for u in https://www.rae.es/dpd/calor https://dle.rae.es/calor; do echo \"== $u\"; curl -sL -m 30 -w '\\nHTTP %{http_code}\\n' \"$u\" | s
+  Bash: {"command": "python3 - <<'EOF'\nimport json\ndpd=\"RAE y ASALE, DPD, 'calor' (https://www.rae.es/dpd/calor; leído por extractos de buscador, la página
+  Bash: {"command": "python3 -I - <<'EOF'\nimport json\ndpd=\"RAE y ASALE, Diccionario panhispánico de dudas, 'calor' (https://www.rae.es/dpd/calor, por extra
+2026-12-28 21:28 Render de 143-el-calor-la-calor (sin Claude).
+2026-12-28 21:33 143-el-calor-la-calor: listo (render sin Claude)
+2026-12-28 21:33 Termina la producción (ok).
