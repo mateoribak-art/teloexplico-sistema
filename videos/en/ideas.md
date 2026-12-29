@@ -78,6 +78,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-028-turkey-sleepy] Does turkey make you sleepy? (tryptophan myth) — cerca de Thanksgiving
 
 ## Temas de EE. UU. — serie: casa (Home myths)
+- [usada → en-123-fireworks-dog] 106-perro-pirotecnia adaptado: New Year's Eve fireworks, bring the dog inside (Humane World, AVMA, ASPCA, VCA)
 - [usada → en-115-wrapping-paper-fire] Don't burn wrapping paper, boxes or the tree in the fireplace (CPSC, Fairfax County; Christmas morning; serie papa)
 - [usada → en-085-pre-rinse-dishes] Do you need to rinse dishes before the dishwasher? Scrape, don't rinse (Virginia Tech Extension, ENERGY STAR; own)
 - [usada → en-072-dryer-lint] Dryer lint filter: clean every load, vent once a year (USFA 34 % failure to clean; NFPA, CPSC)

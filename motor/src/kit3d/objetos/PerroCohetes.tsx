@@ -14,6 +14,9 @@ export type EstadoPerroCohetes = {
   tele: number; // 0..1 tele prendida con notas
   sol: number; // 0..1 sol del paseo
   paseo: number; // 0..1 el perro camina (saltito)
+  cerca?: number; // 0..1 cerco de tablas detrás del patio
+  izquierda?: boolean; // el perro mira hacia -x (quiere escapar)
+  chapa?: number; // 0..1 collar con chapita de identificación
 };
 
 const sp = (t: number) => Math.max(0.0001, t);
@@ -71,11 +74,25 @@ export const PerroCohetes: React.FC<{ e: EstadoPerroCohetes }> = ({ e }) => {
         <meshStandardMaterial color="#2a3a2f" roughness={0.95} />
       </mesh>
 
+      {/* cerco del fondo */}
+      {(e.cerca ?? 0) > 0.01 && (
+        <group position={[-3.4, 0, -1.4]} scale={[1, sp(e.cerca ?? 0), 1]}>
+          {Array.from({ length: 13 }).map((_, i) => (
+            <mesh key={i} position={[-3 + i * 0.5, 1.05, 0]} castShadow>
+              <boxGeometry args={[0.4, 2.1, 0.12]} />
+              <meshStandardMaterial color="#8a6a4a" roughness={0.9} />
+            </mesh>
+          ))}
+        </group>
+      )}
+
       {/* poste y cuerda */}
-      <mesh position={[-4.6, 0.9, 0.2]} castShadow>
-        <cylinderGeometry args={[0.1, 0.12, 1.8, 12]} />
-        <meshStandardMaterial color="#8a6a4a" roughness={0.9} />
-      </mesh>
+      {e.cerca === undefined && (
+        <mesh position={[-4.6, 0.9, 0.2]} castShadow>
+          <cylinderGeometry args={[0.1, 0.12, 1.8, 12]} />
+          <meshStandardMaterial color="#8a6a4a" roughness={0.9} />
+        </mesh>
+      )}
       {e.atado > 0.01 && (
         <mesh position={[-4.6 + cuerdaLargo / 2, 1.35 - (1 - e.atado) * 0.3, 0.2]} rotation={[0, 0, -0.25]} scale={[sp(e.atado), 1, 1]}>
           <boxGeometry args={[cuerdaLargo, 0.05, 0.05]} />
@@ -175,7 +192,21 @@ export const PerroCohetes: React.FC<{ e: EstadoPerroCohetes }> = ({ e }) => {
       )}
 
       {/* perro de costado, mira a +x */}
-      <group position={[dx + temblor, saltito, 0.6]} scale={0.75}>
+      <group position={[dx + temblor, saltito, 0.6]} scale={[e.izquierda ? -0.75 : 0.75, 0.75, 0.75]}>
+        {(e.chapa ?? 0) > 0.01 && (
+          <group position={[0.8, 1.72, 0]}>
+            <mesh rotation={[0, Math.PI / 2, -0.5]}>
+              <torusGeometry args={[0.46, 0.09, 12, 40]} />
+              <meshStandardMaterial color="#e8453c" roughness={0.6} />
+            </mesh>
+            <group position={[0.2, -0.5, 0.52]} scale={sp(e.chapa ?? 0) * (1 + 0.08 * Math.sin(f / 5))}>
+              <mesh rotation={[Math.PI / 2, 0, 0]}>
+                <cylinderGeometry args={[0.26, 0.26, 0.08, 32]} />
+                <meshBasicMaterial color="#ffd23f" />
+              </mesh>
+            </group>
+          </group>
+        )}
         <Elipse p={[0, 1.55, 0]} s={[1.15, 0.6, 0.55]} c="#c9955a" />
         <Elipse p={[-0.2, 1.38, 0.38]} s={[0.7, 0.3, 0.25]} c="#f1dcb8" />
         <Pata x={-0.65} z={0.25} giro={Math.sin(f / 4) * 0.35 * e.paseo} />

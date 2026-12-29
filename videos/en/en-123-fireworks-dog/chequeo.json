@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Version final revisada (guion, caption, textos en pantalla y portada): las afirmaciones de salud y seguridad estan verificadas; no hay cifras sobre el tema, dudosas ni falsas. VCA ya figura en las fuentes y respalda las cortinas.",
+  "afirmaciones": [
+    {
+      "texto": "Leaving your dog in the backyard during the fireworks? You could lose them. (incluye titulo y primera linea del caption: bring them inside)",
+      "fuente": "AVMA https://www.avma.org/resources-tools/pet-owners/petcare/july-4-safety (leida via extracto de busqueda); AKC https://www.akc.org/expert-advice/health/how-to-keep-your-dog-calm-during-fireworks/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "All those booms can scare a dog so badly that they try to escape. / Caption: bolt or try to break out, even from indoors through a window screen.",
+      "fuente": "Humane World for Animals https://www.humaneworld.org/en/resources/fireworks-explosion-fear-animals",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Before it starts, bring them inside, somewhere quiet.",
+      "fuente": "Humane World; ASPCA https://www.aspca.org/news/fireworks-and-your-pet-tips-staying-safe ; Cornell https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/fireworks-fears-tips-protect-your-pets",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "With the curtains closed.",
+      "fuente": "VCA Animal Hospitals https://vcahospitals.com/know-your-pet/helping-dogs-with-severe-phobias-during-storms-and-fireworks ; Battersea https://www.battersea.org.uk/pet-advice/dog-advice/dogs-and-fireworks",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Turn on the TV or radio to soften the bangs.",
+      "fuente": "Humane World; Cornell; VCA",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Put their ID tag on, and check that the microchip has your current number. / Caption: microchip registered with your current contact info.",
+      "fuente": "Humane World; AVMA July 4 safety",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up, if they panic every single time, talk to your vet before the big night.",
+      "fuente": "Cornell Riney Canine Health Center; AKC; ASPCA",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Send this to the friend who says the dog will get used to it. (premisa implicita: no confiar en que se acostumbre solo)",
+      "fuente": "VCA Animal Hospitals (no ignorar el miedo; desensibilizacion gradual)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Sources: Humane World for Animals; AVMA; ASPCA; VCA Animal Hospitals.",
+      "fuente": "Las cuatro instituciones tienen guias sobre fuegos artificiales y mascotas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Pantalla y portada (Gancho3D, Chip, Cierre3D, portada): repiten en corto las mismas afirmaciones.",
+      "fuente": "Mismas fuentes de arriba",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuente3D: 'Humane World, VCA Animal Hospitals' (escape, adentro, cortinas, TV) y 'AVMA, ASPCA' (chapita, microchip, veterinario).",
+      "fuente": "AVMA cubre chapita y microchip (via extracto de busqueda); ASPCA cubre veterinario",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

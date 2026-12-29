@@ -1,0 +1,11 @@
+2026-12-29 08:48 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2026-12-29 08:48 Render de en-122-blizzard-snow (sin Claude).
+2026-12-29 09:05 en-122-blizzard-snow: listo (render sin Claude)
+Resumen:
+1. **Listo para render:** `en-123-fireworks-dog` (el perro en el patio durante los cohetes de Año Nuevo, vence el 31/12), con chequeo aprobado, tipos OK y cuadros revisados; falta que `producir.py` lo renderice y pase el control.
+2. **Apartados o incompletos:** ninguno nuevo; no hubo nada que rescatar porque `en-113` se apartó por vencido, no por el chequeo.
+3. **A tener en cuenta:** la voz gastó 4 pedidos de Gemini por una falla del alineador (resuelta con un relleno que `Video.tsx` descarta), y quedó un `guion_full.json` temporal en la carpeta del video que se puede borrar.
+Uso: 6 pasos · 4,725 tokens nuevos · 597,680 de caché · 2,071 escritos · equivale a US$ 2.23 de API
+2026-12-29 09:20 Render de en-123-fireworks-dog (sin Claude).
+2026-12-29 09:33 en-123-fireworks-dog: listo (render sin Claude)
+2026-12-29 09:33 Termina la producción (ok).

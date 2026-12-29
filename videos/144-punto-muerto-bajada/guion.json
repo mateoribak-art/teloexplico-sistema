@@ -1,0 +1,24 @@
+{
+  "titulo": "¿Bajar en punto muerto ahorra nafta?",
+  "fondo": "oscuro",
+  "receta": "10 (mito + zoom adentro) + 16 (mal en rojo, bien en verde)",
+  "pilar": "auto",
+  "interaccion": "guardar (regla para la bajada: cambio puesto y pie fuera del acelerador) + comentar (¿en tu familia alguien baja en punto muerto?)",
+  "destinatario": "se lo manda un hijo a su viejo, que baja las sierras en punto muerto, para decirle que no está ahorrando",
+  "regla_guardable": "En la bajada: cambio puesto y pie fuera del acelerador.",
+  "fuentes": [
+    "RAC (Reino Unido): What is coasting and is it legal?",
+    "The Highway Code (gov.uk), regla 122"
+  ],
+  "frases": [
+    {"texto": "Si bajás en punto muerto para ahorrar nafta, podés estar gastando más.", "estilo": "Directo y seguro, con intriga, voz normal."},
+    {"texto": "En punto muerto, las ruedas ya no arrastran al motor.", "estilo": "Explicativo, ágil."},
+    {"texto": "Y para no apagarse, el motor tiene que seguir tomando nafta.", "estilo": "Claro, remarcando nafta."},
+    {"texto": "Con un cambio puesto y el pie fuera del acelerador, las ruedas lo hacen girar.", "estilo": "Como revelando algo, con ritmo."},
+    {"texto": "Por eso muchos autos con inyección ahí cortan la nafta.", "estilo": "Seco y contundente, con media sonrisa."},
+    {"texto": "Ojo: además, sin el motor frenando, el auto se embala y los frenos trabajan más.", "estilo": "Serio, de advertencia."},
+    {"texto": "La regla para la bajada: cambio puesto y pie fuera del acelerador.", "estilo": "Claro y pausado, para anotar."},
+    {"texto": "¿En tu familia alguien baja en punto muerto?", "estilo": "Pregunta cómplice."},
+    {"texto": "Mandáselo al que baja las sierras así.", "estilo": "Cómplice, con humor."}
+  ]
+}

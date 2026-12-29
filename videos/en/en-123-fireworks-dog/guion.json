@@ -1,0 +1,28 @@
+{
+  "titulo": "Leaving your dog in the yard for the fireworks? You could lose them",
+  "fondo": "oscuro",
+  "receta": "Orden de pasos con una pieza prohibida",
+  "pilar": "mascotas",
+  "destinatario": "You send it to the friend who says the dog will get used to it and leaves them in the backyard on New Year's Eve, so they bring the dog inside",
+  "regla_guardable": "Before midnight: dog inside, curtains closed, TV or radio on, ID tag on, microchip info current",
+  "interaccion": {
+    "guardar": "Before midnight: inside, curtains closed, TV or radio on, ID tag on, microchip info current",
+    "comentar": "Fireworks: does your pet hide or chill?"
+  },
+  "fuentes": [
+    "https://www.humaneworld.org/en/resources/fireworks-explosion-fear-animals",
+    "https://www.avma.org/resources-tools/pet-owners/petcare/july-4-safety",
+    "https://www.aspca.org/news/fireworks-and-your-pet-tips-staying-safe",
+    "https://vcahospitals.com/know-your-pet/helping-dogs-with-severe-phobias-during-storms-and-fireworks"
+  ],
+  "frases": [
+    {"texto": "Leaving your dog in the backyard during the fireworks? You could lose them.", "estilo": "Direct and punchy, a warning with a half smile."},
+    {"texto": "All those booms can scare a dog so badly that they try to escape.", "estilo": "Curious, building, with a clear pause."},
+    {"texto": "So before it starts, bring them inside, somewhere quiet, with the curtains closed.", "estilo": "Clear and practical."},
+    {"texto": "Turn on the TV or radio to soften the bangs.", "estilo": "Friendly, easy tip."},
+    {"texto": "Put their ID tag on, and check that the microchip has your current number.", "estilo": "Crisp, counting it off."},
+    {"texto": "Heads up, if they panic every single time, talk to your vet before the big night.", "estilo": "Calm and caring, honest nuance."},
+    {"texto": "So when it gets loud, does your pet hide, or just chill?", "estilo": "Friendly, inviting an answer."},
+    {"texto": "Send this to the friend who says the dog will get used to it.", "estilo": "Playful and warm."}
+  ]
+}

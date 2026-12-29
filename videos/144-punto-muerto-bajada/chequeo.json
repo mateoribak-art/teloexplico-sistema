@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Las afirmaciones fácticas del título, las frases, la regla guardable y el caption están verificadas y llevan el matiz que corresponde ('podés', 'muchos autos con inyección', 'puede no pasar'). No hay afirmaciones probables, dudosas ni falsas. El título es una pregunta que el guion responde. Las preguntas de interacción y el pedido de envío no afirman hechos.",
+  "afirmaciones": [
+    {
+      "texto": "Título: ¿Bajar en punto muerto ahorra nafta? / Frase 1 y caption: si bajás en punto muerto para ahorrar nafta, podés estar gastando más.",
+      "fuente": "RAC (Reino Unido), https://www.rac.co.uk/drive/advice/driving-advice/what-is-coasting-and-is-it-legal : 'Coasting will not save you money'; según técnicos de Mercedes-Benz es probable que aumente el consumo.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 2 y caption: en punto muerto, las ruedas ya no arrastran al motor.",
+      "fuente": "The Highway Code, regla 122 (punto muerto o embrague pisado; se pierde el freno motor), https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 3 y caption: para no apagarse, el motor tiene que seguir tomando nafta.",
+      "fuente": "RAC: 'when coasting, engines require fuel to perform idling', https://www.rac.co.uk/drive/advice/driving-advice/what-is-coasting-and-is-it-legal",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 4: con un cambio puesto y el pie fuera del acelerador, las ruedas lo hacen girar.",
+      "fuente": "RAC y The Highway Code regla 122 (freno motor con cambio puesto); patentes de corte en retención, p. ej. US 4644922, https://patents.google.com/patent/US4644922A/enExample",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 5 y caption: por eso muchos autos con inyección ahí cortan la nafta.",
+      "fuente": "RAC: con inyección, el motor deja automáticamente de enviar combustible al inyector y sigue girando, https://www.rac.co.uk/drive/advice/driving-advice/what-is-coasting-and-is-it-legal ; patente US 4644922",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Frase 6 y caption: sin el motor frenando, el auto se embala y los frenos trabajan más.",
+      "fuente": "The Highway Code, regla 122 (la velocidad en bajada aumenta rápido y se pierde freno motor), https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158 ; RAC (los frenos trabajan mucho más y pueden recalentar)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: si tu auto es de carburador, el corte de nafta puede no pasar.",
+      "fuente": "Patentes de la oficina de patentes de EE. UU. sobre carburadores que siguen aportando combustible en desaceleración, p. ej. US 4366790, https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4366790 (consultada a través del resumen del buscador). El artículo del RAC no menciona carburadores.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Regla guardable, frase 7 y caption: en la bajada, cambio puesto y pie fuera del acelerador.",
+      "fuente": "RAC (quedarse en cambio al bajar ahorra combustible y conserva el freno motor), https://www.rac.co.uk/drive/advice/driving-advice/what-is-coasting-and-is-it-legal ; The Highway Code, regla 122",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: 'Fuentes: RAC (Reino Unido) y The Highway Code, regla 122.'",
+      "fuente": "Ambas páginas existen y se consultaron. La regla 122 respalda lo de seguridad y freno motor, no lo de consumo, que se apoya en el RAC.",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

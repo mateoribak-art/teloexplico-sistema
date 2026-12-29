@@ -43,7 +43,7 @@ Nada de esto está verificado: se investiga y chequea como siempre. Gancho con c
 - [ ] (serie: argentina) Mapa: cómo se le dice a la birome / al colectivo / a la frutilla según la provincia: elegir UNA palabra con variantes documentadas.
 - [ ] (serie: costumbres) ¿A qué hora se cena en Argentina comparado con el resto del mundo? Dato con fuente (encuestas de uso del tiempo, INDEC). Debate: "¿Vos a qué hora cenás?".
 - [ ] (serie: costumbres) Dichos argentinos que usás sin saber de dónde vienen: UNO por video ("ponerse las pilas", "estar en el horno", "la hora de los bifes"), origen solo si está documentado; si es leyenda, decirlo.
-- [ ] (serie: ciencia, pilar auto) "Bajar en punto muerto para ahorrar nafta te hace gastar más": en los autos con inyección, el freno motor corta la nafta. Fuente de fabricante o ente de eficiencia.
+- [x] (hecho: 144-punto-muerto-bajada, 29/12; RAC + Highway Code) (serie: ciencia, pilar auto) "Bajar en punto muerto para ahorrar nafta te hace gastar más": en los autos con inyección, el freno motor corta la nafta. Fuente de fabricante o ente de eficiencia.
 - [ ] (serie: ciencia, pilar auto) "Andar siempre en reserva te puede romper la bomba de nafta": verificar con fuente técnica seria; si no se confirma con fuente, descartar.
 - [ ] (serie: ciencia, pilar auto) "Nafta premium en un auto que no la pide: plata tirada". Manual del fabricante, ente de consumo.
 

@@ -4092,7 +4092,7 @@
  {
   "slug": "en-122-blizzard-snow",
   "tema": "A blizzard is not about how much snow falls (NWS: 35 mph, 1/4 mile, 3 hours; Sierra blizzard warnings this week)",
-  "estado": "render",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -4108,9 +4108,39 @@
     "estado": "render",
     "cuando": "2026-12-28T20:38",
     "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-29T09:05",
+    "motivo": "render sin Claude"
    }
   ],
   "prioridad": "actualidad",
   "creado": "2026-12-28T20:29"
+ },
+ {
+  "slug": "en-123-fireworks-dog",
+  "tema": "Home myths: don't leave the dog in the backyard for New Year's Eve fireworks (AVMA, Humane World; adapted from 106)",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2026-12-29T09:06",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2026-12-29T09:18",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-29T09:33",
+    "motivo": "render sin Claude"
+   }
+  ],
+  "prioridad": "actualidad",
+  "vence": "2026-12-31T23:59",
+  "creado": "2026-12-29T09:06"
  }
 ]
