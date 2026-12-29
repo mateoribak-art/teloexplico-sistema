@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-29T03:30",
+ "actualizado": "2026-12-29T03:58",
  "oficinas": [
   {
    "clave": "es",
    "usuario": "teloexplico.ar",
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
-   "seguidores": 1289,
-   "listos": 9,
-   "dias": 4.5,
+   "seguidores": 1287,
+   "listos": 10,
+   "dias": 5.0,
    "proximo": "100-ola-de-calor",
    "publicados": 126,
    "pausa": false,
@@ -103,18 +103,15 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2026-12-28T09:23",
-     "hace": "hace 18 h",
+     "cuando": "2026-12-29T01:03",
+     "hace": "hace 2 h",
      "detalle": [
-      "Uso: 66 pasos · 172,556 tokens nuevos · 3,206,919 de caché · 29,053 escritos · equivale a US$ 1.92 de API",
-      "2026-12-28 09:08 Arranca la producción (10 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
-      "**Listos:** ninguno nuevo en estado `listo`; `142-hielo-de-la-bacha` (fin de año) quedó en `render`, con chequeo aprobado, para el render y control automáticos; vence el 31/12.",
-      "**Apartados:** no aparté ninguno y no rescaté ninguno, porque 113, 116 y 133 ya usaron su intento y los demás no están apartados por chequeo.",
-      "**Incompletos:** ninguno; no hice un segundo video porque ya hay 10 listos, más el 142 en render.",
-      "Uso: 66 pasos · 172,556 tokens nuevos · 3,206,919 de caché · 29,053 escritos · equivale a US$ 1.92 de API",
-      "2026-12-28 09:15 Render de 142-hielo-de-la-bacha (sin Claude).",
-      "2026-12-28 09:23 142-hielo-de-la-bacha: listo (render sin Claude)",
-      "2026-12-28 09:23 Termina la producción (ok)."
+      "Uso: 22 pasos · 51,295 tokens nuevos · 343,209 de caché · 3,775 escritos · equivale a US$ 0.28 de API",
+      "2026-12-29 01:02 Hay 10 videos listos (meta 10): no hace falta producir ahora.",
+      "2026-12-29 01:02 Arranca el carrusel (1 listos, meta 2).",
+      "`perro-pirotecnia`: quedó **listo**, con 9 placas y el control aprobado (sale de `106-perro-pirotecnia`, pensado para Año Nuevo).",
+      "Uso: 22 pasos · 51,295 tokens nuevos · 343,209 de caché · 3,775 escritos · equivale a US$ 0.28 de API",
+      "2026-12-29 01:03 Termina el carrusel (ok; quedan 2 listos)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -214,17 +211,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-28T19:33",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-28T21:33",
+     "hace": "hace 6 h",
      "detalle": [
-      "135-corcho-sidra: aprobado — Las afirmaciones de seguridad y las cifras tienen respaldo de la American Academy of Ophthalmology (AAO) y están formuladas con el alcance q",
       "136-vitel-tone: aprobado — No hay afirmaciones falsas ni datos de salud, seguridad o plata. Los puntos menos firmes (por qué se come en Navidad y las recetas sin mayon",
       "137-sobras-nochebuena: aprobado — Segundo chequeo: se corrigió la excepción de 1 hora con calor y se pasó a 3 días (hasta el domingo). Todas las afirmaciones están verificada",
       "138-uvas-doce-chicos: aprobado — Las afirmaciones de seguridad están respaldadas por HSE (Irlanda), NHS (Reino Unido) y/o Lumsden y Cooper, Archives of Disease in Childhood ",
       "139-cambio-de-regalo: aprobado — Segundo chequeo de guion.json y caption.txt: las afirmaciones fácticas están verificadas y con su matiz. Se corrigieron la frase de CABA (co",
       "140-estrellita-mil-grados: aprobado — Todas las afirmaciones de salud y seguridad del título, las frases, la regla guardable y el caption se verificaron abriendo las fuentes. No ",
       "141-cabalas-lentejas-valija: aprobado — No hay afirmaciones falsas ni dudosas, ni cifras. La costumbre y lo que se le atribuye tienen fuente; el origen romano es probable (sin fuen",
-      "142-hielo-de-la-bacha: aprobado — Ninguna afirmación dudosa ni falsa. Las de salud y seguridad tienen respaldo, sin cifras en juego, y el posible daño se presenta como posibi"
+      "142-hielo-de-la-bacha: aprobado — Ninguna afirmación dudosa ni falsa. Las de salud y seguridad tienen respaldo, sin cifras en juego, y el posible daño se presenta como posibi",
+      "143-el-calor-la-calor: aprobado — Segundo chequeo: el texto ya no usa el calificativo 'vulgar' y todas las afirmaciones del guion y del caption están respaldadas por la RAE, "
      ],
      "tareas": [],
      "arreglo": null,
@@ -247,8 +244,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-28T19:33",
-     "hace": "hace 7 h",
+     "cuando": "2026-12-28T21:33",
+     "hace": "hace 6 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -270,14 +267,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-28 19:33.",
-     "cuando": "2026-12-28T19:33",
-     "hace": "hace 7 h",
+     "resumen": "Último video terminado: 2026-12-28 21:33.",
+     "cuando": "2026-12-28T21:33",
+     "hace": "hace 6 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "737705a1926b"
+     "firma": "9f4deddd960e"
     },
     {
      "id": "control",
@@ -294,14 +291,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "9 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-28T19:33",
-     "hace": "hace 7 h",
+     "resumen": "10 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-28T21:33",
+     "hace": "hace 6 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "91a3e95b574b"
+     "firma": "a323c0fd04b1"
     },
     {
      "id": "publicador",
@@ -320,7 +317,7 @@
      "estado": "ok",
      "resumen": "Último: 124-medialuna-manteca.",
      "cuando": "2026-12-28T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "28/12 12:33 115-seis-siete publicado: https://www.instagram.com/reel/Dhf1TYYB1-Y/",
       "28/12 12:34 115-seis-siete publicado en Facebook: https://www.facebook.com/reel/1139666605740683/",
@@ -357,7 +354,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-28T19:35",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "27/12 19:37 101-domingos-con-tu-viejo https://youtube.com/shorts/0UnzRDcnxVs | privacidad: public",
       "27/12 19:37 101-domingos-con-tu-viejo paquete para TikTok/YouTube enviado",
@@ -388,19 +385,19 @@
      },
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-27T22:45",
-     "hace": "hace 28 h",
+     "cuando": "2026-12-29T01:03",
+     "hace": "hace 2 h",
      "detalle": [
-      "2026-12-25 22:55 sandia-vino: listo control OK",
-      "2026-12-25 22:55 sandia-vino: listo control OK",
       "2026-12-26 19:37 pochoclo-pororo: publicado https://www.instagram.com/p/DhbcSqsDk57/",
       "2026-12-26 22:03 aire-en-17: listo control OK",
       "2026-12-27 19:43 sandia-vino: publicado https://www.instagram.com/p/DheByhZGk43/",
-      "2026-12-27 22:45 perro-siete-anios: listo control OK"
+      "2026-12-27 22:45 perro-siete-anios: listo control OK",
+      "2026-12-28 23:08 aire-en-17: publicado https://www.instagram.com/p/Dhg9_cdAZLu/",
+      "2026-12-29 01:03 perro-pirotecnia: listo control OK"
      ],
      "tareas": [
-      "aire-en-17",
-      "perro-siete-anios"
+      "perro-siete-anios",
+      "perro-pirotecnia"
      ],
      "arreglo": null,
      "solo": false,
@@ -460,25 +457,25 @@
       }
      },
      "estado": "ok",
-     "resumen": "28/12: 1289 seguidores",
-     "cuando": "2026-12-28T03:05",
-     "hace": "hace 24 h",
+     "resumen": "29/12: 1287 seguidores",
+     "cuando": "2026-12-29T03:57",
+     "hace": "hace 1 min",
      "detalle": [
-      "25/12: 1292 seguidores",
       "26/12: 1290 seguidores",
       "27/12: 1291 seguidores",
-      "28/12: 1289 seguidores"
+      "28/12: 1289 seguidores",
+      "29/12: 1287 seguidores"
      ],
      "tareas": [
-      "001-heladera: 167.591 vistas · 7712 enviados · 3626 ♥",
-      "026-mediodia-hora-corrida: 161.712 vistas · 509 enviados · 2934 ♥",
-      "059-pibe-chango-guri: 88.829 vistas · 527 enviados · 5936 ♥",
-      "007-bts-13-anios: 30.922 vistas · 623 enviados · 3143 ♥",
+      "001-heladera: 167.599 vistas · 7712 enviados · 3626 ♥",
+      "026-mediodia-hora-corrida: 161.714 vistas · 509 enviados · 2934 ♥",
+      "059-pibe-chango-guri: 88.957 vistas · 528 enviados · 5939 ♥",
+      "007-bts-13-anios: 30.924 vistas · 623 enviados · 3143 ♥",
       "006-army-bomb: 8.744 vistas · 55 enviados · 580 ♥"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "dfae37921752"
+     "firma": "ae1ea6d5f87f"
     },
     {
      "id": "vigilante",
@@ -495,7 +492,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-29T03:30",
+     "cuando": "2026-12-29T03:58",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -637,7 +634,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-28T09:42",
-     "hace": "hace 17 h",
+     "hace": "hace 18 h",
      "detalle": [
       "Uso: 58 pasos · 180,321 tokens nuevos · 3,669,937 de caché · 25,047 escritos · equivale a US$ 1.70 de API",
       "2026-12-28 09:23 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -677,7 +674,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar (~18:30 NY): TEMA ELEGIDO = avisos de ventisca en la Sierra (29/12 al 2/1, ABC7) y nor'easter en el Este: una ventisca no se define por",
      "cuando": "2026-12-28T20:38",
-     "hace": "hace 6 h",
+     "hace": "hace 7 h",
      "detalle": [
       "27/12 00:00 Segunda pasada del radar (~13:35 NY): TEMA ELEGIDO = Año Nuevo y la estrellita (sparkler) que se le da a un chico: arde a unos 2,000 F (CPSC; serie Your dad was wrong, adaptado de 140-estrellita-mil-grados). Fecha cercana, con regla para guardar y pregunta de sí o no. Descartados: tormenta del Este del lunes (ya cubierta con en-118); Cuba y política; accidentes de Georgia (víctimas). Slug: en-120-sparkler-heat.",
       "28/12 00:00 Pasada del radar (~07:30 NY): TEMA ELEGIDO = la comida de la suerte del 1 de enero, porotos carita contra cerdo y chucrut (debate regional de una palabra, con lista para guardar; Food Network, NC State Extension, Billy Penn, Visit PA). Fecha cercana. Descartados: nor'easter y demoras de vuelos (ya cubiertos con en-118 y en-110). Slug: en-121-lucky-new-year.",
@@ -724,7 +721,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2026-12-28T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "en-115-wrapping-paper-fire: aprobado — Todas las afirmaciones de seguridad (frases, caption y textos en pantalla) están verificadas con fuentes oficiales de EE. UU. (CPSC 611 y Fa",
       "en-116-gift-returns: aprobado — Se corrigió la frase 2 del guion ('there's usually a deadline'), que ahora coincide con la fuente. Los dos textos en pantalla finales tambié",
@@ -757,7 +754,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2026-12-28T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -781,7 +778,7 @@
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
      "cuando": "2026-12-28T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [
       "en-122-blizzard-snow"
@@ -807,7 +804,7 @@
      "estado": "ok",
      "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
      "cuando": "2026-12-28T19:36",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -831,7 +828,7 @@
      "estado": "ok",
      "resumen": "Último: en-120-sparkler-heat.",
      "cuando": "2026-12-28T19:37",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "27/12 19:39 en-118-noreaster-name en la bandeja de TikTok",
       "27/12 19:39 en-118-noreaster-name paquete para TikTok/YouTube enviado",
@@ -868,7 +865,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2026-12-28T19:37",
-     "hace": "hace 7 h",
+     "hace": "hace 8 h",
      "detalle": [
       "27/12 12:35 en-117-champagne-cork en la bandeja de TikTok",
       "27/12 12:35 en-117-champagne-cork paquete para TikTok/YouTube enviado",
@@ -936,14 +933,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "28/12: 8 seguidores",
-     "cuando": "2026-12-28T03:06",
-     "hace": "hace 24 h",
+     "resumen": "29/12: 8 seguidores",
+     "cuando": "2026-12-29T03:58",
+     "hace": "recién",
      "detalle": [
-      "25/12: 7 seguidores",
       "26/12: 7 seguidores",
       "27/12: 7 seguidores",
-      "28/12: 8 seguidores"
+      "28/12: 8 seguidores",
+      "29/12: 8 seguidores"
      ],
      "tareas": [
       "en-001-phone-rice: 4.146 vistas · 22 enviados · 51 ♥",
@@ -954,7 +951,7 @@
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "40043aa24ac3"
+     "firma": "d7080403b0e0"
     },
     {
      "id": "vigilante",
@@ -971,7 +968,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-29T03:30",
+     "cuando": "2026-12-29T03:58",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
