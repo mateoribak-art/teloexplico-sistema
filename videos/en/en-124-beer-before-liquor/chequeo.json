@@ -1,0 +1,90 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas del guion y del caption están verificadas y las cifras coinciden con las fuentes. Ninguna es probable, dudosa ni falsa. El ensayo probó solo lager y vino blanco (no licor): la extensión a 'beer before liquor' la respalda NIAAA y el caption lo aclara.",
+  "afirmaciones": [
+    {
+      "texto": "Guion 1: Trust Dad's beer before liquor rule, and New Year's Day could still wreck you.",
+      "fuente": "NIAAA, Hangovers (el orden de las bebidas es un mito): https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 2: Scientists gave one group beer first, then wine. Another group got the reverse.",
+      "fuente": "Köchling et al., Am J Clin Nutr 2019;109(2):345-352 (texto completo en Europe PMC, PMC6410559): https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6410559/fullTextXML ; University of Cambridge: https://www.cam.ac.uk/research/news/wine-before-beer-or-beer-before-wine-either-way-youll-be-hungover-study-finds",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 3: A week later, they all came back and switched.",
+      "fuente": "Köchling et al. 2019 (dos días separados por al menos una semana; el grupo control cambió de bebida) y University of Cambridge (una semana después): https://www.cam.ac.uk/research/news/wine-before-beer-or-beer-before-wine-either-way-youll-be-hungover-study-finds",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 4: Their hangovers? No meaningful difference.",
+      "fuente": "Köchling et al. 2019: ni el tipo ni el orden afectaron significativamente la intensidad (P > 0,05): https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30753321&resultType=core&format=json",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 5: So your dad was wrong. The order won't save you.",
+      "fuente": "NIAAA, Hangovers (incluye 'beer before liquor, never sicker' como mito): https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 6: What counts is how much you drink. More alcohol, worse hangover.",
+      "fuente": "NIAAA, Hangovers ('In general, the more alcohol a person drinks, the worse the hangover will be'): https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers . Es una simplificación de una regla general; NIAAA también menciona otros factores como los congéneres.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Guion 7: Heads up: no order makes you safe to drive. Get a ride.",
+      "fuente": "CDC, Impaired Driving (cualquier consumo de alcohol deteriora la capacidad de manejar; planear otra forma de volver): https://www.cdc.gov/impaired-driving/about/index.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Beer before liquor, never been sicker? Your dad was wrong. The order won't save you from a hangover.",
+      "fuente": "NIAAA, Hangovers: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: In a 2019 study, 90 adults drank beer and wine in different orders (or just one of them), then came back a week later and switched.",
+      "fuente": "Köchling et al., Am J Clin Nutr 2019 (90 completaron: 31, 31 y control): https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6410559/fullTextXML ; University of Cambridge: https://www.cam.ac.uk/research/news/wine-before-beer-or-beer-before-wine-either-way-youll-be-hungover-study-finds",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Drinking order made no meaningful difference to their hangovers (University of Cambridge, American Journal of Clinical Nutrition).",
+      "fuente": "University of Cambridge: https://www.cam.ac.uk/research/news/wine-before-beer-or-beer-before-wine-either-way-youll-be-hungover-study-finds ; Am J Clin Nutr, DOI 10.1093/ajcn/nqy309",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: Save this: the order won't save you. What counts is how much you drink.",
+      "fuente": "NIAAA, Hangovers: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: the study tested lager and white wine, not hard liquor.",
+      "fuente": "Köchling et al. 2019 (Pilsner lager 5% y vino blanco 11,1%; sin destilados): https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6410559/fullTextXML",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: The National Institute on Alcohol Abuse and Alcoholism lists 'beer before liquor' as a myth: more alcohol means a worse hangover.",
+      "fuente": "NIAAA, Hangovers: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Caption: And no order makes you safe to drive.",
+      "fuente": "CDC, Impaired Driving: https://www.cdc.gov/impaired-driving/about/index.html",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

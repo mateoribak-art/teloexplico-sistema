@@ -356,3 +356,13 @@ Uso: 65 pasos · 117,460 tokens nuevos · 2,170,859 de caché · 21,978 escritos
 Permisos negados (1):
   Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-122-blizzard-snow; ls -la; cat guion.json caption.txt; cat fuen
 2026-12-28 20:38 Termina el radar (ok).
+2026-12-29 18:21 Arranca el radar.
+Produje `en-124-beer-before-liquor` (Año Nuevo, "Your dad was wrong" #16: el orden en que tomás no cambia la resaca). Tiene el chequeo aprobado, voz de 32,8 s y quedó en `render` para que lo termine `producir.py`; conviene publicarlo antes del 31/12.
+
+Fuentes: [Universidad de Cambridge](https://www.cam.ac.uk/research/news/wine-before-beer-or-beer-before-wine-either-way-youll-be-hungover-study-finds), [NIAAA](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers).
+
+**Decisión:** hubo tema y se produjo `en-124-beer-before-liquor`; falta solo el render y el control.
+Uso: 64 pasos · 117,084 tokens nuevos · 1,994,057 de caché · 21,916 escritos · equivale a US$ 1.16 de API
+Permisos negados (1):
+  Bash: {"command": "./herramientas/tlx cola estado en-124-beer-before-liquor render \"escenas 3D listas; Año Nuevo, publicar antes del 31/12\""}
+2026-12-29 18:27 Termina el radar (ok).

@@ -1,0 +1,25 @@
+{
+  "titulo": "Brindaste anoche: hoy podés seguir con alcohol en la sangre",
+  "fondo": "oscuro",
+  "receta": "6 (el que lo hace mal) + 22 (fecha: fin de año)",
+  "pilar": "salud_simple",
+  "destinatario": "se lo manda una persona a su hermano, el que se toma un café y sale a manejar, para decirle que el café no le saca el alcohol",
+  "regla_guardable": "Antes de brindar, definí quién maneja esa noche y a la mañana siguiente: el alcohol solo baja con tiempo",
+  "interaccion": "guardar (definir antes de brindar quién maneja hoy y mañana) + comentar (¿Quién maneja en tu grupo: se sortea o siempre el mismo?)",
+  "fuentes": [
+    "Drinkaware (Reino Unido): se puede seguir con alcohol después de dormir; café y ducha fría no lo eliminan; en promedio una unidad por hora, varía según la persona",
+    "NIAAA (Estados Unidos), The truth about holiday spirits: no hay cura rápida, solo el tiempo",
+    "Ley 27.714 (2023): límite cero de alcohol para conducir en rutas nacionales"
+  ],
+  "frases": [
+    {"texto": "Si anoche brindaste, hoy podés manejar con alcohol en la sangre sin notarlo.", "estilo": "Directo y con energía, como avisándole a un amigo."},
+    {"texto": "Lo que tomaste pasa a la sangre y el cuerpo lo elimina de a poco.", "estilo": "Claro, explicando."},
+    {"texto": "Una sola lata grande de cerveza lleva, en promedio, más de dos horas.", "estilo": "Seco, dato."},
+    {"texto": "¿Dormiste? Sirve el tiempo que pasó, pero dormir no lo acelera.", "estilo": "Con ritmo."},
+    {"texto": "El café y la ducha fría te despiertan, pero el alcohol sigue ahí.", "estilo": "Contundente."},
+    {"texto": "Y en las rutas nacionales, el límite es cero.", "estilo": "Firme."},
+    {"texto": "La regla: antes de brindar, definan quién maneja hoy y mañana.", "estilo": "Claro y pausado, para anotar."},
+    {"texto": "¿En tu grupo quién maneja: se sortea o siempre el mismo?", "estilo": "Cómplice, preguntando."},
+    {"texto": "Mandáselo al que dice: me tomo un café y arranco.", "estilo": "Cómplice, con humor."}
+  ]
+}
