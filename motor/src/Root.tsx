@@ -104,6 +104,7 @@ import { DURACION as DUR_142, FPS as FPS_142, Hielo3D, Portada142 } from "./vide
 import { DURACION as DUR_143, FPS as FPS_143, ElCalor3D, Portada143 } from "./videos/143-el-calor-la-calor/Video";
 import { DURACION as DUR_144, FPS as FPS_144, PuntoMuerto3D, Portada144 } from "./videos/144-punto-muerto-bajada/Video";
 import { DURACION as DUR_145, FPS as FPS_145, Manejar3D, Portada145 } from "./videos/145-manejar-dia-despues/Video";
+import { DURACION as DUR_146, FPS as FPS_146, AnoNuevoAfuera146, Portada146 } from "./videos/146-ano-nuevo-afuera/Video";
 import { DURACION as DUR_123, FPS as FPS_123,HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -424,6 +425,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p144-punto-muerto-bajada" component={Portada144} width={ANCHO} height={ALTO} />
         <Composition id="h145-manejar-dia-despues" component={Manejar3D} durationInFrames={DUR_145} fps={FPS_145} width={ANCHO} height={ALTO} />
         <Still id="p145-manejar-dia-despues" component={Portada145} width={ANCHO} height={ALTO} />
+        <Composition id="h146-ano-nuevo-afuera" component={AnoNuevoAfuera146} durationInFrames={DUR_146} fps={FPS_146} width={ANCHO} height={ALTO} />
+        <Still id="p146-ano-nuevo-afuera" component={Portada146} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
