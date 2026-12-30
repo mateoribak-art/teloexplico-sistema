@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1287,
-   "listos": 10,
-   "dias": 5.0,
+   "listos": 9,
+   "dias": 4.5,
    "proximo": "100-ola-de-calor",
-   "publicados": 127,
+   "publicados": 128,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "139-cambio-de-regalo",
+     "link": "https://www.instagram.com/reel/DhjKHIAqfkZ/",
+     "cuando": "2026-12-29T22:32"
+    },
     {
      "slug": "131-mango-gamba-luca-palo",
      "link": "https://www.instagram.com/reel/DhiamaYv-sJ/",
@@ -35,14 +40,16 @@
      "slug": "101-domingos-con-tu-viejo",
      "link": "https://www.instagram.com/reel/DheA0xJTOph/",
      "cuando": "2026-12-27T22:35"
-    },
-    {
-     "slug": "098-feriados-se-mueven",
-     "link": "https://www.instagram.com/reel/DhdQaD0NHeG/",
-     "cuando": "2026-12-27T15:32"
     }
    ],
    "linea": [
+    {
+     "slug": "145-manejar-dia-despues",
+     "tema": "Brindaste anoche y hoy manejás: dormir, ducha y café no bajan el alcohol; el cuerpo lo elimina a su ritmo",
+     "estado": "render",
+     "cuando": "2026-12-29T18:20",
+     "motivo": "escenas 3D listas"
+    },
     {
      "slug": "100-ola-de-calor",
      "tema": "¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)",
@@ -72,18 +79,18 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "134-verano-no-arranca-pico",
-     "tema": "Hoy empieza el verano: por qué el día más largo del año no es el más caluroso (inercia térmica)",
-     "estado": "publicado",
-     "cuando": "2026-12-22T12:33",
-     "motivo": "https://www.instagram.com/reel/DhQYgzNTzy5/"
-    },
-    {
      "slug": "138-uvas-doce-chicos",
      "tema": "Las 12 uvas de Año Nuevo con chicos: cortadas en cuatro a lo largo, sentados y mirándolos (NHS, HSE)",
      "estado": "publicado",
      "cuando": "2026-12-26T19:33",
      "motivo": "https://www.instagram.com/reel/DhbbuRrxYtL/"
+    },
+    {
+     "slug": "139-cambio-de-regalo",
+     "tema": "¿Están obligados a cambiarte el regalo de Navidad? Ley nacional, CABA 30 días, internet 10 días, falla 6 meses",
+     "estado": "publicado",
+     "cuando": "2026-12-29T19:33",
+     "motivo": "https://www.instagram.com/reel/DhjKHIAqfkZ/"
     }
    ],
    "empleados": [
@@ -116,7 +123,9 @@
       "2026-12-29 08:48 144-punto-muerto-bajada: listo (render sin Claude)",
       "2026-12-29 08:48 Termina la producción (ok)."
      ],
-     "tareas": [],
+     "tareas": [
+      "145-manejar-dia-despues — Brindaste anoche y hoy manejás: dormir, ducha y café no bajan el alcohol; el cuerpo lo elimina a su ritmo"
+     ],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -166,13 +175,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy (las notas del 29-dic son de 2025). SIN tema nuevo; sigue la cola normal. Desca",
-     "cuando": "2026-12-29T00:00",
-     "hace": "hace 21 h",
+     "resumen": "Revisión radar (segunda pasada, tarde). TEMA ELEGIDO: fin de año, brindaste anoche y hoy manejás (dormir, café y ducha no bajan el alcohol; regla para guardar +",
+     "cuando": "2026-12-29T18:21",
+     "hace": "hace 3 h",
      "detalle": [
-      "28/12 00:00 | Revisión radar. TEMA ELEGIDO: fin de año, el hielo que enfrió las botellas no va al vaso (error cotidiano con regla para guardar + pregunta). Descartados: alerta SMN (nada fechado de hoy). Slug: 142-hielo-de-la-bacha (--actualidad --vence=2026-12-31).",
       "28/12 00:00 | Revisión radar (segunda pasada). SIN tema nuevo; ya hay actualidad de fin de año en la cola (139 a 142, listos). Dos búsquedas web (alerta SMN y tendencias). Descartados: (a) alertas amarillas del SMN por tormentas y viento, AMBA incluido (La Nación 28-dic) -> granizo, rayo y olor a lluvia ya cubiertos (005/024/070/018/004), sin ángulo nuevo con giro; (b) inundaciones por las crecidas del Paraná y el Uruguay en el Litoral -> emergencia con miles de evacuados, sin regla para guardar ni pregunta para comentar; (c) política (Milei, Cuba, 2027) -> no encaja.",
-      "29/12 00:00 | Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy (las notas del 29-dic son de 2025). SIN tema nuevo; sigue la cola normal. Descartados: (a) alertas de tormenta -> sin fuente de hoy y clima ya cubierto (005/024/070/018/004); (b) economía y mercados -> no encajan."
+      "29/12 00:00 | Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy (las notas del 29-dic son de 2025). SIN tema nuevo; sigue la cola normal. Descartados: (a) alertas de tormenta -> sin fuente de hoy y clima ya cubierto (005/024/070/018/004); (b) economía y mercados -> no encajan.",
+      "29/12 00:00 | Revisión radar (segunda pasada, tarde). TEMA ELEGIDO: fin de año, brindaste anoche y hoy manejás (dormir, café y ducha no bajan el alcohol; regla para guardar + pregunta; Drinkaware, NIAAA, Ley 27.714). Descartados: (a) alerta del SMN por tormentas, AMBA incluido -> granizo, rayo y olor a lluvia ya cubiertos (005/024/070/018/004); (b) política, economía y policiales -> no encajan. Slug: 145-manejar-dia-despues (--actualidad --vence=2027-01-01)."
      ],
      "tareas": [
       "🔥 004-olor-a-lluvia — ¿Por qué la tierra huele así cuando llueve?",
@@ -192,11 +201,12 @@
       "🔥 139-cambio-de-regalo — ¿Están obligados a cambiarte el regalo de Navidad? Ley nacional, CABA 30 días, internet 10 días, falla 6 meses",
       "🔥 140-estrellita-mil-grados — Año Nuevo: la estrellita que le das a un nene quema a unos mil grados (CPSC); usadas al balde con agua",
       "🔥 141-cabalas-lentejas-valija — Cábalas de Año Nuevo: por qué se comen lentejas a las doce y qué pide el que sale con la valija (La Nación)",
-      "🔥 142-hielo-de-la-bacha — Fin de año: el hielo que enfrió las botellas no va al vaso"
+      "🔥 142-hielo-de-la-bacha — Fin de año: el hielo que enfrió las botellas no va al vaso",
+      "🔥 145-manejar-dia-despues — Brindaste anoche y hoy manejás: dormir, ducha y café no bajan el alcohol; el cuerpo lo elimina a su ritmo"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "0307d61f6602"
+     "firma": "816c3976ffd0"
     },
     {
      "id": "chequeo",
@@ -214,17 +224,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-29T12:38",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:33",
+     "hace": "hace 1 h",
      "detalle": [
-      "137-sobras-nochebuena: aprobado — Segundo chequeo: se corrigió la excepción de 1 hora con calor y se pasó a 3 días (hasta el domingo). Todas las afirmaciones están verificada",
       "138-uvas-doce-chicos: aprobado — Las afirmaciones de seguridad están respaldadas por HSE (Irlanda), NHS (Reino Unido) y/o Lumsden y Cooper, Archives of Disease in Childhood ",
       "139-cambio-de-regalo: aprobado — Segundo chequeo de guion.json y caption.txt: las afirmaciones fácticas están verificadas y con su matiz. Se corrigieron la frase de CABA (co",
       "140-estrellita-mil-grados: aprobado — Todas las afirmaciones de salud y seguridad del título, las frases, la regla guardable y el caption se verificaron abriendo las fuentes. No ",
       "141-cabalas-lentejas-valija: aprobado — No hay afirmaciones falsas ni dudosas, ni cifras. La costumbre y lo que se le atribuye tienen fuente; el origen romano es probable (sin fuen",
       "142-hielo-de-la-bacha: aprobado — Ninguna afirmación dudosa ni falsa. Las de salud y seguridad tienen respaldo, sin cifras en juego, y el posible daño se presenta como posibi",
       "143-el-calor-la-calor: aprobado — Segundo chequeo: el texto ya no usa el calificativo 'vulgar' y todas las afirmaciones del guion y del caption están respaldadas por la RAE, ",
-      "144-punto-muerto-bajada: aprobado — Las afirmaciones fácticas del título, las frases, la regla guardable y el caption están verificadas y llevan el matiz que corresponde ('podé"
+      "144-punto-muerto-bajada: aprobado — Las afirmaciones fácticas del título, las frases, la regla guardable y el caption están verificadas y llevan el matiz que corresponde ('podé",
+      "145-manejar-dia-despues: aprobado — Las afirmaciones de salud y seguridad del título, las frases y el caption están verificadas con Drinkaware, NIAAA, NHS y el texto de la Ley "
      ],
      "tareas": [],
      "arreglo": null,
@@ -247,8 +257,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-29T12:38",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -269,15 +279,17 @@
        "cuenta": "es"
       }
      },
-     "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-29 12:38.",
-     "cuando": "2026-12-29T12:38",
-     "hace": "hace 8 h",
+     "estado": "trabajando",
+     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
+     "cuando": "2026-12-29T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
-     "tareas": [],
+     "tareas": [
+      "145-manejar-dia-despues"
+     ],
      "arreglo": null,
      "solo": false,
-     "firma": "80124eeebdeb"
+     "firma": "26b16992f9f3"
     },
     {
      "id": "control",
@@ -294,14 +306,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "10 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-29T12:38",
-     "hace": "hace 8 h",
+     "resumen": "9 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-29T19:33",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "a323c0fd04b1"
+     "firma": "91a3e95b574b"
     },
     {
      "id": "publicador",
@@ -317,28 +329,28 @@
        "cuenta": "es"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (29/12).",
-     "cuando": "2026-12-29T12:39",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: 139-cambio-de-regalo.",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "28/12 19:33 124-medialuna-manteca publicado: https://www.instagram.com/reel/DhglUFHBZjx/",
-      "28/12 19:33 124-medialuna-manteca publicado en Facebook: https://www.facebook.com/reel/1816076030068552/",
-      "28/12 19:35 124-medialuna-manteca en la bandeja de TikTok",
-      "28/12 19:35 124-medialuna-manteca https://youtube.com/shorts/1QKaUZ_5C4k | privacidad: public",
-      "28/12 19:35 124-medialuna-manteca paquete para TikTok/YouTube enviado",
       "29/12 12:38 131-mango-gamba-luca-palo publicado: https://www.instagram.com/reel/DhiamaYv-sJ/",
       "29/12 12:39 131-mango-gamba-luca-palo publicado en Facebook: https://www.facebook.com/reel/1444048864197944/",
       "29/12 12:39 131-mango-gamba-luca-palo en la bandeja de TikTok",
       "29/12 12:39 131-mango-gamba-luca-palo https://youtube.com/shorts/KTPwda74IYI | privacidad: public",
-      "29/12 12:39 131-mango-gamba-luca-palo paquete para TikTok/YouTube enviado"
+      "29/12 12:39 131-mango-gamba-luca-palo paquete para TikTok/YouTube enviado",
+      "29/12 19:33 139-cambio-de-regalo publicado: https://www.instagram.com/reel/DhjKHIAqfkZ/",
+      "29/12 19:33 139-cambio-de-regalo publicado en Facebook: https://www.facebook.com/reel/1821578419066979/",
+      "29/12 19:34 139-cambio-de-regalo en la bandeja de TikTok",
+      "29/12 19:34 139-cambio-de-regalo https://youtube.com/shorts/gm8I4uEBf_c | privacidad: public",
+      "29/12 19:34 139-cambio-de-regalo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 100-ola-de-calor — ¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "519e47c8fba7"
+     "firma": "de4ef4c8b921"
     },
     {
      "id": "redes",
@@ -356,17 +368,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-29T12:39",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "28/12 12:34 115-seis-siete https://youtube.com/shorts/_K-tqqHa0_k | privacidad: public",
-      "28/12 12:35 115-seis-siete paquete para TikTok/YouTube enviado",
-      "28/12 19:35 124-medialuna-manteca en la bandeja de TikTok",
       "28/12 19:35 124-medialuna-manteca https://youtube.com/shorts/1QKaUZ_5C4k | privacidad: public",
       "28/12 19:35 124-medialuna-manteca paquete para TikTok/YouTube enviado",
       "29/12 12:39 131-mango-gamba-luca-palo en la bandeja de TikTok",
       "29/12 12:39 131-mango-gamba-luca-palo https://youtube.com/shorts/KTPwda74IYI | privacidad: public",
-      "29/12 12:39 131-mango-gamba-luca-palo paquete para TikTok/YouTube enviado"
+      "29/12 12:39 131-mango-gamba-luca-palo paquete para TikTok/YouTube enviado",
+      "29/12 19:34 139-cambio-de-regalo en la bandeja de TikTok",
+      "29/12 19:34 139-cambio-de-regalo https://youtube.com/shorts/gm8I4uEBf_c | privacidad: public",
+      "29/12 19:34 139-cambio-de-regalo paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -387,24 +399,23 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "2 listo(s) para las 16:00.",
-     "cuando": "2026-12-29T01:03",
-     "hace": "hace 20 h",
+     "resumen": "1 listo(s) para las 16:00.",
+     "cuando": "2026-12-29T21:00",
+     "hace": "hace 30 min",
      "detalle": [
-      "2026-12-26 19:37 pochoclo-pororo: publicado https://www.instagram.com/p/DhbcSqsDk57/",
       "2026-12-26 22:03 aire-en-17: listo control OK",
       "2026-12-27 19:43 sandia-vino: publicado https://www.instagram.com/p/DheByhZGk43/",
       "2026-12-27 22:45 perro-siete-anios: listo control OK",
       "2026-12-28 23:08 aire-en-17: publicado https://www.instagram.com/p/Dhg9_cdAZLu/",
-      "2026-12-29 01:03 perro-pirotecnia: listo control OK"
+      "2026-12-29 01:03 perro-pirotecnia: listo control OK",
+      "2026-12-29 21:00 perro-siete-anios: publicado https://www.instagram.com/p/DhjUNspFwq2/"
      ],
      "tareas": [
-      "perro-siete-anios",
       "perro-pirotecnia"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "6791e873e9cc"
+     "firma": "10b66f0c49b3"
     },
     {
      "id": "comentarios",
@@ -422,25 +433,25 @@
      },
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
-     "cuando": "2026-12-25T19:06",
-     "hace": "hace 4 días",
+     "cuando": "2026-12-29T19:49",
+     "hace": "hace 1 h",
      "detalle": [
-      "21/12 03:58 Termina la respuesta de comentarios (ok).",
-      "22/12 19:19 Hay 1 comentarios nuevos: arranca la respuesta.",
-      "22/12 00:00 Respondí 1 · salteé 0 · alerté 0. (134-verano-no-arranca-pico: martinezz_030, chicana de regiones por el calor, respondida con humor y el dato del guion sobre enero.)",
-      "22/12 19:20 Termina la respuesta de comentarios (ok).",
       "25/12 19:06 Hay 1 comentarios nuevos: arranca la respuesta.",
       "25/12 00:00 Respondí 1 · salteé 0 · alerté 0. (127-facturas-vigilante: carlosjmcabrera pidió sumar sacramento y suspiro de monja; respondido con \"lo anoto\" y sumado a ideas.md)",
       "25/12 00:00 Termina la respuesta de comentarios (ok).",
-      "25/12 19:06 Termina la respuesta de comentarios (ok)."
+      "25/12 19:06 Termina la respuesta de comentarios (ok).",
+      "29/12 19:49 Hay 1 comentarios nuevos: arranca la respuesta.",
+      "29/12 00:00 Respondí 0 · salteé 0 · alerté 1. (131-mango-gamba-luca-palo: tojiphone pregunta por el «lustro» y dice que son 10.000; el término no está en el guion ni en las fuentes, alertado a Mateo, no respondido en público.)",
+      "29/12 00:00 Termina la respuesta de comentarios (ok).",
+      "29/12 19:49 Termina la respuesta de comentarios (ok)."
      ],
      "tareas": [
-      "13 alerta",
+      "14 alerta",
       "207 respondido",
       "41 salteado",
-      "⚠️ leonardo_navarrobessone: dice que en Tucumán chango no es frecuente (le dicen chicos, criatura, niños) y que en Buenos A",
       "⚠️ leonardo_navarrobessone: mismo hilo — dice que chango no es frecuente en Tucumán y que 'villerín'; discute la regla de c",
-      "⚠️ matireyess: dice que en Tucumán se dice pochoclo y que las provincias comparten nombres de forma distinta; el guion ubic"
+      "⚠️ matireyess: dice que en Tucumán se dice pochoclo y que las provincias comparten nombres de forma distinta; el guion ubic",
+      "⚠️ tojiphone: Y el lustro? El cual son 10.000 — pregunta por «lustro», que no está en el guion ni en las fuentes; dice que "
      ],
      "arreglo": null,
      "solo": false,
@@ -493,17 +504,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (29/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-29T21:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (29/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2737e87ca2f9"
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -537,13 +546,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 8,
-   "listos": 20,
-   "dias": 10.0,
+   "listos": 19,
+   "dias": 9.5,
    "proximo": "en-072-dryer-lint",
-   "publicados": 104,
+   "publicados": 105,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-122-blizzard-snow",
+     "link": "https://www.instagram.com/reel/DhjKVETvF-O/",
+     "cuando": "2026-12-29T22:34"
+    },
     {
      "slug": "en-121-lucky-new-year",
      "link": "https://www.instagram.com/reel/DhibBO4uCkQ/",
@@ -563,14 +577,16 @@
      "slug": "en-118-noreaster-name",
      "link": "https://www.instagram.com/reel/DheBIySsUNB/",
      "cuando": "2026-12-27T22:38"
-    },
-    {
-     "slug": "en-117-champagne-cork",
-     "link": "https://www.instagram.com/reel/DhdQpoQR64C/",
-     "cuando": "2026-12-27T15:34"
     }
    ],
    "linea": [
+    {
+     "slug": "en-124-beer-before-liquor",
+     "tema": "Your dad was wrong: beer before liquor? Drink order does not change the hangover (New Year's Eve)",
+     "estado": "render",
+     "cuando": "2026-12-29T18:26",
+     "motivo": "escenas 3D listas"
+    },
     {
      "slug": "en-072-dryer-lint",
      "tema": "Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)",
@@ -600,18 +616,18 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "en-120-sparkler-heat",
-     "tema": "Your dad was wrong: sparklers are not safe for little kids (CPSC: about 2,000 F; New Year's Eve)",
-     "estado": "publicado",
-     "cuando": "2026-12-28T19:36",
-     "motivo": "https://www.instagram.com/reel/Dhglsi3gyDc/"
-    },
-    {
      "slug": "en-121-lucky-new-year",
      "tema": "New Year's Day lucky food: black-eyed peas or pork and sauerkraut? (regional tradition)",
      "estado": "publicado",
      "cuando": "2026-12-29T12:41",
      "motivo": "https://www.instagram.com/reel/DhibBO4uCkQ/"
+    },
+    {
+     "slug": "en-122-blizzard-snow",
+     "tema": "A blizzard is not about how much snow falls (NWS: 35 mph, 1/4 mile, 3 hours; Sierra blizzard warnings this week)",
+     "estado": "publicado",
+     "cuando": "2026-12-29T19:34",
+     "motivo": "https://www.instagram.com/reel/DhjKVETvF-O/"
     }
    ],
    "empleados": [
@@ -647,7 +663,9 @@
       "2026-12-29 09:33 en-123-fireworks-dog: listo (render sin Claude)",
       "2026-12-29 09:33 Termina la producción (ok)."
      ],
-     "tareas": [],
+     "tareas": [
+      "en-124-beer-before-liquor — Your dad was wrong: beer before liquor? Drink order does not change the hangover (New Year's Eve)"
+     ],
      "arreglo": null,
      "solo": false,
      "firma": "8b534caf15af"
@@ -667,13 +685,13 @@
       }
      },
      "estado": "ok",
-     "resumen": "Pasada del radar (~07:05 NY): TEMA ELEGIDO = Año Nuevo, cohetes y el perro que queda en el patio (Humane World, AVMA, ASPCA, VCA; adaptado de 106-perro-pirotecn",
-     "cuando": "2026-12-29T00:00",
-     "hace": "hace 21 h",
+     "resumen": "Segunda pasada del radar (~13:20 NY): TEMA ELEGIDO = Año Nuevo y \"beer before liquor\" (Dad was wrong): el orden no cambia la resaca (Cambridge / AJCN 2019, prob",
+     "cuando": "2026-12-29T18:27",
+     "hace": "hace 3 h",
      "detalle": [
-      "28/12 00:00 Pasada del radar (~07:30 NY): TEMA ELEGIDO = la comida de la suerte del 1 de enero, porotos carita contra cerdo y chucrut (debate regional de una palabra, con lista para guardar; Food Network, NC State Extension, Billy Penn, Visit PA). Fecha cercana. Descartados: nor'easter y demoras de vuelos (ya cubiertos con en-118 y en-110). Slug: en-121-lucky-new-year.",
       "28/12 00:00 Segunda pasada del radar (~18:30 NY): TEMA ELEGIDO = avisos de ventisca en la Sierra (29/12 al 2/1, ABC7) y nor'easter en el Este: una ventisca no se define por cuánta nieve cae (NWS: viento o ráfagas de 35 mph, visibilidad a menudo menor a 1/4 de milla, 3 horas). Se vive esta semana, tiene giro, regla para guardar y pregunta de sí o no; serie Your dad was wrong. Descartados: ataque de EE. UU. a Cuba (política), tiroteo en un templo (tragedia), mercados (negocios). Slug: en-122-blizzard-snow.",
-      "29/12 00:00 Pasada del radar (~07:05 NY): TEMA ELEGIDO = Año Nuevo, cohetes y el perro que queda en el patio (Humane World, AVMA, ASPCA, VCA; adaptado de 106-perro-pirotecnia). Fecha cercana, con lista para guardar y pregunta de una palabra. La búsqueda del clima solo dio pronósticos regionales tranquilos, sin ángulo (descartado). Slug: en-123-fireworks-dog."
+      "29/12 00:00 Pasada del radar (~07:05 NY): TEMA ELEGIDO = Año Nuevo, cohetes y el perro que queda en el patio (Humane World, AVMA, ASPCA, VCA; adaptado de 106-perro-pirotecnia). Fecha cercana, con lista para guardar y pregunta de una palabra. La búsqueda del clima solo dio pronósticos regionales tranquilos, sin ángulo (descartado). Slug: en-123-fireworks-dog.",
+      "29/12 00:00 Segunda pasada del radar (~13:20 NY): TEMA ELEGIDO = Año Nuevo y \"beer before liquor\" (Dad was wrong): el orden no cambia la resaca (Cambridge / AJCN 2019, probado con cerveza y vino blanco; NIAAA lo lista como mito). Fecha cercana, debate de dos bandos para comentar y regla para guardar. Descartados: ventisca de la Sierra (ya cubierta con en-122); Cuba (política); primera nieve en el Noreste (regional, puente helado ya cubierto en en-070); Cuadrántidas del 3-4/1 (buena candidata para el radar del 1-2/1, con fuente de NASA). Slug: en-124-beer-before-liquor."
      ],
      "tareas": [
       "🔥 en-002-dst-farmers — Is daylight saving time for farmers? (fall back Nov 1)",
@@ -694,11 +712,12 @@
       "🔥 en-120-sparkler-heat — Your dad was wrong: sparklers are not safe for little kids (CPSC: about 2,000 F; New Year's Eve)",
       "🔥 en-121-lucky-new-year — New Year's Day lucky food: black-eyed peas or pork and sauerkraut? (regional tradition)",
       "🔥 en-122-blizzard-snow — A blizzard is not about how much snow falls (NWS: 35 mph, 1/4 mile, 3 hours; Sierra blizzard warnings this week)",
-      "🔥 en-123-fireworks-dog — Home myths: don't leave the dog in the backyard for New Year's Eve fireworks (AVMA, Humane World; adapted from 106)"
+      "🔥 en-123-fireworks-dog — Home myths: don't leave the dog in the backyard for New Year's Eve fireworks (AVMA, Humane World; adapted from 106)",
+      "🔥 en-124-beer-before-liquor — Your dad was wrong: beer before liquor? Drink order does not change the hangover (New Year's Eve)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "b3e0ede1d482"
+     "firma": "54346d666945"
     },
     {
      "id": "chequeo",
@@ -716,17 +735,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-29T12:41",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [
-      "en-116-gift-returns: aprobado — Se corrigió la frase 2 del guion ('there's usually a deadline'), que ahora coincide con la fuente. Los dos textos en pantalla finales tambié",
       "en-117-champagne-cork: aprobado — Todas las afirmaciones de salud y seguridad de las frases, la regla guardable y el caption coinciden con la guía de la American Academy of O",
       "en-118-noreaster-name: aprobado — Todas las afirmaciones están verificadas; ninguna es dudosa ni falsa. Hay un nor'easter previsto del 27 al 29/12/2026 (Weather.com, FOX Weat",
       "en-119-coffee-sober: aprobado — Las afirmaciones de salud y seguridad están verificadas con fuentes de EE. UU. (NIAAA, CDC, APA). No hay probables, dudosas ni falsas. 'Coul",
       "en-120-sparkler-heat: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (CPSC, New York State DHSES, Mayo Clinic, MedlinePlus, Red Cro",
       "en-121-lucky-new-year: aprobado — Todas las afirmaciones del guion y del caption tienen respaldo y se presentan como tradición o dicho. No hay ninguna falsa ni dudosa. La pri",
       "en-122-blizzard-snow: aprobado — Todas las afirmaciones de las frases y del caption están verificadas con el National Weather Service (glosario, weather.gov y alertas activa",
-      "en-123-fireworks-dog: aprobado — Version final revisada (guion, caption, textos en pantalla y portada): las afirmaciones de salud y seguridad estan verificadas; no hay cifra"
+      "en-123-fireworks-dog: aprobado — Version final revisada (guion, caption, textos en pantalla y portada): las afirmaciones de salud y seguridad estan verificadas; no hay cifra",
+      "en-124-beer-before-liquor: aprobado — Todas las afirmaciones fácticas del guion y del caption están verificadas y las cifras coinciden con las fuentes. Ninguna es probable, dudos"
      ],
      "tareas": [],
      "arreglo": null,
@@ -749,8 +768,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-29T12:41",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -771,15 +790,17 @@
        "cuenta": "en"
       }
      },
-     "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-29 12:41.",
-     "cuando": "2026-12-29T12:41",
-     "hace": "hace 8 h",
+     "estado": "trabajando",
+     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
-     "tareas": [],
+     "tareas": [
+      "en-124-beer-before-liquor"
+     ],
      "arreglo": null,
      "solo": false,
-     "firma": "ef915672fc73"
+     "firma": "d622e976d504"
     },
     {
      "id": "control",
@@ -796,14 +817,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "20 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-29T12:41",
-     "hace": "hace 8 h",
+     "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-29T19:34",
+     "hace": "hace 1 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "389b43574dc6"
+     "firma": "549b31ab00ba"
     },
     {
      "id": "publicador",
@@ -819,28 +840,28 @@
        "cuenta": "en"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (29/12).",
-     "cuando": "2026-12-29T12:42",
-     "hace": "hace 8 h",
+     "estado": "ok",
+     "resumen": "Último: en-122-blizzard-snow.",
+     "cuando": "2026-12-29T19:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "28/12 12:37 en-119-coffee-sober en la bandeja de TikTok",
-      "28/12 12:37 en-119-coffee-sober paquete para TikTok/YouTube enviado",
-      "28/12 19:36 en-120-sparkler-heat publicado: https://www.instagram.com/reel/Dhglsi3gyDc/",
-      "28/12 19:36 en-120-sparkler-heat publicado en Facebook: https://www.facebook.com/reel/1924681978720840/",
       "28/12 19:37 en-120-sparkler-heat en la bandeja de TikTok",
       "28/12 19:37 en-120-sparkler-heat paquete para TikTok/YouTube enviado",
       "29/12 12:41 en-121-lucky-new-year publicado: https://www.instagram.com/reel/DhibBO4uCkQ/",
       "29/12 12:42 en-121-lucky-new-year publicado en Facebook: https://www.facebook.com/reel/1580589843886629/",
       "29/12 12:42 en-121-lucky-new-year en la bandeja de TikTok",
-      "29/12 12:42 en-121-lucky-new-year paquete para TikTok/YouTube enviado"
+      "29/12 12:42 en-121-lucky-new-year paquete para TikTok/YouTube enviado",
+      "29/12 19:34 en-122-blizzard-snow publicado: https://www.instagram.com/reel/DhjKVETvF-O/",
+      "29/12 19:35 en-122-blizzard-snow publicado en Facebook: https://www.facebook.com/reel/1371939745003143/",
+      "29/12 19:36 en-122-blizzard-snow en la bandeja de TikTok",
+      "29/12 19:36 en-122-blizzard-snow paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-072-dryer-lint — Dryer lint filter: clean every load, vent yearly (USFA, NFPA, CPSC; own; home safety)"
      ],
-     "arreglo": "Relanzá la publicación: cubre el turno que falta (no publica doble).",
+     "arreglo": null,
      "solo": false,
-     "firma": "3751077adf2a"
+     "firma": "99cffa706d60"
     },
     {
      "id": "redes",
@@ -858,17 +879,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-29T12:42",
-     "hace": "hace 8 h",
+     "cuando": "2026-12-29T19:36",
+     "hace": "hace 1 h",
      "detalle": [
-      "27/12 19:39 en-118-noreaster-name en la bandeja de TikTok",
-      "27/12 19:39 en-118-noreaster-name paquete para TikTok/YouTube enviado",
       "28/12 12:37 en-119-coffee-sober en la bandeja de TikTok",
       "28/12 12:37 en-119-coffee-sober paquete para TikTok/YouTube enviado",
       "28/12 19:37 en-120-sparkler-heat en la bandeja de TikTok",
       "28/12 19:37 en-120-sparkler-heat paquete para TikTok/YouTube enviado",
       "29/12 12:42 en-121-lucky-new-year en la bandeja de TikTok",
-      "29/12 12:42 en-121-lucky-new-year paquete para TikTok/YouTube enviado"
+      "29/12 12:42 en-121-lucky-new-year paquete para TikTok/YouTube enviado",
+      "29/12 19:36 en-122-blizzard-snow en la bandeja de TikTok",
+      "29/12 19:36 en-122-blizzard-snow paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -960,17 +981,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "falla",
-     "resumen": "No salió la publicación del turno de las 19:30 (29/12).",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
      "cuando": "2026-12-29T21:30",
      "hace": "recién",
-     "detalle": [
-      "❗ No salió la publicación del turno de las 19:30 (29/12)."
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "1f8ef65ee63a"
+     "firma": "3e900f50565c"
     }
    ]
   }
