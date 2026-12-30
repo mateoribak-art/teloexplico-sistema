@@ -1,0 +1,12 @@
+2026-12-30 08:32 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2026-12-30 08:32 Render de en-124-beer-before-liquor (sin Claude).
+2026-12-30 08:36 en-124-beer-before-liquor: listo (render sin Claude)
+- **Listo para render:** `en-125-midnight-grapes` (las 12 uvas de medianoche, vence el 31/12). El chequeo lo aprobó y la voz, el `tsc` y los cuadros quedaron bien; `producir.py` tiene que renderizarlo y pasar el control antes de que quede `listo`.
+- **Apartados o incompletos:** ninguno en este turno, y no había videos rechazados por chequeo para rescatar (`en-113` se apartó por vencido).
+- **Seguidores:** 8 al 30/12, +0.1 por día contra +992.0 necesarios para llegar a 1000 el 31/12; vamos atrás, por eso usé un mito de cocina con regla para guardar y pregunta de sí o no.
+Uso: 72 pasos · 168,861 tokens nuevos · 3,371,394 de caché · 19,356 escritos · equivale a US$ 1.62 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/418dec89-7276-4957-8e52-a043f63c4e2a/tool-resu
+2026-12-30 08:42 Render de en-125-midnight-grapes (sin Claude).
+2026-12-30 08:48 en-125-midnight-grapes: listo (render sin Claude)
+2026-12-30 08:48 Termina la producción (ok).

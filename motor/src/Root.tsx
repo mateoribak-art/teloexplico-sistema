@@ -105,6 +105,7 @@ import { DURACION as DUR_143, FPS as FPS_143, ElCalor3D, Portada143 } from "./vi
 import { DURACION as DUR_144, FPS as FPS_144, PuntoMuerto3D, Portada144 } from "./videos/144-punto-muerto-bajada/Video";
 import { DURACION as DUR_145, FPS as FPS_145, Manejar3D, Portada145 } from "./videos/145-manejar-dia-despues/Video";
 import { DURACION as DUR_146, FPS as FPS_146, AnoNuevoAfuera146, Portada146 } from "./videos/146-ano-nuevo-afuera/Video";
+import { DURACION as DUR_147, FPS as FPS_147, TortaFrita3D, Portada147 } from "./videos/147-torta-frita-sopaipilla/Video";
 import { DURACION as DUR_123, FPS as FPS_123,HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -219,6 +220,7 @@ import { DURACION as DUR_EN121, FPS as FPS_EN121, LuckyNewYearEn121, PortadaEn12
 import { DURACION as DUR_EN122, FPS as FPS_EN122, BlizzardSnowEn122, PortadaEn122 } from "./videos/en-122-blizzard-snow/Video";
 import { DURACION as DUR_EN123, FPS as FPS_EN123, FireworksDogEn123, PortadaEn123 } from "./videos/en-123-fireworks-dog/Video";
 import { DURACION as DUR_EN124, FPS as FPS_EN124, BeerLiquorEn124, PortadaEn124 } from "./videos/en-124-beer-before-liquor/Video";
+import { DURACION as DUR_EN125, FPS as FPS_EN125, GrapesEn125, PortadaEn125 } from "./videos/en-125-midnight-grapes/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -427,6 +429,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p145-manejar-dia-despues" component={Portada145} width={ANCHO} height={ALTO} />
         <Composition id="h146-ano-nuevo-afuera" component={AnoNuevoAfuera146} durationInFrames={DUR_146} fps={FPS_146} width={ANCHO} height={ALTO} />
         <Still id="p146-ano-nuevo-afuera" component={Portada146} width={ANCHO} height={ALTO} />
+        <Composition id="h147-torta-frita-sopaipilla" component={TortaFrita3D} durationInFrames={DUR_147} fps={FPS_147} width={ANCHO} height={ALTO} />
+        <Still id="p147-torta-frita-sopaipilla" component={Portada147} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
@@ -680,6 +684,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-123-fireworks-dog" component={PortadaEn123} width={ANCHO} height={ALTO} />
         <Composition id="hen-124-beer-before-liquor" component={BeerLiquorEn124} durationInFrames={DUR_EN124} fps={FPS_EN124} width={ANCHO} height={ALTO} />
         <Still id="pen-124-beer-before-liquor" component={PortadaEn124} width={ANCHO} height={ALTO} />
+        <Composition id="hen-125-midnight-grapes" component={GrapesEn125} durationInFrames={DUR_EN125} fps={FPS_EN125} width={ANCHO} height={ALTO} />
+        <Still id="pen-125-midnight-grapes" component={PortadaEn125} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

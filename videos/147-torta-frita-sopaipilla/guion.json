@@ -1,0 +1,26 @@
+{
+  "titulo": "Torta frita, sopaipilla o chipá cuerito: cómo le dicen según la zona",
+  "fondo": "oscuro",
+  "receta": "18 (creencia local) + 17 (nombres por zona)",
+  "pilar": "argentina",
+  "interaccion": "comentar: '¿En tu casa cómo le dicen?' + guardar: en Cuyo, sopaipilla; en el noreste, chipá cuerito",
+  "destinatario": "se lo manda alguien que dice torta frita a su amigo mendocino o correntino para discutirle cómo se llama",
+  "regla_guardable": "En Cuyo: sopaipilla. En el noreste: chipá cuerito.",
+  "fuentes": [
+    "Wikipedia en español, artículo Torta frita: https://es.wikipedia.org/wiki/Torta_frita",
+    "Wikcionario, sopaipilla: https://es.wiktionary.org/wiki/sopaipilla",
+    "Bichos de Campo, sabores de Palmar Grande (Corrientes): https://bichosdecampo.com/sabores-y-saberes-el-reviro-de-charqui-de-palmar-grande/"
+  ],
+  "frases": [
+    {"texto": "Eso que vos llamás torta frita no se llama igual en todo el país.", "estilo": "Desafiante, con media sonrisa."},
+    {"texto": "La masa es simple: harina, agua, sal y algo de grasa. A la olla, y listo.", "estilo": "Claro y con ritmo."},
+    {"texto": "Pero si cruzás a Cuyo, te la pueden ofrecer como sopaipilla.", "estilo": "Sorpresa."},
+    {"texto": "Un nombre que compartimos con Chile.", "estilo": "Informativo."},
+    {"texto": "Y en el noreste le dicen chipá cuerito.", "estilo": "Con énfasis en el nombre."},
+    {"texto": "¿Y por qué se hacen cuando llueve? Cuentan que los gauchos juntaban agua de lluvia para la masa.", "estilo": "Intriga, como contando una historia, a voz plena."},
+    {"texto": "Ojo: es una creencia popular, no está comprobada.", "estilo": "Seco y claro."},
+    {"texto": "Para el viaje: en Cuyo, sopaipilla. En el noreste, chipá cuerito.", "estilo": "Como anotando, pausado."},
+    {"texto": "¿En tu casa cómo le dicen?", "estilo": "Pregunta directa y cálida."},
+    {"texto": "Mandáselo al que amasa apenas caen dos gotas.", "estilo": "Cómplice, con humor."}
+  ]
+}
