@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:46",
+ "actualizado": "2026-12-31T12:36",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1289,
-   "listos": 11,
-   "dias": 5.5,
+   "listos": 10,
+   "dias": 5.0,
    "proximo": "100-ola-de-calor",
-   "publicados": 130,
+   "publicados": 131,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "132-hamburguesa-color",
+     "link": "https://www.instagram.com/reel/DhnjluyzwDQ/",
+     "cuando": "2026-12-31T15:32"
+    },
     {
      "slug": "141-cabalas-lentejas-valija",
      "link": "https://www.instagram.com/reel/Dhlu26Hgy2c/",
@@ -35,11 +40,6 @@
      "slug": "131-mango-gamba-luca-palo",
      "link": "https://www.instagram.com/reel/DhiamaYv-sJ/",
      "cuando": "2026-12-29T15:38"
-    },
-    {
-     "slug": "124-medialuna-manteca",
-     "link": "https://www.instagram.com/reel/DhglUFHBZjx/",
-     "cuando": "2026-12-28T22:32"
     }
    ],
    "linea": [
@@ -65,10 +65,10 @@
      "motivo": "render sin Claude"
     },
     {
-     "slug": "132-hamburguesa-color",
-     "tema": "¿Está lista la hamburguesa cuando ya no está rosada? No: el color miente, 71 °C en el centro (USDA FSIS)",
+     "slug": "142-hielo-de-la-bacha",
+     "tema": "Fin de año: el hielo que enfrió las botellas no va al vaso",
      "estado": "listo",
-     "cuando": "2026-12-20T06:56",
+     "cuando": "2026-12-28T09:23",
      "motivo": "render sin Claude"
     },
     {
@@ -104,7 +104,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-31T08:36",
-     "hace": "hace 10 min",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 35 pasos · 51,109 tokens nuevos · 1,656,514 de caché · 19,172 escritos · equivale a US$ 1.51 de API",
       "2026-12-31 08:26 Arranca la producción (10 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -168,7 +168,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy (lo más nuevo es del 28-dic). SIN tema nuevo; ya hay actualidad de fin de año e",
      "cuando": "2026-12-31T00:00",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "30/12 00:00 | Revisión radar. Dos búsquedas web (alerta SMN y tendencias de Año Nuevo). SIN tema nuevo; ya hay actualidad de fin de año en la cola (140, 141, 142, 145, 146). Descartados: (a) alerta amarilla por tormentas y calor (resultados con fechas mezcladas; clima ya cubierto 005/024/070/018/004/100); (b) encuestas de ánimo para 2027 y economía -> no encajan. Sigue la cola normal.",
       "30/12 00:00 | Revisión radar (nueva pasada). SIN tema nuevo. Descartados: (a) sismo de 5,6 en Salta a 237 km de profundidad (INPRES), sentido en cuatro provincias del NOA sin daños (Infobae, Cadena 3) -> tiene \"¿por qué se siente tan lejos y no rompe nada?\", pero fue débil (intensidad III) y regional, sin señal de que sea conversación nacional; además competiría con los videos de Año Nuevo que vencen; (b) alerta por tormentas y viento en el centro y norte -> clima ya cubierto (005/024/070/018/004); (c) política, economía y judicial -> no encajan. Sigue la cola normal.",
@@ -216,8 +216,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-31T08:36",
-     "hace": "hace 10 min",
+     "cuando": "2026-12-31T12:32",
+     "hace": "hace 4 min",
      "detalle": [
       "141-cabalas-lentejas-valija: aprobado — No hay afirmaciones falsas ni dudosas, ni cifras. La costumbre y lo que se le atribuye tienen fuente; el origen romano es probable (sin fuen",
       "142-hielo-de-la-bacha: aprobado — Ninguna afirmación dudosa ni falsa. Las de salud y seguridad tienen respaldo, sin cifras en juego, y el posible daño se presenta como posibi",
@@ -249,8 +249,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2026-12-31T08:36",
-     "hace": "hace 10 min",
+     "cuando": "2026-12-31T12:32",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -272,14 +272,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-31 08:36.",
-     "cuando": "2026-12-31T08:36",
-     "hace": "hace 10 min",
+     "resumen": "Último video terminado: 2026-12-31 12:32.",
+     "cuando": "2026-12-31T12:32",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "c388995cec41"
+     "firma": "c4860478ee1f"
     },
     {
      "id": "control",
@@ -296,14 +296,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "11 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-31T08:36",
-     "hace": "hace 10 min",
+     "resumen": "10 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-31T12:32",
+     "hace": "hace 4 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "6b8128fa726c"
+     "firma": "a323c0fd04b1"
     },
     {
      "id": "publicador",
@@ -320,27 +320,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 141-cabalas-lentejas-valija.",
-     "cuando": "2026-12-30T19:33",
-     "hace": "hace 13 h",
+     "resumen": "Último: 132-hamburguesa-color.",
+     "cuando": "2026-12-31T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "30/12 12:33 140-estrellita-mil-grados publicado: https://www.instagram.com/reel/Dhk-zFKR4Xq/",
-      "30/12 12:33 140-estrellita-mil-grados publicado en Facebook: https://www.facebook.com/reel/3102059143489119/",
-      "30/12 12:33 140-estrellita-mil-grados en la bandeja de TikTok",
-      "30/12 12:33 140-estrellita-mil-grados https://youtube.com/shorts/9Qb_Lp8RZIg | privacidad: public",
-      "30/12 12:34 140-estrellita-mil-grados paquete para TikTok/YouTube enviado",
       "30/12 19:32 141-cabalas-lentejas-valija publicado: https://www.instagram.com/reel/Dhlu26Hgy2c/",
       "30/12 19:33 141-cabalas-lentejas-valija publicado en Facebook: https://www.facebook.com/reel/5158757587781810/",
       "30/12 19:33 141-cabalas-lentejas-valija en la bandeja de TikTok",
       "30/12 19:33 141-cabalas-lentejas-valija https://youtube.com/shorts/Vh1gLtDpJCo | privacidad: public",
-      "30/12 19:33 141-cabalas-lentejas-valija paquete para TikTok/YouTube enviado"
+      "30/12 19:33 141-cabalas-lentejas-valija paquete para TikTok/YouTube enviado",
+      "31/12 12:32 132-hamburguesa-color publicado: https://www.instagram.com/reel/DhnjluyzwDQ/",
+      "31/12 12:33 132-hamburguesa-color publicado en Facebook: https://www.facebook.com/reel/1932715344532343/",
+      "31/12 12:34 132-hamburguesa-color en la bandeja de TikTok",
+      "31/12 12:34 132-hamburguesa-color https://youtube.com/shorts/s1LaTuS5pu8 | privacidad: public",
+      "31/12 12:34 132-hamburguesa-color paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 100-ola-de-calor — ¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "433a4bd1928a"
+     "firma": "eb767c1a0915"
     },
     {
      "id": "redes",
@@ -358,17 +358,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-30T19:33",
-     "hace": "hace 13 h",
+     "cuando": "2026-12-31T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "29/12 19:34 139-cambio-de-regalo https://youtube.com/shorts/gm8I4uEBf_c | privacidad: public",
-      "29/12 19:34 139-cambio-de-regalo paquete para TikTok/YouTube enviado",
-      "30/12 12:33 140-estrellita-mil-grados en la bandeja de TikTok",
       "30/12 12:33 140-estrellita-mil-grados https://youtube.com/shorts/9Qb_Lp8RZIg | privacidad: public",
       "30/12 12:34 140-estrellita-mil-grados paquete para TikTok/YouTube enviado",
       "30/12 19:33 141-cabalas-lentejas-valija en la bandeja de TikTok",
       "30/12 19:33 141-cabalas-lentejas-valija https://youtube.com/shorts/Vh1gLtDpJCo | privacidad: public",
-      "30/12 19:33 141-cabalas-lentejas-valija paquete para TikTok/YouTube enviado"
+      "30/12 19:33 141-cabalas-lentejas-valija paquete para TikTok/YouTube enviado",
+      "31/12 12:34 132-hamburguesa-color en la bandeja de TikTok",
+      "31/12 12:34 132-hamburguesa-color https://youtube.com/shorts/s1LaTuS5pu8 | privacidad: public",
+      "31/12 12:34 132-hamburguesa-color paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -391,7 +391,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2026-12-30T23:00",
-     "hace": "hace 9 h",
+     "hace": "hace 13 h",
      "detalle": [
       "2026-12-29 01:03 perro-pirotecnia: listo control OK",
       "2026-12-29 21:00 perro-siete-anios: publicado https://www.instagram.com/p/DhjUNspFwq2/",
@@ -425,7 +425,7 @@
      "estado": "ok",
      "resumen": "Termina la respuesta de comentarios (ok).",
      "cuando": "2026-12-29T19:49",
-     "hace": "hace 36 h",
+     "hace": "hace 40 h",
      "detalle": [
       "25/12 19:06 Hay 1 comentarios nuevos: arranca la respuesta.",
       "25/12 00:00 Respondí 1 · salteé 0 · alerté 0. (127-facturas-vigilante: carlosjmcabrera pidió sumar sacramento y suspiro de monja; respondido con \"lo anoto\" y sumado a ideas.md)",
@@ -464,7 +464,7 @@
      "estado": "ok",
      "resumen": "31/12: 1289 seguidores",
      "cuando": "2026-12-31T03:04",
-     "hace": "hace 5 h",
+     "hace": "hace 9 h",
      "detalle": [
       "28/12: 1289 seguidores",
       "29/12: 1287 seguidores",
@@ -497,7 +497,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-31T08:46",
+     "cuando": "2026-12-31T12:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
@@ -537,13 +537,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 8,
-   "listos": 20,
-   "dias": 10.0,
+   "listos": 19,
+   "dias": 9.5,
    "proximo": "en-073-soda-pop-coke",
-   "publicados": 107,
+   "publicados": 108,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-085-pre-rinse-dishes",
+     "link": "https://www.instagram.com/reel/Dhnj3cxyIhi/",
+     "cuando": "2026-12-31T15:35"
+    },
     {
      "slug": "en-078-charge-overnight",
      "link": "https://www.instagram.com/reel/DhlvGe2sd2E/",
@@ -563,11 +568,6 @@
      "slug": "en-121-lucky-new-year",
      "link": "https://www.instagram.com/reel/DhibBO4uCkQ/",
      "cuando": "2026-12-29T15:41"
-    },
-    {
-     "slug": "en-120-sparkler-heat",
-     "link": "https://www.instagram.com/reel/Dhglsi3gyDc/",
-     "cuando": "2026-12-28T22:36"
     }
    ],
    "linea": [
@@ -632,7 +632,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2026-12-31T08:46",
-     "hace": "recién",
+     "hace": "hace 3 h",
      "detalle": [
       "Uso: 75 pasos · 150,244 tokens nuevos · 2,540,178 de caché · 27,593 escritos · equivale a US$ 1.41 de API",
       "2026-12-31 08:36 Arranca la producción (19 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -666,7 +666,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar (~06:40 NY): TEMA ELEGIDO = el árbol de Navidad que sigue armado (NFPA: más de un tercio de los incendios de árbol en casa son en enero; sacarl",
      "cuando": "2026-12-31T00:00",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "30/12 00:00 Pasada del radar (~06:40 NY): TEMA ELEGIDO = las 12 uvas de medianoche (tradición española, giro de redes \"debajo de la mesa\") y el atragantamiento: regla para guardar (menores de 4, en cuartos a lo largo; sentados, sin carrera) y pregunta de sí o no (CBS, CDC, USDA, Seattle Children's, MedlinePlus). Vence 31/12. Descartados: ráfagas de nieve y ventiscas de Año Nuevo (los resultados con alertas eran de dic. 2025 o sin fecha segura; sin boletín oficial verificable de 2026). Slug: en-125-midnight-grapes.",
       "30/12 00:00 Segunda pasada del radar (~15:25 NY): sin tema nuevo. Descartados: (1) tormentas en California (oficina del gobernador, 28/12): regionales, con riesgo de inundaciones y evacuaciones, sin boletín del NWS de hoy en lo consultado; (2) bola de Times Square: dato curioso sin ángulo de guardar, la pregunta sería forzada; (3) gripe alta en dos tercios de los estados (titular de ABC): salud, pide consejo médico; (4) resaca del 1/1 (\"hair of the dog\"): sería el tercer video de alcohol en pocos días (en-119, en-124). Además en-123, en-124 y en-125 (🔥) siguen en listo. Para el 1-2/1: Cuadrántidas (3-4/1), confirmar con NASA.",
@@ -716,8 +716,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2026-12-31T08:46",
-     "hace": "recién",
+     "cuando": "2026-12-31T12:35",
+     "hace": "hace 1 min",
      "detalle": [
       "en-119-coffee-sober: aprobado — Las afirmaciones de salud y seguridad están verificadas con fuentes de EE. UU. (NIAAA, CDC, APA). No hay probables, dudosas ni falsas. 'Coul",
       "en-120-sparkler-heat: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (CPSC, New York State DHSES, Mayo Clinic, MedlinePlus, Red Cro",
@@ -749,8 +749,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2026-12-31T08:46",
-     "hace": "recién",
+     "cuando": "2026-12-31T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -772,14 +772,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2026-12-31 08:46.",
-     "cuando": "2026-12-31T08:46",
-     "hace": "recién",
+     "resumen": "Último video terminado: 2026-12-31 12:35.",
+     "cuando": "2026-12-31T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "fa1b94738047"
+     "firma": "dc5ef36061df"
     },
     {
      "id": "control",
@@ -796,14 +796,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "20 videos listos, ninguno apartado en las últimas 48 h.",
-     "cuando": "2026-12-31T08:46",
-     "hace": "recién",
+     "resumen": "19 videos listos, ninguno apartado en las últimas 48 h.",
+     "cuando": "2026-12-31T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "389b43574dc6"
+     "firma": "549b31ab00ba"
     },
     {
      "id": "publicador",
@@ -820,27 +820,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-078-charge-overnight.",
-     "cuando": "2026-12-30T19:36",
-     "hace": "hace 13 h",
+     "resumen": "Último: en-085-pre-rinse-dishes.",
+     "cuando": "2026-12-31T12:36",
+     "hace": "recién",
      "detalle": [
-      "29/12 19:36 en-122-blizzard-snow en la bandeja de TikTok",
-      "29/12 19:36 en-122-blizzard-snow paquete para TikTok/YouTube enviado",
-      "30/12 12:35 en-072-dryer-lint publicado: https://www.instagram.com/reel/Dhk_ETqOTJq/",
-      "30/12 12:35 en-072-dryer-lint publicado en Facebook: https://www.facebook.com/reel/1134312146307860/",
       "30/12 12:35 en-072-dryer-lint en la bandeja de TikTok",
       "30/12 12:36 en-072-dryer-lint paquete para TikTok/YouTube enviado",
       "30/12 19:34 en-078-charge-overnight publicado: https://www.instagram.com/reel/DhlvGe2sd2E/",
       "30/12 19:35 en-078-charge-overnight publicado en Facebook: https://www.facebook.com/reel/1480364417544031/",
       "30/12 19:36 en-078-charge-overnight en la bandeja de TikTok",
-      "30/12 19:36 en-078-charge-overnight paquete para TikTok/YouTube enviado"
+      "30/12 19:36 en-078-charge-overnight paquete para TikTok/YouTube enviado",
+      "31/12 12:35 en-085-pre-rinse-dishes publicado: https://www.instagram.com/reel/Dhnj3cxyIhi/",
+      "31/12 12:35 en-085-pre-rinse-dishes publicado en Facebook: https://www.facebook.com/reel/1033477209323208/",
+      "31/12 12:36 en-085-pre-rinse-dishes en la bandeja de TikTok",
+      "31/12 12:36 en-085-pre-rinse-dishes paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-073-soda-pop-coke — What do you call it: pop, soda, or coke? (regional words; own)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "9b05f40892f8"
+     "firma": "7d9061e62ee6"
     },
     {
      "id": "redes",
@@ -858,17 +858,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2026-12-30T19:36",
-     "hace": "hace 13 h",
+     "cuando": "2026-12-31T12:36",
+     "hace": "recién",
      "detalle": [
-      "29/12 12:42 en-121-lucky-new-year en la bandeja de TikTok",
-      "29/12 12:42 en-121-lucky-new-year paquete para TikTok/YouTube enviado",
       "29/12 19:36 en-122-blizzard-snow en la bandeja de TikTok",
       "29/12 19:36 en-122-blizzard-snow paquete para TikTok/YouTube enviado",
       "30/12 12:35 en-072-dryer-lint en la bandeja de TikTok",
       "30/12 12:36 en-072-dryer-lint paquete para TikTok/YouTube enviado",
       "30/12 19:36 en-078-charge-overnight en la bandeja de TikTok",
-      "30/12 19:36 en-078-charge-overnight paquete para TikTok/YouTube enviado"
+      "30/12 19:36 en-078-charge-overnight paquete para TikTok/YouTube enviado",
+      "31/12 12:36 en-085-pre-rinse-dishes en la bandeja de TikTok",
+      "31/12 12:36 en-085-pre-rinse-dishes paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -929,7 +929,7 @@
      "estado": "ok",
      "resumen": "31/12: 8 seguidores",
      "cuando": "2026-12-31T03:05",
-     "hace": "hace 5 h",
+     "hace": "hace 9 h",
      "detalle": [
       "28/12: 8 seguidores",
       "29/12: 8 seguidores",
@@ -962,7 +962,7 @@
      },
      "estado": "ok",
      "resumen": "Todo en orden ✓",
-     "cuando": "2026-12-31T08:46",
+     "cuando": "2026-12-31T12:36",
      "hace": "recién",
      "detalle": [],
      "tareas": [],
