@@ -1,0 +1,60 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Rechequeado con los textos actuales (frase 1 y primera línea del caption corregidas). Las afirmaciones de salud y seguridad están respaldadas por Argentina.gob.ar, OMS o EPA, el dato horario por timeanddate, y no hay afirmaciones probables, dudosas ni falsas.",
+  "afirmaciones": [
+    {
+      "texto": "Tu sombra te avisa cuándo el sol quema más, y no la mirás. / Caption: Tu sombra te avisa cuándo el sol quema más",
+      "fuente": "EPA, regla de la sombra (sombra más corta que vos = mayor exposición UV): https://www.epa.gov/sunsafety/uv-index-scale-0 ; OMS, a mayor altura del sol, mayor nivel UV: https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Cuanto más alto está el sol, más corta es tu sombra.",
+      "fuente": "Geometría básica; EPA relaciona sombra corta con el mediodía y sombra larga con mañana y tarde: https://www.epa.gov/sunsafety/uv-index-scale-0",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Con el sol alto, la radiación que quema atraviesa menos aire y llega más fuerte. / Caption: cuanto más alto está el sol, más fuerte llega la radiación ultravioleta",
+      "fuente": "OMS, nota descriptiva sobre radiación UV (a mayor altura del sol, mayor nivel UV): https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation ; OMS, preguntas sobre radiación UV (a la mañana y a la tarde los rayos atraviesan más atmósfera y llega menos UV): https://www.who.int/uv/faq/whatisuv/en/index2.html (consultada vía resultado de búsqueda)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En Buenos Aires, el sol no llega a lo más alto a las doce, sino cerca de la una. / Caption: cerca de la una de la tarde, no a las doce",
+      "fuente": "timeanddate, mediodía solar en Buenos Aires, enero 2027: 12:57 a 13:06: https://www.timeanddate.com/sun/argentina/buenos-aires?month=1&year=2027",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si tu sombra es más corta que vos, buscá reparo. (frase, regla_guardable y caption)",
+      "fuente": "EPA: https://www.epa.gov/sunsafety/uv-index-scale-0 ; Argentina.gob.ar, Ministerio de Salud: https://www.argentina.gob.ar/noticias/protege-tu-piel-del-sol-en-verano",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sombra larga no es permiso. Entre las diez y las cuatro de la tarde, cuidate igual. (frase, regla_guardable y caption)",
+      "fuente": "Argentina.gob.ar, Ministerio de Salud (evitar la exposición entre las 10 y las 16): https://www.argentina.gob.ar/noticias/protege-tu-piel-del-sol-en-verano . La misma página dice 'sentite seguro cuando tu sombra sea mayor que la altura de tu cuerpo'; la frase del video es más prudente y remite al horario.",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Protector factor 30 o más, también con nubes.",
+      "fuente": "Argentina.gob.ar, Ministerio de Salud: https://www.argentina.gob.ar/noticias/protege-tu-piel-del-sol-en-verano",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Los menores de un año, nada de sol directo.",
+      "fuente": "Argentina.gob.ar, Ministerio de Salud: https://www.argentina.gob.ar/noticias/protege-tu-piel-del-sol-en-verano",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Fuentes: Ministerio de Salud (argentina.gob.ar), OMS.",
+      "fuente": "Ambas páginas existen y respaldan las recomendaciones y la relación entre altura del sol y UV. El horario del mediodía solar no sale de ellas sino de efemérides (timeanddate).",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

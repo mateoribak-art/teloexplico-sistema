@@ -1,0 +1,27 @@
+{
+  "titulo": "La regla de la sombra",
+  "pilar": "salud_simple",
+  "fondo": "oscuro",
+  "receta": "24 medite vos + 16 mal en rojo, bien en verde",
+  "destinatario": "se lo manda un amigo al que se tira al sol después de almorzar, para decirle que mire su sombra",
+  "regla_guardable": "Sombra más corta que vos: buscá reparo. Y de 10 a 16, cuidate igual.",
+  "interaccion": {
+    "guardar": "Sombra más corta que vos = buscá sombra. De 10 a 16, cuidate igual.",
+    "comentar": "¿A qué hora caés vos a la playa?"
+  },
+  "fuentes": [
+    "Argentina.gob.ar (Ministerio de Salud), 'Protegé tu piel del sol en verano': https://www.argentina.gob.ar/noticias/protege-tu-piel-del-sol-en-verano",
+    "OMS, radiación ultravioleta: cuanto más alto el sol, mayor la radiación UV",
+    "Hora del mediodía solar en Buenos Aires (cerca de las 13): efemérides solares"
+  ],
+  "frases": [
+    {"texto": "Tu sombra te avisa cuándo el sol quema más, y no la mirás.", "estilo": "Directo y con energía, voz plena."},
+    {"texto": "Cuanto más alto está el sol, más corta es tu sombra.", "estilo": "Claro, explicando."},
+    {"texto": "Y con el sol alto, la radiación que quema atraviesa menos aire y llega más fuerte.", "estilo": "Con ritmo, remarcando más fuerte."},
+    {"texto": "En Buenos Aires, el sol no llega a lo más alto a las doce, sino cerca de la una.", "estilo": "Sorpresa, voz plena."},
+    {"texto": "Por eso la regla es simple: si tu sombra es más corta que vos, buscá reparo.", "estilo": "Seco y contundente."},
+    {"texto": "Ojo: sombra larga no es permiso. Entre las diez y las cuatro de la tarde, cuidate igual.", "estilo": "Advertencia amable."},
+    {"texto": "¿A qué hora caés vos a la playa?", "estilo": "Curioso, preguntando."},
+    {"texto": "Mandáselo al que se tira al sol después de almorzar.", "estilo": "Cómplice, con humor."}
+  ]
+}

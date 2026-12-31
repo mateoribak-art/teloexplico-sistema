@@ -1,0 +1,66 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones fácticas del guion y del caption (incluidas las de seguridad) quedan verificadas con NFPA, NIST o CPSC; no hay probables, dudosas ni falsas. Notas no bloqueantes: (1) la comparación seco vs. regado sale de NIST y la línea 'Sources' del caption solo nombra a NFPA; conviene sumar NIST. (2) Las páginas de los comunicados 2026 de NFPA solo devolvieron el título al abrirlas; el 35% (2020-2024) se confirmó con la búsqueda web y prensa del sector, y el título oficial confirma 'more than one-third'.",
+  "afirmaciones": [
+    {
+      "texto": "Your Christmas tree is still up? It's getting riskier. (frase 1)",
+      "fuente": "NFPA, comunicado 2026, citado en https://internationalfireandsafetyjournal.com/home-fires-tree-nfpa/ ('The longer they're in the home, the more of a risk they present')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "But the longer it stays inside, the drier it gets. (frase 3) / Fresh trees dry out the longer they're indoors (caption)",
+      "fuente": "NFPA, comunicado 2026, citado en https://internationalfireandsafetyjournal.com/home-fires-tree-nfpa/ ; CPSC (los ambientes calefaccionados secan rápido los árboles naturales): https://www.cpsc.gov/Newsroom/News-Releases/2019/CPSC-and-NIST-Team-Up-to-Demonstrate-Holiday-Decorating-Hazards",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "And a dry tree burns much faster than a watered one. (frase 4 y caption)",
+      "fuente": "NIST: https://www.nist.gov/news-events/news/2010/12/fiery-video-shows-moisture-main-ingredient-safe-christmas-tree ; NIST TN 2131: https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2131.pdf (el árbol seco llegó a 7362 kW en 31 s; el regado no sostuvo la llama)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "More than a third of Christmas tree home fires happen in January. (frase 5) / NFPA says more than one-third of Christmas tree home fires happen in January. (caption)",
+      "fuente": "NFPA: https://www.nfpa.org/about-nfpa/press-room/news-releases/2026/more-than-one-third-of-christmas-tree-home-fires-occur-in-january (35%, datos 2020-2024); https://internationalfireandsafetyjournal.com/home-fires-tree-nfpa/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So touch a branch. Needles falling off? Get it out. (frase 6)",
+      "fuente": "CPSC (una lluvia de agujas indica que el árbol está demasiado seco): https://www.cpsc.gov/Newsroom/News-Releases/2019/CPSC-and-NIST-Team-Up-to-Demonstrate-Holiday-Decorating-Hazards ; NFPA tip sheet (tirarlo cuando esté seco): https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: not in the garage, and not against the house. (frase 7) / Don't leave it in the home or garage, or against the house. (caption)",
+      "fuente": "NFPA tip sheet 2025: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: get rid of the tree after Christmas or when it's dry. (caption)",
+      "fuente": "NFPA tip sheet 2025: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this, and look up tree recycling near you. (frase 8) / Check for a local recycling program. (caption)",
+      "fuente": "NFPA tip sheet 2025: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Christmas tree still up? It can't always wait till next weekend (caption)",
+      "fuente": "NFPA tip sheet 2025 (tirarlo cuando esté seco): https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: Christmas tree fires aren't common, but when they happen they're more likely to be serious. (caption)",
+      "fuente": "NFPA tip sheet 2025: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/christmastreesafetytips.pdf",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
