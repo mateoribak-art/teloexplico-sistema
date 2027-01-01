@@ -114,9 +114,10 @@ def proximo_listo(mas_nuevo=False):
 
 
 def primero_de_su_serie(v, listos):
-    """Si el elegido es el capítulo #4 de una serie y el #3 todavía no salió, sale antes el #3 (series.json, 27/10)."""
-    if v is None:
-        return None
+    """Si el elegido es el capítulo #4 de una serie y el #3 todavía no salió, sale antes el #3 (series.json, 27/10).
+    Un tema del momento no cede el turno: el 30 y 31/12 salieron capítulos viejos en su lugar y los de Año Nuevo vencieron."""
+    if v is None or v.get('prioridad') == 'actualidad':
+        return v
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import series
