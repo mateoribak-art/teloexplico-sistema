@@ -629,10 +629,16 @@
   "id": "01011555-en-control",
   "creado": "2027-01-01T15:55",
   "empleado": "en/control",
-  "firma": "7850fb0dc6f2",
-  "estado": "pedido",
+  "estado": "aplicado",
   "auto": true,
   "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-123-fireworks-dog: se pasó su fecha\nen-124-beer-before-liquor: se pasó su fecha\nen-125-midnight-grapes: se pasó su fecha\n",
-  "actualizado": "2027-01-01T15:55"
+  "firma": "7850fb0dc6f2",
+  "actualizado": "2027-01-01T15:56",
+  "titulo": "Los 3 videos de Año Nuevo vencieron porque les ganaban el turno capítulos viejos; corregí esa regla y quedan apartados.",
+  "resumen": "El publicador respeta el orden de las series, así que el 30 y 31/12 sacó 4 capítulos viejos de \"Home myths\" en lugar del video del perro, y los otros dos quedaron trabados detrás. Cambié `herramientas/cola.py` para que un tema del momento salga en su turno aunque falten capítulos anteriores (puede que una serie salga salteada); no pude probar una publicación con el cambio.\nLos tres quedan apartados porque hablan de la noche de Año Nuevo, que ya pasó. No pude sumar la excepción a `SISTEMA.md` por falta de permiso.",
+  "commit": "67a6e2d7735d899cc57821175029c7c7b4e6db70",
+  "archivos": [
+   "herramientas/cola.py"
+  ]
  }
 ]
