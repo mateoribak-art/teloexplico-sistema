@@ -1,0 +1,22 @@
+{
+ "titulo": "La pila de botón de un juguete puede quemar por dentro en dos horas",
+ "destinatario": "se lo manda una mamá al tío que compra el juguete de Reyes, para decirle que mire la tapa de la pila antes de regalarlo",
+ "regla_guardable": "Tapa de pilas con tornillo. Si se la tragó: guardia ya, sin esperar síntomas.",
+ "interaccion": {"guardar": "tapa con tornillo; si se la tragó, guardia ya sin esperar síntomas", "comentar": "¿En tu casa los Reyes traen juguetes con pilas: sí o no?"},
+ "pilar": "casa",
+ "receta": "16 (mal en rojo, bien en verde) + 22 (fecha cercana: Reyes)",
+ "fondo": "oscuro",
+ "fuentes": ["Poison Control (poison.org), Button Battery Ingestion", "Sociedad Argentina de Pediatría, Archivos Argentinos de Pediatría 2026: ingesta de pila botón en niños"],
+ "frases": [
+  {"texto": "La pila de ese juguete puede quemar a tu hijo por dentro en dos horas.", "estilo": "Directo y firme, voz plena."},
+  {"texto": "Es la de botón, redonda y chata como una moneda.", "estilo": "Claro, explicando."},
+  {"texto": "Si un nene se la traga, puede quedar trabada en el esófago.", "estilo": "Serio, con ritmo."},
+  {"texto": "La saliva cierra el circuito, y la corriente le quema el tejido.", "estilo": "Explicativo y claro."},
+  {"texto": "Lo peor: al principio puede no tener ningún síntoma.", "estilo": "Firme, con una pausa antes."},
+  {"texto": "Si sospechás que se tragó una, a la guardia ya, sin hacerlo vomitar.", "estilo": "Urgente y claro, voz plena."},
+  {"texto": "Antes de regalar, mirá la tapa: que cierre con tornillo.", "estilo": "Práctico, como un consejo."},
+  {"texto": "Ojo: las gastadas también pueden quemar. Guardalas bien lejos.", "estilo": "Advertencia clara."},
+  {"texto": "¿En tu casa los Reyes traen juguetes con pilas: sí o no?", "estilo": "Pregunta amable, animada."},
+  {"texto": "Mandáselo al que arma los juguetes de Reyes.", "estilo": "Cómplice, con una sonrisa."}
+ ]
+}

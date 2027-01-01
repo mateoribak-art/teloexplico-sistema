@@ -6,3 +6,13 @@ Uso: 81 pasos · 175,750 tokens nuevos · 3,755,424 de caché · 32,004 escritos
 2027-01-01 08:49 Render de 150-mayonesa-casera (sin Claude).
 2027-01-01 08:56 150-mayonesa-casera: listo (render sin Claude)
 2027-01-01 08:56 Termina la producción (ok).
+2027-01-01 14:39 Arranca la producción (9 listos en la cola, meta 10).
+**Listo para render:** `151-pila-boton-reyes` (pila de botón en juguetes de Reyes). Chequeo aprobado y voz de 37,9 s; el render y el control corren solos y deciden si pasa a `listo`.
+**Apartados o incompletos:** ninguno en esta corrida. No había rechazados por chequeo para rescatar, y no hice un segundo video porque con este quedan 10 en cola.
+**Para revisar:** el caption no dice "no le des de comer ni de beber" (lo pide el Hospital Posadas, y la SAP admite miel en mayores de 1 año), y `videos/objetivo.json` sigue con la fecha vencida (31/12/2026).
+Uso: 68 pasos · 162,447 tokens nuevos · 3,049,317 de caché · 28,764 escritos · equivale a US$ 1.66 de API
+Permisos negados (1):
+  Bash: {"command": "pdftotext -layout /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/f7350939-4268-4fd9-938f-38ee9b5
+2027-01-01 14:46 Render de 151-pila-boton-reyes (sin Claude).
+2027-01-01 14:52 151-pila-boton-reyes: listo (render sin Claude)
+2027-01-01 14:52 Termina la producción (ok).

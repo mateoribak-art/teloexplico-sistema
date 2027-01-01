@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T14:30",
+ "actualizado": "2027-01-01T14:52",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1289,
-   "listos": 9,
-   "dias": 4.5,
+   "listos": 10,
+   "dias": 5.0,
    "proximo": "100-ola-de-calor",
    "publicados": 133,
    "pausa": false,
@@ -110,18 +110,20 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2027-01-01T08:56",
-     "hace": "hace 5 h",
+     "cuando": "2027-01-01T14:52",
+     "hace": "recién",
      "detalle": [
-      "Uso: 81 pasos · 175,750 tokens nuevos · 3,755,424 de caché · 32,004 escritos · equivale a US$ 1.78 de API",
-      "2027-01-01 08:39 Arranca la producción (10 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
-      "Listo para render: `150-mayonesa-casera` (chequeo aprobado al primer intento, voz de 37,3 s, escenas 3D); `producir.py` todavía tiene que renderizarlo y pasar el control.",
-      "Apartados o incompletos nuevos: ninguno; no rescaté videos (113, 116 y 133 ya habían usado su intento) ni produje un segundo, porque ya había 10 listos.",
-      "Para revisar: la meta de 5.000 seguidores en `videos/objetivo.json` venció el 31/12/2026 (hoy hay 1.289, -0,4 por día), así que conviene fijar fecha y número nuevos.",
-      "Uso: 81 pasos · 175,750 tokens nuevos · 3,755,424 de caché · 32,004 escritos · equivale a US$ 1.78 de API",
-      "2027-01-01 08:49 Render de 150-mayonesa-casera (sin Claude).",
-      "2027-01-01 08:56 150-mayonesa-casera: listo (render sin Claude)",
-      "2027-01-01 08:56 Termina la producción (ok)."
+      "Uso: 68 pasos · 162,447 tokens nuevos · 3,049,317 de caché · 28,764 escritos · equivale a US$ 1.66 de API",
+      "2027-01-01 14:39 Arranca la producción (9 listos en la cola, meta 10).",
+      "**Listo para render:** `151-pila-boton-reyes` (pila de botón en juguetes de Reyes). Chequeo aprobado y voz de 37,9 s; el render y el control corren solos y deciden si pasa a `listo`.",
+      "**Apartados o incompletos:** ninguno en esta corrida. No había rechazados por chequeo para rescatar, y no hice un segundo video porque con este quedan 10 en cola.",
+      "**Para revisar:** el caption no dice \"no le des de comer ni de beber\" (lo pide el Hospital Posadas, y la SAP admite miel en mayores de 1 año), y `videos/objetivo.json` sigue con la fecha vencida (31/12/2026).",
+      "Uso: 68 pasos · 162,447 tokens nuevos · 3,049,317 de caché · 28,764 escritos · equivale a US$ 1.66 de API",
+      "Permisos negados (1):",
+      "  Bash: {\"command\": \"pdftotext -layout /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/f7350939-4268-4fd9-938f-38ee9b5",
+      "2027-01-01 14:46 Render de 151-pila-boton-reyes (sin Claude).",
+      "2027-01-01 14:52 151-pila-boton-reyes: listo (render sin Claude)",
+      "2027-01-01 14:52 Termina la producción (ok)."
      ],
      "tareas": [],
      "arreglo": null,
@@ -201,7 +203,8 @@
       "🔥 141-cabalas-lentejas-valija — Cábalas de Año Nuevo: por qué se comen lentejas a las doce y qué pide el que sale con la valija (La Nación)",
       "🔥 142-hielo-de-la-bacha — Fin de año: el hielo que enfrió las botellas no va al vaso",
       "🔥 145-manejar-dia-despues — Brindaste anoche y hoy manejás: dormir, ducha y café no bajan el alcohol; el cuerpo lo elimina a su ritmo",
-      "🔥 146-ano-nuevo-afuera — Año Nuevo: a qué hora argentina es medianoche para tu gente en España, Japón o Miami"
+      "🔥 146-ano-nuevo-afuera — Año Nuevo: a qué hora argentina es medianoche para tu gente en España, Japón o Miami",
+      "🔥 151-pila-boton-reyes — Juguetes de Reyes con pila de botón: si un nene la traga puede quemar en 2 horas; tapa con tornillo (Poison Control)"
      ],
      "arreglo": null,
      "solo": false,
@@ -223,17 +226,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2027-01-01T12:33",
-     "hace": "hace 1 h",
+     "cuando": "2027-01-01T14:52",
+     "hace": "recién",
      "detalle": [
-      "143-el-calor-la-calor: aprobado — Segundo chequeo: el texto ya no usa el calificativo 'vulgar' y todas las afirmaciones del guion y del caption están respaldadas por la RAE, ",
       "144-punto-muerto-bajada: aprobado — Las afirmaciones fácticas del título, las frases, la regla guardable y el caption están verificadas y llevan el matiz que corresponde ('podé",
       "145-manejar-dia-despues: aprobado — Las afirmaciones de salud y seguridad del título, las frases y el caption están verificadas con Drinkaware, NIAAA, NHS y el texto de la Ley ",
       "146-ano-nuevo-afuera: aprobado — Título, regla, frases y horas del caption previsto verificados. La lista de fuentes quedó corregida: figura el Department of Internal Affair",
       "147-torta-frita-sopaipilla: aprobado — No hay afirmaciones falsas ni cifras, y no hay afirmaciones de salud, seguridad o plata. Los nombres regionales tienen fuente. El relato de ",
       "148-regla-de-la-sombra: aprobado — Rechequeado con los textos actuales (frase 1 y primera línea del caption corregidas). Las afirmaciones de salud y seguridad están respaldada",
       "149-regar-al-mediodia: aprobado — Las afirmaciones fácticas de título, regla guardable, frases y caption tienen respaldo y llevan el matiz que corresponde. No hay afirmacione",
-      "150-mayonesa-casera: aprobado — Todas las afirmaciones de salud y seguridad están verificadas, incluidas las atribuciones del caption (Senasa: 1 hora; Ministerio de Salud: "
+      "150-mayonesa-casera: aprobado — Todas las afirmaciones de salud y seguridad están verificadas, incluidas las atribuciones del caption (Senasa: 1 hora; Ministerio de Salud: ",
+      "151-pila-boton-reyes: aprobado — Todas las afirmaciones de salud y seguridad están verificadas con Archivos Argentinos de Pediatría (SAP) 2026;124(5), Poison Control, Hospit"
      ],
      "tareas": [],
      "arreglo": null,
@@ -256,8 +259,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2027-01-01T12:33",
-     "hace": "hace 1 h",
+     "cuando": "2027-01-01T14:52",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -279,14 +282,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2027-01-01 12:33.",
-     "cuando": "2027-01-01T12:33",
-     "hace": "hace 1 h",
+     "resumen": "Último video terminado: 2027-01-01 14:52.",
+     "cuando": "2027-01-01T14:52",
+     "hace": "recién",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "90730afc8bd0"
+     "firma": "565d5fafcfda"
     },
     {
      "id": "control",
@@ -304,8 +307,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 1 video(s) en las últimas 48 h.",
-     "cuando": "2027-01-01T12:33",
-     "hace": "hace 1 h",
+     "cuando": "2027-01-01T14:52",
+     "hace": "recién",
      "detalle": [],
      "tareas": [
       "146-ano-nuevo-afuera: se pasó su fecha"
@@ -331,7 +334,7 @@
      "estado": "ok",
      "resumen": "Último: 145-manejar-dia-despues.",
      "cuando": "2027-01-01T12:34",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [
       "31/12 19:32 142-hielo-de-la-bacha publicado: https://www.instagram.com/reel/DhoTqhdOStm/",
       "31/12 19:33 142-hielo-de-la-bacha publicado en Facebook: https://www.facebook.com/reel/1230859439889864/",
@@ -368,7 +371,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2027-01-01T12:34",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [
       "31/12 12:34 132-hamburguesa-color https://youtube.com/shorts/s1LaTuS5pu8 | privacidad: public",
       "31/12 12:34 132-hamburguesa-color paquete para TikTok/YouTube enviado",
@@ -473,7 +476,7 @@
      "estado": "ok",
      "resumen": "01/01: 1289 seguidores",
      "cuando": "2027-01-01T03:39",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "29/12: 1287 seguidores",
       "30/12: 1290 seguidores",
@@ -506,7 +509,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 146-ano-nuevo-afuera — se pasó su fecha",
-     "cuando": "2027-01-01T14:30",
+     "cuando": "2027-01-01T14:52",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 146-ano-nuevo-afuera — se pasó su fecha"
@@ -752,7 +755,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2027-01-01T12:35",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [
       "en-120-sparkler-heat: aprobado — Todas las afirmaciones de seguridad y cifras coinciden con fuentes de EE. UU. (CPSC, New York State DHSES, Mayo Clinic, MedlinePlus, Red Cro",
       "en-121-lucky-new-year: aprobado — Todas las afirmaciones del guion y del caption tienen respaldo y se presentan como tradición o dicho. No hay ninguna falsa ni dudosa. La pri",
@@ -785,7 +788,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2027-01-01T12:35",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -809,7 +812,7 @@
      "estado": "ok",
      "resumen": "Último video terminado: 2027-01-01 12:35.",
      "cuando": "2027-01-01T12:35",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -833,7 +836,7 @@
      "estado": "aviso",
      "resumen": "Apartó 3 video(s) en las últimas 48 h.",
      "cuando": "2027-01-01T12:35",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [],
      "tareas": [
       "en-123-fireworks-dog: se pasó su fecha",
@@ -861,7 +864,7 @@
      "estado": "ok",
      "resumen": "Último: en-126-tree-still-up.",
      "cuando": "2027-01-01T12:36",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [
       "31/12 12:36 en-085-pre-rinse-dishes en la bandeja de TikTok",
       "31/12 12:36 en-085-pre-rinse-dishes paquete para TikTok/YouTube enviado",
@@ -898,7 +901,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2027-01-01T12:36",
-     "hace": "hace 1 h",
+     "hace": "hace 2 h",
      "detalle": [
       "30/12 19:36 en-078-charge-overnight en la bandeja de TikTok",
       "30/12 19:36 en-078-charge-overnight paquete para TikTok/YouTube enviado",
@@ -968,7 +971,7 @@
      "estado": "ok",
      "resumen": "01/01: 8 seguidores",
      "cuando": "2027-01-01T03:40",
-     "hace": "hace 10 h",
+     "hace": "hace 11 h",
      "detalle": [
       "29/12: 8 seguidores",
       "30/12: 8 seguidores",
@@ -1001,7 +1004,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: en-123-fireworks-dog — se pasó su fecha",
-     "cuando": "2027-01-01T14:30",
+     "cuando": "2027-01-01T14:52",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: en-123-fireworks-dog — se pasó su fecha",
