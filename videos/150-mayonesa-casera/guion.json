@@ -1,0 +1,26 @@
+{
+  "titulo": "Tu mayonesa casera puede arruinarte las vacaciones",
+  "pilar": "cocina",
+  "fondo": "oscuro",
+  "receta": "16 (mal en rojo, bien en verde) + 20 (mito de cocina con medidor)",
+  "interaccion": "guardar (no más de una hora fuera de la heladera; sobras 24 horas) + comentar (¿casera o de frasco?)",
+  "destinatario": "se lo manda alguien a su viejo o a su tía que hace la mayonesa casera y deja la ensalada rusa afuera toda la tarde, para decirle que a la hora vuelve a la heladera",
+  "regla_guardable": "Mayonesa casera: máximo 1 hora fuera de la heladera y las sobras se tiran a las 24 horas.",
+  "fuentes": [
+    "Senasa, Pautas para la prevención de la salmonelosis, 2023: https://www.argentina.gob.ar/noticias/pautas-para-la-prevencion-de-la-salmonelosis-y-el-cuidado-de-la-salud-de-los-consumidores",
+    "Ministerio de Salud de la Nación, 2023: https://www.argentina.gob.ar/noticias/comunicado-del-ministerio-de-salud-de-la-nacion-ante-la-investigacion-de-casos-de",
+    "Gobierno de la Ciudad de Buenos Aires, Salmonelosis: https://buenosaires.gob.ar/justicia/agencia-gubernamental-de-control/salmonelosis",
+    "CDC, Salmonella and Food: https://www.foodsafety.gov/blog/salmonella-and-food"
+  ],
+  "frases": [
+    {"texto": "Tu mayonesa casera puede arruinarte las vacaciones, y ni te das cuenta.", "estilo": "Directo y firme, como avisándole a un amigo."},
+    {"texto": "Lleva huevo crudo, que puede tener salmonella. Y casi nunca cambia el olor ni el sabor.", "estilo": "Claro, con ritmo e intriga."},
+    {"texto": "Como no se cocina, la bacteria puede seguir viva. Arriba de la mesa, con calor, se multiplica.", "estilo": "Explicando, voz plena."},
+    {"texto": "La regla: no más de una hora fuera de la heladera.", "estilo": "Seco y contundente."},
+    {"texto": "Lo que sobra, guardalo frío enseguida, y a las veinticuatro horas, se tira.", "estilo": "Práctico y claro."},
+    {"texto": "Mejor todavía: hacela con huevo pasteurizado, o comprala hecha.", "estilo": "Cercano, dando un consejo."},
+    {"texto": "Ojo: el frío frena la bacteria, pero no la mata.", "estilo": "Advertencia clara."},
+    {"texto": "¿En tu casa es casera o de frasco?", "estilo": "Pregunta curiosa, con sonrisa."},
+    {"texto": "Mandáselo al que deja la ensalada rusa al sol.", "estilo": "Cómplice, con humor."}
+  ]
+}

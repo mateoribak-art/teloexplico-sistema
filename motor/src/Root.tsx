@@ -108,6 +108,7 @@ import { DURACION as DUR_146, FPS as FPS_146, AnoNuevoAfuera146, Portada146 } fr
 import { DURACION as DUR_147, FPS as FPS_147, TortaFrita3D, Portada147 } from "./videos/147-torta-frita-sopaipilla/Video";
 import { DURACION as DUR_148, FPS as FPS_148, Sombra3D, Portada148 } from "./videos/148-regla-de-la-sombra/Video";
 import { DURACION as DUR_149, FPS as FPS_149, Riego3D, Portada149 } from "./videos/149-regar-al-mediodia/Video";
+import { DURACION as DUR_150, FPS as FPS_150, Mayo3D, Portada150 } from "./videos/150-mayonesa-casera/Video";
 import { DURACION as DUR_123, FPS as FPS_123,HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -224,6 +225,7 @@ import { DURACION as DUR_EN123, FPS as FPS_EN123, FireworksDogEn123, PortadaEn12
 import { DURACION as DUR_EN124, FPS as FPS_EN124, BeerLiquorEn124, PortadaEn124 } from "./videos/en-124-beer-before-liquor/Video";
 import { DURACION as DUR_EN125, FPS as FPS_EN125, GrapesEn125, PortadaEn125 } from "./videos/en-125-midnight-grapes/Video";
 import { DURACION as DUR_EN126, FPS as FPS_EN126, TreeStillUpEn126, PortadaEn126 } from "./videos/en-126-tree-still-up/Video";
+import { DURACION as DUR_EN127, FPS as FPS_EN127, ChampagneSpoonEn127, PortadaEn127 } from "./videos/en-127-champagne-spoon/Video";
 import { DURACION as DUR_EN087, FPS as FPS_EN087, PrecioUnidadEn087, PortadaEn087 } from "./videos/en-087-unit-price/Video";
 import { DURACION as DUR_EN088, FPS as FPS_EN088, ShowerGallonsEn088, PortadaEn088 } from "./videos/en-088-shower-gallons/Video";
 import { DURACION as DUR_EN089, FPS as FPS_EN089, FloodTurnAroundEn089, PortadaEn089 } from "./videos/en-089-flood-turn-around/Video";
@@ -438,6 +440,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p148-regla-de-la-sombra" component={Portada148} width={ANCHO} height={ALTO} />
         <Composition id="h149-regar-al-mediodia" component={Riego3D} durationInFrames={DUR_149} fps={FPS_149} width={ANCHO} height={ALTO} />
         <Still id="p149-regar-al-mediodia" component={Portada149} width={ANCHO} height={ALTO} />
+        <Composition id="h150-mayonesa-casera" component={Mayo3D} durationInFrames={DUR_150} fps={FPS_150} width={ANCHO} height={ALTO} />
+        <Still id="p150-mayonesa-casera" component={Portada150} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />
@@ -695,6 +699,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="pen-125-midnight-grapes" component={PortadaEn125} width={ANCHO} height={ALTO} />
         <Composition id="hen-126-tree-still-up" component={TreeStillUpEn126} durationInFrames={DUR_EN126} fps={FPS_EN126} width={ANCHO} height={ALTO} />
         <Still id="pen-126-tree-still-up" component={PortadaEn126} width={ANCHO} height={ALTO} />
+        <Composition id="hen-127-champagne-spoon" component={ChampagneSpoonEn127} durationInFrames={DUR_EN127} fps={FPS_EN127} width={ANCHO} height={ALTO} />
+        <Still id="pen-127-champagne-spoon" component={PortadaEn127} width={ANCHO} height={ALTO} />
         <Composition id="hen-088-shower-gallons" component={ShowerGallonsEn088} durationInFrames={DUR_EN088} fps={FPS_EN088} width={ANCHO} height={ALTO} />
         <Still id="pen-088-shower-gallons" component={PortadaEn088} width={ANCHO} height={ALTO} />
         <Composition id="hen-089-flood-turn-around" component={FloodTurnAroundEn089} durationInFrames={DUR_EN089} fps={FPS_EN089} width={ANCHO} height={ALTO} />

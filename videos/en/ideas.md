@@ -136,6 +136,7 @@ Nothing here is verified yet: research and fact-check as always. Series key `pap
 - [usada → en-095-baking-pan] Recipe says 9x13 and you own an 8x8: multiply the sides, match the square inches (King Arthur, Almanac; own)
 
 ## Temas de EE. UU. — serie: ciencia (Everyday science)
+- [usada → en-127-champagne-spoon] Spoon in the champagne bottle to keep it fizzy? (Scientific American: Zare, CIVC; actualidad, Jan 1)
 - [usada → en-093-tire-tread] Penny/quarter tire tread test: 2/32 and 4/32 in (NHTSA 1996, AAA, Discount Tire; own)
 - [intentada → en-063-fridge-temp (cocina), apartado: solo atribución de fuentes; rescatar] Fridge 40 F / freezer 0 F with an appliance thermometer (USDA FSIS, FDA)
 - [usada → en-025-dog-hot-car] Dog in the car for a minute with the window cracked (Pediatrics 2005, pillar pets)

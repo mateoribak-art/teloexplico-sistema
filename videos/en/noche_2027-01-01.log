@@ -1,0 +1,10 @@
+2027-01-01 08:56 Arranca la producción (18 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+Listos: ninguno todavía; `en-127-champagne-spoon` (la cuchara en el champagne que sobró) quedó en `render`, con chequeo aprobado, voz y cuadros revisados, y `producir.py` lo renderiza y controla al cerrar el turno (vence el 3/1).
+Apartados o incompletos: ninguno nuevo; no había rechazados por chequeo para rescatar (`en-113-moon-illusion` sigue apartado por vencido).
+Seguidores: 8 al 2027-01-01, +0.1 por día, hace falta +992.0 para 1000 el 2026-12-31; esa fecha ya pasó, así que conviene fijar una meta nueva en `videos/en/objetivo.json`.
+Uso: 64 pasos · 138,217 tokens nuevos · 2,386,776 de caché · 24,932 escritos · equivale a US$ 1.33 de API
+Permisos negados (1):
+  Bash: {"command": "cat > /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/en/en-127-champagne-spoon/chequeo.json <<'EOF'\n{\n  \"veredicto\"
+2027-01-01 09:03 Render de en-127-champagne-spoon (sin Claude).
+2027-01-01 09:09 en-127-champagne-spoon: listo (render sin Claude)
+2027-01-01 09:09 Termina la producción (ok).
