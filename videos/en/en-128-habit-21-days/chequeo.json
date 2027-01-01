@@ -1,0 +1,72 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Todas las afirmaciones facticas (frases, titulo, regla_guardable y la linea de Maltz para el caption) estan verificadas. Las cifras 96, 66 y 18-254 se cotejaron con el texto completo de Lally et al. 2010. Ninguna es falsa ni dudosa. Salvedad no bloqueante: los 66 dias son la mediana de los 39 participantes (de 82 analizados) con buen ajuste al modelo, y miden el 95% del maximo propio de cada uno.",
+  "afirmaciones": [
+    {
+      "texto": "titulo: Does it really take 21 days to form a habit?",
+      "fuente": "Pregunta, no afirma. Respaldo de que los 21 dias no son una regla: UCL BSH blog https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/ y Lally et al. 2010 https://doi.org/10.1002/ejsp.674",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Trusting the twenty one day habit rule? You could quit too soon.",
+      "fuente": "Lally et al. 2010, Tabla 2: mediana 66 dias, cuartiles 39-102; UCL BSH blog (la cifra de 21 dias no tiene base en formacion de habitos)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "A habit is your brain running on autopilot.",
+      "fuente": "Lally et al. 2010, introduccion: el control pasa a senales del entorno que activan una respuesta automatica (simplificacion coloquial)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Each repeat after the same cue, like your morning coffee, builds it.",
+      "fuente": "Lally et al. 2010: la repeticion en un contexto constante aumenta la automaticidad, con aportes decrecientes hasta una meseta. El cafe es un ejemplo de senal (Figura 3 incluye 'after my morning coffee')",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "London researchers followed ninety six people practicing one new daily action.",
+      "fuente": "Lally et al. 2010, University College London: 96 voluntarios, una conducta diaria durante 12 semanas (82 con datos suficientes)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The typical time to get near full autopilot: sixty six days.",
+      "fuente": "Lally et al. 2010, Resultados y Tabla 2: mediana de 66 dias para llegar al 95% de la asintota (39 participantes con buen ajuste)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The range ran from eighteen days to a projected two hundred fifty four.",
+      "fuente": "Lally et al. 2010, Tabla 2: 18 a 254 dias; el estudio duro 84 dias, por lo que 254 es una proyeccion del modelo",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Heads up: it's one small study. But missing one day didn't wreck it.",
+      "fuente": "Lally et al. 2010, resumen, analisis de omisiones y limitaciones: perder una oportunidad no afecto materialmente el proceso; muestra con buen ajuste relativamente chica",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So save this: same cue, daily, for about two months.",
+      "fuente": "Lally et al. 2010 (mediana 66 dias); Singh et al. 2024, revision sistematica en Healthcare, medianas 59-66 dias con gran variacion individual https://pubmed.ncbi.nlm.nih.gov/39685110/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "regla_guardable: Same cue, every day, give it about two months. One missed day is OK.",
+      "fuente": "Lally et al. 2010 https://doi.org/10.1002/ejsp.674; Singh et al. 2024 https://pubmed.ncbi.nlm.nih.gov/39685110/",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "caption: The 21-day figure is often traced to surgeon Maxwell Maltz, who wrote in the 1960s about patients taking about 21 days to get used to a new face",
+      "fuente": "UCL BSH blog, que cita Psycho-Cybernetics (1960): https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

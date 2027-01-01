@@ -1,0 +1,25 @@
+{
+ "veredicto": "aprobado",
+ "motivo": "Segundo chequeo de guion.json y caption.txt: las afirmaciones están verificadas y se corrigió la redacción que presentaba la cercanía al Sol en verano como un error. Vale si se publica a tiempo para 'este sábado' (2/1/2027).",
+ "afirmaciones": [
+  {"texto": "Título: Este sábado la Tierra está en el punto más cercano al Sol", "fuente": "US Naval Observatory: https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=true&tz_sign=1&year=2027 (3/1/2027 02:33 UT = sábado 2/1 23:33 ART)", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Este sábado vas a estar más cerca del Sol que en todo el año.", "fuente": "US Naval Observatory (URL arriba); EarthSky: https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "La Tierra no gira en un círculo perfecto: en enero se acerca, y en julio se aleja.", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "La diferencia es de unos cinco millones de kilómetros.", "fuente": "EarthSky (URL arriba)", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Entonces, ¿por eso es verano? No.", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Si fuera por la distancia, en Europa también sería verano, y allá es invierno.", "fuente": "NASA: https://pwg.gsfc.nasa.gov/stargaze/Sseason.htm", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Lo que manda es la inclinación: ahora el sur está inclinado hacia el Sol.", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Así los rayos te pegan más de frente, y el día dura más.", "fuente": "NASA: https://pwg.gsfc.nasa.gov/stargaze/Sseason.htm", "estado": "verificada", "matiz_ok": true},
+  {"texto": "¿Vos creías que hacía calor porque el Sol está más cerca?", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/ (la distancia no es la causa)", "estado": "verificada", "matiz_ok": true},
+  {"texto": "Mandáselo al que le echa la culpa del calor a la distancia.", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "regla_guardable: Verano = inclinación de la Tierra, no distancia al Sol (en enero estamos más cerca que en julio)", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "interaccion.guardar y caption: verano = inclinación, no distancia", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "interaccion.comentar y caption: ¿Vos creías que en verano hace calor porque el Sol está más cerca?", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: Y no es por eso que hace calor", "fuente": "NASA Space Place: https://spaceplace.nasa.gov/seasons/en/", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: en enero está a unos 147,1 millones de km del Sol", "fuente": "EarthSky (URL arriba): 147.104.592 km", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: en julio a unos 152 millones; cerca de cinco millones de km de diferencia", "fuente": "timeanddate: https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html (aprox. 152,1 millones de km; visto en resultado de búsqueda)", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: inclinación del eje de unos 23,5 grados; sur inclinado hacia el Sol, rayos más de frente, día más largo, en Europa invierno", "fuente": "NASA: https://pwg.gsfc.nasa.gov/stargaze/Sseason.htm", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: el punto más cercano es el sábado 2 de enero a las 23:33 de Argentina", "fuente": "US Naval Observatory (URL arriba): 3/1/2027 02:33 UT, Argentina UTC-3", "estado": "verificada", "matiz_ok": true},
+  {"texto": "caption: Fuentes: NASA Space Place; US Naval Observatory; EarthSky", "fuente": "Las tres páginas consultadas en este chequeo", "estado": "verificada", "matiz_ok": true}
+ ]
+}

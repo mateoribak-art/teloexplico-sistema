@@ -1,0 +1,28 @@
+{
+ "titulo": "Este sábado la Tierra está en el punto más cercano al Sol",
+ "fuentes": [
+  "NASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/",
+  "US Naval Observatory: perihelio 3/1/2027 02:33 UTC (sábado 2, 23:33 en Argentina)",
+  "EarthSky 2026/2027, Earth at perihelion: https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+ ],
+ "receta": "7 (el acusado equivocado) + 3 (fecha cercana)",
+ "fondo": "oscuro",
+ "pilar": "argentina",
+ "destinatario": "se lo manda alguien a quien en la familia dice 'en verano hace calor porque el Sol está más cerca', para sacarle la duda",
+ "regla_guardable": "Verano = inclinación de la Tierra, no distancia al Sol (en enero estamos más cerca que en julio)",
+ "interaccion": {
+  "guardar": "Verano = inclinación, no distancia",
+  "comentar": "¿Vos creías que en verano hace calor porque el Sol está más cerca? Sí o no"
+ },
+ "frases": [
+  {"texto": "Este sábado vas a estar más cerca del Sol que en todo el año.", "estilo": "Directo, con asombro, ritmo ágil."},
+  {"texto": "La Tierra no gira en un círculo perfecto: en enero se acerca, y en julio se aleja.", "estilo": "Explicando a un amigo, claro."},
+  {"texto": "La diferencia es de unos cinco millones de kilómetros.", "estilo": "Marcando el número."},
+  {"texto": "Entonces, ¿por eso es verano? No.", "estilo": "Pregunta con intriga, pausa y un no seco."},
+  {"texto": "Si fuera por la distancia, en Europa también sería verano, y allá es invierno.", "estilo": "Con media sonrisa, contundente."},
+  {"texto": "Lo que manda es la inclinación: ahora el sur está inclinado hacia el Sol.", "estilo": "Revelando la respuesta, con énfasis."},
+  {"texto": "Así los rayos te pegan más de frente, y el día dura más.", "estilo": "Claro y cercano."},
+  {"texto": "¿Vos creías que hacía calor porque el Sol está más cerca?", "estilo": "Pregunta cómplice."},
+  {"texto": "Mandáselo al que le echa la culpa del calor a la distancia.", "estilo": "Cómplice, con humor."}
+ ]
+}
