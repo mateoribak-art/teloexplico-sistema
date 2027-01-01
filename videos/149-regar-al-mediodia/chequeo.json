@@ -1,0 +1,54 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "Las afirmaciones fácticas de título, regla guardable, frases y caption tienen respaldo y llevan el matiz que corresponde. No hay afirmaciones dudosas ni falsas. Observación menor, no bloqueante: el estudio probó hojas lisas en posición horizontal y se refiere a gotas de agua; se consultó por el resumen de prensa y los resultados de búsqueda, no por el texto completo del paper.",
+  "afirmaciones": [
+    {
+      "texto": "¿Regar al mediodía quema la planta? (título: pregunta sobre el mito de la gota como lupa)",
+      "fuente": "Egri et al., New Phytologist 2010: https://www.sciencedaily.com/releases/2010/01/100111091226.htm ; Penn State Extension: https://extension.psu.edu/garden-myths-watering",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Por miedo a quemarla (al mediodía), podés dejar secar tu planta. (frase 1 y caption)",
+      "fuente": "Oregon State University Extension (si la tierra está seca y la planta caída, regar cuanto antes): https://extension.oregonstate.edu/node/250046",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "El miedo es este: que cada gota haga de lupa con el sol.",
+      "fuente": "ScienceDaily, sobre Egri et al. 2010: https://www.sciencedaily.com/releases/2010/01/100111091226.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En 2010, un equipo de Hungría estudió si las gotas hacen de lupa sobre las hojas. (frase 3 y caption)",
+      "fuente": "Egri, Horváth, Kriska y Horváth, Universidad Eötvös, New Phytologist 185, 2010: https://arago.elte.hu/sites/default/files/WaterDropOnLeaf_NewPhytologist-with-cover.pdf ; https://www.sciencedaily.com/releases/2010/01/100111091226.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En hojas lisas, las gotas no las pueden quemar. (frase 4 y caption)",
+      "fuente": "Egri et al. 2010 (hojas lisas de arce y ginkgo): https://www.sciencedaily.com/releases/2010/01/100111091226.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "En algunas hojas peludas, la gota queda en el aire y sí puede quemar. (frase 5 y caption)",
+      "fuente": "Egri et al. 2010 (Salvinia natans, helecho flotante con pelos cerosos): https://www.sciencedaily.com/releases/2010/01/100111091226.htm",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Conviene regar temprano, porque se evapora menos. (frase 6, caption y regla guardable)",
+      "fuente": "Penn State Extension: https://extension.psu.edu/garden-myths-watering",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Si está caída y la tierra seca, no esperes (aunque sea mediodía): regá la tierra. (frase 7, caption, regla guardable y texto de guardar)",
+      "fuente": "Oregon State University Extension (regar cuanto antes y dirigir el agua al suelo): https://extension.oregonstate.edu/node/250046 ; University of Wisconsin Extension: https://hort.extension.wisc.edu/articles/gardening-in-extreme-heat-and-drought",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}

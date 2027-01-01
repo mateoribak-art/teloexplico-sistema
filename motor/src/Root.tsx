@@ -107,6 +107,7 @@ import { DURACION as DUR_145, FPS as FPS_145, Manejar3D, Portada145 } from "./vi
 import { DURACION as DUR_146, FPS as FPS_146, AnoNuevoAfuera146, Portada146 } from "./videos/146-ano-nuevo-afuera/Video";
 import { DURACION as DUR_147, FPS as FPS_147, TortaFrita3D, Portada147 } from "./videos/147-torta-frita-sopaipilla/Video";
 import { DURACION as DUR_148, FPS as FPS_148, Sombra3D, Portada148 } from "./videos/148-regla-de-la-sombra/Video";
+import { DURACION as DUR_149, FPS as FPS_149, Riego3D, Portada149 } from "./videos/149-regar-al-mediodia/Video";
 import { DURACION as DUR_123, FPS as FPS_123,HorneroAveNacional3D, Portada123 } from "./videos/123-hornero-ave-nacional/Video";
 import { DURACION as DUR_124, FPS as FPS_124, MedialunaManteca3D, Portada124 } from "./videos/124-medialuna-manteca/Video";
 import { DURACION as DUR_125, FPS as FPS_125, HuevoDuroSemana3D, Portada125 } from "./videos/125-huevo-duro-semana/Video";
@@ -435,6 +436,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="p147-torta-frita-sopaipilla" component={Portada147} width={ANCHO} height={ALTO} />
         <Composition id="h148-regla-de-la-sombra" component={Sombra3D} durationInFrames={DUR_148} fps={FPS_148} width={ANCHO} height={ALTO} />
         <Still id="p148-regla-de-la-sombra" component={Portada148} width={ANCHO} height={ALTO} />
+        <Composition id="h149-regar-al-mediodia" component={Riego3D} durationInFrames={DUR_149} fps={FPS_149} width={ANCHO} height={ALTO} />
+        <Still id="p149-regar-al-mediodia" component={Portada149} width={ANCHO} height={ALTO} />
         {/* TMP-133 <Composition id="h133-hora-de-cena" component={HoraCena3D} durationInFrames={DUR_133} fps={FPS_133} width={ANCHO} height={ALTO} />
         <Still id="p133-hora-de-cena" component={Portada133} width={ANCHO} height={ALTO} /> */}
         <Composition id="h130-quilombo-origen" component={Quilombo3D} durationInFrames={DUR_130} fps={FPS_130} width={ANCHO} height={ALTO} />

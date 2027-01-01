@@ -1,0 +1,27 @@
+{
+  "titulo": "¿Regar al mediodía quema la planta?",
+  "pilar": "casa",
+  "fondo": "oscuro",
+  "receta": "10 mito + zoom adentro + 7 el acusado equivocado",
+  "destinatario": "se lo manda un hijo a su madre, que lo reta cuando riega al mediodía, para decirle que la gota no hace de lupa en una hoja lisa",
+  "regla_guardable": "Mejor regá temprano; pero si al mediodía la planta está caída y la tierra seca, regá la tierra sin esperar.",
+  "interaccion": {
+    "guardar": "Temprano es mejor. Caída y con la tierra seca: regá ya, a la tierra.",
+    "comentar": "¿En tu casa riegan al mediodía: sí o no?"
+  },
+  "fuentes": [
+    "Egri, Horváth, Kriska y Horváth, New Phytologist, 2010 (resumen de Wiley): https://www.sciencedaily.com/releases/2010/01/100111091226.htm",
+    "Penn State Extension, Garden myths: watering: https://extension.psu.edu/garden-myths-watering"
+  ],
+  "frases": [
+    {"texto": "Por miedo a quemarla al mediodía, podés dejar secar tu planta.", "estilo": "Directo y con energía, voz plena."},
+    {"texto": "El miedo es este: que cada gota haga de lupa con el sol.", "estilo": "Con ritmo, explicando."},
+    {"texto": "En dos mil diez, un equipo de Hungría lo estudió.", "estilo": "Claro, voz plena."},
+    {"texto": "En hojas lisas, las gotas no las pueden quemar.", "estilo": "Seco y contundente."},
+    {"texto": "Ojo: en algunas hojas peludas, la gota queda en el aire y sí puede quemar.", "estilo": "Advertencia clara."},
+    {"texto": "Igual conviene regar temprano, porque se evapora menos.", "estilo": "Claro, como consejo."},
+    {"texto": "Pero si está caída y la tierra seca, no esperes: regá la tierra.", "estilo": "Con decisión."},
+    {"texto": "¿En tu casa riegan al mediodía: sí o no?", "estilo": "Curioso, preguntando."},
+    {"texto": "Mandáselo al que te reta por regar con sol.", "estilo": "Cómplice, con humor."}
+  ]
+}

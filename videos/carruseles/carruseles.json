@@ -942,5 +942,27 @@
     "motivo": "control OK"
    }
   ]
+ },
+ {
+  "clave": "serie-cocina-2",
+  "estado": "listo",
+  "origen": [
+   "105-comida-afuera-dos-horas",
+   "108-bebida-fria-sal",
+   "129-pan-heladera",
+   "132-hamburguesa-color"
+  ],
+  "historial": [
+   {
+    "estado": "listo",
+    "cuando": "2026-12-31T23:26",
+    "motivo": "control OK"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2026-12-31T23:26",
+    "motivo": "control OK"
+   }
+  ]
  }
 ]
