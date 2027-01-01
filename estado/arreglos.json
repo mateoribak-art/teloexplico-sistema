@@ -1,14 +1,5 @@
 [
  {
-  "id": "10312113-en-chequeo",
-  "creado": "2026-10-31T21:13",
-  "estado": "fallo",
-  "firma": null,
-  "titulo": "Claude no pudo trabajar ahora",
-  "resumen": "Claude se quedó sin cuota o no respondió. Se vuelve a intentar solo más tarde.",
-  "actualizado": "2026-10-31T21:13"
- },
- {
   "id": "11010252-en-chequeo",
   "creado": "2026-11-01T02:53",
   "estado": "fallo",
@@ -633,5 +624,15 @@
    "herramientas/cola.py",
    "videos/cola.json"
   ]
+ },
+ {
+  "id": "01011555-en-control",
+  "creado": "2027-01-01T15:55",
+  "empleado": "en/control",
+  "firma": "7850fb0dc6f2",
+  "estado": "pedido",
+  "auto": true,
+  "problema": "En la oficina de Nueva York (@letmeexplain.us), Ben (Control de calidad) está en \"aviso\": Apartó 3 video(s) en las últimas 48 h.\nLo que sugiere la oficina: Revisalo: si está bien, pasalo a listo; si no, queda apartado.\nTareas:\nen-123-fireworks-dog: se pasó su fecha\nen-124-beer-before-liquor: se pasó su fecha\nen-125-midnight-grapes: se pasó su fecha\n",
+  "actualizado": "2027-01-01T15:55"
  }
 ]
