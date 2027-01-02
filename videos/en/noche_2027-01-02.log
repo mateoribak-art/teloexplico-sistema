@@ -1,0 +1,12 @@
+2027-01-02 08:05 Arranca la producción (14 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).
+2027-01-02 08:05 Render de en-128-habit-21-days (sin Claude).
+2027-01-02 08:13 en-128-habit-21-days: listo (render sin Claude)
+- **Listo para render:** `en-129-quadrantids-dawn` (lluvia de meteoros del 3-4/1) quedó en estado `render`, con chequeo aprobado, voz y cuadros revisados; `producir.py` lo renderiza y controla, y vence el 3/1.
+- **Apartados:** no rescaté ninguno, porque `en-113`, `en-123`, `en-124` y `en-125` están apartados por fecha vencida, no por chequeo rechazado; no quedó nada incompleto.
+- **Seguidores (9; +0,3/día, contra +991/día pedidos para una meta que venció el 31/12: hay que fijar una nueva):** el video usa "error con costo + regla para guardar", pero no tengo datos de que un tema de astronomía como este haya traído seguidores.
+Uso: 79 pasos · 154,374 tokens nuevos · 2,996,668 de caché · 26,612 escritos · equivale a US$ 1.44 de API
+Permisos negados (1):
+  Bash: {"command": "python3 -c \"\nimport datetime as d\nfor s in ['2027-01-02','2027-01-03','2027-01-04']: print(s, d.date.fromisoformat(s).strftime('%A'))\
+2027-01-02 08:20 Render de en-129-quadrantids-dawn (sin Claude).
+2027-01-02 08:24 en-129-quadrantids-dawn: listo (render sin Claude)
+2027-01-02 08:24 Termina la producción (ok).

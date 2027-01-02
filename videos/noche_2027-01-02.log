@@ -1,0 +1,11 @@
+2027-01-02 07:48 Arranca la producción (11 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).
+**Listo para render:** `154-naranju-marca` (debate "¿naranjú o juguito?"); el chequeo lo aprobó al 2.º intento, y faltan el render y el control automáticos.
+**Apartados / incompletos:** ninguno en esta corrida, y no había rechazados por chequeo con intento disponible para rescatar.
+**Segundo video:** no lo hice porque ya había 11 listos (meta 10); ojo, `videos/objetivo.json` sigue con fecha vencida (31/12/2026) y conviene poner una meta nueva.
+Uso: 67 pasos · 167,678 tokens nuevos · 3,093,930 de caché · 24,892 escritos · equivale a US$ 1.84 de API
+Permisos negados (2):
+  Bash: {"command": "grep -rniI \"naranj[uú]\" motor/src videos/154-naranju-marca videos/cola.json | grep -v \"chequeo.json\" | cut -c1-220; echo ---; grep -r
+  Bash: {"command": "python3 - <<'E'\nimport json\np='/home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/154-naranju-marca/chequeo.json'\nd=json
+2027-01-02 07:57 Render de 154-naranju-marca (sin Claude).
+2027-01-02 08:05 154-naranju-marca: listo (render sin Claude)
+2027-01-02 08:05 Termina la producción (ok).

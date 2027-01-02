@@ -1,0 +1,84 @@
+{
+  "veredicto": "aprobado",
+  "motivo": "No hay afirmaciones falsas ni dudosas. Las fechas, horas y consejos coinciden con NASA (What's Up, enero 2027) y la American Meteor Society; la única inferencia (no esperar un cielo lleno) está presentada como expectativa. Aviso no bloqueante: el pico predicho (3:30-5:45 UT del 4 de enero) cae el domingo 10:30 p.m.-12:45 a.m. ET (7:30-9:45 p.m. PT), o sea cerca de la hora de dormir; 'the best part' se sostiene como la mejor ventana de observación en EE. UU. (radiante alto antes del amanecer), no como el instante del pico.",
+  "afirmaciones": [
+    {
+      "texto": "Watch this meteor shower at bedtime Sunday, and you'll miss the best part. / Don't watch this weekend's meteor shower at bedtime: try before dawn Monday.",
+      "fuente": "NASA, What's Up January 2027 (https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/); AMS (https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/): muy poca actividad al anochecer, la mejor chance es desde las 2 a.m. hasta el amanecer. 3 de enero de 2027 es domingo (https://www.timeanddate.com/calendar/monthly.html?year=2027&month=1&country=1)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "These are the Quadrantids.",
+      "fuente": "NASA, What's Up January 2027 (URL arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "They should peak Sunday night. / The Quadrantids peak overnight from Sunday, Jan. 3, into Monday, Jan. 4.",
+      "fuente": "NASA, What's Up January 2027: pico en la noche del 3 al 4; AMS: 3:30-5:45 UT del 4 de enero (domingo a la noche en EE. UU.)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "The spot they seem to fly from is still low. / In the evening, the spot the meteors seem to fly from sits low in the sky.",
+      "fuente": "AMS 2027 (URL arriba): radiante en el horizonte / bajo al anochecer",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Before dawn Monday, that spot is way up, so you can catch more. / It climbs through the night and is high before dawn.",
+      "fuente": "AMS 2027 (URL arriba); EarthSky (https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/): el radiante está más alto antes del amanecer; NASA recomienda esas horas",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "In the U.S., NASA suggests trying before dawn on Jan. 4.",
+      "fuente": "NASA, What's Up January 2027: 'try before dawn Jan. 4 in the U.S.'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Find somewhere dark with a wide view, and give your eyes half an hour. / Pick a dark spot with a wide view, give your eyes half an hour to adjust.",
+      "fuente": "NASA, What's Up January 2027 (URL arriba); NASA Perseids (https://science.nasa.gov/solar-system/meteors-meteorites/perseids/)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "No phone / stay off your phone.",
+      "fuente": "NASA, Watch the Skies, guía Gemínidas 2026 (https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/), según extracto de búsqueda: evitar el teléfono y pantallas brillantes para no perder la visión nocturna",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "This year's timing favors Europe. / This year's predicted peak favors Europe and northern Africa.",
+      "fuente": "AMS 2027 (URL arriba): 'This time frame favors Europe and northern Africa this year'",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "So don't expect a sky full of streaks.",
+      "fuente": "Inferencia a partir de AMS (el horario favorece a Europa y el norte de África); sin cifra primaria de tasa para EE. UU.",
+      "estado": "probable",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Clouds can wipe it out.",
+      "fuente": "NASA/JPL, Meteor Showers handout (https://nightsky.jpl.nasa.gov/documents/2121/MeteorShowersHandout2025.pdf), según extracto de búsqueda: se necesita cielo despejado",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Save this: Monday before dawn, dark spot, half an hour (30 minutes), no phone.",
+      "fuente": "NASA, What's Up January 2027 y guía Gemínidas 2026 (URLs arriba). 4 de enero de 2027 es lunes (timeanddate)",
+      "estado": "verificada",
+      "matiz_ok": true
+    },
+    {
+      "texto": "Sources: NASA \"What's Up: January 2027\"; American Meteor Society.",
+      "fuente": "Ambas páginas existen y respaldan lo atribuido (URLs arriba)",
+      "estado": "verificada",
+      "matiz_ok": true
+    }
+  ]
+}
