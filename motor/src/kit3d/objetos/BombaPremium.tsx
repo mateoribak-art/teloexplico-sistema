@@ -12,6 +12,14 @@ export type EstadoBombaPremium = {
   dinero: number;
   chispa: number;
   check: number;
+  /** Solo dos botones (verde = súper, rojo = premium), como en Argentina. */
+  dos?: boolean;
+  /** 0..1: destello rojo en el cilindro (la nafta explota antes de tiempo). */
+  golpe?: number;
+  /** 0..1: dos barras iguales (verde y roja) donde va el motor. */
+  barras?: number;
+  /** 0..1: chapa del auto con la tapa del tanque donde va el motor. */
+  tapa?: number;
 };
 
 export const BombaPremiumVacio: EstadoBombaPremium = { frame: 0, boton: 0, motor: 0, dinero: 0, chispa: 0, check: 0 };
@@ -38,17 +46,21 @@ export const BombaPremium: React.FC<{ e: EstadoBombaPremium }> = ({ e }) => {
           <boxGeometry args={[1.1, 0.5, 0.04]} />
           <meshBasicMaterial color={e.check > 0.5 ? "#4dc27b" : "#18202f"} />
         </mesh>
-        {[0, 1, 2].map((i) => {
+        {(e.dos ? [0, 2] : [0, 1, 2]).map((i) => {
           const on = e.boton === i + 1;
           return (
             <mesh key={i} position={[-0.4 + i * 0.4, 1.5, 0.47]} scale={on ? 1.25 : 1}>
               <boxGeometry args={[0.3, 0.22, 0.06]} />
-              <meshStandardMaterial
-                color={COL_BOTON[i]}
-                emissive={COL_BOTON[i]}
-                emissiveIntensity={on ? 1.2 : 0.15}
-                roughness={0.4}
-              />
+              {e.dos ? (
+                <meshBasicMaterial color={on ? (i === 0 ? "#12b553" : "#e8231a") : i === 0 ? "#2f6b4a" : "#7c302c"} toneMapped={false} />
+              ) : (
+                <meshStandardMaterial
+                  color={COL_BOTON[i]}
+                  emissive={COL_BOTON[i]}
+                  emissiveIntensity={on ? 1.2 : 0.15}
+                  roughness={0.4}
+                />
+              )}
             </mesh>
           );
         })}
@@ -81,8 +93,60 @@ export const BombaPremium: React.FC<{ e: EstadoBombaPremium }> = ({ e }) => {
           )}
         </group>
       )}
+      {(e.golpe ?? 0) > 0.01 && (
+        <mesh position={[1.3, 1.75, 0]} scale={0.7 + (e.golpe ?? 0) * 0.8}>
+          <sphereGeometry args={[0.4, 20, 20]} />
+          <meshBasicMaterial color="#ff4d4d" transparent opacity={0.85 * (e.golpe ?? 0)} toneMapped={false} depthWrite={false} />
+        </mesh>
+      )}
+      {/* dos barras iguales: lo que rinde una y la otra */}
+      {(e.barras ?? 0) > 0.01 &&
+        [COL_BOTON[0], COL_BOTON[2]].map((col, i) => {
+          const alto = 2.3 * (e.barras ?? 0);
+          return (
+            <mesh key={col} position={[0.75 + i * 0.85, alto / 2, 0]} castShadow>
+              <boxGeometry args={[0.6, alto, 0.6]} />
+              <meshStandardMaterial color={col} emissive={col} emissiveIntensity={0.35} roughness={0.4} />
+            </mesh>
+          );
+        })}
+      {/* chapa del auto con la tapa del tanque abierta */}
+      {(e.tapa ?? 0) > 0.01 && (
+        <group position={[1.15, 1.35, 0]} scale={e.tapa}>
+          <mesh castShadow>
+            <boxGeometry args={[1.9, 1.7, 0.2]} />
+            <meshStandardMaterial color="#3d6fd1" roughness={0.25} metalness={0.5} />
+          </mesh>
+          <mesh position={[0, 0, 0.11]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.5, 0.5, 0.06, 40]} />
+            <meshStandardMaterial color="#141c2b" roughness={0.7} />
+          </mesh>
+          <mesh position={[0, 0, 0.22]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.23, 0.26, 0.2, 24]} />
+            <meshStandardMaterial color="#d8dde6" roughness={0.35} metalness={0.5} />
+          </mesh>
+          <mesh position={[-0.82, 0, 0.35]} rotation={[0, -0.9, 0]}>
+            <boxGeometry args={[0.7, 0.95, 0.08]} />
+            <meshStandardMaterial color="#3d6fd1" roughness={0.25} metalness={0.5} />
+          </mesh>
+        </group>
+      )}
       {/* pila de billetes */}
-      {e.dinero > 0.01 && (
+      {e.dos &&
+        e.dinero > 0.01 &&
+        Array.from({ length: Math.ceil(e.dinero * 11) }, (_, i) => (
+          <group key={i} position={[0.15 + (i % 2) * 0.06, 0.07 + i * 0.15, 0.75]} rotation={[0, ((i % 3) - 1) * 0.12, 0]}>
+            <mesh castShadow>
+              <boxGeometry args={[0.95, 0.11, 0.5]} />
+              <meshStandardMaterial color="#2e9e5b" roughness={0.7} />
+            </mesh>
+            <mesh position={[0, 0, 0.256]}>
+              <boxGeometry args={[0.22, 0.11, 0.01]} />
+              <meshStandardMaterial color="#f2e9c9" roughness={0.8} />
+            </mesh>
+          </group>
+        ))}
+      {!e.dos && e.dinero > 0.01 && (
         <mesh position={[0.2, pila / 2, 0.7]} castShadow>
           <boxGeometry args={[0.9, pila, 0.5]} />
           <meshStandardMaterial color="#4dc27b" roughness={0.6} />

@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:49",
+ "actualizado": "2027-01-01T23:32",
  "oficinas": [
   {
    "clave": "es",
@@ -7,8 +7,8 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1289,
-   "listos": 9,
-   "dias": 4.5,
+   "listos": 11,
+   "dias": 5.5,
    "proximo": "100-ola-de-calor",
    "publicados": 134,
    "pausa": false,
@@ -43,13 +43,6 @@
     }
    ],
    "linea": [
-    {
-     "slug": "152-tierra-cerca-del-sol",
-     "tema": "Este sábado la Tierra está en el punto más cercano al Sol: el verano no es por la distancia, es por la inclinación (NASA, USNO)",
-     "estado": "render",
-     "cuando": "2027-01-01T18:03",
-     "motivo": "escenas 3D listas"
-    },
     {
      "slug": "100-ola-de-calor",
      "tema": "¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)",
@@ -117,24 +110,26 @@
      },
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
-     "cuando": "2027-01-01T14:52",
-     "hace": "hace 6 h",
+     "cuando": "2027-01-01T23:32",
+     "hace": "recién",
      "detalle": [
-      "Uso: 68 pasos · 162,447 tokens nuevos · 3,049,317 de caché · 28,764 escritos · equivale a US$ 1.66 de API",
-      "2027-01-01 14:39 Arranca la producción (9 listos en la cola, meta 10).",
-      "**Listo para render:** `151-pila-boton-reyes` (pila de botón en juguetes de Reyes). Chequeo aprobado y voz de 37,9 s; el render y el control corren solos y deciden si pasa a `listo`.",
-      "**Apartados o incompletos:** ninguno en esta corrida. No había rechazados por chequeo para rescatar, y no hice un segundo video porque con este quedan 10 en cola.",
-      "**Para revisar:** el caption no dice \"no le des de comer ni de beber\" (lo pide el Hospital Posadas, y la SAP admite miel en mayores de 1 año), y `videos/objetivo.json` sigue con la fecha vencida (31/12/2026).",
-      "Uso: 68 pasos · 162,447 tokens nuevos · 3,049,317 de caché · 28,764 escritos · equivale a US$ 1.66 de API",
+      "Uso: 77 pasos · 140,540 tokens nuevos · 3,047,841 de caché · 25,040 escritos · equivale a US$ 1.54 de API",
+      "**Listo para render:** `153-nafta-super-premium` (súper o premium): chequeo aprobado, voz y escenas 3D hechas; el render y el control corren solos al terminar el turno (el último ajuste de cámara quedó sin revisar en cuadros).",
+      "**Apartados e incompletos:** ninguno nuevo y sin rescates pendientes; no hice un segundo video porque ya había 10 listos en cola.",
+      "**Para mirar:** la prueba de consumo y potencia es de EE. UU. (la voz no lo dice; se ve en pantalla y en el caption) y `videos/objetivo.json` tiene la fecha vencida (31/12/2026).",
+      "Uso: 77 pasos · 140,540 tokens nuevos · 3,047,841 de caché · 25,040 escritos · equivale a US$ 1.54 de API",
       "Permisos negados (1):",
-      "  Bash: {\"command\": \"pdftotext -layout /home/runner/.claude/projects/-home-runner-work-teloexplico-sistema-teloexplico-sistema/f7350939-4268-4fd9-938f-38ee9b5",
-      "2027-01-01 14:46 Render de 151-pila-boton-reyes (sin Claude).",
-      "2027-01-01 14:52 151-pila-boton-reyes: listo (render sin Claude)",
-      "2027-01-01 14:52 Termina la producción (ok)."
+      "  Bash: {\"command\": \"cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/153-nafta-super-premium/; ls -la; cat guion.json caption.txt; ls ../*",
+      "2027-01-01 23:25 Render de 153-nafta-super-premium (sin Claude).",
+      "2027-01-01 23:31 153-nafta-super-premium: listo (render sin Claude)",
+      "2027-01-01 23:31 Termina la producción (ok).",
+      "2027-01-01 23:31 Arranca el carrusel (1 listos, meta 2).",
+      "Armé una recopilación de \"Argentina en datos\" (apellidos, Perito Moreno, colectivo y la estafa del número nuevo) porque los reels del ranking ya tienen carrusel. No publiqué nada.",
+      "`serie-argentina-2`: **listo** (7 placas, control OK, hoja revisada sin textos pisados ni cortados).",
+      "Uso: 33 pasos · 101,320 tokens nuevos · 813,762 de caché · 6,070 escritos · equivale a US$ 0.55 de API",
+      "2027-01-01 23:32 Termina el carrusel (ok; quedan 2 listos)."
      ],
-     "tareas": [
-      "152-tierra-cerca-del-sol — Este sábado la Tierra está en el punto más cercano al Sol: el verano no es por la distancia, es por la inclinación (NASA, USNO)"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
      "firma": "5e5a54942854"
@@ -186,7 +181,7 @@
      "estado": "ok",
      "resumen": "Revisión radar (segunda pasada, 18:00). TEMA ELEGIDO: este sábado 2/1 a las 23:33 la Tierra pasa por el punto más cercano al Sol y no es por eso que hace calor ",
      "cuando": "2027-01-01T18:03",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "31/12 00:00 | Revisión radar (segunda pasada, 17:45). SIN tema nuevo; ya hay actualidad de Año Nuevo en la cola. Dos búsquedas web (SMN y tendencias del día). Descartados: (a) sudestada, frente frío y alivio térmico en AMBA para el brindis (La Nación, Infobae 31-dic) -> se vence a la medianoche, sin ángulo para guardar; \"refresca de golpe\" ya está en 018; (b) alertas amarillas por tormentas en el norte y viento en el sur -> regional y clima ya cubierto (005/024/070/018/004); (c) crecida de ríos en el Litoral -> emergencia con afectados, ya descartada el 28-dic. Sigue la cola normal.",
       "01/01 00:00 | Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy. SIN tema nuevo. Descartados: (a) alertas de tormenta -> sin fuente de hoy y clima ya cubierto (005/024/070/018/004); (b) pronóstico de Año Nuevo estable -> sin \"¿por qué?\" ni regla. Sigue la cola normal.",
@@ -236,17 +231,17 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2027-01-01T19:33",
-     "hace": "hace 2 h",
+     "cuando": "2027-01-01T23:31",
+     "hace": "hace 1 min",
      "detalle": [
-      "145-manejar-dia-despues: aprobado — Las afirmaciones de salud y seguridad del título, las frases y el caption están verificadas con Drinkaware, NIAAA, NHS y el texto de la Ley ",
       "146-ano-nuevo-afuera: aprobado — Título, regla, frases y horas del caption previsto verificados. La lista de fuentes quedó corregida: figura el Department of Internal Affair",
       "147-torta-frita-sopaipilla: aprobado — No hay afirmaciones falsas ni cifras, y no hay afirmaciones de salud, seguridad o plata. Los nombres regionales tienen fuente. El relato de ",
       "148-regla-de-la-sombra: aprobado — Rechequeado con los textos actuales (frase 1 y primera línea del caption corregidas). Las afirmaciones de salud y seguridad están respaldada",
       "149-regar-al-mediodia: aprobado — Las afirmaciones fácticas de título, regla guardable, frases y caption tienen respaldo y llevan el matiz que corresponde. No hay afirmacione",
       "150-mayonesa-casera: aprobado — Todas las afirmaciones de salud y seguridad están verificadas, incluidas las atribuciones del caption (Senasa: 1 hora; Ministerio de Salud: ",
       "151-pila-boton-reyes: aprobado — Todas las afirmaciones de salud y seguridad están verificadas con Archivos Argentinos de Pediatría (SAP) 2026;124(5), Poison Control, Hospit",
-      "152-tierra-cerca-del-sol: aprobado — Segundo chequeo de guion.json y caption.txt: las afirmaciones están verificadas y se corrigió la redacción que presentaba la cercanía al Sol"
+      "152-tierra-cerca-del-sol: aprobado — Segundo chequeo de guion.json y caption.txt: las afirmaciones están verificadas y se corrigió la redacción que presentaba la cercanía al Sol",
+      "153-nafta-super-premium: aprobado — No hay afirmaciones falsas ni dudosas y las de plata y mecánica tienen fuente. Súper 95 RON y premium 98 RON coinciden con YPF; 95 en la súp"
      ],
      "tareas": [],
      "arreglo": null,
@@ -269,8 +264,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2027-01-01T19:33",
-     "hace": "hace 2 h",
+     "cuando": "2027-01-01T23:31",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -291,17 +286,15 @@
        "cuenta": "es"
       }
      },
-     "estado": "trabajando",
-     "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
-     "cuando": "2027-01-01T19:33",
-     "hace": "hace 2 h",
+     "estado": "ok",
+     "resumen": "Último video terminado: 2027-01-01 23:31.",
+     "cuando": "2027-01-01T23:31",
+     "hace": "hace 1 min",
      "detalle": [],
-     "tareas": [
-      "152-tierra-cerca-del-sol"
-     ],
+     "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "26b16992f9f3"
+     "firma": "9e28001c1641"
     },
     {
      "id": "control",
@@ -319,8 +312,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 1 video(s) en las últimas 48 h.",
-     "cuando": "2027-01-01T19:33",
-     "hace": "hace 2 h",
+     "cuando": "2027-01-01T23:31",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [
       "146-ano-nuevo-afuera: se pasó su fecha"
@@ -346,7 +339,7 @@
      "estado": "ok",
      "resumen": "Último: 151-pila-boton-reyes.",
      "cuando": "2027-01-01T19:34",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "01/01 12:33 145-manejar-dia-despues publicado: https://www.instagram.com/reel/DhqIeQuh6Ii/",
       "01/01 12:34 145-manejar-dia-despues publicado en Facebook: https://www.facebook.com/reel/2450451085490681/",
@@ -383,7 +376,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2027-01-01T19:34",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "31/12 19:33 142-hielo-de-la-bacha https://youtube.com/shorts/nwmR3B1P3x4 | privacidad: public",
       "31/12 19:33 142-hielo-de-la-bacha paquete para TikTok/YouTube enviado",
@@ -413,23 +406,24 @@
       "inputs": {}
      },
      "estado": "ok",
-     "resumen": "1 listo(s) para las 16:00.",
-     "cuando": "2027-01-01T21:24",
-     "hace": "hace 25 min",
+     "resumen": "2 listo(s) para las 16:00.",
+     "cuando": "2027-01-01T23:31",
+     "hace": "hace 1 min",
      "detalle": [
-      "2026-12-30 21:15 perro-pirotecnia: publicado https://www.instagram.com/p/Dhl6pBnD7Ej/",
       "2026-12-30 23:00 seis-siete: listo control OK",
       "2026-12-31 20:58 noquis-del-29: publicado https://www.instagram.com/p/Dhodgbij5I0/",
       "2026-12-31 23:26 serie-cocina-2: listo control OK",
       "2026-12-31 23:26 serie-cocina-2: listo control OK",
-      "2027-01-01 21:24 seis-siete: publicado https://www.instagram.com/p/DhrFQjIFwMH/"
+      "2027-01-01 21:24 seis-siete: publicado https://www.instagram.com/p/DhrFQjIFwMH/",
+      "2027-01-01 23:31 serie-argentina-2: listo control OK"
      ],
      "tareas": [
-      "serie-cocina-2"
+      "serie-cocina-2",
+      "serie-argentina-2"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "10b66f0c49b3"
+     "firma": "6791e873e9cc"
     },
     {
      "id": "comentarios",
@@ -487,7 +481,7 @@
      "estado": "ok",
      "resumen": "01/01: 1289 seguidores",
      "cuando": "2027-01-01T03:39",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "29/12: 1287 seguidores",
       "30/12: 1290 seguidores",
@@ -520,7 +514,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: 146-ano-nuevo-afuera — se pasó su fecha",
-     "cuando": "2027-01-01T21:49",
+     "cuando": "2027-01-01T23:32",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: 146-ano-nuevo-afuera — se pasó su fecha"
@@ -685,7 +679,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2027-01-01T09:09",
-     "hace": "hace 12 h",
+     "hace": "hace 14 h",
      "detalle": [
       "Uso: 64 pasos · 138,217 tokens nuevos · 2,386,776 de caché · 24,932 escritos · equivale a US$ 1.33 de API",
       "2027-01-01 08:56 Arranca la producción (18 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -723,7 +717,7 @@
      "estado": "ok",
      "resumen": "Segunda pasada del radar (~16:00 NY): TEMA ELEGIDO = resoluciones de Año Nuevo y el mito de los 21 días para formar un hábito (Lally 2010: mediana de 66 días). ",
      "cuando": "2027-01-01T18:09",
-     "hace": "hace 3 h",
+     "hace": "hace 5 h",
      "detalle": [
       "31/12 00:00 Segunda pasada del radar (~15:45 NY): sin tema nuevo. Descartados: (1) ventisca de la Sierra y tormentas del Oeste: ya cubiertas con en-122; (2) cambios del 1/1 (sueldo mínimo, Social Security, Medicare, 401k): plata y política, cifras de blogs sin verificar en fuentes oficiales, sin un ángulo único de guardar/comentar para todos; (3) Cuadrántidas (noche del 3-4/1): faltan 3 días, el pico favorece a Europa y no apareció página de NASA; reevaluar el 1-2/1. Además en-123 a en-126 (🔥) siguen en listo.",
       "01/01 00:00 Pasada del radar (~06:00 NY): TEMA ELEGIDO = la cuchara en la botella de champagne que sobró de Nochevieja (Scientific American: Zare/Stanford y CIVC). Se vive hoy, con regla para guardar y pregunta de sí o no. Descartados: Cuadrántidas (noche del 3-4/1, sin página de NASA en lo consultado y el pico favorece a Europa); clima del fin de semana (sin boletín nacional del NWS claro y fechado). Vence 3/1. Slug: en-127-champagne-spoon.",
@@ -776,7 +770,7 @@
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
      "cuando": "2027-01-01T19:35",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "en-121-lucky-new-year: aprobado — Todas las afirmaciones del guion y del caption tienen respaldo y se presentan como tradición o dicho. No hay ninguna falsa ni dudosa. La pri",
       "en-122-blizzard-snow: aprobado — Todas las afirmaciones de las frases y del caption están verificadas con el National Weather Service (glosario, weather.gov y alertas activa",
@@ -809,7 +803,7 @@
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
      "cuando": "2027-01-01T19:35",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -833,7 +827,7 @@
      "estado": "trabajando",
      "resumen": "1 video(s) esperando render 3D (~20 min cada uno, sin Claude).",
      "cuando": "2027-01-01T19:35",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [
       "en-128-habit-21-days"
@@ -859,7 +853,7 @@
      "estado": "aviso",
      "resumen": "Apartó 3 video(s) en las últimas 48 h.",
      "cuando": "2027-01-01T19:35",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [],
      "tareas": [
       "en-123-fireworks-dog: se pasó su fecha",
@@ -887,7 +881,7 @@
      "estado": "ok",
      "resumen": "Último: en-127-champagne-spoon.",
      "cuando": "2027-01-01T19:36",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "31/12 19:35 en-086-microwave-tub en la bandeja de TikTok",
       "31/12 19:35 en-086-microwave-tub paquete para TikTok/YouTube enviado",
@@ -924,7 +918,7 @@
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
      "cuando": "2027-01-01T19:36",
-     "hace": "hace 2 h",
+     "hace": "hace 3 h",
      "detalle": [
       "31/12 12:36 en-085-pre-rinse-dishes en la bandeja de TikTok",
       "31/12 12:36 en-085-pre-rinse-dishes paquete para TikTok/YouTube enviado",
@@ -994,7 +988,7 @@
      "estado": "ok",
      "resumen": "01/01: 8 seguidores",
      "cuando": "2027-01-01T03:40",
-     "hace": "hace 18 h",
+     "hace": "hace 19 h",
      "detalle": [
       "29/12: 8 seguidores",
       "30/12: 8 seguidores",
@@ -1027,7 +1021,7 @@
      },
      "estado": "aviso",
      "resumen": "Video apartado: en-123-fireworks-dog — se pasó su fecha",
-     "cuando": "2027-01-01T21:49",
+     "cuando": "2027-01-01T23:32",
      "hace": "recién",
      "detalle": [
       "⚠️ Video apartado: en-123-fireworks-dog — se pasó su fecha",

@@ -5520,7 +5520,7 @@
  {
   "slug": "152-tierra-cerca-del-sol",
   "tema": "Este sábado la Tierra está en el punto más cercano al Sol: el verano no es por la distancia, es por la inclinación (NASA, USNO)",
-  "estado": "render",
+  "estado": "listo",
   "historial": [
    {
     "estado": "idea",
@@ -5531,10 +5531,42 @@
     "estado": "render",
     "cuando": "2027-01-01T18:03",
     "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2027-01-01T23:18",
+    "motivo": "render sin Claude"
    }
   ],
   "prioridad": "actualidad",
   "creado": "2027-01-01T17:58",
   "vence": "2027-01-02T23:59"
+ },
+ {
+  "slug": "153-nafta-super-premium",
+  "tema": "¿Premium o súper? Si el manual del auto pide súper (95), la premium no suma potencia ni ahorro (AAA, fueleconomy.gov)",
+  "estado": "listo",
+  "historial": [
+   {
+    "estado": "idea",
+    "cuando": "2027-01-01T23:19",
+    "motivo": ""
+   },
+   {
+    "estado": "produccion",
+    "cuando": "2027-01-01T23:19",
+    "motivo": ""
+   },
+   {
+    "estado": "render",
+    "cuando": "2027-01-01T23:25",
+    "motivo": "escenas 3D listas"
+   },
+   {
+    "estado": "listo",
+    "cuando": "2027-01-01T23:31",
+    "motivo": "render sin Claude"
+   }
+  ]
  }
 ]

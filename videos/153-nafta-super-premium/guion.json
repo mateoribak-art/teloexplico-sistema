@@ -1,0 +1,21 @@
+{
+  "titulo": "¿Premium o súper? Quizás estás pagando de más en cada tanque",
+  "destinatario": "se lo manda una hija a su viejo que le carga premium a un auto que pide súper, para decirle que mire el manual",
+  "regla_guardable": "Manda el manual: si pide súper o 95, con súper alcanza. Si pide premium o 98, premium.",
+  "interaccion": {"guardar": "pide súper o 95 → súper; pide premium o 98 → premium (manual o tapa del tanque)", "comentar": "¿Vos qué le cargás: súper o premium?"},
+  "pilar": "plata_hogar",
+  "receta": "3 (A vs B) + 20 (mito con medidor): error con plata y regla para guardar, más debate súper/premium",
+  "fondo": "oscuro",
+  "fuentes": ["AAA, Premium Fuel Research (2016)", "fueleconomy.gov (Departamento de Energía de EE. UU.), octane", "YPF: octanaje de Súper e Infinia", "Resolución de la Secretaría de Energía sobre calidad de naftas"],
+  "frases": [
+    {"texto": "Si siempre cargás premium, capaz estás tirando plata en cada tanque.", "estilo": "Directo, con media sonrisa, voz plena."},
+    {"texto": "Muchos la piden pensando que el auto anda mejor.", "estilo": "Cómplice."},
+    {"texto": "Pero el octanaje no es fuerza: es cuánto aguanta la nafta sin explotar antes de tiempo.", "estilo": "Explicativo y claro, con ritmo."},
+    {"texto": "Si tu motor no necesita más, lo que sobra casi no se usa.", "estilo": "Firme."},
+    {"texto": "En pruebas con autos hechos para nafta común, la premium no dio más potencia ni gastó menos.", "estilo": "Informativo, seguro."},
+    {"texto": "Mirá el manual o la tapa del tanque: si pide noventa y cinco, con súper alcanza.", "estilo": "Práctico, como un consejo."},
+    {"texto": "Ojo: si pide premium o noventa y ocho, ponele esa.", "estilo": "Advertencia clara."},
+    {"texto": "¿Vos qué le cargás: súper o premium?", "estilo": "Pregunta animada."},
+    {"texto": "Mandáselo al que siempre aprieta premium.", "estilo": "Cómplice, con una sonrisa."}
+  ]
+}

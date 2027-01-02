@@ -16,3 +16,21 @@ Permisos negados (1):
 2027-01-01 14:46 Render de 151-pila-boton-reyes (sin Claude).
 2027-01-01 14:52 151-pila-boton-reyes: listo (render sin Claude)
 2027-01-01 14:52 Termina la producción (ok).
+2027-01-01 23:14 Arranca la producción (9 listos en la cola, meta 10).
+2027-01-01 23:14 Render de 152-tierra-cerca-del-sol (sin Claude).
+2027-01-01 23:18 152-tierra-cerca-del-sol: listo (render sin Claude)
+**Listo para render:** `153-nafta-super-premium` (súper o premium): chequeo aprobado, voz y escenas 3D hechas; el render y el control corren solos al terminar el turno (el último ajuste de cámara quedó sin revisar en cuadros).
+**Apartados e incompletos:** ninguno nuevo y sin rescates pendientes; no hice un segundo video porque ya había 10 listos en cola.
+**Para mirar:** la prueba de consumo y potencia es de EE. UU. (la voz no lo dice; se ve en pantalla y en el caption) y `videos/objetivo.json` tiene la fecha vencida (31/12/2026).
+Uso: 77 pasos · 140,540 tokens nuevos · 3,047,841 de caché · 25,040 escritos · equivale a US$ 1.54 de API
+Permisos negados (1):
+  Bash: {"command": "cd /home/runner/work/teloexplico-sistema/teloexplico-sistema/videos/153-nafta-super-premium/; ls -la; cat guion.json caption.txt; ls ../*
+2027-01-01 23:25 Render de 153-nafta-super-premium (sin Claude).
+2027-01-01 23:31 153-nafta-super-premium: listo (render sin Claude)
+2027-01-01 23:31 Termina la producción (ok).
+2027-01-01 23:31 Arranca el carrusel (1 listos, meta 2).
+Armé una recopilación de "Argentina en datos" (apellidos, Perito Moreno, colectivo y la estafa del número nuevo) porque los reels del ranking ya tienen carrusel. No publiqué nada.
+
+`serie-argentina-2`: **listo** (7 placas, control OK, hoja revisada sin textos pisados ni cortados).
+Uso: 33 pasos · 101,320 tokens nuevos · 813,762 de caché · 6,070 escritos · equivale a US$ 0.55 de API
+2027-01-01 23:32 Termina el carrusel (ok; quedan 2 listos).
