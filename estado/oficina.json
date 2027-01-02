@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T08:24",
+ "actualizado": "2027-01-02T12:36",
  "oficinas": [
   {
    "clave": "es",
@@ -7,15 +7,20 @@
    "ciudad": "Buenos Aires",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 1289,
-   "listos": 12,
-   "dias": 6.0,
+   "listos": 11,
+   "dias": 5.5,
    "proximo": "100-ola-de-calor",
-   "publicados": 134,
+   "publicados": 135,
    "pausa": false,
    "pendientes": [
     "Facu (TikTok, YouTube y Telegram): En la notebook, borrá el archivo `estado\\tiktok_token.enc`. Después autorizá de nuevo @teloexplico.ar en TikTok con el flujo de siempre (`python -I herramientas\\publicar_tiktok.py autorizar`, abrir el link, iniciar sesión y pegar la URL con `codigo <url>`). Por último corré `herramientas\\nube\\cargar_secretos.cmd` para guardar la llave nueva y subí los cambios. Mientras tanto, subí a mano a TikTok el video de ñoquis y los que lleguen por Telegram."
    ],
    "ultimas": [
+    {
+     "slug": "152-tierra-cerca-del-sol",
+     "link": "https://www.instagram.com/reel/DhstPT2IxMZ/",
+     "cuando": "2027-01-02T15:33"
+    },
     {
      "slug": "151-pila-boton-reyes",
      "link": "https://www.instagram.com/reel/Dhq4fEehBft/",
@@ -35,11 +40,6 @@
      "slug": "132-hamburguesa-color",
      "link": "https://www.instagram.com/reel/DhnjluyzwDQ/",
      "cuando": "2026-12-31T15:32"
-    },
-    {
-     "slug": "141-cabalas-lentejas-valija",
-     "link": "https://www.instagram.com/reel/Dhlu26Hgy2c/",
-     "cuando": "2026-12-30T22:32"
     }
    ],
    "linea": [
@@ -79,18 +79,18 @@
      "motivo": "se pasó su fecha"
     },
     {
-     "slug": "145-manejar-dia-despues",
-     "tema": "Brindaste anoche y hoy manejás: dormir, ducha y café no bajan el alcohol; el cuerpo lo elimina a su ritmo",
-     "estado": "publicado",
-     "cuando": "2027-01-01T12:33",
-     "motivo": "https://www.instagram.com/reel/DhqIeQuh6Ii/"
-    },
-    {
      "slug": "151-pila-boton-reyes",
      "tema": "Juguetes de Reyes con pila de botón: si un nene la traga puede quemar en 2 horas; tapa con tornillo (Poison Control)",
      "estado": "publicado",
      "cuando": "2027-01-01T19:33",
      "motivo": "https://www.instagram.com/reel/Dhq4fEehBft/"
+    },
+    {
+     "slug": "152-tierra-cerca-del-sol",
+     "tema": "Este sábado la Tierra está en el punto más cercano al Sol: el verano no es por la distancia, es por la inclinación (NASA, USNO)",
+     "estado": "publicado",
+     "cuando": "2027-01-02T12:33",
+     "motivo": "https://www.instagram.com/reel/DhstPT2IxMZ/"
     }
    ],
    "empleados": [
@@ -111,7 +111,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2027-01-02T08:05",
-     "hace": "hace 19 min",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 67 pasos · 167,678 tokens nuevos · 3,093,930 de caché · 24,892 escritos · equivale a US$ 1.84 de API",
       "2027-01-02 07:48 Arranca la producción (11 listos en la cola, meta 10; turno de la mañana: 1 video nuevo).",
@@ -178,7 +178,7 @@
      "estado": "ok",
      "resumen": "Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy. SIN tema nuevo. Descartados: (a) alertas de tormenta/calor -> sin fuente de ho",
      "cuando": "2027-01-02T00:00",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "01/01 00:00 | Revisión radar. Dos búsquedas web (alerta SMN y tendencias): nada fechado de hoy. SIN tema nuevo. Descartados: (a) alertas de tormenta -> sin fuente de hoy y clima ya cubierto (005/024/070/018/004); (b) pronóstico de Año Nuevo estable -> sin \"¿por qué?\" ni regla. Sigue la cola normal.",
       "01/01 00:00 | Revisión radar (segunda pasada, 18:00). TEMA ELEGIDO: este sábado 2/1 a las 23:33 la Tierra pasa por el punto más cercano al Sol y no es por eso que hace calor (fecha cercana + vuelve el calor + creencia común para comentar; US Naval Observatory, NASA Space Place). Descartados: (a) alertas amarillas del SMN por tormentas y calor en Patagonia, Cuyo y NOA/NEA -> regional y clima ya cubierto (005/024/070/018/004/100); (b) mensaje presidencial y festejos de famosos -> política/chisme. Slug: 152-tierra-cerca-del-sol (--actualidad, vence 2/1).",
@@ -228,8 +228,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2027-01-02T08:05",
-     "hace": "hace 19 min",
+     "cuando": "2027-01-02T12:33",
+     "hace": "hace 3 min",
      "detalle": [
       "147-torta-frita-sopaipilla: aprobado — No hay afirmaciones falsas ni cifras, y no hay afirmaciones de salud, seguridad o plata. Los nombres regionales tienen fuente. El relato de ",
       "148-regla-de-la-sombra: aprobado — Rechequeado con los textos actuales (frase 1 y primera línea del caption corregidas). Las afirmaciones de salud y seguridad están respaldada",
@@ -261,8 +261,8 @@
      },
      "estado": "ok",
      "resumen": "Voz es-419-assistant-7 sin problemas.",
-     "cuando": "2027-01-02T08:05",
-     "hace": "hace 19 min",
+     "cuando": "2027-01-02T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -284,14 +284,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2027-01-02 08:05.",
-     "cuando": "2027-01-02T08:05",
-     "hace": "hace 19 min",
+     "resumen": "Último video terminado: 2027-01-02 12:33.",
+     "cuando": "2027-01-02T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "2fe26044a7b0"
+     "firma": "a605b99aef82"
     },
     {
      "id": "control",
@@ -309,8 +309,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 1 video(s) en las últimas 48 h.",
-     "cuando": "2027-01-02T08:05",
-     "hace": "hace 19 min",
+     "cuando": "2027-01-02T12:33",
+     "hace": "hace 3 min",
      "detalle": [],
      "tareas": [
       "146-ano-nuevo-afuera: se pasó su fecha"
@@ -334,27 +334,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: 151-pila-boton-reyes.",
-     "cuando": "2027-01-01T19:34",
-     "hace": "hace 12 h",
+     "resumen": "Último: 152-tierra-cerca-del-sol.",
+     "cuando": "2027-01-02T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "01/01 12:33 145-manejar-dia-despues publicado: https://www.instagram.com/reel/DhqIeQuh6Ii/",
-      "01/01 12:34 145-manejar-dia-despues publicado en Facebook: https://www.facebook.com/reel/2450451085490681/",
-      "01/01 12:34 145-manejar-dia-despues en la bandeja de TikTok",
-      "01/01 12:34 145-manejar-dia-despues https://youtube.com/shorts/4Jt-mcRHVsQ | privacidad: public",
-      "01/01 12:34 145-manejar-dia-despues paquete para TikTok/YouTube enviado",
       "01/01 19:33 151-pila-boton-reyes publicado: https://www.instagram.com/reel/Dhq4fEehBft/",
       "01/01 19:33 151-pila-boton-reyes publicado en Facebook: https://www.facebook.com/reel/1032469276137350/",
       "01/01 19:34 151-pila-boton-reyes en la bandeja de TikTok",
       "01/01 19:34 151-pila-boton-reyes https://youtube.com/shorts/uqc8KYLpRZA | privacidad: public",
-      "01/01 19:34 151-pila-boton-reyes paquete para TikTok/YouTube enviado"
+      "01/01 19:34 151-pila-boton-reyes paquete para TikTok/YouTube enviado",
+      "02/01 12:33 152-tierra-cerca-del-sol publicado: https://www.instagram.com/reel/DhstPT2IxMZ/",
+      "02/01 12:33 152-tierra-cerca-del-sol publicado en Facebook: https://www.facebook.com/reel/1142989385435801/",
+      "02/01 12:34 152-tierra-cerca-del-sol en la bandeja de TikTok",
+      "02/01 12:34 152-tierra-cerca-del-sol https://youtube.com/shorts/4Ex-0ygsBoA | privacidad: public",
+      "02/01 12:34 152-tierra-cerca-del-sol paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: 100-ola-de-calor — ¿Qué es una ola de calor según el SMN? Tres días seguidos con máxima y mínima sobre el umbral (AMBA 32,3 y 22 °C)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "09cbfab45e52"
+     "firma": "f0b97e429aca"
     },
     {
      "id": "redes",
@@ -372,17 +372,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2027-01-01T19:34",
-     "hace": "hace 12 h",
+     "cuando": "2027-01-02T12:34",
+     "hace": "hace 2 min",
      "detalle": [
-      "31/12 19:33 142-hielo-de-la-bacha https://youtube.com/shorts/nwmR3B1P3x4 | privacidad: public",
-      "31/12 19:33 142-hielo-de-la-bacha paquete para TikTok/YouTube enviado",
-      "01/01 12:34 145-manejar-dia-despues en la bandeja de TikTok",
       "01/01 12:34 145-manejar-dia-despues https://youtube.com/shorts/4Jt-mcRHVsQ | privacidad: public",
       "01/01 12:34 145-manejar-dia-despues paquete para TikTok/YouTube enviado",
       "01/01 19:34 151-pila-boton-reyes en la bandeja de TikTok",
       "01/01 19:34 151-pila-boton-reyes https://youtube.com/shorts/uqc8KYLpRZA | privacidad: public",
-      "01/01 19:34 151-pila-boton-reyes paquete para TikTok/YouTube enviado"
+      "01/01 19:34 151-pila-boton-reyes paquete para TikTok/YouTube enviado",
+      "02/01 12:34 152-tierra-cerca-del-sol en la bandeja de TikTok",
+      "02/01 12:34 152-tierra-cerca-del-sol https://youtube.com/shorts/4Ex-0ygsBoA | privacidad: public",
+      "02/01 12:34 152-tierra-cerca-del-sol paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -405,7 +405,7 @@
      "estado": "ok",
      "resumen": "2 listo(s) para las 16:00.",
      "cuando": "2027-01-01T23:31",
-     "hace": "hace 8 h",
+     "hace": "hace 13 h",
      "detalle": [
       "2026-12-30 23:00 seis-siete: listo control OK",
       "2026-12-31 20:58 noquis-del-29: publicado https://www.instagram.com/p/Dhodgbij5I0/",
@@ -478,7 +478,7 @@
      "estado": "ok",
      "resumen": "02/01: 1289 seguidores",
      "cuando": "2027-01-02T02:55",
-     "hace": "hace 5 h",
+     "hace": "hace 9 h",
      "detalle": [
       "30/12: 1290 seguidores",
       "31/12: 1289 seguidores",
@@ -509,17 +509,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: 146-ano-nuevo-afuera — se pasó su fecha",
-     "cuando": "2027-01-02T08:24",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2027-01-02T12:36",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: 146-ano-nuevo-afuera — se pasó su fecha"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "0224b5f55290"
+     "solo": false,
+     "firma": "cf3a22f5d39c"
     },
     {
      "id": "planb",
@@ -553,13 +551,18 @@
    "ciudad": "Nueva York",
    "zona": "America/Argentina/Buenos_Aires",
    "seguidores": 9,
-   "listos": 16,
-   "dias": 8.0,
+   "listos": 15,
+   "dias": 7.5,
    "proximo": "en-073-soda-pop-coke",
-   "publicados": 111,
+   "publicados": 112,
    "pausa": false,
    "pendientes": [],
    "ultimas": [
+    {
+     "slug": "en-128-habit-21-days",
+     "link": "https://www.instagram.com/reel/DhsteW9CnSr/",
+     "cuando": "2027-01-02T15:35"
+    },
     {
      "slug": "en-127-champagne-spoon",
      "link": "https://www.instagram.com/reel/Dhq4uebhzLl/",
@@ -579,11 +582,6 @@
      "slug": "en-085-pre-rinse-dishes",
      "link": "https://www.instagram.com/reel/Dhnj3cxyIhi/",
      "cuando": "2026-12-31T15:35"
-    },
-    {
-     "slug": "en-078-charge-overnight",
-     "link": "https://www.instagram.com/reel/DhlvGe2sd2E/",
-     "cuando": "2026-12-30T22:34"
     }
    ],
    "linea": [
@@ -637,18 +635,18 @@
      "motivo": "se pasó su fecha"
     },
     {
-     "slug": "en-126-tree-still-up",
-     "tema": "Your dad was wrong: the Christmas tree can't wait till next weekend (NFPA: remove after Christmas or when dry; January fires)",
-     "estado": "publicado",
-     "cuando": "2027-01-01T12:35",
-     "motivo": "https://www.instagram.com/reel/DhqIt9VJXmE/"
-    },
-    {
      "slug": "en-127-champagne-spoon",
      "tema": "New Year's Day: does a spoon keep leftover champagne fizzy? (Zare 1994, CIVC; Scientific American)",
      "estado": "publicado",
      "cuando": "2027-01-01T19:35",
      "motivo": "https://www.instagram.com/reel/Dhq4uebhzLl/"
+    },
+    {
+     "slug": "en-128-habit-21-days",
+     "tema": "New Year's resolutions: does it really take 21 days to form a habit? (Lally 2010: median 66 days)",
+     "estado": "publicado",
+     "cuando": "2027-01-02T12:35",
+     "motivo": "https://www.instagram.com/reel/DhsteW9CnSr/"
     }
    ],
    "empleados": [
@@ -669,7 +667,7 @@
      "estado": "ok",
      "resumen": "Último turno sin problemas.",
      "cuando": "2027-01-02T08:24",
-     "hace": "recién",
+     "hace": "hace 4 h",
      "detalle": [
       "Uso: 79 pasos · 154,374 tokens nuevos · 2,996,668 de caché · 26,612 escritos · equivale a US$ 1.44 de API",
       "2027-01-02 08:05 Arranca la producción (14 listos en la cola, meta 6; turno de la mañana: 1 video nuevo).",
@@ -707,7 +705,7 @@
      "estado": "ok",
      "resumen": "Pasada del radar (~06:15 NY): TEMA ELEGIDO = Cuadrántidas (noche del 3-4/1): NASA ya tiene la página de enero 2027 y pide mirar antes del amanecer del 4 en EE. ",
      "cuando": "2027-01-02T00:00",
-     "hace": "hace 8 h",
+     "hace": "hace 12 h",
      "detalle": [
       "01/01 00:00 Pasada del radar (~06:00 NY): TEMA ELEGIDO = la cuchara en la botella de champagne que sobró de Nochevieja (Scientific American: Zare/Stanford y CIVC). Se vive hoy, con regla para guardar y pregunta de sí o no. Descartados: Cuadrántidas (noche del 3-4/1, sin página de NASA en lo consultado y el pico favorece a Europa); clima del fin de semana (sin boletín nacional del NWS claro y fechado). Vence 3/1. Slug: en-127-champagne-spoon.",
       "01/01 00:00 Segunda pasada del radar (~16:00 NY): TEMA ELEGIDO = resoluciones de Año Nuevo y el mito de los 21 días para formar un hábito (Lally 2010: mediana de 66 días). Se vive hoy, con regla para guardar y pregunta de una palabra. Descartados: tormenta de invierno del 2-3/1 (regional, Oeste y Suroeste), tormentas de California (regional, con riesgo de daños), Cuadrántidas (pico la noche del 3/1, sin página de NASA en lo consultado). Vence 3/1. Slug: en-128-habit-21-days.",
@@ -760,8 +758,8 @@
      },
      "estado": "ok",
      "resumen": "Aprobó 8 de los últimos 8 guiones.",
-     "cuando": "2027-01-02T08:24",
-     "hace": "recién",
+     "cuando": "2027-01-02T12:35",
+     "hace": "hace 1 min",
      "detalle": [
       "en-122-blizzard-snow: aprobado — Todas las afirmaciones de las frases y del caption están verificadas con el National Weather Service (glosario, weather.gov y alertas activa",
       "en-123-fireworks-dog: aprobado — Version final revisada (guion, caption, textos en pantalla y portada): las afirmaciones de salud y seguridad estan verificadas; no hay cifra",
@@ -793,8 +791,8 @@
      },
      "estado": "ok",
      "resumen": "Voz en-us-podcaster-5 sin problemas.",
-     "cuando": "2027-01-02T08:24",
-     "hace": "recién",
+     "cuando": "2027-01-02T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
@@ -816,14 +814,14 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último video terminado: 2027-01-02 08:24.",
-     "cuando": "2027-01-02T08:24",
-     "hace": "recién",
+     "resumen": "Último video terminado: 2027-01-02 12:35.",
+     "cuando": "2027-01-02T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [],
      "arreglo": null,
      "solo": false,
-     "firma": "5f0e4916126f"
+     "firma": "79a416e29787"
     },
     {
      "id": "control",
@@ -841,8 +839,8 @@
      },
      "estado": "aviso",
      "resumen": "Apartó 3 video(s) en las últimas 48 h.",
-     "cuando": "2027-01-02T08:24",
-     "hace": "recién",
+     "cuando": "2027-01-02T12:35",
+     "hace": "hace 1 min",
      "detalle": [],
      "tareas": [
       "en-123-fireworks-dog: se pasó su fecha",
@@ -868,27 +866,27 @@
       }
      },
      "estado": "ok",
-     "resumen": "Último: en-127-champagne-spoon.",
-     "cuando": "2027-01-01T19:36",
-     "hace": "hace 12 h",
+     "resumen": "Último: en-128-habit-21-days.",
+     "cuando": "2027-01-02T12:36",
+     "hace": "recién",
      "detalle": [
-      "31/12 19:35 en-086-microwave-tub en la bandeja de TikTok",
-      "31/12 19:35 en-086-microwave-tub paquete para TikTok/YouTube enviado",
-      "01/01 12:35 en-126-tree-still-up publicado: https://www.instagram.com/reel/DhqIt9VJXmE/",
-      "01/01 12:36 en-126-tree-still-up publicado en Facebook: https://www.facebook.com/reel/1161417939995819/",
       "01/01 12:36 en-126-tree-still-up en la bandeja de TikTok",
       "01/01 12:36 en-126-tree-still-up paquete para TikTok/YouTube enviado",
       "01/01 19:35 en-127-champagne-spoon publicado: https://www.instagram.com/reel/Dhq4uebhzLl/",
       "01/01 19:35 en-127-champagne-spoon publicado en Facebook: https://www.facebook.com/reel/1640732414485988/",
       "01/01 19:35 en-127-champagne-spoon en la bandeja de TikTok",
-      "01/01 19:36 en-127-champagne-spoon paquete para TikTok/YouTube enviado"
+      "01/01 19:36 en-127-champagne-spoon paquete para TikTok/YouTube enviado",
+      "02/01 12:35 en-128-habit-21-days publicado: https://www.instagram.com/reel/DhsteW9CnSr/",
+      "02/01 12:35 en-128-habit-21-days publicado en Facebook: https://www.facebook.com/reel/1773214741094940/",
+      "02/01 12:36 en-128-habit-21-days en la bandeja de TikTok",
+      "02/01 12:36 en-128-habit-21-days paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "Próximo: en-073-soda-pop-coke — What do you call it: pop, soda, or coke? (regional words; own)"
      ],
      "arreglo": null,
      "solo": false,
-     "firma": "9c88b4a0b1b7"
+     "firma": "a8a7ac0d0952"
     },
     {
      "id": "redes",
@@ -906,17 +904,17 @@
      },
      "estado": "ok",
      "resumen": "Borrador en TikTok y paquete por Telegram al día.",
-     "cuando": "2027-01-01T19:36",
-     "hace": "hace 12 h",
+     "cuando": "2027-01-02T12:36",
+     "hace": "recién",
      "detalle": [
-      "31/12 12:36 en-085-pre-rinse-dishes en la bandeja de TikTok",
-      "31/12 12:36 en-085-pre-rinse-dishes paquete para TikTok/YouTube enviado",
       "31/12 19:35 en-086-microwave-tub en la bandeja de TikTok",
       "31/12 19:35 en-086-microwave-tub paquete para TikTok/YouTube enviado",
       "01/01 12:36 en-126-tree-still-up en la bandeja de TikTok",
       "01/01 12:36 en-126-tree-still-up paquete para TikTok/YouTube enviado",
       "01/01 19:35 en-127-champagne-spoon en la bandeja de TikTok",
-      "01/01 19:36 en-127-champagne-spoon paquete para TikTok/YouTube enviado"
+      "01/01 19:36 en-127-champagne-spoon paquete para TikTok/YouTube enviado",
+      "02/01 12:36 en-128-habit-21-days en la bandeja de TikTok",
+      "02/01 12:36 en-128-habit-21-days paquete para TikTok/YouTube enviado"
      ],
      "tareas": [
       "TikTok: la publicación la confirmás vos desde la bandeja (la API no permite publicar directo sin auditoría)."
@@ -977,7 +975,7 @@
      "estado": "ok",
      "resumen": "02/01: 9 seguidores",
      "cuando": "2027-01-02T02:56",
-     "hace": "hace 5 h",
+     "hace": "hace 9 h",
      "detalle": [
       "30/12: 8 seguidores",
       "31/12: 8 seguidores",
@@ -1008,19 +1006,15 @@
        "modo": "vigilar"
       }
      },
-     "estado": "aviso",
-     "resumen": "Video apartado: en-123-fireworks-dog — se pasó su fecha",
-     "cuando": "2027-01-02T08:24",
+     "estado": "ok",
+     "resumen": "Todo en orden ✓",
+     "cuando": "2027-01-02T12:36",
      "hace": "recién",
-     "detalle": [
-      "⚠️ Video apartado: en-123-fireworks-dog — se pasó su fecha",
-      "⚠️ Video apartado: en-124-beer-before-liquor — se pasó su fecha",
-      "⚠️ Video apartado: en-125-midnight-grapes — se pasó su fecha"
-     ],
+     "detalle": [],
      "tareas": [],
      "arreglo": null,
-     "solo": true,
-     "firma": "7dfe27762741"
+     "solo": false,
+     "firma": "3e900f50565c"
     }
    ]
   }
